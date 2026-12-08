@@ -3,7 +3,7 @@
 A daily tracker of every live Specialised Investment Fund (SIF) in India, built for circulation to RMs.
 Data comes from sif360.com, which sources its NAVs from AMFI.
 
-## What you get (in `output/`)
+## Outputs (in `output/`)
 
 | File | What it is |
 |---|---|

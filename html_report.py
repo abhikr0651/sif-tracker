@@ -136,7 +136,7 @@ function scaleOf(key,rows){const a=rows.map(r=>Math.abs(r[key]??0)).sort((x,y)=>
  const top=(k,t)=>`<div class="card"><h2>${t}</h2><table><tbody>`+F.filter(f=>f[k]!=null).sort((a,b)=>b[k]-a[k]).slice(0,5).map((f,i)=>`<tr class="click" onclick="openD('${f.slug}')"><td>${i+1}</td><td><div class="fname">${esc(f.name)}</div><div class="amc">${esc(f.amc)}</div></td><td class="num"><b>${pc(f[k])}</b></td></tr>`).join("")+`</tbody></table></div>`;
  h+=`<div class="grid2">${top("r1m","Top 5 · 1 month")}${top("r3m","Top 5 · 3 months")}</div>`;
  h+=`<div class="grid2"><div class="card"><h2>NFOs open now</h2>${D.live.length?`<table><tbody>${D.live.map(n=>`<tr><td><div class="fname">${esc(n.name)}</div><div class="amc">${esc(n.amc)}</div></td><td>closes ${esc(n.close_date)}</td><td><span class="chip">${esc(n.days_left)}</span></td></tr>`).join("")}</tbody></table>`:`<div class="muted">No NFO open today.</div>`}</div>
- <div class="card"><h2>What's new · last 30 days</h2>${D.events.length?`<table><tbody>${D.events.map(e=>`<tr><td>${fdt(e.date)}</td><td><span class="chip">${esc(e.type)}</span></td><td style="white-space:normal">${esc(e.detail)}</td></tr>`).join("")}</tbody></table>`:`<div class="muted">The tracker logs new launches, NFOs and SEBI filings here from day two onward.</div>`}</div></div>`;
+ <div class="card"><h2>What's new · last 30 days</h2>${D.events.length?`<table><tbody>${D.events.map(e=>`<tr><td>${fdt(e.date)}</td><td><span class="chip">${esc(e.type)}</span></td><td style="white-space:normal">${esc(e.detail)}</td></tr>`).join("")}</tbody></table>`:`<div class="muted">The tracker logs new launches, NFOs and SEBI filings here from its second daily run onward.</div>`}</div></div>`;
  $("#overview").innerHTML=h;
 })();
 
@@ -182,7 +182,7 @@ $("#notes").innerHTML=`<div class="card"><h2>Methodology</h2><ul style="line-hei
 <li>NAVs, fund facts, TER and AUM are collected daily from sif360.com (NAVs originate from AMFI). Figures are for the Regular plan, Growth option.</li>
 <li>Returns under one year are absolute, point-to-point. "Since launch" is measured from the issue price (₹10, or ₹1,000 where applicable). SI CAGR appears only after one year.</li>
 <li>Volatility = standard deviation of daily NAV returns × √252. Max DD = largest peak-to-trough fall since launch.</li>
-<li>Category rank ranks funds in the same SIF strategy by 1-month return (1 = best).</li>
+<li>Category rank orders funds in the same SIF strategy by 1-month return (1 = best).</li>
 <li>NEW = added to the launched list within the last 14 days, or launched within the last 30 days.</li>
 <li>Minimum investment in SIFs is ₹10 lakh per investor across an AMC's SIF strategies (accredited investors excepted).</li>
 <li>Internal use only. Not investment advice. Past performance may or may not be sustained in future.</li></ul></div>`;
