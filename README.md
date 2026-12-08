@@ -24,9 +24,21 @@ No computer needs to be on. The run uses GitHub's servers.
 | `SIF_Tracker_latest.xlsx` | Formatted workbook, always the newest |
 | `SIF_Tracker_YYYY-MM-DD.xlsx` | The same workbook under that day's date, for circulation |
 
-**Workbook sheets:** Summary (KPIs, category averages as live formulas, benchmarks, top 5, what's new) ·
-Performance (1D/1W/1M/3M/6M/1Y/since launch, CAGR, category rank, volatility, max drawdown, AUM, TER) ·
-Monthly Returns heatmap · Live NFOs · Upcoming NFOs · SEBI Filings pipeline · Fund Details · TER · Notes.
+**Workbook sheets:** Summary (KPIs, category averages as live formulas, benchmarks, what's new) ·
+Performance (1D/1W/1M/3M/6M/1Y/since launch, CAGR, volatility, max drawdown, AUM, TER) · Allocation ·
+Monthly Returns heatmap · Live NFOs · Upcoming NFOs · SEBI Filings pipeline · Fund Details · TER · Disclaimer.
+Every sheet and every dashboard page is grouped by SIF category.
+
+## Strategic allocation
+
+`data/strategy_allocation.json` holds each fund's strategy split (for example Prism: collars 30–35%, merger arbitrage 10–20%,
+InvITs/REITs 0–20%), with sources. Each fund is labelled by basis:
+
+- **AMC strategy split**: sleeves published by the AMC (or supplied by the IIFL Capital team)
+- **Scheme limits**: asset-class ranges from the scheme document. Funds not in the file get these automatically from SIF360's portfolio field
+- **SEBI category limits**: used only when neither of the above is available
+
+To add or correct a fund, edit its entry in that file on GitHub (pencil icon, then **Commit changes**). The next daily run picks it up.
 
 ## How new funds get picked up automatically
 

@@ -16,6 +16,7 @@ import shutil
 import sys
 from datetime import date, datetime, timedelta
 
+import allocation
 import fetch_data
 import metrics
 from excel_report import write_workbook
@@ -107,6 +108,7 @@ def build(offline=False):
 
     # ---------------------------------------------------------------- funds
     ter_by_name = {norm(t["schemeName"]): t for t in raw.get("ter", [])}
+    curated = allocation.load_curated()
     funds = []
     for fd in raw["funds"]:
         info = fd["info"]
@@ -148,26 +150,19 @@ def build(offline=False):
             "factsheet": ((info.get("FactSheet") or {}).get("driveDownloadUrl", "")),
             "url": f"https://www.sif360.com/sifs/{slug}",
             "is_new": is_new, "status": "NEW" if is_new else "", "first_seen": first_seen,
+            "allocation": allocation.allocation_for(slug, info.get("Category", ""), info.get("Portfolio"), curated),
             "monthly": metrics.monthly_returns(fd["navs"]),
             "navs": fd["navs"],
         }
         funds.append(f)
 
-    # rank in category by 1M
-    for cat in {f["category"] for f in funds}:
-        grp = sorted([f for f in funds if f["category"] == cat and f["r1m"] is not None], key=lambda x: -x["r1m"])
-        for i, f in enumerate(grp, 1):
-            f["cat_rank_1m"] = i
     cat_idx = lambda c: CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99
     funds.sort(key=lambda f: (cat_idx(f["category"]), f["category"],
                               -(f["r3m"] if f["r3m"] is not None else (f["r1m"] if f["r1m"] is not None else -9))))
 
     categories = []
     for cat in sorted({f["category"] for f in funds}, key=lambda c: (cat_idx(c), c)):
-        grp = [f for f in funds if f["category"] == cat]
-        k = "r3m" if any(f["r3m"] is not None for f in grp) else "r1m"
-        best = max((f for f in grp if f[k] is not None), key=lambda f: f[k], default=None)
-        categories.append({"name": cat, "best": f"{best['name']} ({best[k]*100:+.2f}% {k[1:].upper()})" if best else "-"})
+        categories.append({"name": cat})
 
     # --------------------------------------------------------------- NFOs
     def track_nfos(items, kind):
@@ -180,7 +175,9 @@ def build(offline=False):
                     event("NFO opened" if kind == "live" else "NFO announced",
                           f"{n['name']} ({n['amc']}) {n.get('open_date', '')} – {n.get('close_date', '')}".strip())
             state["nfos"][key]["last_seen"] = today
-            out.append({**n, "first_seen": state["nfos"][key]["first_seen"]})
+            out.append({**n, "category": allocation.category_from_name(n["name"]),
+                        "first_seen": state["nfos"][key]["first_seen"]})
+        out.sort(key=lambda n: cat_idx(n["category"]))
         return out
 
     live = track_nfos(raw.get("live_nfos", []), "live")
@@ -199,7 +196,11 @@ def build(offline=False):
     for fl in sorted(state["filings"].values(), key=lambda x: x.get("filed_on", ""), reverse=True):
         nm = norm(fl["name"])
         status = ("Launched" if nm in launched_names else "NFO open" if nm in live_names else "Awaiting NFO")
-        filings.append({**fl, "status": status})
+        cat = fl.get("category") or ""
+        cat = cat + " Fund" if cat and not cat.endswith("Fund") else cat
+        filings.append({**fl, "category": cat if cat in CATEGORY_ORDER else allocation.category_from_name(fl["name"]),
+                        "status": status})
+    filings.sort(key=lambda x: cat_idx(x["category"]))  # stable: newest first within each category
 
     # keep 90 days of events
     cutoff = (date.today() - timedelta(days=90)).isoformat()
@@ -231,11 +232,9 @@ def build(offline=False):
 
     nav_dates = [f["nav_date"] for f in funds if f["nav_date"]]
     asof = max(nav_dates) if nav_dates else today
-    ranked = lambda k: sorted([f for f in funds if f[k] is not None], key=lambda f: -f[k])[:5]
     ctx = {
         "funds": funds, "categories": categories, "live_nfos": live, "upcoming_nfos": upcoming,
         "filings": filings, "benchmarks": bms, "ter_rows": ter_rows, "months": months, "events": events,
-        "top_1m": ranked("r1m"), "top_3m": ranked("r3m"),
         "asof": asof, "asof_label": datetime.strptime(asof, "%Y-%m-%d").strftime("%d %b %Y"),
         "generated": datetime.now().strftime("%d %b %Y %H:%M"), "errors": raw.get("errors", []),
     }
@@ -245,7 +244,7 @@ def build(offline=False):
     write_workbook(xlsx_dated, ctx)
     shutil.copyfile(xlsx_dated, xlsx_latest)
     write_html(os.path.join(OUT, "index.html"), ctx, xlsx_dated)
-    log(f"Done: {len(funds)} SIFs, {len(live)} live NFOs, {len(upcoming)} upcoming, {len(filings)} filings. NAV as of {asof}.")
+    log(f"Done: {len(funds)} SIFs, {len(live)} live NFOs, {len(upcoming)} upcoming, {len(filings)} filings. Data as of {asof}.")
     log("Outputs:", xlsx_dated, os.path.join(OUT, "index.html"))
     if raw.get("errors"):
         log("WARNINGS:", raw["errors"])

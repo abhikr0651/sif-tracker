@@ -5,14 +5,12 @@ from datetime import date
 
 
 def _clean(f):
-    keep = ["slug", "name", "brand", "amc", "category", "structure", "inception", "nav", "nav_date", "r1d", "r1w",
+    keep = ["slug", "name", "brand", "amc", "category", "structure", "inception", "r1d", "r1w",
             "r1m", "r3m", "r6m", "r1y", "si_abs", "si_cagr", "vol", "max_dd", "cur_dd", "aum_cr", "aum_date",
             "ter_reg", "ter_dir", "min_inv", "exit_load", "subscription", "redemption", "risk_band", "benchmark",
             "managers", "objective", "portfolio", "return_profile", "invest_link", "factsheet", "url", "is_new",
-            "cat_rank_1m", "monthly"]
-    d = {k: f.get(k) for k in keep}
-    d["navs"] = [[n["date"], n["nav"]] for n in f["navs"]]
-    return d
+            "allocation", "monthly"]
+    return {k: f.get(k) for k in keep}
 
 
 def write_html(path, ctx, xlsx_path):

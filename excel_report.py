@@ -5,13 +5,18 @@ from openpyxl.formatting.rule import ColorScaleRule, CellIsRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
+from allocation import BASIS_LABEL
+
 FONT = "Arial"
-NAVY = "1F3864"
-LIGHT = "EAF0F8"
-BAND = "F7F9FC"
+# IIFL Capital brand: Blue 2E3192, Gold CF9C51 (+ tints)
+NAVY = "2E3192"
+GOLD = "CF9C51"
+GOLD20 = "F3E0C5"
+LIGHT = "E6E8F3"
+BAND = "F7F7FB"
 GREEN = "1E7B34"
 RED = "C0392B"
-thin = Side(style="thin", color="D5DCE6")
+thin = Side(style="thin", color="D1D3D4")
 BORDER = Border(left=thin, right=thin, top=thin, bottom=thin)
 
 PCT = '+0.00%;-0.00%;0.00%'
@@ -27,7 +32,9 @@ F_LINK = Font(name=FONT, size=10, color="0563C1", underline="single")
 FILL_HDR = PatternFill("solid", fgColor=NAVY)
 FILL_BAND = PatternFill("solid", fgColor=BAND)
 FILL_LIGHT = PatternFill("solid", fgColor=LIGHT)
-FILL_NEW = PatternFill("solid", fgColor="FFF2CC")
+FILL_NEW = PatternFill("solid", fgColor=GOLD20)
+FILL_GRP = PatternFill("solid", fgColor=GOLD20)
+F_GRP = Font(name=FONT, size=10, bold=True, color=NAVY)
 
 
 def _title(ws, title, subtitle):
@@ -88,9 +95,7 @@ PERF_COLS = [
     ("AMC", "amc", None),
     ("Category", "category", None),
     ("Structure", "structure", None),
-    ("Launch (1st NAV)", "inception_dt", "dd-mmm-yy"),
-    ("NAV (₹)", "nav", "#,##0.0000"),
-    ("NAV Date", "nav_date_dt", "dd-mmm-yy"),
+    ("Launched", "inception_dt", "dd-mmm-yy"),
     ("1D", "r1d", PCT),
     ("1W", "r1w", PCT),
     ("1M", "r1m", PCT),
@@ -99,7 +104,6 @@ PERF_COLS = [
     ("1Y", "r1y", PCT),
     ("Since Launch (Abs)", "si_abs", PCT),
     ("Since Launch (CAGR)", "si_cagr", PCT),
-    ("Rank in Category (1M)", "cat_rank_1m", "0"),
     ("Volatility (Ann.)", "vol", PCT_PLAIN),
     ("Max Drawdown", "max_dd", PCT),
     ("AUM (₹ Cr)", "aum_cr", "#,##0"),
@@ -117,14 +121,14 @@ RETURN_KEYS = ["r1d", "r1w", "r1m", "r3m", "r6m", "r1y", "si_abs", "si_cagr", "m
 def write_workbook(path, ctx):
     funds = ctx["funds"]
     asof = ctx["asof_label"]
-    src = f"Source: sif360.com (AMFI NAVs, Regular plan – Growth) · NAV as of {asof} · Generated {ctx['generated']}"
+    src = f"Source: sif360.com (AMFI data, Regular plan – Growth) · Data as of {asof} · Generated {ctx['generated']}"
     wb = Workbook()
 
     # -------------------------------------------------------------- Performance
     ws = wb.active
     ws.title = "Performance"
-    _title(ws, "SIF Performance Tracker", src + " · Yellow = new fund")
-    widths = [44, 30, 30, 12, 11, 11, 11, 8, 8, 8, 8, 8, 8, 11, 11, 10, 10, 10, 10, 12, 9, 9, 26, 26, 9, 10]
+    _title(ws, "SIF Performance Tracker", src + " · Gold = new fund · Sorted by category")
+    widths = [44, 30, 30, 12, 11, 8, 8, 8, 8, 8, 8, 11, 11, 10, 10, 10, 12, 9, 9, 26, 26, 9, 10]
     first, last = _table(ws, 4, PERF_COLS, funds, widths, [f["is_new"] for f in funds])
     for i, f in enumerate(funds):
         c = ws.cell(row=first + i, column=1)
@@ -166,7 +170,7 @@ def write_workbook(path, ctx):
     # Category summary (formulas over Performance sheet)
     r0 = 13
     sm.cell(row=r0 - 1, column=1, value="Category snapshot (averages of funds with data for the period)").font = F_SEC
-    hdr = ["Category", "# Funds", "AUM (₹ Cr)", "Avg 1W", "Avg 1M", "Avg 3M", "Avg 6M", "Avg Since Launch", "Best fund (3M, else 1M)"]
+    hdr = ["Category", "# Funds", "AUM (₹ Cr)", "Avg 1W", "Avg 1M", "Avg 3M", "Avg 6M", "Avg Since Launch"]
     for j, h in enumerate(hdr, 1):
         c = sm.cell(row=r0, column=j, value=h)
         c.font, c.fill, c.border = F_HDR, FILL_HDR, BORDER
@@ -181,8 +185,7 @@ def write_workbook(path, ctx):
                 f"=SUMIF({perf_rng('category')},{crit},{perf_rng('aum_cr')})"]
         for k in ("r1w", "r1m", "r3m", "r6m", "si_abs"):
             vals.append(f'=IFERROR(AVERAGEIFS({perf_rng(k)},{perf_rng("category")},{crit}),"-")')
-        vals.append(cat["best"])
-        fmts = [None, "0", "#,##0", PCT, PCT, PCT, PCT, PCT, None]
+        fmts = [None, "0", "#,##0", PCT, PCT, PCT, PCT, PCT]
         for j, (v, fm) in enumerate(zip(vals, fmts), 1):
             c = sm.cell(row=r, column=j, value=v)
             c.font, c.border = F_BODY, BORDER
@@ -194,7 +197,7 @@ def write_workbook(path, ctx):
     rl = r0 + len(cats)
     r = rl + 1
     for j, v in enumerate(["All SIFs", f"=SUM(B{r0+1}:B{rl})", f"=SUM(C{r0+1}:C{rl})"] +
-                          [f'=IFERROR(AVERAGE({perf_rng(k)}),"-")' for k in ("r1w", "r1m", "r3m", "r6m", "si_abs")] + [""], 1):
+                          [f'=IFERROR(AVERAGE({perf_rng(k)}),"-")' for k in ("r1w", "r1m", "r3m", "r6m", "si_abs")], 1):
         c = sm.cell(row=r, column=j, value=v)
         c.font, c.border, c.fill = F_BOLD, BORDER, FILL_LIGHT
         if 2 <= j <= 8:
@@ -205,41 +208,20 @@ def write_workbook(path, ctx):
     # Benchmarks
     r = rl + 4
     sm.cell(row=r - 1, column=1, value="Benchmark indices").font = F_SEC
-    bh = ["Index", "Level", "As of", "1D", "1W", "1M", "3M", "6M"]
+    bh = ["Index", "As of", "1D", "1W", "1M", "3M", "6M"]
     for j, h in enumerate(bh, 1):
         c = sm.cell(row=r, column=j, value=h)
         c.font, c.fill, c.border = F_HDR, FILL_HDR, BORDER
         c.alignment = Alignment(horizontal="center")
     for i, b in enumerate(ctx["benchmarks"]):
         rr = r + 1 + i
-        vals = [b["label"], b["level"], b["date"], b["r1d"], b["r1w"], b["r1m"], b["r3m"], b["r6m"]]
+        vals = [b["label"], b["date"], b["r1d"], b["r1w"], b["r1m"], b["r3m"], b["r6m"]]
         for j, v in enumerate(vals, 1):
             c = sm.cell(row=rr, column=j, value=v)
             c.font, c.border = F_BODY, BORDER
-            if j == 2:
-                c.number_format = "#,##0.00"
-            if j >= 4:
+            if j >= 3:
                 c.number_format = PCT
-    r = r + len(ctx["benchmarks"]) + 3
-
-    # Top performers
-    def top_block(r, title, key, items):
-        sm.cell(row=r, column=1, value=title).font = F_SEC
-        hdrs = ["Fund", "Return", "Category"]
-        for j, h in enumerate(hdrs, 1):
-            c = sm.cell(row=r + 1, column=j if j < 3 else 9, value=h)
-            c.font, c.fill, c.border = F_HDR, FILL_HDR, BORDER
-        for i, f in enumerate(items):
-            rr = r + 2 + i
-            for col, v, fm in ((1, f["name"], None), (2, f[key], PCT), (9, f["category"], None)):
-                c = sm.cell(row=rr, column=col, value=v)
-                c.font, c.border = F_BODY, BORDER
-                if fm:
-                    c.number_format = fm
-        return r + 3 + len(items)
-
-    r = top_block(r, "Top 5 – 1 Month", "r1m", ctx["top_1m"])
-    r = top_block(r + 1, "Top 5 – 3 Months", "r3m", ctx["top_3m"])
+    r = r + len(ctx["benchmarks"]) + 2
 
     # What's new
     r += 1
@@ -269,15 +251,15 @@ def write_workbook(path, ctx):
     # --------------------------------------------------------------- Live NFOs
     nf = wb.create_sheet("Live NFOs")
     _title(nf, "NFOs open for subscription", f"Source: sif360.com · checked {ctx['generated']}")
-    cols = [("Fund", "name", None), ("AMC", "amc", None), ("Opens", "open_date", None),
+    cols = [("Fund", "name", None), ("Category", "category", None), ("AMC", "amc", None), ("Opens", "open_date", None),
             ("Closes", "close_date", None), ("Time left", "days_left", None), ("First seen by tracker", "first_seen", None)]
-    _table(nf, 4, cols, ctx["live_nfos"], [46, 32, 18, 18, 11, 18])
+    _table(nf, 4, cols, ctx["live_nfos"], [46, 34, 32, 18, 18, 11, 18])
     if not ctx["live_nfos"]:
         nf["A5"] = "No NFO open today."
 
     up = wb.create_sheet("Upcoming NFOs")
     _title(up, "Upcoming SIF NFOs (announced)", f"Source: sif360.com · checked {ctx['generated']}")
-    _table(up, 4, cols, ctx["upcoming_nfos"], [46, 32, 18, 18, 11, 18])
+    _table(up, 4, cols, ctx["upcoming_nfos"], [46, 34, 32, 18, 18, 11, 18])
     if not ctx["upcoming_nfos"]:
         up["A5"] = None
         up.cell(row=3, column=1, value="No upcoming NFOs announced at present. See 'SEBI Filings' for the pipeline.").font = F_SUB
@@ -286,9 +268,9 @@ def write_workbook(path, ctx):
     fl = wb.create_sheet("SEBI Filings")
     _title(fl, "SIF strategies filed with SEBI (pipeline)",
            "Filing precedes the NFO. History accumulates from the first run of this tracker. Source: sif360.com / SEBI")
-    cols = [("Strategy", "name", None), ("AMC", "amc", None), ("Category", "category", None),
+    cols = [("Strategy", "name", None), ("Category", "category", None), ("AMC", "amc", None),
             ("Filed on", "filed_on", None), ("Status", "status", None)]
-    _table(fl, 4, cols, ctx["filings"], [46, 34, 32, 14, 22])
+    _table(fl, 4, cols, ctx["filings"], [46, 34, 34, 14, 22])
 
     # ------------------------------------------------------------ Fund details
     fd = wb.create_sheet("Fund Details")
@@ -313,29 +295,51 @@ def write_workbook(path, ctx):
             ("Effective", "date", None)]
     first_t, last_t = _table(tr, 4, cols, ctx["ter_rows"], [46, 14, 52, 12, 12, 10, 12])
 
-    # ------------------------------------------------------------------ Notes
-    nt = wb.create_sheet("Notes")
-    _title(nt, "Methodology & disclaimer", "")
-    notes = [
-        "Data: NAVs, fund facts, TER and AUM are collected daily from sif360.com, which sources NAVs from AMFI. NAVs are for the Regular plan, Growth option.",
-        "Returns under one year are absolute (point-to-point). 'Since Launch (Abs)' is measured from the issue price (₹10, or ₹1,000 for funds issued at that price).",
-        "'Since Launch (CAGR)' is shown only for funds older than one year.",
-        "Volatility = standard deviation of daily NAV returns × √252. Max drawdown = largest peak-to-trough fall in NAV since launch.",
-        "Rank in Category (1M) ranks funds within the same SIF strategy category by 1-month return (1 = best).",
-        "AUM is the latest monthly figure reported by the AMC; the 'AUM As Of' column gives its date.",
-        "'NEW' marks funds that appeared on the launched list in the last 14 days or launched within the last 30 days.",
-        "SIF minimum investment is ₹10 lakh per investor across strategies of an AMC (accredited investors excepted), per SEBI's SIF framework.",
-        "For internal use by Relationship Managers only. Not investment advice. Past performance may or may not be sustained in future. Verify figures with the AMC before client communication.",
-    ]
+    # ------------------------------------------------------------- Allocation
+    al = wb.create_sheet("Allocation", 2)
+    _title(al, "Strategic asset allocation",
+           "% of net assets. Ranges may overlap and need not add to 100. Basis: AMC strategy split = published by the AMC; "
+           "Scheme limits = scheme document; SEBI category limits = regulatory band only. Check the latest ISID before client use.")
+    rows = []
+    for f in funds:
+        a = f.get("allocation") or {}
+        for i, (lab, lo, hi) in enumerate(a.get("sleeves", [])):
+            rows.append({"name": f["name"] if i == 0 else "", "category": f["category"] if i == 0 else "",
+                         "basis": BASIS_LABEL.get(a.get("basis"), "") if i == 0 else "",
+                         "sleeve": lab, "lo": lo / 100, "hi": hi / 100,
+                         "approach": a.get("approach", "") if i == 0 else "",
+                         "tools": ", ".join(a.get("tools", [])) if i == 0 else "",
+                         "src": "\n".join(a.get("src", [])) if i == 0 else "", "_first": i == 0})
+    cols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Basis", "basis", None),
+            ("Sleeve / asset class", "sleeve", None), ("Min", "lo", "0%"), ("Max", "hi", "0%"),
+            ("Approach", "approach", None), ("Strategies used", "tools", None), ("Source", "src", None)]
+    first_a, _ = _table(al, 4, cols, rows, [42, 30, 18, 46, 7, 7, 60, 40, 50],
+                        wrap_cols=("approach", "tools", "src", "sleeve"))
+    for i, r in enumerate(rows):
+        rr = first_a + i
+        for j in range(1, len(cols) + 1):
+            c = al.cell(row=rr, column=j)
+            c.fill = PatternFill(fill_type=None)
+            c.alignment = Alignment(wrap_text=j in (4, 7, 8, 9), vertical="top", horizontal="right" if j in (5, 6) else None)
+            if r["_first"]:
+                c.border = Border(left=thin, right=thin, bottom=thin, top=Side(style="medium", color=NAVY))
+        if r["_first"]:
+            al.cell(row=rr, column=1).font = F_BOLD
+    al.freeze_panes = "B5"
+
+    # ------------------------------------------------------------- Disclaimer
+    nt = wb.create_sheet("Disclaimer")
+    _title(nt, "Disclaimer", "")
     nt.column_dimensions["A"].width = 130
-    for i, n in enumerate(notes):
-        c = nt.cell(row=4 + i, column=1, value=f"{i+1}. {n}")
-        c.font, c.alignment = F_BODY, Alignment(wrap_text=True, vertical="top")
+    c = nt.cell(row=4, column=1, value="For internal use by Relationship Managers only. Not investment advice. Past performance may or may not "
+                "be sustained in future. Allocation ranges are indicative and taken from AMC material or scheme documents; "
+                "verify all figures with the AMC before client communication.")
+    c.font, c.alignment = F_BODY, Alignment(wrap_text=True, vertical="top")
     if ctx.get("errors"):
-        nt.cell(row=15, column=1, value="Fetch warnings this run: " + "; ".join(ctx["errors"])).font = Font(name=FONT, color=RED, size=9)
+        nt.cell(row=6, column=1, value="Fetch warnings this run: " + "; ".join(ctx["errors"])).font = Font(name=FONT, color=RED, size=9)
 
     for s in wb.worksheets:
-        s.sheet_properties.tabColor = NAVY if s.title in ("Summary", "Performance") else "8EA9DB"
+        s.sheet_properties.tabColor = NAVY if s.title in ("Summary", "Performance", "Allocation") else GOLD
         s.page_setup.orientation = "landscape"
         s.page_setup.fitToWidth = 1
         s.page_setup.fitToHeight = 0
