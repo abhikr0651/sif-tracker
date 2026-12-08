@@ -8,7 +8,7 @@ Data comes from sif360.com, which sources its NAVs from AMFI.
 
 ## How it runs
 
-GitHub Actions runs `.github/workflows/daily.yml` every day at **08:30 IST** (03:00 UTC). AMFI publishes NAVs late the previous evening, so each morning's build carries the previous business day's NAVs. Each run:
+GitHub Actions runs `.github/workflows/daily.yml` every day at **08:30 IST** (03:00 UTC), with a backup run at 12:00 IST in case GitHub skips the morning slot. AMFI publishes NAVs late the previous evening, so each morning's build carries the previous business day's NAVs. Each run:
 
 1. fetches fresh data from sif360.com and builds the dashboard and workbook (`python build.py`)
 2. commits `data/state.json`, the tracker's memory of known funds, NFOs and filings, back to the repository
@@ -34,7 +34,7 @@ Every sheet and every dashboard page is grouped by SIF category.
 `data/strategy_allocation.json` holds each fund's strategy split (for example Prism: collars 30–35%, merger arbitrage 10–20%,
 InvITs/REITs 0–20%), with sources. Each fund is labelled by basis:
 
-- **AMC strategy split**: sleeves published by the AMC (or supplied by the IIFL Capital team)
+- **AMC strategy split**: sleeves published by the AMC (or supplied by the internal team)
 - **Scheme limits**: asset-class ranges from the scheme document. Funds not in the file get these automatically from SIF360's portfolio field
 - **SEBI category limits**: used only when neither of the above is available
 

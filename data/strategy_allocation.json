@@ -11,7 +11,7 @@
   "approach": "Option-protected equity (collars) plus event-driven merger arbitrage, cash-futures arbitrage and debt, with stock selection driven by BlackRock's systematic signals.",
   "sleeves": [["Collar strategy (protected equity)", 30, 35], ["Merger arbitrage", 10, 20], ["InvITs / REITs", 0, 20], ["Debt & money market", 25, 65], ["Unhedged shorts", 0, 25]],
   "tools": ["Collars", "Merger arbitrage", "Cash-futures arbitrage", "Covered calls", "Special situations: IPO anchor, open offers, buybacks"],
-  "src": ["IIFL Capital team input (collar and merger-arbitrage split)", "https://www.indmoney.com/blog/mutual-funds/jioblackrock-prism-hybrid-long-short-fund-details"]},
+  "src": ["Internal research input (collar and merger-arbitrage split)", "https://www.indmoney.com/blog/mutual-funds/jioblackrock-prism-hybrid-long-short-fund-details"]},
 
  "magnum-hybrid-long-short-fund": {"basis": "strategy",
   "approach": "Covered-equity core (covered calls, collars, cash-futures arbitrage) for income, debt for accrual, and a small unhedged equity sleeve for growth.",

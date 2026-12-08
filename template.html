@@ -127,13 +127,16 @@ td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transfor
 .fld input{min-width:240px;padding-right:10px}.fld input:focus,.fld select:focus{border-color:var(--blue)}
 .fld select{appearance:none;background:#fff linear-gradient(45deg,transparent 50%,var(--ink2) 50%) right 14px top 55%/5px 5px no-repeat,linear-gradient(-45deg,transparent 50%,var(--ink2) 50%) right 9px top 55%/5px 5px no-repeat}
 .chk{display:flex;gap:7px;align-items:center;font-size:14px;color:var(--ink2);padding-bottom:9px;cursor:pointer}
+.dirb{font:500 14px var(--f);background:#fff;border:1px solid var(--rule2);color:var(--ink);padding:8px 12px;border-radius:3px;cursor:pointer;white-space:nowrap}
+.dirb:hover{border-color:var(--blue);color:var(--blue)}
+.sortg{display:flex;gap:8px;align-items:flex-end}
 .count{margin-left:auto;font-size:13px;color:var(--ink2);padding-bottom:9px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0 4px}
 .chip{font:500 13.5px var(--f);border:1px solid var(--rule2);background:#fff;color:var(--ink2);padding:6px 13px;border-radius:20px;cursor:pointer;white-space:nowrap}
 .chip:hover{border-color:var(--blue);color:var(--blue)}.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
 @media(max-width:700px){
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding-left:16px;padding-right:16px}.chips::-webkit-scrollbar{display:none}
-  .fld,.fld input,.fld select{min-width:0;width:100%}.toolbar>.fld{flex:1 1 140px}.toolbar>.fld:first-child{flex-basis:100%}.count{margin-left:0}
+  .fld,.fld input,.fld select{min-width:0;width:100%}.toolbar>.fld{flex:1 1 140px}.toolbar>.fld:first-child{flex-basis:100%}.sortg{flex:1 1 100%}.sortg .fld{flex:1}.count{margin-left:0}
 }
 
 /* performance */
@@ -225,7 +228,7 @@ footer b{color:#fff;font-weight:600}
 </style></head><body>
 
 <header class="mast"><div class="wrap">
-  <div><div class="eyebrow">IIFL Capital · Specialised Investment Funds</div>
+  <div><div class="eyebrow">Specialised Investment Funds · India</div>
   <h1>SIF Daily Tracker</h1>
   <div class="dateline" id="dateline"></div></div>
   <div class="actions"><button class="btn2" onclick="dlCsv()">Export CSV</button><button class="btn" onclick="dlXlsx()">Download Excel</button></div>
@@ -240,6 +243,7 @@ footer b{color:#fff;font-weight:600}
   <div class="sh"><h2>Strategic allocation</h2><span class="dek">% of net assets. Ranges can overlap and need not add to 100.</span></div>
   <div class="legend" style="margin-top:10px"><span><i style="background:var(--blue)"></i>AMC strategy split</span><span><i style="background:var(--blue50)"></i>Scheme limits</span><span><i style="background:var(--grey)"></i>SEBI category limits</span></div>
   <div class="chips" id="acats"></div>
+  <div class="toolbar" id="asort"></div>
   <div id="alist"></div>
 </section>
 
@@ -249,6 +253,7 @@ footer b{color:#fff;font-weight:600}
   <div class="toolbar">
     <div class="fld"><label for="q">Search</label><input id="q" type="search" placeholder="Fund or AMC"></div>
     <div class="fld"><label for="famc">AMC</label><select id="famc"><option value="">All AMCs</option></select></div>
+    <div class="sortg" id="psort"></div>
     <div class="fld"><label for="fstr">Structure</label><select id="fstr"><option value="">All</option><option>Open-ended</option><option>Interval</option></select></div>
     <label class="chk"><input type="checkbox" id="fnew"> New funds only</label>
     <span class="count" id="cnt"></span>
@@ -260,6 +265,7 @@ footer b{color:#fff;font-weight:600}
   <div class="sh"><h2>Calendar-month returns</h2>
   <div class="key"><span>Below −3%</span><i class="n3"></i><i class="n2"></i><i class="n1"></i><i class="z"></i><i class="p1"></i><i class="p2"></i><i class="p3"></i><span>Above +3%</span></div></div>
   <p class="dek" style="margin:8px 0 14px">Month-end to month-end. The launch month is measured from the issue price; the current month is month-to-date. Scroll sideways for earlier months.</p>
+  <div class="toolbar" id="msort" style="padding-top:0"></div>
   <div class="tw" style="border:1px solid var(--rule)"><table id="mtab"></table></div>
 </section>
 
@@ -335,24 +341,39 @@ function sleeves(a){if(!a||!a.sleeves||!a.sleeves.length)return`<p class="muted"
  return a.sleeves.map(([l,lo,hi])=>`<div class="sl"><div>${esc(l)}</div><div class="trk ${a.basis}"><i style="left:${lo}%;width:${Math.max(hi-lo,0)}%"></i></div><div class="rg">${fmtR(lo,hi)}</div></div>`).join("")+
  `<div class="scale"><div></div><div><span>0</span><span>50</span><span>100%</span></div><div></div></div>`}
 function srcs(a){return(a.src||[]).map(s=>/^https?:/.test(s)?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname.replace(/^www\./,""))}</a>`:esc(s)).join(" · ")}
-let aCat="";
+/* ---------- sorting (always within each category group) ---------- */
+const SORTS=[["","Default (3M return)",-1],["brand","Fund name",1],["amc","AMC",1],["r1d","1D return",-1],["r1w","1W return",-1],["r1m","1M return",-1],["r3m","3M return",-1],["r6m","6M return",-1],["r1y","1Y return",-1],["si_abs","Since-launch return",-1],["aum_cr","AUM",-1],["ter_reg","TER (Regular)",1],["vol","Volatility",1],["max_dd","Max drawdown",-1],["inception","Launch date",-1]];
+const val=(f,k)=>k.startsWith("m:")?f.monthly[k.slice(2)]:f[k];
+function sortRows(rows,st){if(!st.k)return rows;const r=rows.slice();
+ r.sort((x,y)=>{const A=val(x,st.k),B=val(y,st.k);if(A==null&&B==null)return 0;if(A==null)return 1;if(B==null)return-1;
+  return(typeof A==="string"?A.localeCompare(B):(A>B?1:A<B?-1:0))*st.d});return r}
+function sortBar(el,st,opts,on){const id=el.id+"s";
+ const isText=k=>["brand","amc"].includes(k),dirLbl=()=>isText(st.k)?(st.d>0?"A → Z":"Z → A"):st.k==="inception"?(st.d>0?"Oldest first":"Newest first"):(st.d>0?"Low → high":"High → low");
+ el.insertAdjacentHTML("beforeend",`<div class="fld"><label for="${id}">Sort by</label><select id="${id}">${opts.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select></div><button class="dirb" type="button">${dirLbl()}</button>`);
+ const sel=el.querySelector("select"),btn=el.querySelector(".dirb");
+ const sync=()=>{sel.value=st.k;btn.textContent=dirLbl();btn.style.visibility=st.k?"visible":"hidden"};
+ sel.onchange=()=>{st.k=sel.value;st.d=(opts.find(o=>o[0]===st.k)||[,,-1])[2];sync();on()};
+ btn.onclick=()=>{st.d=-st.d;sync();on()};sync();return sync}
+const mSorts=D.months.slice(-3).reverse().map(m=>["m:"+m.key,m.label+" return",-1]);
+
+let aCat="";const AS={k:"",d:-1};
 function renderAlloc(){
- $("#alist").innerHTML=byCat(F.filter(f=>!aCat||f.category===aCat)).map(([c,g])=>`<h3 class="cat">${esc(short(c))} <span>${g.length} fund${g.length>1?"s":""}</span></h3><div class="agrid">${g.map(f=>{const a=f.allocation||{};
+ $("#alist").innerHTML=byCat(sortRows(F.filter(f=>!aCat||f.category===aCat),AS)).map(([c,g])=>`<h3 class="cat">${esc(short(c))} <span>${g.length} fund${g.length>1?"s":""}</span></h3><div class="agrid">${g.map(f=>{const a=f.allocation||{};
   return`<div class="acard"><div class="t"><div><b onclick="openD('${f.slug}')">${esc(f.brand)}</b><div class="am">${esc(f.amc)}</div></div><span class="tag ${a.basis}">${BASIS[a.basis]||""}</span></div>
   ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:`<div style="height:8px"></div>`}${sleeves(a)}
   ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
   <div class="srcs">Source: ${srcs(a)}</div></div>`}).join("")}</div>`).join("")}
-chips($("#acats"),"",v=>{aCat=v;renderAlloc()});renderAlloc();
+chips($("#acats"),"",v=>{aCat=v;renderAlloc()});sortBar($("#asort"),AS,SORTS,renderAlloc);renderAlloc();
 
 /* ---------- performance ---------- */
 // [key,label,type(0 text,2 return,3 plain %,1 number),mobile:false hides on phones]
 const COLS=[["name","Fund",0],["inception","Launched",0,false],["r1d","1D",2,false],["r1w","1W",2],["r1m","1M",2],["r3m","3M",2],["r6m","6M",2],["r1y","1Y",2],["si_abs","Since launch",2],["si_cagr","SI CAGR",2,false],["vol","Volatility",3,false],["max_dd","Max DD",2],["aum_cr","AUM ₹ Cr",1],["ter_reg","TER Reg",3],["ter_dir","TER Dir",3,false],["structure","Structure",0,false]];
-let sortK=null,sortD=-1,view=[],pCat="";
+let view=[],pCat="",syncP=()=>{};const PS={k:"",d:-1};
 [...new Set(F.map(f=>f.amc))].sort().forEach(c=>$("#famc").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
 function renderPerf(){
  const q=$("#q").value.toLowerCase().trim(),a=$("#famc").value,s=$("#fstr").value,n=$("#fnew").checked;
  view=F.filter(f=>(!q||(f.name+" "+f.amc).toLowerCase().includes(q))&&(!pCat||f.category===pCat)&&(!a||f.amc===a)&&(!s||f.structure===s)&&(!n||f.is_new));
- if(sortK)view.sort((x,y)=>{const A=x[sortK],B=y[sortK];if(A==null&&B==null)return 0;if(A==null)return 1;if(B==null)return-1;return(A>B?1:A<B?-1:0)*sortD});
+ view=sortRows(view,PS);syncP();
  $("#cnt").textContent=`${view.length} of ${F.length} funds`;
  const cell=(f,[k,l,t,m])=>{const v=f[k],cls=m===false?" dx":"";
   if(k==="name")return`<td class="full"><div class="fn">${esc(f.brand)} ${esc(short(f.category))}${f.is_new?'<span class="new">NEW</span>':""}</div><div class="am">${esc(f.amc)}</div></td>`;
@@ -362,21 +383,26 @@ function renderPerf(){
   if(t===3)return`<td class="r${cls}" data-l="${l}">${pp(v)}</td>`;
   return`<td class="r${cls}" data-l="${l}">${num(v)}</td>`};
  const body=byCat(view).map(([c,g])=>`<tr class="g"><td class="grp" colspan="${COLS.length}">${esc(short(c))}<span>${g.length} fund${g.length>1?"s":""}</span></td></tr>`+g.map(f=>`<tr class="rw" onclick="openD('${f.slug}')">${COLS.map(c=>cell(f,c)).join("")}</tr>`).join("")).join("");
- $("#perf").innerHTML=`<thead><tr>${COLS.map(([k,l,t])=>`<th class="${t?"r":""} ${sortK===k?"s":""}" data-k="${k}">${l}${sortK===k?`<span class="ar">${sortD>0?"▲":"▼"}</span>`:""}</th>`).join("")}</tr></thead><tbody>${body||`<tr><td class="muted full" colspan="${COLS.length}">No fund matches these filters.</td></tr>`}</tbody>`;
- document.querySelectorAll("#perf th").forEach(th=>th.onclick=()=>{const k=th.dataset.k,num=COLS.find(c=>c[0]===k)[2];if(sortK===k){if(num&&sortD===-1)sortD=1;else if(num)sortK=null;else sortD=-sortD}else{sortK=k;sortD=num?-1:1}renderPerf()});
+ $("#perf").innerHTML=`<thead><tr>${COLS.map(([k,l,t])=>`<th class="${t?"r":""} ${PS.k===sk(k)?"s":""}" data-k="${k}">${l}${PS.k===sk(k)?`<span class="ar">${PS.d>0?"▲":"▼"}</span>`:""}</th>`).join("")}</tr></thead><tbody>${body||`<tr><td class="muted full" colspan="${COLS.length}">No fund matches these filters.</td></tr>`}</tbody>`;
+ document.querySelectorAll("#perf th").forEach(th=>th.onclick=()=>{const k=sk(th.dataset.k),txt=["brand","amc","structure"].includes(k),def=k==="ter_reg"||k==="ter_dir"||k==="vol"?1:txt?1:-1;
+  if(PS.k===k){if(PS.d===def)PS.d=-def;else PS.k=""}else{PS.k=k;PS.d=def}renderPerf()});
 }
+const sk=k=>k==="name"?"brand":k;
 chips($("#pcats"),"",v=>{pCat=v;renderPerf()});
+syncP=sortBar($("#psort"),PS,[...SORTS,["ter_dir","TER (Direct)",1],["si_cagr","Since-launch CAGR",-1],["structure","Structure",1]],renderPerf);
 ["#q","#famc","#fstr","#fnew"].forEach(s=>$(s).addEventListener("input",renderPerf));renderPerf();
 
 /* ---------- monthly heatmap ---------- */
 const shade=v=>{if(v==null)return"";if(Math.abs(v)<.0005)return"z";const t=Math.abs(v)/.03;const k=t>=1?3:t>=.4?2:1;return(v>0?"p":"n")+k};
-(function(){
+const MS={k:"",d:-1};
+function renderMonthly(){
  const M=D.months.slice().reverse();
  let h=`<thead><tr><th>Fund</th>${M.map(m=>`<th class="h">${m.label}</th>`).join("")}</tr></thead><tbody>`;
- byCat(F).forEach(([c,g])=>{h+=`<tr><td class="grp" colspan="${M.length+1}">${esc(short(c))}</td></tr>`;
+ byCat(sortRows(F,MS)).forEach(([c,g])=>{h+=`<tr><td class="grp" colspan="${M.length+1}">${esc(short(c))}</td></tr>`;
   g.forEach(f=>h+=`<tr class="rw" onclick="openD('${f.slug}')"><td><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td>${M.map(m=>{const v=f.monthly[m.key];return`<td class="h ${shade(v)}" title="${esc(f.name)}, ${m.label}: ${pcT(v)}">${v==null?"":pcT(v,1)}</td>`}).join("")}</tr>`)});
  $("#mtab").innerHTML=h+"</tbody>";
-})();
+}
+sortBar($("#msort"),MS,[SORTS[0],SORTS[1],SORTS[2],...mSorts,...SORTS.slice(3)],renderMonthly);renderMonthly();
 
 /* ---------- NFOs & pipeline ---------- */
 (function(){

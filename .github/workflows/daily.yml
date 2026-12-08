@@ -1,13 +1,15 @@
-# Optional: run the tracker in GitHub Actions every morning and publish output/ to GitHub Pages.
+# Runs the tracker every morning and publishes output/ to GitHub Pages.
 name: SIF Tracker daily build
 on:
   schedule:
-    - cron: "0 3 * * *"   # 03:00 UTC = 08:30 IST
+    - cron: "0 3 * * *"    # 03:00 UTC = 08:30 IST (main daily run)
+    - cron: "30 6 * * *"   # 06:30 UTC = 12:00 IST (backup, in case GitHub skips the morning slot)
   workflow_dispatch:
 permissions:
   contents: write
   pages: write
   id-token: write
+concurrency: { group: daily-build, cancel-in-progress: false }
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -19,7 +21,10 @@ jobs:
       - name: Save tracker state (new-fund / filings history)
         run: |
           git config user.name "sif-tracker-bot"; git config user.email "actions@users.noreply.github.com"
-          git add data/state.json && git commit -m "Daily state $(date +%F)" && git push || echo "no state change"
+          date -u +"%Y-%m-%d %H:%M UTC" > data/last_run.txt   # a commit every run keeps the schedule active
+          git add data/state.json data/last_run.txt
+          git commit -m "Daily state $(date +%F)" || echo "nothing to commit"
+          git pull --rebase && git push || echo "push skipped"
       - uses: actions/upload-pages-artifact@v3
         with: { path: output }
   deploy:

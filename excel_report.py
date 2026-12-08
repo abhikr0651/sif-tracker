@@ -8,7 +8,7 @@ from openpyxl.utils import get_column_letter
 from allocation import BASIS_LABEL
 
 FONT = "Arial"
-# IIFL Capital brand: Blue 2E3192, Gold CF9C51 (+ tints)
+# Brand palette: Blue 2E3192, Gold CF9C51 (+ tints)
 NAVY = "2E3192"
 GOLD = "CF9C51"
 GOLD20 = "F3E0C5"
