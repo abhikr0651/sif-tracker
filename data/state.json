@@ -1,0 +1,223 @@
+{
+ "baseline_date": "2026-12-07",
+ "funds": {
+  "altiva-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Altiva Equity Ex-Top 100 Long-Short Fund"
+  },
+  "altiva-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Altiva Equity Long-Short Fund"
+  },
+  "altiva-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Altiva Hybrid Long-Short Fund"
+  },
+  "apex-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Apex Equity Ex-Top 100 Long-Short Fund"
+  },
+  "apex-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Apex Equity Long-Short Fund"
+  },
+  "apex-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Apex Hybrid Long-Short Fund"
+  },
+  "arthaya-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Arthaya Equity Long-Short Fund"
+  },
+  "arudha-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Arudha Equity Long-Short Fund"
+  },
+  "arudha-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Arudha Hybrid Long-Short Fund"
+  },
+  "diviniti-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Diviniti Equity Long-Short Fund"
+  },
+  "dyna-active-asset-allocator-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Dyna Active Asset Allocator Long-Short Fund"
+  },
+  "dyna-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Dyna Equity Ex-Top 100 Long-Short Fund"
+  },
+  "dyna-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Dyna Equity Long-Short Fund"
+  },
+  "eminence-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Eminence Hybrid Long-Short Fund"
+  },
+  "infinity-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Infinity Hybrid Long-Short Fund"
+  },
+  "isif-active-asset-allocator-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "iSIF Active Asset Allocator Long-Short Fund"
+  },
+  "isif-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "iSIF Equity Ex-Top 100 Long-Short Fund"
+  },
+  "isif-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "iSIF Equity Long-Short Fund"
+  },
+  "isif-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "iSIF Hybrid Long-Short Fund"
+  },
+  "magnum-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Magnum Equity Ex-Top 100 Long-Short Fund"
+  },
+  "magnum-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Magnum Hybrid Long-Short Fund"
+  },
+  "msif-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "MSIF Equity Long-Short Fund"
+  },
+  "platinum-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Platinum Hybrid Long-Short Fund"
+  },
+  "prism-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Prism Hybrid Long-Short Fund"
+  },
+  "qsif-active-asset-allocator-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "qsif Active Asset Allocator Long-Short Fund"
+  },
+  "qsif-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "qsif Equity Ex-Top 100 Long-Short Fund"
+  },
+  "qsif-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "qsif Equity Long-Short Fund"
+  },
+  "qsif-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "qsif Hybrid Long-Short Fund"
+  },
+  "qsif-sector-rotation-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "qsif Sector Rotation Long-Short Fund"
+  },
+  "redhex-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "RedHex Hybrid Long-Short Fund"
+  },
+  "sapphire-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Sapphire Equity Long-Short Fund"
+  },
+  "select-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Select Equity Ex-Top 100 Long-Short Fund"
+  },
+  "summit-active-asset-allocator-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Summit Active Asset Allocator Long-Short Fund"
+  },
+  "summit-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Summit Equity Long-Short Fund"
+  },
+  "titanium-active-asset-allocator-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Titanium Active Asset Allocator Long-Short Fund"
+  },
+  "titanium-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Titanium Equity Long-Short Fund"
+  },
+  "titanium-hybrid-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "Titanium Hybrid Long-Short Fund"
+  },
+  "wsif-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "WSIF Equity Ex-Top 100 Long-Short Fund"
+  },
+  "wsif-equity-long-short-fund": {
+   "first_seen": "2026-12-07",
+   "name": "WSIF Equity Long-Short Fund"
+  }
+ },
+ "nfos": {
+  "live:msifhybridlsfund": {
+   "first_seen": "2026-12-07",
+   "name": "MSIF Hybrid Long Short Fund",
+   "last_seen": "2026-12-07"
+  },
+  "live:altivaactiveassetallocatorlsfund": {
+   "first_seen": "2026-12-07",
+   "name": "Altiva Active Asset Allocator Long Short Fund",
+   "last_seen": "2026-12-07"
+  },
+  "live:numasifequitylsfund": {
+   "first_seen": "2026-12-07",
+   "name": "Numa SIF Equity Long-Short Fund",
+   "last_seen": "2026-12-07"
+  },
+  "live:hsifequityextop100lsfund": {
+   "first_seen": "2026-12-07",
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "last_seen": "2026-12-07"
+  },
+  "live:isifsectorrotationlsfund": {
+   "first_seen": "2026-12-07",
+   "name": "iSIF Sector Rotation Long-Short Fund",
+   "last_seen": "2026-12-07"
+  }
+ },
+ "filings": {
+  "filing-2026-11-02-numa-sif": {
+   "name": "Numa SIF Equity Long-Short Fund",
+   "category": "Equity Long-Short",
+   "amc": "Nuvama Mutual Fund",
+   "filed_on": "2026-11-02",
+   "key": "filing-2026-11-02-numa-sif",
+   "first_seen": "2026-12-07"
+  },
+  "filing-2026-11-06-h-sif": {
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "category": "Equity Ex-Top 100 Long-Short",
+   "amc": "HDFC Mutual Fund",
+   "filed_on": "2026-11-06",
+   "key": "filing-2026-11-06-h-sif",
+   "first_seen": "2026-12-07"
+  },
+  "filing-2026-11-18-wsif": {
+   "name": "WSIF Hybrid Long-Short Fund",
+   "category": "Hybrid Long-Short",
+   "amc": "The Wealth Company Mutual Fund",
+   "filed_on": "2026-11-18",
+   "key": "filing-2026-11-18-wsif",
+   "first_seen": "2026-12-07"
+  },
+  "filing-2026-11-20-arthaya": {
+   "name": "Arthaya Hybrid Long Short Fund",
+   "category": "Hybrid Long-Short",
+   "amc": "Union Mutual Fund",
+   "filed_on": "2026-11-20",
+   "key": "filing-2026-11-20-arthaya",
+   "first_seen": "2026-12-07"
+  }
+ },
+ "events": []
+}
