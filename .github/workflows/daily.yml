@@ -13,6 +13,7 @@ concurrency: { group: daily-build, cancel-in-progress: false }
 jobs:
   build:
     runs-on: ubuntu-latest
+    env: { TZ: Asia/Kolkata }   # dates and "Updated" time in IST
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
