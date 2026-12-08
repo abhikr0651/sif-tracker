@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIF Daily Tracker · __ASOF__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f4ef;--surface:#fffefb;--ink:#15171a;--ink2:#5a5f67;--ink3:#8b9098;--rule:#e1ddd4;--rule2:#cfcac0;
+  --accent:#1d3a6e;--up:#0d7a46;--dn:#b3261e;--hl:#f4e7b8;
+  --h1:#e6eef8;--h2:#bcd0ea;--h3:#86a9d6;--c1:#f8e6e2;--c2:#eebfb7;--c3:#da8c81;--h0:#efede8;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#111214;--surface:#17191c;--ink:#ecebe7;--ink2:#a3a7ad;--ink3:#767b83;--rule:#2a2d32;--rule2:#3a3e44;
+  --accent:#9fb8e3;--up:#4cc38a;--dn:#f07a6e;--hl:#4a3f1a;
+  --h1:#1b2a40;--h2:#264066;--h3:#36609a;--c1:#3b2220;--c2:#5e2f2a;--c3:#8a4037;--h0:#25272b}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 var(--sans);font-feature-settings:"tnum" 1,"cv11" 1;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+a:hover{border-bottom-color:var(--accent)}
+.wrap{max-width:1320px;margin:0 auto;padding:0 32px}
+@media(max-width:700px){.wrap{padding:0 18px}}
+
+/* masthead */
+.mast{border-bottom:2px solid var(--ink);padding:28px 0 18px}
+.mast .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:600}
+h1{font:600 38px/1.05 var(--serif);letter-spacing:-.01em;margin:6px 0 8px}
+.dateline{color:var(--ink2);font-size:13px}.dateline b{color:var(--ink);font-weight:600}
+.actions{display:flex;gap:18px;align-items:center}
+.btn{font:600 13px var(--sans);background:var(--ink);color:var(--paper);border:0;padding:10px 16px;border-radius:2px;cursor:pointer;letter-spacing:.01em}
+.btn:hover{background:var(--accent)}
+.lnk{font:500 13px var(--sans);background:none;border:0;color:var(--ink);cursor:pointer;padding:0;border-bottom:1px solid var(--rule2)}
+.lnk:hover{border-color:var(--ink)}
+
+/* ticker */
+.ticker{border-bottom:1px solid var(--rule);background:var(--surface)}
+.ticker .wrap{display:flex;overflow-x:auto;scrollbar-width:none}
+.tk{padding:10px 22px 10px 0;margin-right:22px;border-right:1px solid var(--rule);white-space:nowrap;font-size:13px}
+.tk:last-child{border-right:0}
+.tk .n{color:var(--ink2);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;margin-right:8px}
+.tk .v{font-weight:600;margin-right:6px}
+
+/* tabs */
+.tabs{border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--paper);z-index:6}
+.tabs .wrap{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}
+.tabs button{font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);background:none;border:0;padding:15px 0 13px;border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--ink)}.tabs button.on{color:var(--ink);border-color:var(--ink)}
+
+main{padding:30px 0 10px}section{display:none}section.on{display:block}
+.sec{margin:0 0 38px}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--ink);padding-bottom:8px;margin-bottom:4px;flex-wrap:wrap}
+h2{font:600 21px/1.2 var(--serif);margin:0;letter-spacing:-.005em}
+.dek{color:var(--ink2);font-size:12.5px}
+.muted{color:var(--ink2)}.small{font-size:12px}
+
+/* key figures */
+.figs{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin-bottom:38px}
+.fig{padding:16px 18px 16px 0;margin-left:18px;border-left:1px solid var(--rule);padding-left:18px}
+.fig:first-child{border-left:0;margin-left:0;padding-left:0}
+.fig .l{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);font-weight:600}
+.fig .v{font:600 32px/1.15 var(--serif);margin-top:6px;white-space:nowrap}.fig .v small{font:500 13px var(--sans);color:var(--ink2);margin-left:4px;letter-spacing:.02em}
+.fig .s{font-size:12px;color:var(--ink3);margin-top:2px}
+@media(max-width:1000px){.figs{grid-template-columns:repeat(3,1fr)}.fig:nth-child(4){border-left:0;margin-left:0;padding-left:0}.fig:nth-child(n+4){border-top:1px solid var(--rule)}}
+@media(max-width:560px){.figs{grid-template-columns:repeat(2,1fr)}.fig{border-left:0!important;margin-left:0!important;padding-left:0!important}.fig:nth-child(n+3){border-top:1px solid var(--rule)}.fig .v{font-size:26px}}
+
+.cols{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:40px}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:1000px){.cols,.cols2{grid-template-columns:minmax(0,1fr);gap:0}}
+@media(max-width:560px){.bar{width:60px}.ld td{padding-right:8px}h1{font-size:32px}}
+
+/* tables */
+.tw{overflow:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:9px 12px 9px 0;text-align:left;white-space:nowrap;vertical-align:middle}
+th{font:600 10.5px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);padding-top:12px;border-bottom:1px solid var(--rule2)}
+td{border-bottom:1px solid var(--rule);font-size:13.5px}
+th.r,td.r{text-align:right}th:last-child,td:last-child{padding-right:0}
+tbody tr:last-child td{border-bottom:0}
+.up{color:var(--up)}.dn{color:var(--dn)}.na{color:var(--ink3)}
+.fn{font-weight:600;color:var(--ink)}.am{color:var(--ink2);font-size:12px;margin-top:1px}
+.new{display:inline-block;font:700 9.5px var(--sans);letter-spacing:.1em;color:var(--ink);background:var(--hl);padding:2px 5px;margin-left:7px;vertical-align:2px;border-radius:1px}
+tr.rw{cursor:pointer}tr.rw:hover td{background:color-mix(in srgb,var(--accent) 5%,transparent)}
+
+/* data table (performance) */
+.toolbar{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end;padding:4px 0 14px;border-bottom:1px solid var(--rule)}
+.fld{display:flex;flex-direction:column;gap:4px}
+.fld label{font:600 10.5px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink2)}
+.fld input,.fld select{font:500 13.5px var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--rule2);padding:5px 22px 5px 0;border-radius:0;outline:none;min-width:150px}
+.fld input{min-width:240px}.fld input:focus,.fld select:focus{border-color:var(--ink)}
+.fld select{appearance:none;background:linear-gradient(45deg,transparent 50%,var(--ink2) 50%) right 8px top 55%/5px 5px no-repeat,linear-gradient(-45deg,transparent 50%,var(--ink2) 50%) right 3px top 55%/5px 5px no-repeat}
+.chk{display:flex;gap:7px;align-items:center;font-size:13px;color:var(--ink2);padding-bottom:6px;cursor:pointer}
+.count{margin-left:auto;font-size:12.5px;color:var(--ink2);padding-bottom:6px}
+#perfwrap{max-height:78vh;overflow:auto;background:var(--surface);border-bottom:1px solid var(--rule)}
+#perf th{position:sticky;top:0;background:var(--surface);z-index:2;cursor:pointer;user-select:none;padding-left:0}
+#perf th:hover{color:var(--ink)}#perf th.s{color:var(--ink)}
+#perf td,#perf th{padding-left:14px}#perf td:first-child,#perf th:first-child{padding-left:16px;position:sticky;left:0;background:var(--surface);z-index:1}
+#perf th:first-child{z-index:3}
+#perf td.grp{background:var(--paper);font:600 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);padding-top:14px}
+.ar{font-size:9px;margin-left:3px}
+
+/* leaders */
+.ld td{padding:10px 12px 10px 0}
+.rk{font:600 15px var(--serif);color:var(--ink3);width:22px}
+.bar{height:6px;background:var(--rule);width:110px;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:0 2px 2px 0}
+
+/* NFO */
+.nfo td{padding:12px 12px 12px 0}
+.days{font:600 22px/1 var(--serif)}.days small{font:500 11px var(--sans);color:var(--ink2);letter-spacing:.06em;text-transform:uppercase;margin-left:4px}
+
+/* events */
+.ev{display:grid;grid-template-columns:78px 1fr;gap:0 14px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:13.5px}
+.ev:last-child{border-bottom:0}.ev .d{color:var(--ink2);font-size:12.5px}.ev .t{font:600 10.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:2px}
+
+/* heatmap */
+#mtab td.h{text-align:center;font-size:12.5px;padding:8px 4px;min-width:62px;border-left:2px solid var(--surface);border-bottom:2px solid var(--surface)}
+#mtab th.h{text-align:center;padding:12px 4px 8px}
+#mtab{background:var(--surface)}#mtab td:first-child,#mtab th:first-child{padding-left:16px;position:sticky;left:0;background:var(--surface)}
+.p1{background:var(--h1)}.p2{background:var(--h2)}.p3{background:var(--h3)}.n1{background:var(--c1)}.n2{background:var(--c2)}.n3{background:var(--c3)}.z{background:var(--h0)}
+.key{display:flex;align-items:center;gap:2px;font-size:11.5px;color:var(--ink2)}.key i{width:22px;height:10px;display:inline-block}
+.key span{margin:0 6px}
+
+/* methodology */
+.prose{columns:2 380px;column-gap:48px;font-size:14px;line-height:1.65;max-width:1100px}
+.prose p{margin:0 0 14px;break-inside:avoid}.prose b{font-weight:600}
+
+/* drawer */
+.shade{position:fixed;inset:0;background:rgba(15,17,20,.35);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.shade.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--surface);border-left:1px solid var(--rule2);transform:translateX(100%);transition:transform .25s ease;z-index:21;overflow:auto}
+.drawer.on{transform:none}
+.dh{padding:26px 32px 18px;border-bottom:2px solid var(--ink);position:relative}
+.dh h3{font:600 27px/1.15 var(--serif);margin:6px 0 6px;padding-right:40px}
+.x{position:absolute;right:26px;top:24px;background:none;border:0;font:400 26px/1 var(--sans);color:var(--ink2);cursor:pointer}
+.x:hover{color:var(--ink)}
+.db{padding:0 32px 32px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--rule)}
+.stats div{padding:14px 0 14px 14px;border-left:1px solid var(--rule)}.stats div:first-child{border-left:0;padding-left:0}
+.stats .l{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);font-weight:600}
+.stats .v{font:600 22px/1.2 var(--serif);margin-top:4px}
+.ret{display:grid;grid-template-columns:repeat(7,1fr);border-bottom:1px solid var(--rule)}
+.ret div{padding:10px 0;text-align:left}.ret .l{font-size:10.5px;letter-spacing:.08em;color:var(--ink2);font-weight:600}.ret .v{font-weight:600;font-size:14px}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(3){border-left:0;padding-left:0}.ret{grid-template-columns:repeat(4,1fr)}.dh,.db{padding-left:18px;padding-right:18px}}
+.chd{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 4px}
+.chd b{font:600 16px var(--serif)}
+.rng button{font:600 11px var(--sans);letter-spacing:.06em;background:none;border:0;color:var(--ink3);cursor:pointer;padding:3px 0 3px 12px}
+.rng button.on{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.chart{position:relative}.chart svg{width:100%;height:250px;display:block}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);padding:6px 9px;font-size:12px;display:none;white-space:nowrap;border-radius:2px}
+dl.facts{display:grid;grid-template-columns:170px 1fr;margin:22px 0 0;border-top:1px solid var(--ink)}
+dl.facts dt,dl.facts dd{padding:10px 0;border-bottom:1px solid var(--rule);margin:0;font-size:13.5px}
+dl.facts dt{color:var(--ink2);font-size:12px;font-weight:600;letter-spacing:.02em}
+dl.facts dd{white-space:pre-line}
+.dlinks{margin-top:20px;display:flex;gap:20px;flex-wrap:wrap;font-size:13.5px}
+
+footer{border-top:2px solid var(--ink);margin-top:30px;padding:20px 0 40px;font-size:12px;color:var(--ink2)}
+footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}@media(max-width:800px){footer .wrap{grid-template-columns:1fr;gap:10px}}
+footer b{color:var(--ink);font-weight:600}
+@media print{.tabs,.actions,.toolbar{display:none}section{display:block!important}#perfwrap{max-height:none}}
+</style></head><body>
+
+<header class="mast"><div class="wrap">
+  <div><div class="eyebrow">Specialised Investment Funds · India</div>
+  <h1>SIF Daily Tracker</h1>
+  <div class="dateline" id="dateline"></div></div>
+  <div class="actions"><button class="lnk" onclick="dlCsv()">Export CSV</button><button class="btn" onclick="dlXlsx()">Download Excel</button></div>
+</div></header>
+<div class="ticker"><div class="wrap" id="ticker"></div></div>
+<nav class="tabs"><div class="wrap" id="tabs"></div></nav>
+
+<main class="wrap">
+<section id="overview"></section>
+
+<section id="performance">
+  <div class="sh"><h2>Fund performance</h2><span class="dek">Regular plan, growth option. Returns under one year are absolute. Select a fund for its factsheet.</span></div>
+  <div class="toolbar">
+    <div class="fld"><label for="q">Search</label><input id="q" type="search" placeholder="Fund or AMC"></div>
+    <div class="fld"><label for="fcat">Strategy</label><select id="fcat"><option value="">All strategies</option></select></div>
+    <div class="fld"><label for="famc">AMC</label><select id="famc"><option value="">All AMCs</option></select></div>
+    <div class="fld"><label for="fstr">Structure</label><select id="fstr"><option value="">All</option><option>Open-ended</option><option>Interval</option></select></div>
+    <label class="chk"><input type="checkbox" id="fnew"> New funds only</label>
+    <span class="count" id="cnt"></span>
+  </div>
+  <div id="perfwrap"><table id="perf"></table></div>
+</section>
+
+<section id="monthly">
+  <div class="sh"><h2>Calendar-month returns</h2>
+  <div class="key"><span>Below −3%</span><i class="n3"></i><i class="n2"></i><i class="n1"></i><i class="z"></i><i class="p1"></i><i class="p2"></i><i class="p3"></i><span>Above +3%</span></div></div>
+  <p class="dek" style="margin:8px 0 14px">Month-end to month-end NAV. The launch month is measured from the issue price; the current month is month-to-date.</p>
+  <div class="tw"><table id="mtab"></table></div>
+</section>
+
+<section id="nfo"></section>
+<section id="notes"></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b>Source.</b> sif360.com, with NAVs published by AMFI. Figures are for the Regular plan, Growth option. Refreshed every morning at 08:30 IST.</div>
+  <div><b>For internal use by Relationship Managers only.</b> Not investment advice. Past performance may or may not be sustained in future. Verify figures with the AMC before client communication.</div>
+</div></footer>
+
+<div class="shade" id="shade" onclick="closeD()"></div>
+<aside class="drawer" id="drawer" aria-label="Fund factsheet"></aside>
+
+<script>
+const D=__DATA__;const XLSX_B64="__XLSX__";const XNAME="__XLSXNAME__";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sgn=v=>v>0?"up":v<0?"dn":"";
+const pc=(v,d=2)=>v==null?'<span class="na">–</span>':`<span class="${sgn(v)}">${v>0?"+":v<0?"−":""}${Math.abs(v*100).toFixed(d)}%</span>`;
+const pcT=(v,d=2)=>v==null?"–":(v>0?"+":v<0?"−":"")+Math.abs(v*100).toFixed(d)+"%";
+const pp=(v,d=2)=>v==null?'<span class="na">–</span>':(v*100).toFixed(d)+"%";
+const num=(v,d=2)=>v==null?'<span class="na">–</span>':Number(v).toLocaleString("en-IN",{minimumFractionDigits:d,maximumFractionDigits:d});
+const fdt=(s,y=true)=>{if(!s)return"–";const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleDateString("en-GB",y?{day:"2-digit",month:"short",year:"numeric"}:{day:"2-digit",month:"short"})};
+const F=D.funds;
+const short=c=>(c||"").replace(/ Long-Short Fund$/,"").replace(/ Fund$/,"");
+
+$("#dateline").innerHTML=`NAV as of <b>${esc(D.asof)}</b> &nbsp;·&nbsp; Updated ${esc(D.generated)} IST &nbsp;·&nbsp; ${F.length} strategies from ${new Set(F.map(f=>f.amc)).size} AMCs`;
+$("#ticker").innerHTML=D.benchmarks.map(b=>`<div class="tk"><span class="n">${esc(b.label)}</span><span class="v">${num(b.level)}</span>${pc(b.r1d)} <span class="muted small">1D</span> &nbsp;${pc(b.r1m)} <span class="muted small">1M</span></div>`).join("")+
+ `<div class="tk"><span class="n">Open NFOs</span><span class="v">${D.live.length}</span></div>`;
+
+const TABS=[["overview","Overview"],["performance","Performance"],["monthly","Monthly returns"],["nfo","NFOs & pipeline"],["notes","Methodology"]];
+$("#tabs").innerHTML=TABS.map(([id,l],i)=>`<button data-t="${id}" class="${i?"":"on"}">${l}</button>`).join("");
+function show(id){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===id));document.querySelectorAll("main section").forEach(s=>s.classList.toggle("on",s.id===id));if(history.replaceState)history.replaceState(null,"","#"+id)}
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>show(b.dataset.t));
+show(TABS.some(t=>"#"+t[0]===location.hash)?location.hash.slice(1):"overview");
+
+/* ---------- overview ---------- */
+(function(){
+ const aum=F.reduce((s,f)=>s+(f.aum_cr||0),0),nw=F.filter(f=>f.is_new);
+ const soon=D.live.slice().sort((a,b)=>parseInt(a.days_left)-parseInt(b.days_left))[0];
+ const figs=[["Live strategies",F.length,`${new Set(F.map(f=>f.category)).size} SEBI categories`],
+  ["AMCs",new Set(F.map(f=>f.amc)).size,"with a live SIF"],
+  ["Total AUM","₹"+Number(aum).toLocaleString("en-IN",{maximumFractionDigits:0})+"<small>Cr</small>","latest monthly disclosure"],
+  ["Open NFOs",D.live.length,soon?`next close ${esc(soon.close_date.replace(/, \d{4}$/,""))}`:"none open"],
+  ["Filed with SEBI",D.filings.filter(x=>x.status==="Awaiting NFO").length,"awaiting NFO"],
+  ["New funds",nw.length,"launched in last 30 days"]];
+ let h=`<div class="figs">${figs.map(([l,v,s])=>`<div class="fig"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("")}</div>`;
+
+ const avg=(g,k)=>{const x=g.filter(f=>f[k]!=null);return x.length?x.reduce((s,f)=>s+f[k],0)/x.length:null};
+ const rows=D.categories.map(c=>{const g=F.filter(f=>f.category===c);const kk=g.some(f=>f.r3m!=null)?"r3m":"r1m";
+  const best=g.filter(f=>f[kk]!=null).sort((a,b)=>b[kk]-a[kk])[0];
+  return`<tr><td><div class="fn">${esc(short(c))}</div><div class="am">${g.length} fund${g.length>1?"s":""} · ₹${Number(g.reduce((s,f)=>s+(f.aum_cr||0),0)).toLocaleString("en-IN")} Cr</div></td>
+  ${["r1w","r1m","r3m","r6m"].map(k=>`<td class="r">${pc(avg(g,k))}</td>`).join("")}
+  <td>${best?`<div>${esc(best.brand)}</div><div class="am">${pcT(best[kk])} over ${kk.slice(1).toUpperCase()}</div>`:"–"}</td></tr>`}).join("");
+ const nfo=D.live.length?`<table class="nfo"><tbody>${D.live.map(n=>`<tr><td style="white-space:normal"><div class="fn">${esc(n.name)}</div><div class="am">${esc(n.amc)} · closes ${esc(n.close_date)}</div></td><td class="r"><span class="days">${parseInt(n.days_left)||"–"}<small>days</small></span></td></tr>`).join("")}</tbody></table>`:`<p class="muted">No NFO is open today.</p>`;
+ h+=`<div class="cols"><div class="sec"><div class="sh"><h2>Strategy snapshot</h2><span class="dek">Average return of funds with data for each period</span></div>
+ <div class="tw"><table><thead><tr><th>Strategy</th><th class="r">1W</th><th class="r">1M</th><th class="r">3M</th><th class="r">6M</th><th>Leader</th></tr></thead><tbody>${rows}</tbody></table></div></div>
+ <div class="sec"><div class="sh"><h2>Open for subscription</h2><a href="#nfo" onclick="show('nfo');return false" class="dek">Pipeline</a></div>${nfo}</div></div>`;
+
+ const lead=(k,t)=>{const L=F.filter(f=>f[k]!=null).sort((a,b)=>b[k]-a[k]).slice(0,5);const mx=Math.max(...L.map(f=>Math.abs(f[k])),1e-9);
+  return`<div class="sec"><div class="sh"><h2>${t}</h2><span class="dek">Top five across all strategies</span></div><table class="ld"><tbody>${L.map((f,i)=>`<tr class="rw" onclick="openD('${f.slug}')"><td class="rk">${i+1}</td><td style="white-space:normal;width:100%"><div class="fn">${esc(f.name)}</div><div class="am">${esc(f.amc)}</div></td><td><div class="bar"><i style="width:${Math.max(2,Math.abs(f[k])/mx*100)}%"></i></div></td><td class="r" style="font-weight:600">${pc(f[k])}</td></tr>`).join("")}</tbody></table></div>`};
+ h+=`<div class="cols2">${lead("r1m","One-month leaders")}${lead("r3m","Three-month leaders")}</div>`;
+
+ const ev=D.events.length?D.events.map(e=>`<div class="ev"><div class="d">${fdt(e.date,false)}</div><div><span class="t">${esc(e.type)}</span>${esc(e.detail)}</div></div>`).join(""):`<p class="muted">New launches, NFOs and SEBI filings are logged here as they appear.</p>`;
+ const bm=`<table><thead><tr><th>Index</th><th class="r">Level</th><th class="r">1D</th><th class="r">1W</th><th class="r">1M</th><th class="r">3M</th><th class="r">6M</th></tr></thead><tbody>${D.benchmarks.map(b=>`<tr><td class="fn">${esc(b.label)}</td><td class="r">${num(b.level)}</td>${["r1d","r1w","r1m","r3m","r6m"].map(k=>`<td class="r">${pc(b[k])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+ h+=`<div class="cols2"><div class="sec"><div class="sh"><h2>Benchmarks</h2><span class="dek">For context against SIF returns</span></div><div class="tw">${bm}</div></div>
+ <div class="sec"><div class="sh"><h2>What's new</h2><span class="dek">Last 30 days</span></div>${ev}</div></div>`;
+ $("#overview").innerHTML=h;
+})();
+
+/* ---------- performance ---------- */
+const COLS=[["name","Fund",0],["inception","Launched",0],["nav","NAV (₹)",1],["r1d","1D",2],["r1w","1W",2],["r1m","1M",2],["r3m","3M",2],["r6m","6M",2],["r1y","1Y",2],["si_abs","Since launch",2],["si_cagr","SI CAGR",2],["cat_rank_1m","Rank 1M",1],["vol","Volatility",3],["max_dd","Max DD",2],["aum_cr","AUM (₹ Cr)",1],["ter_reg","TER Reg",3],["ter_dir","TER Dir",3],["structure","Structure",0]];
+let sortK=null,sortD=-1,view=[];
+[...new Set(F.map(f=>f.category))].forEach(c=>$("#fcat").insertAdjacentHTML("beforeend",`<option value="${esc(c)}">${esc(short(c))}</option>`));
+[...new Set(F.map(f=>f.amc))].sort().forEach(c=>$("#famc").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
+function renderPerf(){
+ const q=$("#q").value.toLowerCase().trim(),c=$("#fcat").value,a=$("#famc").value,s=$("#fstr").value,n=$("#fnew").checked;
+ view=F.filter(f=>(!q||(f.name+" "+f.amc).toLowerCase().includes(q))&&(!c||f.category===c)&&(!a||f.amc===a)&&(!s||f.structure===s)&&(!n||f.is_new));
+ if(sortK)view.sort((x,y)=>{const A=x[sortK],B=y[sortK];if(A==null&&B==null)return 0;if(A==null)return 1;if(B==null)return-1;return(A>B?1:A<B?-1:0)*sortD});
+ $("#cnt").textContent=`${view.length} of ${F.length} funds`;
+ const cell=(f,[k,,t])=>{const v=f[k];
+  if(k==="name")return`<td><div class="fn">${esc(f.brand)} ${esc(short(f.category))}${f.is_new?'<span class="new">NEW</span>':""}</div><div class="am">${esc(f.amc)}</div></td>`;
+  if(k==="inception")return`<td class="muted">${fdt(v)}</td>`;
+  if(t===0)return`<td class="muted">${esc(v)}</td>`;
+  if(t===2)return`<td class="r">${pc(v)}</td>`;
+  if(t===3)return`<td class="r">${pp(v)}</td>`;
+  return`<td class="r">${k==="aum_cr"?num(v,0):k==="cat_rank_1m"?(v??'<span class="na">–</span>'):num(v,4)}</td>`};
+ let body="",last=null;
+ view.forEach(f=>{if(!sortK&&f.category!==last){body+=`<tr><td class="grp" colspan="${COLS.length}">${esc(f.category)}</td></tr>`;last=f.category}
+  body+=`<tr class="rw" onclick="openD('${f.slug}')">${COLS.map(c=>cell(f,c)).join("")}</tr>`});
+ $("#perf").innerHTML=`<thead><tr>${COLS.map(([k,l,t])=>`<th class="${t?"r":""} ${sortK===k?"s":""}" data-k="${k}">${l}${sortK===k?`<span class="ar">${sortD>0?"▲":"▼"}</span>`:""}</th>`).join("")}</tr></thead><tbody>${body}</tbody>`;
+ document.querySelectorAll("#perf th").forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(sortK===k){if(sortD===-1&&COLS.find(c=>c[0]===k)[2]){sortD=1}else if(sortD===1&&COLS.find(c=>c[0]===k)[2]){sortK=null}else{sortD=-sortD}}else{sortK=k;sortD=COLS.find(c=>c[0]===k)[2]?-1:1}renderPerf()});
+}
+["#q","#fcat","#famc","#fstr","#fnew"].forEach(s=>$(s).addEventListener("input",renderPerf));renderPerf();
+
+/* ---------- monthly heatmap ---------- */
+(function(){
+ const M=D.months,sh=v=>{if(v==null)return"";if(Math.abs(v)<.0005)return"z";const t=Math.abs(v)/.03;const k=t>=1?3:t>=.4?2:1;return(v>0?"p":"n")+k};
+ let h=`<thead><tr><th>Fund</th>${M.map(m=>`<th class="h">${m.label}</th>`).join("")}</tr></thead><tbody>`,last=null;
+ F.forEach(f=>{if(f.category!==last){h+=`<tr><td class="grp" colspan="${M.length+1}" style="background:var(--paper);font:600 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);padding-top:14px">${esc(f.category)}</td></tr>`;last=f.category}
+  h+=`<tr class="rw" onclick="openD('${f.slug}')"><td><div class="fn">${esc(f.brand)} ${esc(short(f.category))}</div><div class="am">${esc(f.amc)}</div></td>${M.map(m=>{const v=f.monthly[m.key];return`<td class="h ${sh(v)}" title="${esc(f.name)}, ${m.label}: ${pcT(v)}">${v==null?"":pcT(v,1)}</td>`}).join("")}</tr>`});
+ $("#mtab").innerHTML=h+"</tbody>";
+})();
+
+/* ---------- NFOs & pipeline ---------- */
+(function(){
+ const tbl=(rows,cols,empty)=>rows.length?`<div class="tw"><table><thead><tr>${cols.map(c=>`<th>${c[1]}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${cols.map(c=>c[0]==="name"?`<td><span class="fn">${esc(r.name)}</span></td>`:c[0]==="filed_on"?`<td>${fdt(r.filed_on)}</td>`:`<td class="${c[0]==="amc"?"muted":""}">${esc(r[c[0]])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:`<p class="muted">${empty}</p>`;
+ const nc=[["name","Fund"],["amc","AMC"],["open_date","Opens"],["close_date","Closes"],["days_left","Remaining"]];
+ $("#nfo").innerHTML=`<div class="sec"><div class="sh"><h2>Open for subscription</h2><span class="dek">${D.live.length} NFOs</span></div>${tbl(D.live,nc,"No NFO is open today.")}</div>
+ <div class="sec"><div class="sh"><h2>Announced</h2><span class="dek">NFO dates published, not yet open</span></div>${tbl(D.upcoming,nc,"No upcoming NFO has been announced. The SEBI filings below show what is likely to follow.")}</div>
+ <div class="sec"><div class="sh"><h2>Filed with SEBI</h2><span class="dek">A filing comes before the NFO. History is kept from the tracker's first run.</span></div>${tbl(D.filings,[["name","Strategy"],["amc","AMC"],["category","Category"],["filed_on","Filed"],["status","Status"]],"No filings recorded.")}</div>`;
+})();
+
+$("#notes").innerHTML=`<div class="sec"><div class="sh"><h2>Methodology</h2><span class="dek">How the figures are calculated</span></div><div class="prose" style="margin-top:16px">
+<p><b>Data.</b> NAVs, fund facts, TER and AUM are collected each morning from sif360.com; the NAVs originate from AMFI. All figures are for the Regular plan, Growth option.</p>
+<p><b>Returns.</b> Returns under one year are absolute, point to point. Since-launch returns are measured from the issue price of ₹10, or ₹1,000 where applicable. The since-launch CAGR appears only once a fund is a year old.</p>
+<p><b>Launch date.</b> The date of the first published NAV.</p>
+<p><b>Risk.</b> Volatility is the standard deviation of daily NAV returns, annualised by √252. Maximum drawdown is the largest peak-to-trough fall in NAV since launch.</p>
+<p><b>Category rank.</b> Funds in the same SIF strategy, ordered by one-month return; 1 is the best.</p>
+<p><b>New.</b> Funds added to the launched list in the last 14 days, or launched in the last 30 days.</p>
+<p><b>Minimum investment.</b> ₹10 lakh per investor across an AMC's SIF strategies, except for accredited investors.</p>
+<p><b>Use.</b> Internal use only. Not investment advice. Past performance may or may not be sustained in future.</p></div></div>`;
+
+/* ---------- fund factsheet drawer ---------- */
+let curF=null,curR="ALL";
+function openD(slug){curF=F.find(f=>f.slug===slug);curR="ALL";drawD();$("#drawer").classList.add("on");$("#shade").classList.add("on");$("#drawer").scrollTop=0}
+function closeD(){$("#drawer").classList.remove("on");$("#shade").classList.remove("on")}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeD()});
+function drawD(){const f=curF;
+ const fact=(l,v)=>v?`<dt>${l}</dt><dd>${v}</dd>`:"";
+ $("#drawer").innerHTML=`<div class="dh"><div class="eyebrow">${esc(f.category)}</div><h3>${esc(f.name)}${f.is_new?'<span class="new">NEW</span>':""}</h3><div class="muted">${esc(f.amc)} · ${esc(f.structure)} · launched ${fdt(f.inception)}</div><button class="x" onclick="closeD()" aria-label="Close">×</button></div>
+ <div class="db">
+ <div class="stats"><div><div class="l">NAV</div><div class="v">₹${num(f.nav,4)}</div><div class="muted small">${fdt(f.nav_date)}</div></div>
+ <div><div class="l">AUM</div><div class="v">${f.aum_cr!=null?"₹"+num(f.aum_cr,0)+" Cr":"–"}</div><div class="muted small">${esc(f.aum_date)||"&nbsp;"}</div></div>
+ <div><div class="l">TER Reg / Dir</div><div class="v">${f.ter_reg!=null?(f.ter_reg*100).toFixed(2):"–"} / ${f.ter_dir!=null?(f.ter_dir*100).toFixed(2):"–"}</div><div class="muted small">per cent</div></div>
+ <div><div class="l">Volatility</div><div class="v">${pp(f.vol,1)}</div><div class="muted small">max DD ${pcT(f.max_dd,1)}</div></div></div>
+ <div class="ret">${[["1D","r1d"],["1W","r1w"],["1M","r1m"],["3M","r3m"],["6M","r6m"],["1Y","r1y"],["Launch","si_abs"]].map(([l,k])=>`<div><div class="l">${l}</div><div class="v">${pc(f[k])}</div></div>`).join("")}</div>
+ <div class="chd"><b>NAV history</b><span class="rng">${["1M","3M","6M","1Y","ALL"].map(r=>`<button class="${r===curR?"on":""}" onclick="curR='${r}';drawD()">${r==="ALL"?"Since launch":r}</button>`).join("")}</span></div>
+ <div class="chart" id="ch"><svg role="img" aria-label="NAV chart"></svg><div class="tip"></div></div>
+ <dl class="facts">${fact("Objective",esc(f.objective))}${fact("Benchmark",esc(f.benchmark))}${fact("Fund managers",esc(f.managers))}
+ ${fact("Minimum investment",esc(f.min_inv))}${fact("Exit load",esc(f.exit_load))}${fact("Subscription",esc(f.subscription))}${fact("Redemption",esc(f.redemption))}
+ ${fact("Risk band",esc(f.risk_band))}${fact("Allocation limits",esc(f.portfolio))}</dl>
+ <div class="dlinks">${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">Fund page on SIF360</a>`:""}${f.factsheet?`<a href="${esc(f.factsheet)}" target="_blank" rel="noopener">AMC factsheet</a>`:""}${f.invest_link?`<a href="${esc(f.invest_link)}" target="_blank" rel="noopener">AMC investment page</a>`:""}</div>
+ </div>`;
+ navChart(f)}
+function navChart(f){let p=f.navs;if(!p.length)return;const last=new Date(p[p.length-1][0]);
+ const back={"1M":1,"3M":3,"6M":6,"1Y":12}[curR];if(back){const c=new Date(last);c.setMonth(c.getMonth()-back);p=p.filter(x=>new Date(x[0])>=c)}
+ if(p.length<2)return;
+ const box=$("#ch"),svg=box.querySelector("svg"),tip=box.querySelector(".tip"),W=box.clientWidth||690,H=250,L=8,R=58,T=14,B=26;
+ const xs=p.map(x=>+new Date(x[0])),ys=p.map(x=>x[1]);let y0=Math.min(...ys),y1=Math.max(...ys);const pad=(y1-y0)*.1||y0*.01;y0-=pad;y1+=pad;
+ const X=t=>L+(t-xs[0])/((xs[xs.length-1]-xs[0])||1)*(W-L-R),Y=v=>T+(1-(v-y0)/(y1-y0))*(H-T-B);
+ const cs=getComputedStyle(document.documentElement),c=n=>cs.getPropertyValue(n).trim();
+ let g="";for(let i=0;i<=4;i++){const v=y0+(y1-y0)*i/4;g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${c("--rule")}"/><text x="${W-R+8}" y="${Y(v)+4}" font-size="11" fill="${c("--ink3")}" font-family="Inter,sans-serif">${v.toFixed(2)}</text>`}
+ [0,Math.floor((p.length-1)/2),p.length-1].forEach((i,j)=>g+=`<text x="${X(xs[i])}" y="${H-6}" text-anchor="${["start","middle","end"][j]}" font-size="11" fill="${c("--ink3")}" font-family="Inter,sans-serif">${fdt(p[i][0])}</text>`);
+ const d=p.map((x,i)=>(i?"L":"M")+X(xs[i]).toFixed(1)+","+Y(x[1]).toFixed(1)).join("");
+ const area=d+`L${X(xs[xs.length-1]).toFixed(1)},${H-B}L${X(xs[0]).toFixed(1)},${H-B}Z`;
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+ svg.innerHTML=`<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c("--accent")}" stop-opacity=".14"/><stop offset="1" stop-color="${c("--accent")}" stop-opacity="0"/></linearGradient></defs>`+g+
+  `<line x1="${L}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="${c("--ink")}"/><path d="${area}" fill="url(#ga)"/><path d="${d}" fill="none" stroke="${c("--accent")}" stroke-width="2" stroke-linejoin="round"/>`+
+  `<line id="cx" y1="${T}" y2="${H-B}" stroke="${c("--ink2")}" stroke-dasharray="2 3" visibility="hidden"/><circle id="cd" r="4.5" fill="${c("--accent")}" stroke="${c("--surface")}" stroke-width="2" visibility="hidden"/><rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" id="hit"/>`;
+ const hit=svg.querySelector("#hit"),cx=svg.querySelector("#cx"),cd=svg.querySelector("#cd");
+ const mv=e=>{const r=svg.getBoundingClientRect(),ev=e.touches?e.touches[0]:e,mx=(ev.clientX-r.left)*W/r.width;let i=0,bd=1e18;xs.forEach((t,k)=>{const dd=Math.abs(X(t)-mx);if(dd<bd){bd=dd;i=k}});
+  const px=X(xs[i]),py=Y(p[i][1]);[cx,cd].forEach(el=>el.setAttribute("visibility","visible"));cx.setAttribute("x1",px);cx.setAttribute("x2",px);cd.setAttribute("cx",px);cd.setAttribute("cy",py);
+  tip.style.display="block";tip.innerHTML=`<b>₹${p[i][1].toFixed(4)}</b> &nbsp;${fdt(p[i][0])} &nbsp;·&nbsp; ${pcT(p[i][1]/p[0][1]-1)} in period`;
+  const sx=px*r.width/W;tip.style.left=Math.min(Math.max(sx-110,0),r.width-250)+"px";tip.style.top=Math.max(py*r.height/H-40,0)+"px"};
+ hit.addEventListener("mousemove",mv);hit.addEventListener("touchmove",mv,{passive:true});
+ hit.onmouseleave=()=>{tip.style.display="none";[cx,cd].forEach(el=>el.setAttribute("visibility","hidden"))};
+}
+
+/* ---------- downloads ---------- */
+function dlXlsx(){const b=atob(XLSX_B64),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([u],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}));a.download=XNAME;a.click()}
+function dlCsv(){const ks=["name","amc","category","structure","inception","nav","nav_date","r1d","r1w","r1m","r3m","r6m","r1y","si_abs","si_cagr","vol","max_dd","aum_cr","ter_reg","ter_dir"];
+ const q=v=>v==null?"":typeof v==="number"?v:`"${String(v).replace(/"/g,'""')}"`;
+ const rows=(view.length?view:F);
+ const csv=[ks.join(",")].concat(rows.map(f=>ks.map(k=>q(f[k])).join(","))).join("\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+csv],{type:"text/csv"}));a.download=XNAME.replace(".xlsx",".csv");a.click()}
+</script></body></html>
