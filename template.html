@@ -273,8 +273,7 @@ footer b{color:#fff;font-weight:600}
 </main>
 
 <footer><div class="wrap">
-  <div><b>Sources.</b> Fund list, NAVs and returns: AMFI (official). Fund facts, month-end AUM, TER, NFOs and SEBI filings: sif360.com. Allocation ranges: AMC material and scheme documents. Regular plan, Growth option. Refreshed every morning at 08:30 IST.</div>
-  <div><b>For internal use by Relationship Managers only.</b> Not investment advice. Past performance may or may not be sustained in future. Verify figures with the AMC before client communication.</div>
+  <div><b>Data.</b> NAVs and returns from AMFI. Allocation ranges from AMC material and scheme documents. Regular plan, Growth option. Refreshed every morning at 08:30 IST.</div>
 </div></footer>
 
 <div class="shade" id="shade" onclick="closeD()"></div>
@@ -362,7 +361,7 @@ function renderAlloc(){
   return`<div class="acard"><div class="t"><div><b onclick="openD('${f.slug}')">${esc(f.brand)}</b><div class="am">${esc(f.amc)}</div></div><span class="tag ${a.basis}">${BASIS[a.basis]||""}</span></div>
   ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:`<div style="height:8px"></div>`}${sleeves(a)}
   ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
-  <div class="srcs">Source: ${srcs(a)}</div></div>`}).join("")}</div>`).join("")}
+  ${srcs(a)?`<div class="srcs">Source: ${srcs(a)}</div>`:""}</div>`}).join("")}</div>`).join("")}
 chips($("#acats"),"",v=>{aCat=v;renderAlloc()});sortBar($("#asort"),AS,SORTS,renderAlloc);renderAlloc();
 
 /* ---------- performance ---------- */
@@ -434,12 +433,12 @@ function drawD(f){
  <div class="ret">${[["1D","r1d"],["1W","r1w"],["1M","r1m"],["3M","r3m"],["6M","r6m"],["1Y","r1y"],["Launch","si_abs"]].map(([l,k])=>`<div><div class="l">${l}</div><div class="v">${pc(f[k])}</div></div>`).join("")}</div>
  <div class="dsec"><b>Strategic allocation <span class="tag ${a.basis}" style="margin-left:8px;vertical-align:2px">${BASIS[a.basis]||""}</span></b>
  ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${sleeves(a)}
- ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}<div class="srcs">Source: ${srcs(a)}</div></div>
+ ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${srcs(a)?`<div class="srcs">Source: ${srcs(a)}</div>`:""}</div>
  <div class="dsec"><b>Monthly returns</b><div class="mbar" id="mbar"></div></div>
  <div class="dsec"><b>Fund facts</b><dl class="facts">${fact("Objective",esc(f.objective))}${fact("Benchmark",esc(f.benchmark))}${fact("Fund managers",esc(f.managers))}
  ${fact("Minimum investment",esc(f.min_inv))}${fact("Exit load",esc(f.exit_load))}${fact("Subscription",esc(f.subscription))}${fact("Redemption",esc(f.redemption))}
  ${fact("Risk band",esc(f.risk_band))}</dl></div>
- <div class="dlinks"><a href="https://www.amfiindia.com/sif/latest-nav/nav-history" target="_blank" rel="noopener">NAV history on AMFI${f.amfi_code?" ("+esc(f.amfi_code)+")":""}</a>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">Fund page on SIF360</a>`:""}${f.factsheet?`<a href="${esc(f.factsheet)}" target="_blank" rel="noopener">AMC factsheet</a>`:""}${f.invest_link?`<a href="${esc(f.invest_link)}" target="_blank" rel="noopener">AMC investment page</a>`:""}</div>
+ <div class="dlinks"><a href="https://www.amfiindia.com/sif/latest-nav/nav-history" target="_blank" rel="noopener">NAV history on AMFI${f.amfi_code?" ("+esc(f.amfi_code)+")":""}</a>${f.factsheet?`<a href="${esc(f.factsheet)}" target="_blank" rel="noopener">AMC factsheet</a>`:""}</div>
  </div>`;
  monthBars(f)}
 function monthBars(f){const M=D.months.filter(m=>f.monthly[m.key]!=null);const box=$("#mbar");
