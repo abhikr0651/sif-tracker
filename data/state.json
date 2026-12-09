@@ -156,6 +156,10 @@
   "wsif-equity-long-short-fund": {
    "first_seen": "2026-12-07",
    "name": "WSIF Equity Long-Short Fund"
+  },
+  "h-sif-hybrid-long-short-fund": {
+   "first_seen": "2026-12-09",
+   "name": "H-SIF Hybrid Long-Short Fund"
   }
  },
  "nfos": {
@@ -219,5 +223,11 @@
    "first_seen": "2026-12-07"
   }
  },
- "events": []
+ "events": [
+  {
+   "date": "2026-12-09",
+   "type": "New SIF launched",
+   "detail": "H-SIF Hybrid Long-Short Fund (HDFC Mutual Fund) added to tracker"
+  }
+ ]
 }
