@@ -121,7 +121,7 @@ RETURN_KEYS = ["r1d", "r1w", "r1m", "r3m", "r6m", "r1y", "si_abs", "si_cagr", "m
 def write_workbook(path, ctx):
     funds = ctx["funds"]
     asof = ctx["asof_label"]
-    src = f"Source: sif360.com (AMFI data, Regular plan – Growth) · Data as of {asof} · Generated {ctx['generated']}"
+    src = f"Sources: AMFI (NAVs, returns), sif360.com (fund facts, AUM, TER) · Regular plan – Growth · Data as of {asof} · Generated {ctx['generated']}"
     wb = Workbook()
 
     # -------------------------------------------------------------- Performance

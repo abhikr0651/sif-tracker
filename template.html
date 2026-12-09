@@ -273,7 +273,7 @@ footer b{color:#fff;font-weight:600}
 </main>
 
 <footer><div class="wrap">
-  <div><b>Source.</b> sif360.com, with data published by AMFI; allocation ranges from AMC material and scheme documents. Regular plan, Growth option. Refreshed every morning at 08:30 IST.</div>
+  <div><b>Sources.</b> Fund list, NAVs and returns: AMFI (official). Fund facts, month-end AUM, TER, NFOs and SEBI filings: sif360.com. Allocation ranges: AMC material and scheme documents. Regular plan, Growth option. Refreshed every morning at 08:30 IST.</div>
   <div><b>For internal use by Relationship Managers only.</b> Not investment advice. Past performance may or may not be sustained in future. Verify figures with the AMC before client communication.</div>
 </div></footer>
 
@@ -439,7 +439,7 @@ function drawD(f){
  <div class="dsec"><b>Fund facts</b><dl class="facts">${fact("Objective",esc(f.objective))}${fact("Benchmark",esc(f.benchmark))}${fact("Fund managers",esc(f.managers))}
  ${fact("Minimum investment",esc(f.min_inv))}${fact("Exit load",esc(f.exit_load))}${fact("Subscription",esc(f.subscription))}${fact("Redemption",esc(f.redemption))}
  ${fact("Risk band",esc(f.risk_band))}</dl></div>
- <div class="dlinks">${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">Fund page on SIF360</a>`:""}${f.factsheet?`<a href="${esc(f.factsheet)}" target="_blank" rel="noopener">AMC factsheet</a>`:""}${f.invest_link?`<a href="${esc(f.invest_link)}" target="_blank" rel="noopener">AMC investment page</a>`:""}</div>
+ <div class="dlinks"><a href="https://www.amfiindia.com/sif/latest-nav/nav-history" target="_blank" rel="noopener">NAV history on AMFI${f.amfi_code?" ("+esc(f.amfi_code)+")":""}</a>${f.url?`<a href="${esc(f.url)}" target="_blank" rel="noopener">Fund page on SIF360</a>`:""}${f.factsheet?`<a href="${esc(f.factsheet)}" target="_blank" rel="noopener">AMC factsheet</a>`:""}${f.invest_link?`<a href="${esc(f.invest_link)}" target="_blank" rel="noopener">AMC investment page</a>`:""}</div>
  </div>`;
  monthBars(f)}
 function monthBars(f){const M=D.months.filter(m=>f.monthly[m.key]!=null);const box=$("#mbar");
