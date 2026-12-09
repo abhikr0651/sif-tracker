@@ -95,7 +95,7 @@
   "approach": "Fully flexible quant allocation, anywhere from 0 to 100% in equity or debt, with commodity derivatives and InvITs.",
   "sleeves": [["Equity & related", 0, 100], ["Debt & money market", 0, 100], ["Commodity derivatives (ETCDs)", 0, 30], ["InvITs", 0, 20], ["Unhedged shorts", 0, 25]],
   "tools": ["Quant asset allocation", "Commodity derivatives", "Unhedged shorts"],
-  "src": ["https://www.sif360.com/sifs/qsif-active-asset-allocator-long-short-fund"]},
+  "src": ["Scheme information document"]},
 
  "titanium-active-asset-allocator-long-short-fund": {"basis": "scheme",
   "approach": "Net equity can range from 0 to 100%; cash-futures arbitrage is a key strategy, with fixed-income and commodity derivatives.",

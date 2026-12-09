@@ -105,7 +105,7 @@ def allocation_for(slug, category, portfolio_text, curated):
     sleeves = parse_portfolio(portfolio_text, category)
     if len(sleeves) >= 2:
         return {"basis": "scheme", "approach": "", "sleeves": sleeves, "tools": [],
-                "src": [f"https://www.sif360.com/sifs/{slug}"], "curated": False}
+                "src": ["Scheme information document"], "curated": False}
     return {"basis": "category", "approach": "", "sleeves": SEBI_LIMITS.get(category, []), "tools": [],
             "src": ["SEBI circular on SIF category limits"], "curated": False}
 

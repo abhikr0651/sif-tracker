@@ -121,7 +121,7 @@ RETURN_KEYS = ["r1d", "r1w", "r1m", "r3m", "r6m", "r1y", "si_abs", "si_cagr", "m
 def write_workbook(path, ctx):
     funds = ctx["funds"]
     asof = ctx["asof_label"]
-    src = f"Sources: AMFI (NAVs, returns), sif360.com (fund facts, AUM, TER) · Regular plan – Growth · Data as of {asof} · Generated {ctx['generated']}"
+    src = f"NAVs: AMFI · Regular plan – Growth · Data as of {asof} · Generated {ctx['generated']}"
     wb = Workbook()
 
     # -------------------------------------------------------------- Performance
@@ -130,11 +130,6 @@ def write_workbook(path, ctx):
     _title(ws, "SIF Performance Tracker", src + " · Gold = new fund · Sorted by category")
     widths = [44, 30, 30, 12, 11, 8, 8, 8, 8, 8, 8, 11, 11, 10, 10, 10, 12, 9, 9, 26, 26, 9, 10]
     first, last = _table(ws, 4, PERF_COLS, funds, widths, [f["is_new"] for f in funds])
-    for i, f in enumerate(funds):
-        c = ws.cell(row=first + i, column=1)
-        if f.get("url"):
-            c.hyperlink = f["url"]
-            c.font = Font(name=FONT, size=10, color="0563C1")
     letters = {k: get_column_letter(j) for j, (_, k, _) in enumerate(PERF_COLS, 1)}
     _returns_formatting(ws, [letters[k] for k in RETURN_KEYS], first, last)
     ws.cell(row=3, column=1, value="Returns < 1Y are absolute. Since-launch measured from issue price (₹10 / ₹1,000). "
@@ -250,7 +245,7 @@ def write_workbook(path, ctx):
 
     # --------------------------------------------------------------- Live NFOs
     nf = wb.create_sheet("Live NFOs")
-    _title(nf, "NFOs open for subscription", f"Source: sif360.com · checked {ctx['generated']}")
+    _title(nf, "NFOs open for subscription", f"Checked {ctx['generated']}")
     cols = [("Fund", "name", None), ("Category", "category", None), ("AMC", "amc", None), ("Opens", "open_date", None),
             ("Closes", "close_date", None), ("Time left", "days_left", None), ("First seen by tracker", "first_seen", None)]
     _table(nf, 4, cols, ctx["live_nfos"], [46, 34, 32, 18, 18, 11, 18])
@@ -258,7 +253,7 @@ def write_workbook(path, ctx):
         nf["A5"] = "No NFO open today."
 
     up = wb.create_sheet("Upcoming NFOs")
-    _title(up, "Upcoming SIF NFOs (announced)", f"Source: sif360.com · checked {ctx['generated']}")
+    _title(up, "Upcoming SIF NFOs (announced)", f"Checked {ctx['generated']}")
     _table(up, 4, cols, ctx["upcoming_nfos"], [46, 34, 32, 18, 18, 11, 18])
     if not ctx["upcoming_nfos"]:
         up["A5"] = None
@@ -267,7 +262,7 @@ def write_workbook(path, ctx):
     # ---------------------------------------------------------------- Filings
     fl = wb.create_sheet("SEBI Filings")
     _title(fl, "SIF strategies filed with SEBI (pipeline)",
-           "Filing precedes the NFO. History accumulates from the first run of this tracker. Source: sif360.com / SEBI")
+           "Filing precedes the NFO. History accumulates from the first run of this tracker.")
     cols = [("Strategy", "name", None), ("Category", "category", None), ("AMC", "amc", None),
             ("Filed on", "filed_on", None), ("Status", "status", None)]
     _table(fl, 4, cols, ctx["filings"], [46, 34, 34, 14, 22])
@@ -280,7 +275,7 @@ def write_workbook(path, ctx):
             ("Min Investment", "min_inv", None), ("Exit Load", "exit_load", None), ("Risk Band", "risk_band", None),
             ("Benchmark", "benchmark", None), ("Fund Managers", "managers", None),
             ("Objective", "objective", None), ("Indicative Portfolio Limits", "portfolio", None),
-            ("Return Profile", "return_profile", None), ("Fund page", "url", None)]
+            ("Return Profile", "return_profile", None)]
     wrap = ("objective", "portfolio", "managers", "redemption", "exit_load", "min_inv", "benchmark")
     first_d, last_d = _table(fd, 4, cols, funds, [40, 28, 28, 12, 14, 26, 24, 22, 9, 30, 34, 60, 60, 14, 40], wrap_cols=wrap)
     for i in range(len(funds)):
@@ -289,7 +284,7 @@ def write_workbook(path, ctx):
 
     # -------------------------------------------------------------------- TER
     tr = wb.create_sheet("TER")
-    _title(tr, "Total Expense Ratio – Regular vs Direct", "Source: sif360.com (/api/sif-ter, AMC disclosures)")
+    _title(tr, "Total Expense Ratio – Regular vs Direct", "AMC disclosures")
     cols = [("Scheme", "schemeName", None), ("Type", "schemeType", None), ("Category", "category", None),
             ("TER Regular", "reg", PCT_PLAIN), ("TER Direct", "dir", PCT_PLAIN), ("Spread", "spread", PCT_PLAIN),
             ("Effective", "date", None)]
@@ -309,7 +304,7 @@ def write_workbook(path, ctx):
                          "sleeve": lab, "lo": lo / 100, "hi": hi / 100,
                          "approach": a.get("approach", "") if i == 0 else "",
                          "tools": ", ".join(a.get("tools", [])) if i == 0 else "",
-                         "src": "\n".join(a.get("src", [])) if i == 0 else "", "_first": i == 0})
+                         "src": "\n".join(x for x in a.get("src", []) if "sif360" not in x.lower()) if i == 0 else "", "_first": i == 0})
     cols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Basis", "basis", None),
             ("Sleeve / asset class", "sleeve", None), ("Min", "lo", "0%"), ("Max", "hi", "0%"),
             ("Approach", "approach", None), ("Strategies used", "tools", None), ("Source", "src", None)]
@@ -326,17 +321,6 @@ def write_workbook(path, ctx):
         if r["_first"]:
             al.cell(row=rr, column=1).font = F_BOLD
     al.freeze_panes = "B5"
-
-    # ------------------------------------------------------------- Disclaimer
-    nt = wb.create_sheet("Disclaimer")
-    _title(nt, "Disclaimer", "")
-    nt.column_dimensions["A"].width = 130
-    c = nt.cell(row=4, column=1, value="For internal use by Relationship Managers only. Not investment advice. Past performance may or may not "
-                "be sustained in future. Allocation ranges are indicative and taken from AMC material or scheme documents; "
-                "verify all figures with the AMC before client communication.")
-    c.font, c.alignment = F_BODY, Alignment(wrap_text=True, vertical="top")
-    if ctx.get("errors"):
-        nt.cell(row=6, column=1, value="Fetch warnings this run: " + "; ".join(ctx["errors"])).font = Font(name=FONT, color=RED, size=9)
 
     for s in wb.worksheets:
         s.sheet_properties.tabColor = NAVY if s.title in ("Summary", "Performance", "Allocation") else GOLD
