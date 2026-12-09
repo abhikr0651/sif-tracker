@@ -1,16 +1,31 @@
 # SIF Daily Tracker
 
 A daily tracker of every live Specialised Investment Fund (SIF) in India, built for circulation to RMs.
-Data comes from sif360.com, which sources its NAVs from AMFI.
+Fund list, NAVs and returns come straight from **AMFI** (official). sif360.com fills in what AMFI doesn't publish.
 
 **Live dashboard:** https://abhikr0651.github.io/sif-tracker/
 **Latest Excel:** https://abhikr0651.github.io/sif-tracker/SIF_Tracker_latest.xlsx
+
+## Where the data comes from
+
+| Data | Source | How often |
+|---|---|---|
+| Fund list, category, open-ended/interval, full NAV history, all returns | **AMFI** (`portal.amfiindia.com/spages/SIF_NAVAll.txt` and AMFI's SIF NAV-history API) | daily |
+| AUM | sif360 month-end figure, or AMFI's quarterly average if that is more recent | weekly / quarterly |
+| Fund facts (objective, managers, exit load, min. investment, allocation limits) | sif360.com fund pages | weekly per fund |
+| TER, open/upcoming NFOs, SEBI filings, benchmark indices | sif360.com | daily |
+| Strategic allocation splits | `data/strategy_allocation.json` (AMC material) | edit by hand |
+
+Everything taken from sif360 is saved in `data/sif360_cache.json`. If sif360 is down or changes its layout, the build still
+runs: NAVs and returns stay current from AMFI, and the sif360 parts use the last saved copy (the Disclaimer sheet lists
+any warnings). A fund that appears on AMFI but not yet on sif360 still shows, with NAV-based figures only.
+If AMFI itself is unreachable, the build falls back to sif360 for NAVs.
 
 ## How it runs
 
 GitHub Actions runs `.github/workflows/daily.yml` every day at **08:30 IST** (03:00 UTC), with a backup run at 12:00 IST in case GitHub skips the morning slot. AMFI publishes NAVs late the previous evening, so each morning's build carries the previous business day's NAVs. Each run:
 
-1. fetches fresh data from sif360.com and builds the dashboard and workbook (`python build.py`)
+1. fetches fresh data from AMFI (and sif360.com for extras) and builds the dashboard and workbook (`python build.py`)
 2. commits `data/state.json`, the tracker's memory of known funds, NFOs and filings, back to the repository
 3. publishes the `output/` folder to GitHub Pages at the link above
 
@@ -55,7 +70,7 @@ Don't delete `data/state.json`: without it the tracker loses its history and tre
 - **Check today's run:** open https://github.com/abhikr0651/sif-tracker/actions. A green tick means the site was updated.
 - **Refresh outside the schedule:** on that page, open **SIF Tracker daily build**, click **Run workflow**, then **Run workflow** again. The site updates in about two minutes.
 - **Change the time:** edit the `cron` line in `.github/workflows/daily.yml`. Times are in UTC, so 03:00 UTC is 08:30 IST.
-- **If a run fails:** GitHub emails the account owner, and the website keeps the previous day's data until the next successful run. The run's log on the Actions page shows the error. A failure usually means sif360.com changed its page layout and the fetcher in `fetch_data.py` needs updating.
+- **If a run fails:** GitHub emails the account owner, and the website keeps the previous day's data until the next successful run. The run's log on the Actions page shows the error. A failure usually means AMFI changed its NAV file format (`fetch_amfi.py`); sif360 problems no longer stop the build.
 
 ## Running it on a computer (optional)
 

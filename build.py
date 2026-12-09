@@ -93,6 +93,9 @@ def build(offline=False):
         raw = fetch_data.fetch_everything(log)
         if len(raw["funds"]) < 5:
             sys.exit("Fetched too few funds – site layout may have changed. Keeping previous outputs.")
+        known = len(load_json(STATE, {}).get("funds", {}))
+        if known and len(raw["funds"]) < 0.8 * known:
+            sys.exit(f"Only {len(raw['funds'])} funds fetched vs {known} known - source problem. Keeping previous outputs.")
         save_json(SNAP, raw)
 
     state = load_json(STATE, {})
@@ -133,7 +136,7 @@ def build(offline=False):
         f = {
             "slug": slug, "name": name, "brand": info.get("SIFName", ""), "amc": info.get("AMC", ""),
             "category": info.get("Category", ""), "asset_class": info.get("fundScheme", ""),
-            "structure": structure_of(info, ter),
+            "structure": fd.get("structure") or structure_of(info, ter),
             "inception": inception, "inception_dt": inc,
             "nav_date_dt": nav_d,
             **m,
@@ -148,7 +151,8 @@ def build(offline=False):
             "return_profile": info.get("ReturnProfile", ""),
             "invest_link": info.get("investLink", ""),
             "factsheet": ((info.get("FactSheet") or {}).get("driveDownloadUrl", "")),
-            "url": f"https://www.sif360.com/sifs/{slug}",
+            "url": f"https://www.sif360.com/sifs/{slug}" if fd.get("on_sif360", True) else "",
+            "amfi_code": fd.get("amfi_code", ""), "nav_source": fd.get("nav_source", "sif360.com"),
             "is_new": is_new, "status": "NEW" if is_new else "", "first_seen": first_seen,
             "allocation": allocation.allocation_for(slug, info.get("Category", ""), info.get("Portfolio"), curated),
             "monthly": metrics.monthly_returns(fd["navs"]),

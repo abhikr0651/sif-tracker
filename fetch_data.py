@@ -1,21 +1,29 @@
 """
-Fetches SIF (Specialised Investment Fund) data from sif360.com.
+Collects SIF data. AMFI is the primary source; sif360.com only adds what AMFI does not publish.
 
-Sources (all public pages / endpoints the site itself uses):
-  /sifTracker/launchedSif     -> master list of launched SIFs (new launches appear here)
-  /sifs/<slug>                -> per-fund master data, full NAV history, TER, AUM snapshot
-  /sifTracker/liveNfo         -> NFOs open now
-  /sifTracker/upcomingNfo     -> announced upcoming NFOs
-  /sifTracker/sifFilings      -> strategies filed with SEBI (latest month; history kept locally)
-  /api/sif-ter                -> TER for every SIF
-  /api/benchmark-performance  -> BSE 500 / NIFTY 50 / MidSmallcap 400 returns
+AMFI (official, see fetch_amfi.py), fetched in full every day:
+  fund list, category, open-ended / interval, full NAV history (so all returns), quarterly average AUM
+
+sif360.com (secondary), with every result saved to data/sif360_cache.json so a sif360 outage
+or layout change never stops the build; the last good copy is used instead:
+  /sifs/<slug>                -> fund facts (objective, managers, exit load, min. investment,
+                                 allocation limits) and month-end AUM; refreshed weekly per fund
+  /sifTracker/liveNfo         -> NFOs open now                       (daily)
+  /sifTracker/upcomingNfo     -> announced upcoming NFOs             (daily)
+  /sifTracker/sifFilings      -> strategies filed with SEBI          (daily)
+  /api/sif-ter                -> TER for every SIF                   (daily)
+  /api/benchmark-performance  -> BSE 500 / NIFTY 50 / MidSmallcap 400 (daily)
 """
 import html as htmlmod
 import json
+import os
 import re
 import time
 import urllib.request
+from datetime import date, datetime
 from html.parser import HTMLParser
+
+import fetch_amfi
 
 BASE = "https://www.sif360.com"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -256,25 +264,139 @@ def benchmarks():
         return []
 
 
-def fetch_everything(log=print):
-    log("Fetching launched SIF list ...")
+FACTS_MAX_AGE_DAYS = 7
+CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "sif360_cache.json")
+# AMC names for SIF brands that sif360 does not list yet (sif360 supplies the rest)
+AMC_FALLBACK = {"H-SIF": "HDFC Mutual Fund", "Numa SIF": "Nuvama Mutual Fund"}
+
+
+def _load_cache():
+    try:
+        with open(CACHE, encoding="utf-8") as f:
+            c = json.load(f)
+    except (OSError, ValueError):
+        c = {}
+    c.setdefault("facts", {})
+    c.setdefault("feeds", {})
+    return c
+
+
+def _save_cache(c):
+    tmp = CACHE + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(c, f, ensure_ascii=False, indent=1, sort_keys=True)
+    os.replace(tmp, CACHE)
+
+
+def _age_days(iso):
+    try:
+        return (date.today() - date.fromisoformat(iso)).days
+    except (TypeError, ValueError):
+        return 10 ** 6
+
+
+def _brand_of(amfi_name):
+    m = re.match(r"^(.*?)\s+(Equity|Hybrid|Sector|Active)\b", amfi_name)
+    return (m.group(1) if m else amfi_name.split()[0]).strip()
+
+
+def _month_end(label):
+    """'31 Oct 2026' or 'July - September 2026' -> sortable (year, month)."""
+    m = re.search(r"([A-Za-z]{3,9})\s+(\d{4})\s*$", label or "")
+    if not m:
+        return (0, 0)
+    try:
+        return (int(m.group(2)), datetime.strptime(m.group(1)[:3], "%b").month)
+    except ValueError:
+        return (0, 0)
+
+
+def _sif360_full(log):
+    """Old path: everything from sif360. Used only if AMFI cannot be read at all."""
     slugs = launched_slugs()
-    log(f"  {len(slugs)} launched SIFs found")
     funds, errors = [], []
-    for i, s in enumerate(slugs, 1):
+    for s in slugs:
         try:
             funds.append(fund_detail(s))
-            log(f"  [{i}/{len(slugs)}] {s}")
         except Exception as e:
             errors.append(f"{s}: {e}")
-            log(f"  [{i}/{len(slugs)}] {s}  FAILED: {e}")
-    log("Fetching NFOs, filings, TER, benchmarks ...")
-    return {
-        "funds": funds,
-        "live_nfos": live_nfos(),
-        "upcoming_nfos": upcoming_nfos(),
-        "filings": sebi_filings(),
-        "ter": all_ter(),
-        "benchmarks": benchmarks(),
-        "errors": errors,
-    }
+    return funds, errors
+
+
+def fetch_everything(log=print):
+    errors = []
+    cache = _load_cache()
+    today = date.today().isoformat()
+
+    # 1. AMFI: fund list + NAVs (authoritative)
+    try:
+        amfi, errs = fetch_amfi.fetch_all(log)
+        errors += errs
+    except Exception as e:
+        amfi = []
+        errors.append(f"AMFI unavailable ({e}); fell back to sif360 for NAVs")
+        log("AMFI FAILED:", e)
+
+    if not amfi:
+        log("Falling back to sif360 for the fund list and NAVs ...")
+        funds, errs = _sif360_full(log)
+        errors += errs
+        for f in funds:
+            f["nav_source"] = "sif360.com"
+    else:
+        # 2. sif360 fund facts, refreshed weekly per fund, cached
+        log("sif360: refreshing fund facts (weekly) ...")
+        for a in amfi:
+            c = cache["facts"].get(a["slug"])
+            if c and _age_days(c.get("fetched")) < FACTS_MAX_AGE_DAYS:
+                continue
+            if not c and _age_days(cache.get("missing", {}).get(a["slug"])) < 1:
+                continue
+            try:
+                d = fund_detail(a["slug"])
+                d.pop("navs", None)
+                d["fetched"] = today
+                cache["facts"][a["slug"]] = d
+                cache.get("missing", {}).pop(a["slug"], None)
+                log(f"  facts updated: {a['slug']}")
+            except Exception as e:
+                cache.setdefault("missing", {})[a["slug"]] = today
+                if c:
+                    errors.append(f"sif360 facts for {a['slug']} not refreshed ({e}); using copy from {c.get('fetched')}")
+                else:
+                    log(f"  no sif360 page for {a['slug']} yet; using AMFI data only")
+
+        amc_by_brand = {(v.get("info") or {}).get("SIFName", ""): (v.get("info") or {}).get("AMC", "")
+                        for v in cache["facts"].values()}
+        funds = []
+        for a in amfi:
+            c = cache["facts"].get(a["slug"]) or {}
+            info = dict(c.get("info") or {})
+            brand = info.get("SIFName") or _brand_of(a["amfi_name"])
+            info["SIFName"] = brand
+            info["Category"] = a["category"] or info.get("Category", "")   # AMFI is authoritative
+            info.setdefault("AMC", amc_by_brand.get(brand) or AMC_FALLBACK.get(brand) or a["brand_line"])
+            # AUM: whichever of sif360 month-end and AMFI quarterly average is more recent
+            aum, aum_date = c.get("aum_cr"), c.get("aum_date") or ""
+            if a.get("amfi_aum_cr") and (aum is None or _month_end(a["amfi_aum_period"]) > _month_end(aum_date)):
+                aum, aum_date = a["amfi_aum_cr"], f"avg {a['amfi_aum_period']} (AMFI)"
+            funds.append({"slug": a["slug"], "info": info, "navs": a["navs"], "ter": c.get("ter"),
+                          "snapshot": c.get("snapshot") or {}, "aum_cr": aum, "aum_date": aum_date,
+                          "structure": a["structure"], "amfi_code": a["sd_id"], "nav_source": "AMFI",
+                          "on_sif360": bool(c)})
+
+    # 3. small sif360 feeds, each falling back to the last saved copy
+    log("sif360: NFOs, filings, TER, benchmarks ...")
+    feeds = {}
+    for key, fn in (("live_nfos", live_nfos), ("upcoming_nfos", upcoming_nfos), ("filings", sebi_filings),
+                    ("ter", all_ter), ("benchmarks", benchmarks)):
+        try:
+            feeds[key] = fn()
+            cache["feeds"][key] = {"data": feeds[key], "fetched": today}
+        except Exception as e:
+            saved = cache["feeds"].get(key) or {}
+            feeds[key] = saved.get("data", [])
+            errors.append(f"sif360 {key} unavailable ({e}); using copy from {saved.get('fetched', 'never')}")
+            log(f"  {key} FAILED, using saved copy: {e}")
+    _save_cache(cache)
+    return {"funds": funds, **feeds, "errors": errors}
