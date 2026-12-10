@@ -4,6 +4,356 @@
    "aum_cr": 1587.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Bharti Hexacom Ltd.",
+      "Equity",
+      "Telecommunication",
+      4.44
+     ],
+     [
+      "Emmvee Photovoltaic Power Ltd.",
+      "Equity",
+      "Capital Goods",
+      3.66
+     ],
+     [
+      "JSW Infrastructure Ltd.",
+      "Equity",
+      "Services",
+      3.53
+     ],
+     [
+      "Radico Khaitan Ltd.",
+      "Equity",
+      "Fast Moving Consumer Goods",
+      3.53
+     ],
+     [
+      "Akums Drugs & Pharmaceuticals Ltd.",
+      "Equity",
+      "Healthcare",
+      3.48
+     ],
+     [
+      "Coforge Ltd.",
+      "Equity",
+      "Information Technology",
+      3.44
+     ],
+     [
+      "SPR Auto Technologies Ltd.",
+      "Equity",
+      "Automobile and Auto Components",
+      3.21
+     ],
+     [
+      "Shadowfax Technologies Ltd.",
+      "Equity",
+      "Services",
+      3.07
+     ],
+     [
+      "PG Electroplast Ltd.",
+      "Equity",
+      "Consumer Durables",
+      2.95
+     ],
+     [
+      "Aditya Birla Sun Life AMC Ltd.",
+      "Equity",
+      "Financial Services",
+      2.93
+     ],
+     [
+      "TBO Tek Ltd.",
+      "Equity",
+      "Consumer Services",
+      2.89
+     ],
+     [
+      "Gabriel India Ltd.",
+      "Equity",
+      "Automobile and Auto Components",
+      2.82
+     ],
+     [
+      "PNB Housing Finance Ltd.",
+      "Equity",
+      "Financial Services",
+      2.79
+     ],
+     [
+      "Car Trade Tech Ltd.",
+      "Equity",
+      "Consumer Services",
+      2.51
+     ],
+     [
+      "Neuland Laboratories Ltd.",
+      "Equity",
+      "Healthcare",
+      2.43
+     ],
+     [
+      "Gravita India Ltd.",
+      "Equity",
+      "Metals & Mining",
+      2.43
+     ],
+     [
+      "Karur Vysya Bank Ltd.",
+      "Equity",
+      "Financial Services",
+      2.37
+     ],
+     [
+      "City Union Bank Ltd.",
+      "Equity",
+      "Financial Services",
+      2.33
+     ],
+     [
+      "Ujjivan Small Finance Bank Ltd.",
+      "Equity",
+      "Financial Services",
+      2.25
+     ],
+     [
+      "Schneider Electric Infra Ltd.",
+      "Equity",
+      "Capital Goods",
+      2.25
+     ],
+     [
+      "Power Mech Projects Ltd.",
+      "Equity",
+      "Construction",
+      2.14
+     ],
+     [
+      "Minda Corporation Ltd.",
+      "Equity",
+      "Automobile and Auto Components",
+      2.13
+     ],
+     [
+      "Equitas Small Finance Bank Ltd.",
+      "Equity",
+      "Financial Services",
+      2.1
+     ],
+     [
+      "Elecon Engineering Company Ltd.",
+      "Equity",
+      "Capital Goods",
+      2.06
+     ],
+     [
+      "Sagility Ltd.",
+      "Equity",
+      "Information Technology",
+      2.05
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "Financial Services",
+      2.03
+     ],
+     [
+      "Multi Commodity Exch. of India Ltd.",
+      "Equity",
+      "Financial Services",
+      2.02
+     ],
+     [
+      "Syрма SGS Technology Ltd.",
+      "Equity",
+      "Capital Goods",
+      1.94
+     ],
+     [
+      "Endurance Technologies Ltd.",
+      "Equity",
+      "Automobile and Auto Components",
+      1.94
+     ],
+     [
+      "Eris Lifesciences Ltd.",
+      "Equity",
+      "Healthcare",
+      1.9
+     ],
+     [
+      "Concord Biotech Ltd.",
+      "Equity",
+      "Healthcare",
+      1.75
+     ],
+     [
+      "Hindustan Petroleum Corporation Ltd.",
+      "Equity",
+      "Oil, Gas & Consumable Fuels",
+      1.74
+     ],
+     [
+      "Jyoti CNC Automation Ltd.",
+      "Equity",
+      "Capital Goods",
+      1.73
+     ],
+     [
+      "Shaily Engineering Plastics Ltd.",
+      "Equity",
+      "Consumer Durables",
+      1.71
+     ],
+     [
+      "Jubilant Ingrevia Ltd.",
+      "Equity",
+      "Chemicals",
+      1.6
+     ],
+     [
+      "Prestige Estates Projects Ltd.",
+      "Equity",
+      "Realty",
+      1.53
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "Financial Services",
+      1.42
+     ],
+     [
+      "Indigo Paints Ltd.",
+      "Equity",
+      "Consumer Durables",
+      1.37
+     ],
+     [
+      "Mrs. Bectors Food Specialities Ltd.",
+      "Equity",
+      "Fast Moving Consumer Goods",
+      1.32
+     ],
+     [
+      "V-Mart Retail Ltd.",
+      "Equity",
+      "Consumer Services",
+      1.14
+     ],
+     [
+      "Billionbrains Garage Ventures Ltd.",
+      "Equity",
+      "Financial Services",
+      1.07
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "Oil, Gas & Consumable Fuels",
+      1.05
+     ],
+     [
+      "Bharat Dynamics Ltd.",
+      "Equity",
+      "Capital Goods",
+      0.94
+     ],
+     [
+      "TREPS",
+      "Debt",
+      "",
+      0.75
+     ],
+     [
+      "CreditAccess Grameen Ltd.",
+      "Equity",
+      "Financial Services",
+      0.73
+     ],
+     [
+      "Tonbo Imaging India Ltd.",
+      "Equity",
+      "Capital Goods",
+      0.5
+     ]
+    ],
+    "sectors": [
+     [
+      "Financial Services",
+      22.04
+     ],
+     [
+      "Capital Goods",
+      13.08
+     ],
+     [
+      "Auto",
+      10.1
+     ],
+     [
+      "Healthcare",
+      9.56
+     ],
+     [
+      "Services",
+      6.6
+     ],
+     [
+      "Consumer Services",
+      6.53
+     ],
+     [
+      "Consumer Durables",
+      6.04
+     ],
+     [
+      "IT",
+      5.49
+     ],
+     [
+      "FMCG",
+      4.86
+     ],
+     [
+      "Telecom",
+      4.44
+     ],
+     [
+      "Oil & Gas",
+      2.79
+     ],
+     [
+      "Metals Mining",
+      2.43
+     ],
+     [
+      "Construction",
+      2.14
+     ],
+     [
+      "Chemicals",
+      1.6
+     ],
+     [
+      "Realty",
+      1.53
+     ],
+     [
+      "TREPS",
+      0.75
+     ]
+    ],
+    "top10": 34.24,
+    "top5": 18.6
+   },
    "info": {
     "AMC": "Edelweiss Mutual Fund",
     "Benchmark": "Nifty 500 TRI",
@@ -115,6 +465,568 @@
    "aum_cr": 523.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Net Equity",
+      87.0
+     ],
+     [
+      "Derivatives Other Strategy",
+      11.0
+     ],
+     [
+      "Cash And Others",
+      2.0
+     ]
+    ],
+    "rows": [
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "",
+      6.95
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      6.91
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "",
+      5.61
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "",
+      4.23
+     ],
+     [
+      "Larsen & Toubro Ltd.",
+      "Equity",
+      "",
+      3.62
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "",
+      2.69
+     ],
+     [
+      "Infosys Ltd.",
+      "Equity",
+      "",
+      2.57
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "",
+      2.24
+     ],
+     [
+      "Bajaj Finance Ltd.",
+      "Equity",
+      "",
+      2.18
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "",
+      2.1
+     ],
+     [
+      "Kotak Mahindra Bank Ltd.",
+      "Equity",
+      "",
+      1.98
+     ],
+     [
+      "Eternal Ltd.",
+      "Equity",
+      "",
+      1.44
+     ],
+     [
+      "Tata Consultancy Services Ltd.",
+      "Equity",
+      "",
+      1.42
+     ],
+     [
+      "Jio Platforms Ltd.",
+      "Equity",
+      "",
+      1.36
+     ],
+     [
+      "ITC Ltd.",
+      "Equity",
+      "",
+      1.33
+     ],
+     [
+      "PTC Industries Ltd.",
+      "Equity",
+      "",
+      1.12
+     ],
+     [
+      "Titan Company Ltd.",
+      "Equity",
+      "",
+      1.12
+     ],
+     [
+      "BSE Ltd.",
+      "Equity",
+      "",
+      1.08
+     ],
+     [
+      "Bonfiglioli Transmissions Ltd.",
+      "Equity",
+      "",
+      1.05
+     ],
+     [
+      "Coforge Ltd.",
+      "Equity",
+      "",
+      0.96
+     ],
+     [
+      "HCL Technologies Ltd.",
+      "Equity",
+      "",
+      0.94
+     ],
+     [
+      "Zetwerk Manufacturing Businesses Ltd.",
+      "Equity",
+      "",
+      0.85
+     ],
+     [
+      "Hindustan Unilever Ltd.",
+      "Equity",
+      "",
+      0.81
+     ],
+     [
+      "BlackBuck Ltd.",
+      "Equity",
+      "",
+      0.78
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd.",
+      "Equity",
+      "",
+      0.73
+     ],
+     [
+      "ICICI Lombard General Insurance Company Ltd.",
+      "Equity",
+      "",
+      0.71
+     ],
+     [
+      "Maruti Suzuki India Ltd.",
+      "Equity",
+      "",
+      0.71
+     ],
+     [
+      "Tech Mahindra Ltd.",
+      "Equity",
+      "",
+      0.65
+     ],
+     [
+      "Multi Commodity Exchange of India Ltd.",
+      "Equity",
+      "",
+      0.64
+     ],
+     [
+      "Avenue Supermarts Ltd.",
+      "Equity",
+      "",
+      0.63
+     ],
+     [
+      "Craftsman Automation Ltd.",
+      "Equity",
+      "",
+      0.63
+     ],
+     [
+      "Shriram Finance Ltd.",
+      "Equity",
+      "",
+      0.63
+     ],
+     [
+      "Vodafone Idea Ltd.",
+      "Equity",
+      "",
+      0.63
+     ],
+     [
+      "Hindalco Industries Ltd.",
+      "Equity",
+      "",
+      0.62
+     ],
+     [
+      "Hindustan Aeronautics Ltd.",
+      "Equity",
+      "",
+      0.62
+     ],
+     [
+      "TVS Motor Company Ltd.",
+      "Equity",
+      "",
+      0.62
+     ],
+     [
+      "JSW Steel Ltd.",
+      "Equity",
+      "",
+      0.61
+     ],
+     [
+      "Tata Steel Ltd.",
+      "Equity",
+      "",
+      0.61
+     ],
+     [
+      "CarTrade Tech Ltd.",
+      "Equity",
+      "",
+      0.6
+     ],
+     [
+      "Aditya Birla Sun Life Amc Ltd.",
+      "Equity",
+      "",
+      0.59
+     ],
+     [
+      "Info Edge (India) Ltd.",
+      "Equity",
+      "",
+      0.59
+     ],
+     [
+      "Meesho Ltd.",
+      "Equity",
+      "",
+      0.59
+     ],
+     [
+      "Apollo Hospitals Enterprise Ltd.",
+      "Equity",
+      "",
+      0.58
+     ],
+     [
+      "Shadowfax Technologies Ltd.",
+      "Equity",
+      "",
+      0.58
+     ],
+     [
+      "Ashok Leyland Ltd.",
+      "Equity",
+      "",
+      0.57
+     ],
+     [
+      "Nestle India Ltd.",
+      "Equity",
+      "",
+      0.57
+     ],
+     [
+      "Radico Khaitan Ltd.",
+      "Equity",
+      "",
+      0.57
+     ],
+     [
+      "SPR Auto Technologies Ltd.",
+      "Equity",
+      "",
+      0.57
+     ],
+     [
+      "Neuland Laboratories Ltd.",
+      "Equity",
+      "",
+      0.56
+     ],
+     [
+      "RBL Bank Ltd.",
+      "Equity",
+      "",
+      0.56
+     ],
+     [
+      "Schneider Electric Infrastructure Ltd.",
+      "Equity",
+      "",
+      0.54
+     ],
+     [
+      "Solar Industries India Ltd.",
+      "Equity",
+      "",
+      0.54
+     ],
+     [
+      "Siemens Energy India Ltd.",
+      "Equity",
+      "",
+      0.53
+     ],
+     [
+      "CEAT Ltd.",
+      "Equity",
+      "",
+      0.52
+     ],
+     [
+      "Power Grid Corporation of India Ltd.",
+      "Equity",
+      "",
+      0.52
+     ],
+     [
+      "Max Healthcare Institute Ltd.",
+      "Equity",
+      "",
+      0.51
+     ],
+     [
+      "Exide Industries Ltd.",
+      "Equity",
+      "",
+      0.49
+     ],
+     [
+      "NTPC Ltd.",
+      "Equity",
+      "",
+      0.49
+     ],
+     [
+      "Bharat Dynamics Ltd.",
+      "Equity",
+      "",
+      0.48
+     ],
+     [
+      "SBI Life Insurance Co. Ltd.",
+      "Equity",
+      "",
+      0.48
+     ],
+     [
+      "Divi's Laboratories Ltd.",
+      "Equity",
+      "",
+      0.47
+     ],
+     [
+      "Bharat Electronics Ltd.",
+      "Equity",
+      "",
+      0.45
+     ],
+     [
+      "Union Bank of India",
+      "Equity",
+      "",
+      0.44
+     ],
+     [
+      "Bajaj Auto Ltd.",
+      "Equity",
+      "",
+      0.41
+     ],
+     [
+      "Bajaj Finserv Ltd.",
+      "Equity",
+      "",
+      0.4
+     ],
+     [
+      "The Karnataka Bank Ltd.",
+      "Equity",
+      "",
+      0.4
+     ],
+     [
+      "Vedanta Ltd.",
+      "Equity",
+      "",
+      0.4
+     ],
+     [
+      "Cummins India Ltd.",
+      "Equity",
+      "",
+      0.39
+     ],
+     [
+      "LIC Housing Finance Ltd.",
+      "Equity",
+      "",
+      0.39
+     ],
+     [
+      "Varun Beverages Ltd.",
+      "Equity",
+      "",
+      0.38
+     ],
+     [
+      "Indus Towers Ltd.",
+      "Equity",
+      "",
+      0.36
+     ],
+     [
+      "Samvardhana Motherson International Ltd.",
+      "Equity",
+      "",
+      0.36
+     ],
+     [
+      "Bharat Petroleum Corporation Ltd.",
+      "Equity",
+      "",
+      0.35
+     ],
+     [
+      "CG Power and Industrial Solutions Ltd.",
+      "Equity",
+      "",
+      0.34
+     ],
+     [
+      "Coal India Ltd.",
+      "Equity",
+      "",
+      0.34
+     ],
+     [
+      "HDFC Life Insurance Company Ltd.",
+      "Equity",
+      "",
+      0.3
+     ],
+     [
+      "Bank of Baroda",
+      "Equity",
+      "",
+      0.29
+     ],
+     [
+      "Oracle Financial Services Software Ltd.",
+      "Equity",
+      "",
+      0.26
+     ],
+     [
+      "L&T Finance Ltd.",
+      "Equity",
+      "",
+      0.25
+     ],
+     [
+      "Punjab National Bank",
+      "Equity",
+      "",
+      0.25
+     ],
+     [
+      "Mazagon Dock Shipbuilders Ltd.",
+      "Equity",
+      "",
+      0.22
+     ],
+     [
+      "Canara Bank",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Pidilite Industries Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Muthoot Finance Ltd.",
+      "Equity",
+      "",
+      0.16
+     ],
+     [
+      "Mphasis Ltd.",
+      "Equity",
+      "",
+      0.11
+     ],
+     [
+      "Ather Energy Ltd.",
+      "Equity",
+      "",
+      0.01
+     ],
+     [
+      "Premier Energies Ltd",
+      "Equity",
+      "",
+      0.01
+     ],
+     [
+      "Amber Enterprises India Ltd.",
+      "Equity",
+      "",
+      0.0
+     ],
+     [
+      "Godrej Properties Ltd.",
+      "Equity",
+      "",
+      0.0
+     ],
+     [
+      "Oberoi Realty Ltd.",
+      "Equity",
+      "",
+      0.0
+     ]
+    ],
+    "sectors": [],
+    "top10": 39.1,
+    "top5": 27.3
+   },
    "info": {
     "AMC": "Edelweiss Mutual Fund",
     "Benchmark": "NIFTY 100 TRI",
@@ -225,6 +1137,918 @@
    "aum_cr": 12248.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Cash Future Arbitrage Covered Call",
+      43.0
+     ],
+     [
+      "Fixed Income",
+      40.0
+     ],
+     [
+      "Other Derivative Strategies",
+      9.0
+     ],
+     [
+      "Reits Inv Its",
+      5.0
+     ],
+     [
+      "Special Situation",
+      3.0
+     ]
+    ],
+    "rows": [
+     [
+      "T-Bill (SOV)",
+      "Debt",
+      "SOV",
+      11.77
+     ],
+     [
+      "Bajaj Finance Ltd.",
+      "Debt",
+      "AAA",
+      3.75
+     ],
+     [
+      "NABARD",
+      "Debt",
+      "AAA",
+      3.62
+     ],
+     [
+      "SIDBI",
+      "Debt",
+      "AAA",
+      2.88
+     ],
+     [
+      "REC Ltd.",
+      "Debt",
+      "AAA",
+      2.25
+     ],
+     [
+      "Tata Capital Housing Finance",
+      "Debt",
+      "AAA",
+      2.06
+     ],
+     [
+      "Sun Pharma Industries Ltd.",
+      "Debt",
+      "AAA",
+      2.05
+     ],
+     [
+      "Persistent Systems Ltd.",
+      "Equity",
+      "",
+      1.79
+     ],
+     [
+      "Muthoot Finance Ltd.",
+      "Debt",
+      "AA+",
+      1.78
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      1.75
+     ],
+     [
+      "Mahindra & Mahindra Fin Serv",
+      "Debt",
+      "AAA",
+      1.71
+     ],
+     [
+      "Adani Enterprises Ltd.",
+      "Equity",
+      "",
+      1.67
+     ],
+     [
+      "Adani Energy Solutions Ltd.",
+      "Equity",
+      "",
+      1.52
+     ],
+     [
+      "ITC Ltd.",
+      "Equity",
+      "",
+      1.49
+     ],
+     [
+      "Bharat Heavy Electricals Ltd.",
+      "Equity",
+      "",
+      1.38
+     ],
+     [
+      "RBL Bank Ltd.",
+      "Equity",
+      "",
+      1.36
+     ],
+     [
+      "Titan Company Ltd.",
+      "Equity",
+      "",
+      1.34
+     ],
+     [
+      "Coal India Ltd.",
+      "Equity",
+      "",
+      1.25
+     ],
+     [
+      "Embassy Office Parks REIT",
+      "Hybrid",
+      "",
+      1.12
+     ],
+     [
+      "Grasim Industries Ltd.",
+      "Equity",
+      "",
+      1.02
+     ],
+     [
+      "Shriram Finance Ltd.",
+      "Equity",
+      "",
+      0.97
+     ],
+     [
+      "JTPM Metal Traders Ltd.",
+      "Debt",
+      "AA",
+      0.93
+     ],
+     [
+      "BSE Ltd.",
+      "Equity",
+      "",
+      0.87
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "",
+      0.87
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "",
+      0.86
+     ],
+     [
+      "HPCL",
+      "Debt",
+      "AAA",
+      0.86
+     ],
+     [
+      "Manappuram Finance Ltd.",
+      "Debt",
+      "AA",
+      0.85
+     ],
+     [
+      "Vodafone Idea Ltd.",
+      "Equity",
+      "",
+      0.83
+     ],
+     [
+      "Bharat Forge Ltd.",
+      "Equity",
+      "",
+      0.81
+     ],
+     [
+      "Piramal Finance Ltd.",
+      "Debt",
+      "AA+",
+      0.78
+     ],
+     [
+      "LIC Housing Finance Ltd.",
+      "Equity",
+      "",
+      0.76
+     ],
+     [
+      "Jubilant Beverages Ltd.",
+      "Debt",
+      "AA",
+      0.73
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "",
+      0.72
+     ],
+     [
+      "Multi Commodity Exchange of India",
+      "Equity",
+      "",
+      0.71
+     ],
+     [
+      "Premier Energies Ltd",
+      "Equity",
+      "",
+      0.7
+     ],
+     [
+      "Cube Highways Trust",
+      "Hybrid",
+      "",
+      0.68
+     ],
+     [
+      "TATA Capital Ltd.",
+      "Debt",
+      "AAA",
+      0.66
+     ],
+     [
+      "Knowledge Realty Trust",
+      "Hybrid",
+      "",
+      0.65
+     ],
+     [
+      "Torrent Pharmaceuticals Ltd.",
+      "Debt",
+      "AA+",
+      0.64
+     ],
+     [
+      "JSW JFE Kalinga Steel Ltd.",
+      "Debt",
+      "AA",
+      0.64
+     ],
+     [
+      "Amber Enterprises India Ltd.",
+      "Equity",
+      "",
+      0.62
+     ],
+     [
+      "360 One Prime Ltd.",
+      "Debt",
+      "AA",
+      0.6
+     ],
+     [
+      "NMDC Ltd.",
+      "Equity",
+      "",
+      0.59
+     ],
+     [
+      "Delhivery Ltd.",
+      "Equity",
+      "",
+      0.57
+     ],
+     [
+      "JSW Steel Ltd.",
+      "Equity",
+      "",
+      0.55
+     ],
+     [
+      "Adani Ports and SEZ Ltd.",
+      "Equity",
+      "",
+      0.54
+     ],
+     [
+      "Infosys Ltd.",
+      "Equity",
+      "",
+      0.53
+     ],
+     [
+      "Biocon Ltd.",
+      "Equity",
+      "",
+      0.53
+     ],
+     [
+      "One 97 Communications Ltd.",
+      "Equity",
+      "",
+      0.53
+     ],
+     [
+      "DLF Ltd.",
+      "Equity",
+      "",
+      0.52
+     ],
+     [
+      "Credila Financial Services Ltd.",
+      "Debt",
+      "AA",
+      0.5
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "",
+      0.48
+     ],
+     [
+      "Varun Beverages Ltd.",
+      "Equity",
+      "",
+      0.47
+     ],
+     [
+      "Jio Financial Services Ltd.",
+      "Equity",
+      "",
+      0.46
+     ],
+     [
+      "Indus Towers Ltd.",
+      "Equity",
+      "",
+      0.46
+     ],
+     [
+      "Jubilant Bevco Ltd.",
+      "Debt",
+      "AA",
+      0.46
+     ],
+     [
+      "Coforge Ltd.",
+      "Equity",
+      "",
+      0.45
+     ],
+     [
+      "Bajaj Finance Ltd.",
+      "Equity",
+      "",
+      0.44
+     ],
+     [
+      "Capital Infra Trust",
+      "Hybrid",
+      "",
+      0.44
+     ],
+     [
+      "Credila Financial Services Ltd.",
+      "Debt",
+      "AA+",
+      0.43
+     ],
+     [
+      "NBCC (India) Ltd.",
+      "Equity",
+      "",
+      0.42
+     ],
+     [
+      "Pine Labs Ltd.",
+      "Equity",
+      "",
+      0.41
+     ],
+     [
+      "Dixon Technologies (India) Ltd.",
+      "Equity",
+      "",
+      0.41
+     ],
+     [
+      "Bharti Telecom Ltd.",
+      "Debt",
+      "AAA",
+      0.41
+     ],
+     [
+      "Inox Wind Ltd.",
+      "Equity",
+      "",
+      0.4
+     ],
+     [
+      "GE Vernova T&D India Ltd.",
+      "Equity",
+      "",
+      0.4
+     ],
+     [
+      "Eternal Ltd.",
+      "Equity",
+      "",
+      0.39
+     ],
+     [
+      "Jio Platforms Ltd.",
+      "Equity",
+      "",
+      0.39
+     ],
+     [
+      "Altius Telecom Infrastructure Trust",
+      "Hybrid",
+      "",
+      0.39
+     ],
+     [
+      "KPIT Technologies Ltd.",
+      "Equity",
+      "",
+      0.37
+     ],
+     [
+      "IndiGrid Infrastructure Trust",
+      "Hybrid",
+      "",
+      0.37
+     ],
+     [
+      "Bandhan Bank Ltd.",
+      "Equity",
+      "",
+      0.36
+     ],
+     [
+      "Muthoot Finance Ltd.",
+      "Equity",
+      "",
+      0.36
+     ],
+     [
+      "Polycab India Ltd.",
+      "Equity",
+      "",
+      0.35
+     ],
+     [
+      "Vedanta Ltd.",
+      "Equity",
+      "",
+      0.34
+     ],
+     [
+      "Trent Ltd.",
+      "Equity",
+      "",
+      0.33
+     ],
+     [
+      "Indus Infra Trust",
+      "Hybrid",
+      "",
+      0.3
+     ],
+     [
+      "Manappuram Finance Ltd.",
+      "Equity",
+      "",
+      0.28
+     ],
+     [
+      "Indian Bank",
+      "Equity",
+      "",
+      0.28
+     ],
+     [
+      "Cochin Shipyard Ltd.",
+      "Equity",
+      "",
+      0.28
+     ],
+     [
+      "Granules India Ltd.",
+      "Equity",
+      "",
+      0.28
+     ],
+     [
+      "Bagmane Prime Office Reit",
+      "Hybrid",
+      "",
+      0.28
+     ],
+     [
+      "Brookfield India Real Estate Trust",
+      "Hybrid",
+      "",
+      0.28
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "",
+      0.26
+     ],
+     [
+      "Hindustan Copper Ltd.",
+      "Equity",
+      "",
+      0.25
+     ],
+     [
+      "CG Power and Industrial Solutions Ltd.",
+      "Equity",
+      "",
+      0.24
+     ],
+     [
+      "Cholamandalam Investment & Finance",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "Bharat Petroleum Corporation Ltd.",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "Glenmark Pharmaceuticals Ltd.",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "Astral Ltd.",
+      "Equity",
+      "",
+      0.22
+     ],
+     [
+      "IDFC First Bank Ltd.",
+      "Equity",
+      "",
+      0.22
+     ],
+     [
+      "Castrol India Ltd.",
+      "Equity",
+      "",
+      0.21
+     ],
+     [
+      "Power Finance Corporation Ltd.",
+      "Debt",
+      "AAA",
+      0.21
+     ],
+     [
+      "Maruti Suzuki India Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "Aurobindo Pharma Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Power Grid Corporation of India Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Fortis Healthcare Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "TD Power Systems Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Cipla Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Power Finance Corporation Ltd.",
+      "Equity",
+      "",
+      0.17
+     ],
+     [
+      "AU Small Finance Bank Ltd.",
+      "Equity",
+      "",
+      0.17
+     ],
+     [
+      "Ather Energy Ltd.",
+      "Equity",
+      "",
+      0.17
+     ],
+     [
+      "Wipro Ltd.",
+      "Equity",
+      "",
+      0.17
+     ],
+     [
+      "REC Ltd.",
+      "Equity",
+      "",
+      0.16
+     ],
+     [
+      "Mazagon Dock Shipbuilders Ltd.",
+      "Equity",
+      "",
+      0.16
+     ],
+     [
+      "Blue Jet Healthcare Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "Tata Steel Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "CreditAccess Grameen Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "Raajmarg Infra Investment Trust",
+      "Hybrid",
+      "",
+      0.15
+     ],
+     [
+      "Ashok Leyland Ltd.",
+      "Equity",
+      "",
+      0.14
+     ],
+     [
+      "Waaree Energies Ltd.",
+      "Equity",
+      "",
+      0.14
+     ],
+     [
+      "Amagi Media Labs Ltd.",
+      "Equity",
+      "",
+      0.14
+     ],
+     [
+      "Union Bank of India",
+      "Equity",
+      "",
+      0.14
+     ],
+     [
+      "Godrej Properties Ltd.",
+      "Equity",
+      "",
+      0.13
+     ],
+     [
+      "Dabur India Ltd.",
+      "Equity",
+      "",
+      0.12
+     ],
+     [
+      "Bharat Dynamics Ltd.",
+      "Equity",
+      "",
+      0.12
+     ],
+     [
+      "Tata Motors Passenger Vehicles Ltd.",
+      "Equity",
+      "",
+      0.12
+     ],
+     [
+      "UPL Ltd.",
+      "Equity",
+      "",
+      0.11
+     ],
+     [
+      "Torrent Pharmaceuticals Ltd.",
+      "Equity",
+      "",
+      0.11
+     ],
+     [
+      "Tonbo Imaging India Ltd.",
+      "Equity",
+      "",
+      0.11
+     ],
+     [
+      "SBI Cards & Payment Services Ltd.",
+      "Equity",
+      "",
+      0.11
+     ],
+     [
+      "Sona Blw Precision Forgings Ltd.",
+      "Equity",
+      "",
+      0.1
+     ],
+     [
+      "Life Insurance Corporation of India",
+      "Equity",
+      "",
+      0.1
+     ],
+     [
+      "Netweb Technologies India Ltd.",
+      "Equity",
+      "",
+      0.09
+     ],
+     [
+      "HDFC Life Insurance Company Ltd.",
+      "Equity",
+      "",
+      0.08
+     ],
+     [
+      "Punjab National Bank",
+      "Equity",
+      "",
+      0.08
+     ],
+     [
+      "360 ONE WAM Ltd.",
+      "Equity",
+      "",
+      0.08
+     ],
+     [
+      "Lodha Developers Ltd.",
+      "Equity",
+      "",
+      0.08
+     ],
+     [
+      "Ideaforge Technology Ltd.",
+      "Equity",
+      "",
+      0.07
+     ],
+     [
+      "IIFL Capital Services Ltd.",
+      "Equity",
+      "",
+      0.07
+     ],
+     [
+      "Patanjali Foods Ltd.",
+      "Equity",
+      "",
+      0.06
+     ],
+     [
+      "Ultratech Cement Ltd.",
+      "Equity",
+      "",
+      0.06
+     ],
+     [
+      "Mphasis Ltd.",
+      "Equity",
+      "",
+      0.05
+     ],
+     [
+      "Steel Authority of India Ltd.",
+      "Equity",
+      "",
+      0.05
+     ],
+     [
+      "Hindalco Industries Ltd.",
+      "Equity",
+      "",
+      0.05
+     ],
+     [
+      "Central Depository Services (I) Ltd.",
+      "Equity",
+      "",
+      0.03
+     ],
+     [
+      "The Federal Bank Ltd.",
+      "Equity",
+      "",
+      0.03
+     ],
+     [
+      "Swiggy Ltd.",
+      "Equity",
+      "",
+      0.03
+     ],
+     [
+      "Petronet LNG Ltd.",
+      "Equity",
+      "",
+      0.03
+     ],
+     [
+      "Tata Consumer Products Ltd.",
+      "Equity",
+      "",
+      0.03
+     ],
+     [
+      "L&T Finance Ltd.",
+      "Equity",
+      "",
+      0.03
+     ],
+     [
+      "HDFC Asset Management Co. Ltd.",
+      "Equity",
+      "",
+      0.02
+     ],
+     [
+      "Solar Industries India Ltd.",
+      "Equity",
+      "",
+      0.02
+     ],
+     [
+      "Wheels India Ltd.",
+      "Equity",
+      "",
+      0.02
+     ],
+     [
+      "Kfin Technologies Ltd.",
+      "Equity",
+      "",
+      0.01
+     ],
+     [
+      "Oil India Ltd.",
+      "Equity",
+      "",
+      0.01
+     ],
+     [
+      "National Highways Infra Trust",
+      "Hybrid",
+      "",
+      0.01
+     ]
+    ],
+    "sectors": [],
+    "top10": 33.7,
+    "top5": 24.3
+   },
    "info": {
     "AMC": "Edelweiss Mutual Fund",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
@@ -339,6 +2163,651 @@
    "aum_cr": 279.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Reserve Bank of India",
+      "Debt",
+      "SOV",
+      31.15
+     ],
+     [
+      "TREPS",
+      "Hybrid",
+      "",
+      25.8
+     ],
+     [
+      "Sagility Ltd.",
+      "Equity",
+      "",
+      7.11
+     ],
+     [
+      "Swiggy Ltd.",
+      "Equity",
+      "",
+      3.51
+     ],
+     [
+      "One 97 Communications Ltd.",
+      "Equity",
+      "",
+      2.12
+     ],
+     [
+      "TD Power Systems Ltd.",
+      "Equity",
+      "",
+      2.1
+     ],
+     [
+      "Indian Bank",
+      "Equity",
+      "",
+      2.02
+     ],
+     [
+      "ICICI Life Insurance Ltd.",
+      "Equity",
+      "",
+      1.91
+     ],
+     [
+      "Godrej Properties Ltd.",
+      "Equity",
+      "",
+      1.9
+     ],
+     [
+      "L&T Finance Ltd.",
+      "Equity",
+      "",
+      1.68
+     ],
+     [
+      "Honasa Consumer Ltd.",
+      "Equity",
+      "",
+      1.59
+     ],
+     [
+      "Computer Age Management Services Ltd.",
+      "Equity",
+      "",
+      1.55
+     ],
+     [
+      "IDFC First Bank Ltd.",
+      "Equity",
+      "",
+      1.44
+     ],
+     [
+      "Info Edge (India) Ltd.",
+      "Equity",
+      "",
+      1.29
+     ],
+     [
+      "Siemens Energy India Ltd.",
+      "Equity",
+      "",
+      1.23
+     ],
+     [
+      "Coforge Ltd.",
+      "Equity",
+      "",
+      1.22
+     ],
+     [
+      "Narayana Hrudayalaya Ltd.",
+      "Equity",
+      "",
+      1.17
+     ],
+     [
+      "GE Vernova T&D India Ltd.",
+      "Equity",
+      "",
+      1.17
+     ],
+     [
+      "Zetwerk Manufacturing Businesses Ltd.",
+      "Equity",
+      "",
+      1.16
+     ],
+     [
+      "Moneyview Ltd.",
+      "Equity",
+      "",
+      1.06
+     ],
+     [
+      "SBI funds Management ltd.",
+      "Equity",
+      "",
+      1.01
+     ],
+     [
+      "FSN E-Commerce Ventures Ltd.",
+      "Equity",
+      "",
+      0.98
+     ],
+     [
+      "Multi Commodity Exchange of India Ltd.",
+      "Equity",
+      "",
+      0.98
+     ],
+     [
+      "Alkem Laboratories Ltd.",
+      "Equity",
+      "",
+      0.96
+     ],
+     [
+      "Fortis Healthcare Ltd.",
+      "Equity",
+      "",
+      0.96
+     ],
+     [
+      "Oberoi Realty Ltd.",
+      "Equity",
+      "",
+      0.93
+     ],
+     [
+      "Life Insurance Corporation of India",
+      "Equity",
+      "",
+      0.87
+     ],
+     [
+      "Astral Ltd.",
+      "Equity",
+      "",
+      0.82
+     ],
+     [
+      "GMR Airports Ltd.",
+      "Equity",
+      "",
+      0.76
+     ],
+     [
+      "Lenskart Solutions Ltd.",
+      "Equity",
+      "",
+      0.74
+     ],
+     [
+      "360 ONE WAM Ltd.",
+      "Equity",
+      "",
+      0.71
+     ],
+     [
+      "ITC Hotels Ltd.",
+      "Equity",
+      "",
+      0.63
+     ],
+     [
+      "Dixon Technologies (India) Ltd.",
+      "Equity",
+      "",
+      0.59
+     ],
+     [
+      "Lodha Developers Ltd.",
+      "Equity",
+      "",
+      0.58
+     ],
+     [
+      "Aditya Infotech Ltd.",
+      "Equity",
+      "",
+      0.55
+     ],
+     [
+      "National Aluminium Company Ltd.",
+      "Equity",
+      "",
+      0.53
+     ],
+     [
+      "Rentomojo Ltd.",
+      "Equity",
+      "",
+      0.48
+     ],
+     [
+      "KEI Industries Ltd.",
+      "Equity",
+      "",
+      0.47
+     ],
+     [
+      "Ather Energy Ltd.",
+      "Equity",
+      "",
+      0.47
+     ],
+     [
+      "IPCA Laboratories Ltd.",
+      "Equity",
+      "",
+      0.41
+     ],
+     [
+      "JSW Cement Ltd.",
+      "Equity",
+      "",
+      0.41
+     ],
+     [
+      "Piramal Finance Ltd.",
+      "Equity",
+      "",
+      0.39
+     ],
+     [
+      "UPL Ltd.",
+      "Equity",
+      "",
+      0.37
+     ],
+     [
+      "S.J.S. Enterprises Ltd.",
+      "Equity",
+      "",
+      0.37
+     ],
+     [
+      "V-Guard Industries Ltd.",
+      "Equity",
+      "",
+      0.35
+     ],
+     [
+      "Sedemac Mechatronics Ltd.",
+      "Equity",
+      "",
+      0.34
+     ],
+     [
+      "HD Fire Protect Ltd.",
+      "Equity",
+      "",
+      0.33
+     ],
+     [
+      "Poonawalla Fincorp Ltd.",
+      "Equity",
+      "",
+      0.33
+     ],
+     [
+      "Max Financial Services Ltd.",
+      "Equity",
+      "",
+      0.31
+     ],
+     [
+      "Bharti Hexacom Ltd.",
+      "Equity",
+      "",
+      0.29
+     ],
+     [
+      "Home First Finance Company India Ltd.",
+      "Equity",
+      "",
+      0.27
+     ],
+     [
+      "AIA Engineering Ltd.",
+      "Equity",
+      "",
+      0.26
+     ],
+     [
+      "Global Health Ltd.",
+      "Equity",
+      "",
+      0.25
+     ],
+     [
+      "Glenmark Pharmaceuticals Ltd.",
+      "Equity",
+      "",
+      0.25
+     ],
+     [
+      "Laurus Labs Ltd.",
+      "Equity",
+      "",
+      0.22
+     ],
+     [
+      "Anthem Biosciences Ltd.",
+      "Equity",
+      "",
+      0.21
+     ],
+     [
+      "Schaeffler India Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "Kalpataru Projects International Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "Bonfiglioli Transmissions Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "Craftsman Automation Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Tonbo Imaging India Ltd.",
+      "Equity",
+      "",
+      0.17
+     ],
+     [
+      "TBO Tek Ltd.",
+      "Equity",
+      "",
+      0.16
+     ],
+     [
+      "Emmvee Photovoltaic Power Ltd.",
+      "Equity",
+      "",
+      0.16
+     ],
+     [
+      "Tenneco Clean Air India Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "Crompton Greaves Consumer Electricals Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "Sansera Engineering Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "CreditAccess Grameen Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "Dr. Lal Path labs Ltd.",
+      "Equity",
+      "",
+      0.14
+     ],
+     [
+      "Page Industries Ltd.",
+      "Equity",
+      "",
+      0.12
+     ],
+     [
+      "BlueStone Jewellery & Lifestyle Ltd.",
+      "Equity",
+      "",
+      0.12
+     ],
+     [
+      "IndusInd Bank Ltd.",
+      "Equity",
+      "",
+      0.11
+     ],
+     [
+      "Aptus Value Housing Finance India Ltd.",
+      "Equity",
+      "",
+      0.1
+     ],
+     [
+      "Suzlon Energy Ltd.",
+      "Equity",
+      "",
+      0.08
+     ],
+     [
+      "SBI Cards & Payment Services Ltd.",
+      "Equity",
+      "",
+      -0.15
+     ],
+     [
+      "PG Electroplast Ltd.",
+      "Equity",
+      "",
+      -0.22
+     ],
+     [
+      "APL Apollo Tubes Ltd.",
+      "Equity",
+      "",
+      -0.27
+     ],
+     [
+      "Marico Ltd.",
+      "Equity",
+      "",
+      -0.35
+     ],
+     [
+      "Blue Star Ltd.",
+      "Equity",
+      "",
+      -0.38
+     ],
+     [
+      "Kaynes Technology India Ltd.",
+      "Equity",
+      "",
+      -0.41
+     ],
+     [
+      "JSW Energy Ltd.",
+      "Equity",
+      "",
+      -0.5
+     ],
+     [
+      "Amber Enterprises India Ltd.",
+      "Equity",
+      "",
+      -0.63
+     ],
+     [
+      "PI Industries Ltd.",
+      "Equity",
+      "",
+      -0.66
+     ],
+     [
+      "Tata Elxsi Ltd.",
+      "Equity",
+      "",
+      -0.68
+     ],
+     [
+      "Aurobindo Pharma Ltd.",
+      "Equity",
+      "",
+      -0.69
+     ],
+     [
+      "Nippon Life India Asset Management Ltd.",
+      "Equity",
+      "",
+      -0.72
+     ],
+     [
+      "Voltas Ltd.",
+      "Equity",
+      "",
+      -0.72
+     ],
+     [
+      "Ashok Leyland Ltd.",
+      "Equity",
+      "",
+      -0.78
+     ],
+     [
+      "Sona Blw Precision Forgings Ltd.",
+      "Equity",
+      "",
+      -0.79
+     ],
+     [
+      "Persistent Systems Ltd.",
+      "Equity",
+      "",
+      -0.81
+     ],
+     [
+      "Petronet LNG Ltd.",
+      "Equity",
+      "",
+      -0.83
+     ],
+     [
+      "ICICI Lombard General Insurance Company Ltd.",
+      "Equity",
+      "",
+      -0.92
+     ],
+     [
+      "Premier Energies Ltd",
+      "Equity",
+      "",
+      -1.0
+     ],
+     [
+      "The Federal Bank Ltd.",
+      "Equity",
+      "",
+      -1.04
+     ],
+     [
+      "Prestige Estates Projects Ltd.",
+      "Equity",
+      "",
+      -1.05
+     ],
+     [
+      "Mankind Pharma Ltd.",
+      "Equity",
+      "",
+      -1.05
+     ],
+     [
+      "Jubilant Foodworks Ltd.",
+      "Equity",
+      "",
+      -1.14
+     ],
+     [
+      "Dr. Reddy's Laboratories Ltd.",
+      "Equity",
+      "",
+      -1.15
+     ],
+     [
+      "Bharat Dynamics Ltd.",
+      "Equity",
+      "",
+      -1.19
+     ],
+     [
+      "Waaree Energies Ltd.",
+      "Equity",
+      "",
+      -1.27
+     ],
+     [
+      "UNO Minda Ltd.",
+      "Equity",
+      "",
+      -1.33
+     ],
+     [
+      "LIC Housing Finance Ltd.",
+      "Equity",
+      "",
+      -1.34
+     ],
+     [
+      "The Phoenix Mills Ltd.",
+      "Equity",
+      "",
+      -1.47
+     ],
+     [
+      "KPIT Technologies Ltd.",
+      "Equity",
+      "",
+      -1.64
+     ],
+     [
+      "Bharat Forge Ltd.",
+      "Equity",
+      "",
+      -1.86
+     ],
+     [
+      "RBL Bank Ltd.",
+      "Equity",
+      "",
+      -1.92
+     ],
+     [
+      "Central Depository Services (I) Ltd.",
+      "Equity",
+      "",
+      -2.34
+     ]
+    ],
+    "sectors": [],
+    "top10": 79.3,
+    "top5": 69.7
+   },
    "info": {
     "AMC": "Aditya Birla Sun Life Mutual Fund",
     "Benchmark": "NIFTY 500 TRI",
@@ -448,6 +2917,543 @@
    "aum_cr": 150.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Reserve Bank of India",
+      "Debt",
+      "SOV",
+      13.29
+     ],
+     [
+      "TREPS",
+      "Hybrid",
+      "",
+      11.63
+     ],
+     [
+      "Sagility Ltd.",
+      "Equity",
+      "",
+      4.16
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      4.07
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "",
+      3.92
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "",
+      2.8
+     ],
+     [
+      "ITC Ltd.",
+      "Equity",
+      "",
+      2.45
+     ],
+     [
+      "Grasim Industries Ltd.",
+      "Equity",
+      "",
+      2.24
+     ],
+     [
+      "TD Power Systems Ltd.",
+      "Equity",
+      "",
+      1.96
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "",
+      1.88
+     ],
+     [
+      "Adani Energy Solutions Ltd.",
+      "Equity",
+      "",
+      1.83
+     ],
+     [
+      "NTPC Ltd.",
+      "Equity",
+      "",
+      1.74
+     ],
+     [
+      "Adani Enterprises Ltd.",
+      "Equity",
+      "",
+      1.6
+     ],
+     [
+      "Bharat Electronics Ltd.",
+      "Equity",
+      "",
+      1.59
+     ],
+     [
+      "One 97 Communications Ltd.",
+      "Equity",
+      "",
+      1.58
+     ],
+     [
+      "Info Edge (India) Ltd.",
+      "Equity",
+      "",
+      1.53
+     ],
+     [
+      "Zetwerk Manufacturing Businesses Ltd.",
+      "Equity",
+      "",
+      1.44
+     ],
+     [
+      "Honasa Consumer Ltd.",
+      "Equity",
+      "",
+      1.43
+     ],
+     [
+      "Bajaj Finance Ltd.",
+      "Equity",
+      "",
+      1.41
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "",
+      1.4
+     ],
+     [
+      "TVS Motor Company Ltd.",
+      "Equity",
+      "",
+      1.37
+     ],
+     [
+      "Nestle India Ltd.",
+      "Equity",
+      "",
+      1.36
+     ],
+     [
+      "Godrej Properties Ltd.",
+      "Equity",
+      "",
+      1.36
+     ],
+     [
+      "Tata Consumer Products Ltd.",
+      "Equity",
+      "",
+      1.32
+     ],
+     [
+      "Swiggy Ltd.",
+      "Equity",
+      "",
+      1.31
+     ],
+     [
+      "TATA Capital Ltd.",
+      "Equity",
+      "",
+      1.28
+     ],
+     [
+      "Fortis Healthcare Ltd.",
+      "Equity",
+      "",
+      1.27
+     ],
+     [
+      "SBI Life Insurance Co. Ltd.",
+      "Equity",
+      "",
+      1.25
+     ],
+     [
+      "HDFC Life Insurance Company Ltd.",
+      "Equity",
+      "",
+      1.23
+     ],
+     [
+      "Kotak Mahindra Bank Ltd.",
+      "Equity",
+      "",
+      1.23
+     ],
+     [
+      "Cholamandalam Investment & Finance Co. Ltd.",
+      "Equity",
+      "",
+      1.19
+     ],
+     [
+      "FSN E-Commerce Ventures Ltd.",
+      "Equity",
+      "",
+      1.18
+     ],
+     [
+      "HDFC Asset Management Co. Ltd.",
+      "Equity",
+      "",
+      1.07
+     ],
+     [
+      "Coal India Ltd.",
+      "Equity",
+      "",
+      1.05
+     ],
+     [
+      "Indian Bank",
+      "Equity",
+      "",
+      1.04
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "",
+      1.02
+     ],
+     [
+      "Moneyview Ltd.",
+      "Equity",
+      "",
+      0.99
+     ],
+     [
+      "IDFC First Bank Ltd.",
+      "Equity",
+      "",
+      0.98
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "",
+      0.96
+     ],
+     [
+      "Angel One Ltd.",
+      "Equity",
+      "",
+      0.94
+     ],
+     [
+      "Billionbrains Garage Ventures Ltd.",
+      "Equity",
+      "",
+      0.92
+     ],
+     [
+      "Adani Power Ltd.",
+      "Equity",
+      "",
+      0.9
+     ],
+     [
+      "Rentomojo Ltd.",
+      "Equity",
+      "",
+      0.9
+     ],
+     [
+      "Poonawalla Fincorp Ltd.",
+      "Equity",
+      "",
+      0.89
+     ],
+     [
+      "ICICI Life Insurance Ltd.",
+      "Equity",
+      "",
+      0.89
+     ],
+     [
+      "Lenskart Solutions Ltd.",
+      "Equity",
+      "",
+      0.82
+     ],
+     [
+      "Alkem Laboratories Ltd.",
+      "Equity",
+      "",
+      0.81
+     ],
+     [
+      "Narayana Hrudayalaya Ltd.",
+      "Equity",
+      "",
+      0.8
+     ],
+     [
+      "Canara Bank",
+      "Equity",
+      "",
+      0.8
+     ],
+     [
+      "Tata Motors Ltd.",
+      "Equity",
+      "",
+      0.79
+     ],
+     [
+      "Oberoi Realty Ltd.",
+      "Equity",
+      "",
+      0.77
+     ],
+     [
+      "Hindustan Unilever Ltd.",
+      "Equity",
+      "",
+      0.75
+     ],
+     [
+      "Varun Beverages Ltd.",
+      "Equity",
+      "",
+      0.67
+     ],
+     [
+      "360 ONE WAM Ltd.",
+      "Equity",
+      "",
+      0.66
+     ],
+     [
+      "Coforge Ltd.",
+      "Equity",
+      "",
+      0.65
+     ],
+     [
+      "Larsen & Toubro Ltd.",
+      "Equity",
+      "",
+      0.63
+     ],
+     [
+      "HD Fire Protect Ltd.",
+      "Equity",
+      "",
+      0.62
+     ],
+     [
+      "Cipla Ltd.",
+      "Equity",
+      "",
+      0.59
+     ],
+     [
+      "Hindalco Industries Ltd.",
+      "Equity",
+      "",
+      0.58
+     ],
+     [
+      "Astral Ltd.",
+      "Equity",
+      "",
+      0.57
+     ],
+     [
+      "JSW Steel Ltd.",
+      "Equity",
+      "",
+      0.56
+     ],
+     [
+      "Bharti Hexacom Ltd.",
+      "Equity",
+      "",
+      0.55
+     ],
+     [
+      "The Indian Hotels Company Ltd.",
+      "Equity",
+      "",
+      0.54
+     ],
+     [
+      "Eicher Motors Ltd.",
+      "Equity",
+      "",
+      0.48
+     ],
+     [
+      "Shriram Finance Ltd.",
+      "Equity",
+      "",
+      0.45
+     ],
+     [
+      "Kalpataru Projects International Ltd.",
+      "Equity",
+      "",
+      0.45
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd.",
+      "Equity",
+      "",
+      0.42
+     ],
+     [
+      "Asian Paints Ltd.",
+      "Equity",
+      "",
+      0.39
+     ],
+     [
+      "Vishal Mega Mart Ltd.",
+      "Equity",
+      "",
+      0.39
+     ],
+     [
+      "Dr. Lal Path labs Ltd.",
+      "Equity",
+      "",
+      0.38
+     ],
+     [
+      "Tech Mahindra Ltd.",
+      "Equity",
+      "",
+      0.36
+     ],
+     [
+      "Bonfiglioli Transmissions Ltd.",
+      "Equity",
+      "",
+      0.36
+     ],
+     [
+      "AU Small Finance Bank Ltd.",
+      "Equity",
+      "",
+      0.35
+     ],
+     [
+      "Bajaj Finserv Ltd.",
+      "Equity",
+      "",
+      0.33
+     ],
+     [
+      "Tonbo Imaging India Ltd.",
+      "Equity",
+      "",
+      0.31
+     ],
+     [
+      "Tata Steel Ltd.",
+      "Equity",
+      "",
+      0.31
+     ],
+     [
+      "Global Health Ltd.",
+      "Equity",
+      "",
+      0.31
+     ],
+     [
+      "Life Insurance Corporation of India",
+      "Equity",
+      "",
+      0.29
+     ],
+     [
+      "Anthem Biosciences Ltd.",
+      "Equity",
+      "",
+      0.28
+     ],
+     [
+      "IPCA Laboratories Ltd.",
+      "Equity",
+      "",
+      0.26
+     ],
+     [
+      "Aditya Infotech Ltd.",
+      "Equity",
+      "",
+      0.25
+     ],
+     [
+      "AIA Engineering Ltd.",
+      "Equity",
+      "",
+      0.24
+     ],
+     [
+      "Aster DM Quality Care Ltd.",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "L&T Finance Ltd.",
+      "Equity",
+      "",
+      0.22
+     ],
+     [
+      "Emmvee Photovoltaic Power Ltd.",
+      "Equity",
+      "",
+      0.21
+     ],
+     [
+      "Samvardhana Motherson International Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "Siemens Energy India Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "Jio Platforms Ltd.",
+      "Equity",
+      "",
+      0.09
+     ]
+    ],
+    "sectors": [],
+    "top10": 48.4,
+    "top5": 37.1
+   },
    "info": {
     "AMC": "Aditya Birla Sun Life Mutual Fund",
     "Benchmark": "NIFTY 500 TRI.",
@@ -558,6 +3564,652 @@
    "aum_cr": 615.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [
+     [
+      "Equity Equity Related Instruments",
+      41.35
+     ],
+     [
+      "Cash Current Assets",
+      30.6
+     ],
+     [
+      "Fixed Income Instruments",
+      20.72
+     ],
+     [
+      "Units Of Mutual Funds",
+      5.78
+     ],
+     [
+      "Reits",
+      0.96
+     ],
+     [
+      "Units Of Inv Its",
+      0.59
+     ]
+    ],
+    "rows": [
+     [
+      "TREPS",
+      "Hybrid",
+      "",
+      24.6
+     ],
+     [
+      "Reserve Bank of India",
+      "Debt",
+      "SOV",
+      6.45
+     ],
+     [
+      "Aditya Birla Sun Life Mutual Fund",
+      "Hybrid",
+      "",
+      5.78
+     ],
+     [
+      "REC Ltd.",
+      "Debt",
+      "AAA",
+      5.6
+     ],
+     [
+      "National Bank for Agriculture & Rural Development",
+      "Debt",
+      "AAA",
+      5.56
+     ],
+     [
+      "Nippon India ETF Nifty BeES",
+      "Equity",
+      "",
+      4.28
+     ],
+     [
+      "TATA Capital Ltd.",
+      "Debt",
+      "AAA",
+      4.01
+     ],
+     [
+      "Bajaj Finance Ltd.",
+      "Debt",
+      "AAA",
+      3.96
+     ],
+     [
+      "UPL Ltd.",
+      "Equity",
+      "",
+      2.83
+     ],
+     [
+      "Persistent Systems Ltd.",
+      "Equity",
+      "",
+      2.6
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "",
+      2.07
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "",
+      1.88
+     ],
+     [
+      "Patanjali Foods Ltd.",
+      "Equity",
+      "",
+      1.63
+     ],
+     [
+      "Sagility Ltd.",
+      "Equity",
+      "",
+      1.61
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      1.28
+     ],
+     [
+      "ITC Ltd.",
+      "Equity",
+      "",
+      1.24
+     ],
+     [
+      "Swiggy Ltd.",
+      "Equity",
+      "",
+      1.16
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "",
+      0.93
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "",
+      0.88
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "",
+      0.82
+     ],
+     [
+      "Power Finance Corporation Ltd.",
+      "Debt",
+      "AAA",
+      0.8
+     ],
+     [
+      "Small Industries Development Bank of India",
+      "Debt",
+      "AAA",
+      0.79
+     ],
+     [
+      "Tech Mahindra Ltd.",
+      "Equity",
+      "",
+      0.68
+     ],
+     [
+      "Larsen & Toubro Ltd.",
+      "Equity",
+      "",
+      0.62
+     ],
+     [
+      "HD Fire Protect Ltd.",
+      "Equity",
+      "",
+      0.6
+     ],
+     [
+      "Knowledge Realty Trust",
+      "Hybrid",
+      "",
+      0.57
+     ],
+     [
+      "Union Bank of India",
+      "Equity",
+      "",
+      0.54
+     ],
+     [
+      "Kotak Mahindra Bank Ltd.",
+      "Equity",
+      "",
+      0.53
+     ],
+     [
+      "Bajaj Finance Ltd.",
+      "Equity",
+      "",
+      0.52
+     ],
+     [
+      "One 97 Communications Ltd.",
+      "Equity",
+      "",
+      0.48
+     ],
+     [
+      "Coforge Ltd.",
+      "Equity",
+      "",
+      0.44
+     ],
+     [
+      "Bharat Forge Ltd.",
+      "Equity",
+      "",
+      0.42
+     ],
+     [
+      "INDO-MIM Ltd.",
+      "Equity",
+      "",
+      0.4
+     ],
+     [
+      "Laurus Labs Ltd.",
+      "Equity",
+      "",
+      0.37
+     ],
+     [
+      "FSN E-Commerce Ventures Ltd.",
+      "Equity",
+      "",
+      0.36
+     ],
+     [
+      "Eternal Ltd.",
+      "Equity",
+      "",
+      0.34
+     ],
+     [
+      "The Indian Hotels Company Ltd.",
+      "Equity",
+      "",
+      0.33
+     ],
+     [
+      "Power Grid Corporation of India Ltd.",
+      "Equity",
+      "",
+      0.33
+     ],
+     [
+      "Cube Highways Trust",
+      "Hybrid",
+      "",
+      0.32
+     ],
+     [
+      "Wipro Ltd.",
+      "Equity",
+      "",
+      0.31
+     ],
+     [
+      "Kaynes Technology India Ltd.",
+      "Equity",
+      "",
+      0.31
+     ],
+     [
+      "Hindustan Zinc Ltd.",
+      "Equity",
+      "",
+      0.3
+     ],
+     [
+      "Hindalco Industries Ltd.",
+      "Equity",
+      "",
+      0.3
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "",
+      0.3
+     ],
+     [
+      "Punjab National Bank",
+      "Equity",
+      "",
+      0.29
+     ],
+     [
+      "BSE Ltd.",
+      "Equity",
+      "",
+      0.29
+     ],
+     [
+      "Vodafone Idea Ltd.",
+      "Equity",
+      "",
+      0.28
+     ],
+     [
+      "Ambuja Cements Ltd.",
+      "Equity",
+      "",
+      0.28
+     ],
+     [
+      "IDFC First Bank Ltd.",
+      "Equity",
+      "",
+      0.27
+     ],
+     [
+      "Infosys Ltd.",
+      "Equity",
+      "",
+      0.27
+     ],
+     [
+      "Grasim Industries Ltd.",
+      "Equity",
+      "",
+      0.27
+     ],
+     [
+      "Embassy Office Parks Reit",
+      "Hybrid",
+      "",
+      0.27
+     ],
+     [
+      "Indus Infra Trust",
+      "Hybrid",
+      "",
+      0.27
+     ],
+     [
+      "LIC Housing Finance Ltd.",
+      "Equity",
+      "",
+      0.26
+     ],
+     [
+      "Whirlpool of India Ltd.",
+      "Equity",
+      "",
+      0.26
+     ],
+     [
+      "Varun Beverages Ltd.",
+      "Equity",
+      "",
+      0.24
+     ],
+     [
+      "Moneyview Ltd.",
+      "Equity",
+      "",
+      0.24
+     ],
+     [
+      "Multi Commodity Exchange of India Ltd.",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "NTPC Ltd.",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "Trent Ltd.",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "Bank of Baroda",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "Aurobindo Pharma Ltd.",
+      "Equity",
+      "",
+      0.23
+     ],
+     [
+      "National Stock Exchange of India Ltd.",
+      "Equity",
+      "",
+      0.22
+     ],
+     [
+      "Zydus Lifesciences Ltd.",
+      "Equity",
+      "",
+      0.22
+     ],
+     [
+      "RBL Bank Ltd.",
+      "Equity",
+      "",
+      0.22
+     ],
+     [
+      "DLF Ltd.",
+      "Equity",
+      "",
+      0.21
+     ],
+     [
+      "HCL Technologies Ltd.",
+      "Equity",
+      "",
+      0.21
+     ],
+     [
+      "Info Edge (India) Ltd.",
+      "Equity",
+      "",
+      0.21
+     ],
+     [
+      "Eicher Motors Ltd.",
+      "Equity",
+      "",
+      0.21
+     ],
+     [
+      "Tata Consultancy Services Ltd.",
+      "Equity",
+      "",
+      0.21
+     ],
+     [
+      "Tonbo Imaging India Ltd.",
+      "Equity",
+      "",
+      0.2
+     ],
+     [
+      "Jio Financial Services Ltd.",
+      "Equity",
+      "",
+      0.2
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "Bandhan Bank Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "Tata Steel Ltd.",
+      "Equity",
+      "",
+      0.19
+     ],
+     [
+      "LTM Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Titan Company Ltd.",
+      "Equity",
+      "",
+      0.18
+     ],
+     [
+      "Ather Energy Ltd.",
+      "Equity",
+      "",
+      0.17
+     ],
+     [
+      "Meesho Ltd.",
+      "Equity",
+      "",
+      0.16
+     ],
+     [
+      "Tempsens Instruments (India) Ltd.",
+      "Equity",
+      "",
+      0.16
+     ],
+     [
+      "Mphasis Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "SBI funds Management ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "Shriram Finance Ltd.",
+      "Equity",
+      "",
+      0.14
+     ],
+     [
+      "Indian Bank",
+      "Equity",
+      "",
+      0.14
+     ],
+     [
+      "Hindustan Unilever Ltd.",
+      "Equity",
+      "",
+      0.14
+     ],
+     [
+      "NMDC Ltd.",
+      "Equity",
+      "",
+      0.13
+     ],
+     [
+      "Divi's Laboratories Ltd.",
+      "Equity",
+      "",
+      0.13
+     ],
+     [
+      "Mindspace Business Parks Reit",
+      "Hybrid",
+      "",
+      0.13
+     ],
+     [
+      "Asian Paints Ltd.",
+      "Equity",
+      "",
+      0.12
+     ],
+     [
+      "Bonfiglioli Transmissions Ltd.",
+      "Equity",
+      "",
+      0.12
+     ],
+     [
+      "Biocon Ltd.",
+      "Equity",
+      "",
+      0.12
+     ],
+     [
+      "PB Fintech Ltd.",
+      "Equity",
+      "",
+      0.11
+     ],
+     [
+      "Maruti Suzuki India Ltd.",
+      "Equity",
+      "",
+      0.09
+     ],
+     [
+      "Deepak Nitrite Ltd.",
+      "Equity",
+      "",
+      0.09
+     ],
+     [
+      "Vinati Organics Ltd.",
+      "Equity",
+      "",
+      0.08
+     ],
+     [
+      "PG Electroplast Ltd.",
+      "Equity",
+      "",
+      0.08
+     ],
+     [
+      "Vedanta Aluminium Metal Ltd.",
+      "Equity",
+      "",
+      0.07
+     ],
+     [
+      "Capillary Technologies India Ltd.",
+      "Equity",
+      "",
+      0.06
+     ],
+     [
+      "Gujarat Energy Ltd.",
+      "Equity",
+      "",
+      0.05
+     ],
+     [
+      "Doms Industries Ltd.",
+      "Equity",
+      "",
+      0.04
+     ],
+     [
+      "GSPL Transmission Ltd.",
+      "Equity",
+      "",
+      0.01
+     ],
+     [
+      "Aditya Birla Sun Life Mutual Fund",
+      "Equity",
+      "",
+      0.01
+     ]
+    ],
+    "sectors": [],
+    "top10": 65.67,
+    "top5": 48.0
+   },
    "info": {
     "AMC": "Aditya Birla Sun Life Mutual Fund",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
@@ -671,6 +4323,110 @@
    "aum_cr": 131.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Hedged Equity",
+      38.86
+     ],
+     [
+      "Unhedged Equity",
+      38.07
+     ],
+     [
+      "Treasury Bills",
+      15.19
+     ],
+     [
+      "Triparty Repo Cash Cash Equivalents Net Current Assets",
+      7.88
+     ]
+    ],
+    "rows": [
+     [
+      "Bank Nifty Index 23-11-2026",
+      "Equity",
+      "",
+      8.03
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      5.56
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "",
+      5.37
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "",
+      4.46
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "",
+      4.22
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "",
+      3.89
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "",
+      3.82
+     ],
+     [
+      "91 DAY T-BILL 19.11.26",
+      "Equity",
+      "",
+      3.8
+     ],
+     [
+      "91 DAY T-BILL 27.11.26",
+      "Equity",
+      "",
+      3.8
+     ],
+     [
+      "91 DAY T-BILL 19.11.26",
+      "Debt",
+      "",
+      3.8
+     ],
+     [
+      "91 DAY T-BILL 27.11.26",
+      "Debt",
+      "",
+      3.8
+     ],
+     [
+      "364 DAY T-BILL 03.12.26",
+      "Equity",
+      "",
+      3.79
+     ],
+     [
+      "364 DAY T-BILL 03.12.26",
+      "Debt",
+      "",
+      3.79
+     ]
+    ],
+    "sectors": [],
+    "top10": 46.75,
+    "top5": 27.6
+   },
    "info": {
     "AMC": "Union Mutual Fund",
     "Benchmark": "NIFTY 200 Total Return Index (TRI)",
@@ -782,6 +4538,432 @@
    "aum_cr": 139.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Equity Total",
+      "Equity",
+      "",
+      76.87
+     ],
+     [
+      "Net Cash and Cash Equivalent",
+      "Debt",
+      "",
+      17.38
+     ],
+     [
+      "Others Equity Total",
+      "Equity",
+      "",
+      16.87
+     ],
+     [
+      "Treasury Bill Total",
+      "Debt",
+      "",
+      4.99
+     ],
+     [
+      "ICICI Bank Ltd",
+      "Equity",
+      "Banks",
+      4.88
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "Banks",
+      4.28
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "Telecom - Services",
+      3.72
+     ],
+     [
+      "182 Days T-Bill - 17/12/2026",
+      "Debt",
+      "SOV",
+      3.56
+     ],
+     [
+      "Mahindra and Mahindra Ltd",
+      "Equity",
+      "Automobiles",
+      2.82
+     ],
+     [
+      "Info Edge India Ltd",
+      "Equity",
+      "Retailing",
+      2.4
+     ],
+     [
+      "Cipla Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      2.36
+     ],
+     [
+      "HD Fire Protect Ltd",
+      "Equity",
+      "Industrial Manufacturing",
+      2.33
+     ],
+     [
+      "TVS Holdings Ltd",
+      "Equity",
+      "Finance",
+      2.02
+     ],
+     [
+      "Ipca Laboratories Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.94
+     ],
+     [
+      "Bajaj Holdings & Investment Ltd",
+      "Equity",
+      "Finance",
+      1.92
+     ],
+     [
+      "Sagility India Ltd.",
+      "Equity",
+      "IT - Services",
+      1.92
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "Banks",
+      1.91
+     ],
+     [
+      "SBI Life Insurance Company Ltd",
+      "Equity",
+      "Insurance",
+      1.85
+     ],
+     [
+      "Kotak Bank Ltd",
+      "Equity",
+      "Banks",
+      1.74
+     ],
+     [
+      "HDFC AMC Ltd",
+      "Equity",
+      "Capital Markets",
+      1.72
+     ],
+     [
+      "CARE Ratings Ltd.",
+      "Equity",
+      "Capital Markets",
+      1.69
+     ],
+     [
+      "Shriram Finance Ltd.",
+      "Equity",
+      "Finance",
+      1.62
+     ],
+     [
+      "EMBASSY OFFICE PARKS REIT",
+      "Equity",
+      "Realty",
+      1.62
+     ],
+     [
+      "Indus Towers Ltd.",
+      "Equity",
+      "Telecom - Services",
+      1.61
+     ],
+     [
+      "Mahanagar Gas Ltd.",
+      "Equity",
+      "Gas",
+      1.56
+     ],
+     [
+      "Dr. Lal Path Labs Ltd.",
+      "Equity",
+      "Healthcare Services",
+      1.53
+     ],
+     [
+      "Zydus Lifesciences Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.52
+     ],
+     [
+      "Great Eastern Shipping Co. Ltd.",
+      "Equity",
+      "Transport Services",
+      1.51
+     ],
+     [
+      "JSW Steel Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      1.5
+     ],
+     [
+      "DCB Bank Ltd.",
+      "Equity",
+      "Banks",
+      1.47
+     ],
+     [
+      "364 Days T-Bill - 10/12/2026",
+      "Debt",
+      "SOV",
+      1.43
+     ],
+     [
+      "Tips Music Ltd.",
+      "Equity",
+      "Entertainment",
+      1.34
+     ],
+     [
+      "Aadhar Housing Finance Ltd.",
+      "Equity",
+      "Finance",
+      1.33
+     ],
+     [
+      "Mrs. Bectors Food Specialities Ltd.",
+      "Equity",
+      "Food Products",
+      1.31
+     ],
+     [
+      "DLF Ltd",
+      "Equity",
+      "Realty",
+      1.29
+     ],
+     [
+      "Jindal Stainless Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      1.28
+     ],
+     [
+      "Corporate Bond Total",
+      "Debt",
+      "",
+      0.76
+     ],
+     [
+      "Indian Oil Corporation Ltd. 23/11/2026",
+      "Equity",
+      "",
+      0.72
+     ],
+     [
+      "6.68% GSec Bonds- 07/07/2040",
+      "Debt",
+      "SOV",
+      0.67
+     ],
+     [
+      "6% NCPRS TVS Holding Ltd",
+      "Debt",
+      "",
+      0.09
+     ],
+     [
+      "CALL Indus Towers Ltd. 23/11/2026 395",
+      "Equity",
+      "",
+      -0.01
+     ],
+     [
+      "CALL DLF Ltd 23/11/2026 720",
+      "Equity",
+      "",
+      -0.01
+     ],
+     [
+      "Siemens Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.41
+     ],
+     [
+      "Ambuja Cements Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.42
+     ],
+     [
+      "Dmart Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.48
+     ],
+     [
+      "Voltas Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.5
+     ],
+     [
+      "United Spirits Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.54
+     ],
+     [
+      "Page Industries Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.55
+     ],
+     [
+      "InterGlobe Aviation Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.58
+     ],
+     [
+      "Hindustan Petroleum Corporation Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.7
+     ],
+     [
+      "NIFTY 23/11/2026",
+      "Equity",
+      "",
+      -2.8
+     ],
+     [
+      "Equity Futures Total",
+      "Equity",
+      "",
+      -6.28
+     ]
+    ],
+    "sectors": [
+     [
+      "Banks",
+      14.28
+     ],
+     [
+      "Finance",
+      6.89
+     ],
+     [
+      "Pharma & Biotech",
+      6.84
+     ],
+     [
+      "Telecom Services",
+      5.33
+     ],
+     [
+      "Capital Markets",
+      4.04
+     ],
+     [
+      "Realty",
+      4.02
+     ],
+     [
+      "Automobiles",
+      2.82
+     ],
+     [
+      "Ferrous Metals",
+      2.78
+     ],
+     [
+      "Retailing",
+      2.4
+     ],
+     [
+      "Entertainment",
+      2.34
+     ],
+     [
+      "Industrial Manufacturing",
+      2.33
+     ],
+     [
+      "Healthcare Services",
+      2.2
+     ],
+     [
+      "Power",
+      2.09
+     ],
+     [
+      "IT Services",
+      1.92
+     ],
+     [
+      "Insurance",
+      1.85
+     ],
+     [
+      "Auto Components",
+      1.72
+     ],
+     [
+      "Gas",
+      1.56
+     ],
+     [
+      "IT Software",
+      1.54
+     ],
+     [
+      "Transport Services",
+      1.51
+     ],
+     [
+      "Construction",
+      1.35
+     ],
+     [
+      "Food Products",
+      1.31
+     ],
+     [
+      "Aerospace Defense",
+      1.27
+     ],
+     [
+      "Transport Infrastructure",
+      1.24
+     ],
+     [
+      "Agricultural Food Other Products",
+      1.09
+     ],
+     [
+      "Industrial Products",
+      1.08
+     ],
+     [
+      "Consumer Durables",
+      1.06
+     ]
+    ],
+    "top10": 137.77,
+    "top5": 121.0
+   },
    "info": {
     "AMC": "Bandhan Mutual Fund",
     "Benchmark": "NIFTY 500 TRI",
@@ -894,6 +5076,754 @@
    "aum_cr": 189.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Aaa",
+      91.48
+     ],
+     [
+      "Aa+",
+      4.31
+     ],
+     [
+      "Aa",
+      4.2
+     ]
+    ],
+    "rows": [
+     [
+      "Equity Total",
+      "Equity",
+      "",
+      38.58
+     ],
+     [
+      "Corporate Bond Total",
+      "Debt",
+      "",
+      28.51
+     ],
+     [
+      "Certificate of Deposit Total",
+      "Debt",
+      "",
+      18.69
+     ],
+     [
+      "ICICI Bank Ltd -12/02/2027",
+      "Debt",
+      "A1+",
+      10.35
+     ],
+     [
+      "Others Equity Total",
+      "Equity",
+      "",
+      10.25
+     ],
+     [
+      "Treasury Bill Total",
+      "Debt",
+      "",
+      7.87
+     ],
+     [
+      "Net Cash and Cash Equivalent",
+      "Debt",
+      "",
+      6.36
+     ],
+     [
+      "7.44% UNSNCD NABARD - 17/07/2029 2 26/3/29",
+      "Debt",
+      "AAA",
+      5.17
+     ],
+     [
+      "7.7% Bajaj Finance Ltd - 20/9/2029 3 (MTBILL+3.15%):MUTHFIN 53A",
+      "Debt",
+      "AAA",
+      5.16
+     ],
+     [
+      "HDFC Bank Ltd - 04/12/2026",
+      "Debt",
+      "A1+",
+      4.2
+     ],
+     [
+      "I:MAT.4.9.29",
+      "Debt",
+      "AA+",
+      2.65
+     ],
+     [
+      "182 Days T-Bill - 17/12/2026",
+      "Debt",
+      "SOV",
+      2.62
+     ],
+     [
+      "91 Days T-Bill - 17/12/2026",
+      "Debt",
+      "SOV",
+      2.62
+     ],
+     [
+      "182 Days T-Bill - 31/12/2026",
+      "Debt",
+      "SOV",
+      2.62
+     ],
+     [
+      "7.85% Bajaj Housing Finance (01/09/2028)",
+      "Debt",
+      "AAA",
+      2.61
+     ],
+     [
+      "7.38% REC Ltd Sr 253 - 28/02/2029",
+      "Debt",
+      "AAA",
+      2.6
+     ],
+     [
+      "7.3763% Bajaj Fin (Option II)26/06/28",
+      "Debt",
+      "AAA",
+      2.59
+     ],
+     [
+      "7.77% Bajaj Finance Ltd - 17/04/2029",
+      "Debt",
+      "AAA",
+      2.59
+     ],
+     [
+      "07.99% UNSEC NCD GSGL 2029 SR 2 26/3/29",
+      "Debt",
+      "AA",
+      2.58
+     ],
+     [
+      "Bank Of Baroda - 05/03/2027",
+      "Debt",
+      "IND A1+",
+      2.58
+     ],
+     [
+      "7.12% EXIM Bank NCD (27/06/2030)",
+      "Debt",
+      "AAA",
+      2.56
+     ],
+     [
+      "ICICI Bank Ltd",
+      "Equity",
+      "Banks",
+      2.54
+     ],
+     [
+      "Reliance Industries Ltd",
+      "Equity",
+      "Petroleum Products",
+      2.09
+     ],
+     [
+      "Punjab National Bank - 28/01/2027",
+      "Debt",
+      "A1+",
+      1.56
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "Banks",
+      1.5
+     ],
+     [
+      "Bajaj Finance Ltd.",
+      "Equity",
+      "Finance",
+      1.49
+     ],
+     [
+      "Tata Power Company Ltd",
+      "Equity",
+      "Power",
+      1.48
+     ],
+     [
+      "State Bank Of India",
+      "Equity",
+      "Banks",
+      1.3
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "Telecom - Services",
+      1.29
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.28
+     ],
+     [
+      "Axis Bank Ltd",
+      "Equity",
+      "Banks",
+      1.13
+     ],
+     [
+      "Mahindra And Mahindra Ltd",
+      "Equity",
+      "Automobiles",
+      0.99
+     ],
+     [
+      "Adani Green Energy Ltd",
+      "Equity",
+      "Power",
+      0.95
+     ],
+     [
+      "Larsen And Toubro Ltd",
+      "Equity",
+      "Construction",
+      0.9
+     ],
+     [
+      "ITC Ltd",
+      "Equity",
+      "Diversified FMCG",
+      0.78
+     ],
+     [
+      "HDFC Life Insurance Company Ltd.",
+      "Equity",
+      "Insurance",
+      0.73
+     ],
+     [
+      "Vodafone Idea Ltd.",
+      "Equity",
+      "Telecom - Services",
+      0.72
+     ],
+     [
+      "IndusInd Bank Ltd.",
+      "Equity",
+      "Banks",
+      0.71
+     ],
+     [
+      "TVS Motor Company Ltd",
+      "Equity",
+      "Automobiles",
+      0.7
+     ],
+     [
+      "Titan Company Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.7
+     ],
+     [
+      "Glenmark Pharmaceuticals Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.68
+     ],
+     [
+      "Jio Financial Services Ltd.",
+      "Equity",
+      "Finance",
+      0.66
+     ],
+     [
+      "Adani Energy Solutions Ltd.",
+      "Equity",
+      "Power",
+      0.63
+     ],
+     [
+      "Hindalco Industries Ltd.",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.62
+     ],
+     [
+      "Punjab National Bank",
+      "Equity",
+      "Banks",
+      0.62
+     ],
+     [
+      "RBL Bank Ltd.",
+      "Equity",
+      "Banks",
+      0.59
+     ],
+     [
+      "JSW Steel Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      0.58
+     ],
+     [
+      "AU Small Finance Bank Ltd",
+      "Equity",
+      "Banks",
+      0.55
+     ],
+     [
+      "Hindustan Petroleum Corporation Ltd.",
+      "Equity",
+      "Petroleum Products",
+      0.55
+     ],
+     [
+      "Interglobe Aviation Ltd.",
+      "Equity",
+      "Transport Services",
+      0.54
+     ],
+     [
+      "Divi'S Laboratories Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.52
+     ],
+     [
+      "Steel Authority Of India Ltd",
+      "Equity",
+      "Ferrous Metals",
+      0.52
+     ],
+     [
+      "Crompton Greaves Consumer Electrical Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.02
+     ],
+     [
+      "Godrej Properties Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.03
+     ],
+     [
+      "Adani Ports And Special Economic Zone Lt 23/11/2026",
+      "Equity",
+      "",
+      -0.05
+     ],
+     [
+      "Bharat Petroleum Corporation Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.06
+     ],
+     [
+      "Indian Hotels Company Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.09
+     ],
+     [
+      "Bharat Forge Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.09
+     ],
+     [
+      "Cholamandalam Investment And Finance Com 23/11/2026",
+      "Equity",
+      "",
+      -0.11
+     ],
+     [
+      "Indian Oil Corporation Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.13
+     ],
+     [
+      "Kotak Bank Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.15
+     ],
+     [
+      "Bank Of India 23/11/2026",
+      "Equity",
+      "",
+      -0.15
+     ],
+     [
+      "Suzlon Energy Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.16
+     ],
+     [
+      "Adani Power Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.18
+     ],
+     [
+      "UPL Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.19
+     ],
+     [
+      "Max Financial Service Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.2
+     ],
+     [
+      "Coal India Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.22
+     ],
+     [
+      "Adani Enterprises Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.25
+     ],
+     [
+      "Eternal Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.26
+     ],
+     [
+      "United Spirits Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.26
+     ],
+     [
+      "Bharat Electronics Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.28
+     ],
+     [
+      "Oil & Natural Gas Corporation Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.3
+     ],
+     [
+      "Ambuja Cements Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.31
+     ],
+     [
+      "Tata Consumer Products Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.33
+     ],
+     [
+      "Delhivery Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.34
+     ],
+     [
+      "LIC Housing Finance Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.34
+     ],
+     [
+      "Tata Motors Pass Vehicles Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.34
+     ],
+     [
+      "Aditya Birla Capital Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.36
+     ],
+     [
+      "Vedanta Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.36
+     ],
+     [
+      "Coforge Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.36
+     ],
+     [
+      "Indus Towers Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.38
+     ],
+     [
+      "Infosys Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.38
+     ],
+     [
+      "Grasim Industries Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.39
+     ],
+     [
+      "Maruti Suzuki India Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.43
+     ],
+     [
+      "Hindustan Zinc Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.43
+     ],
+     [
+      "Voltas Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.45
+     ],
+     [
+      "Asian Paints Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.46
+     ],
+     [
+      "Bank Of Baroda 23/11/2026",
+      "Equity",
+      "",
+      -0.48
+     ],
+     [
+      "Multi Commodity Exchange Of India Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.49
+     ],
+     [
+      "Canara Bank 23/11/2026",
+      "Equity",
+      "",
+      -0.51
+     ],
+     [
+      "Divi'S Laboratories Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.52
+     ],
+     [
+      "Steel Authority Of India Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.52
+     ],
+     [
+      "Interglobe Aviation Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.54
+     ],
+     [
+      "Hindustan Petroleum Corporation Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.55
+     ],
+     [
+      "AU Small Finance Bank Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.55
+     ],
+     [
+      "JSW Steel Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.58
+     ],
+     [
+      "Rbl Bank Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.59
+     ],
+     [
+      "Adani Energy Solutions Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.63
+     ],
+     [
+      "Punjab National Bank 23/11/2026",
+      "Equity",
+      "",
+      -0.63
+     ],
+     [
+      "Hindalco Industries Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.63
+     ],
+     [
+      "Jio Financial Services Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.66
+     ],
+     [
+      "Glenmark Pharmaceuticals Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.69
+     ],
+     [
+      "Titan Company Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.7
+     ],
+     [
+      "Tvs Motor Company Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.7
+     ],
+     [
+      "Vodafone Idea Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.72
+     ],
+     [
+      "IndusInd Bank Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.72
+     ],
+     [
+      "HDFC Life Insurance Company Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -0.73
+     ],
+     [
+      "ITC Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.78
+     ],
+     [
+      "Larsen And Toubro Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.89
+     ],
+     [
+      "Adani Green Energy Ltd 23/11/2026",
+      "Equity",
+      "",
+      -0.95
+     ],
+     [
+      "Mahindra And Mahindra Ltd 23/11/2026",
+      "Equity",
+      "",
+      -1.0
+     ],
+     [
+      "Axis Bank Ltd 23/11/2026",
+      "Equity",
+      "",
+      -1.13
+     ],
+     [
+      "Bharti Airtel Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -1.29
+     ],
+     [
+      "Sun Pharma Ind Ltd 23/11/2026",
+      "Equity",
+      "",
+      -1.29
+     ],
+     [
+      "State Bank Of India 23/11/2026",
+      "Equity",
+      "",
+      -1.3
+     ],
+     [
+      "Tata Power Company Ltd 23/11/2026",
+      "Equity",
+      "",
+      -1.48
+     ],
+     [
+      "Bajaj Finance Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -1.5
+     ],
+     [
+      "HDFC Bank Ltd. 23/11/2026",
+      "Equity",
+      "",
+      -1.5
+     ],
+     [
+      "Reliance Industries Ltd 23/11/2026",
+      "Equity",
+      "",
+      -2.1
+     ],
+     [
+      "ICICI Bank Ltd 23/11/2026",
+      "Equity",
+      "",
+      -2.54
+     ],
+     [
+      "Equity Futures Total",
+      "Equity",
+      "",
+      -38.71
+     ]
+    ],
+    "sectors": [],
+    "top10": 135.14,
+    "top5": 106.4
+   },
    "info": {
     "AMC": "Bandhan Mutual Fund",
     "Benchmark": "CRISIL Hybrid 85+15 Conservative Index",
@@ -1008,6 +5938,384 @@
    "aum_cr": 246.0,
    "aum_date": "30 Sept 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Sept 2026",
+    "mix": [
+     [
+      "Net Equity",
+      71.09
+     ],
+     [
+      "Debt Others",
+      4.01
+     ]
+    ],
+    "rows": [
+     [
+      "Reliance Industries Limited",
+      "Equity",
+      "Oil Gas & Consumable Fuels",
+      9.39
+     ],
+     [
+      "ICICI Bank Limited",
+      "Equity",
+      "Financial Services",
+      8.31
+     ],
+     [
+      "HDFC Bank Limited",
+      "Equity",
+      "Financial Services",
+      8.1
+     ],
+     [
+      "Bharti Airtel Limited",
+      "Equity",
+      "Telecommunication",
+      4.12
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "Financial Services",
+      4.01
+     ],
+     [
+      "91 Days Tbill (MD 24/12/2026)",
+      "Debt",
+      "SOVEREIGN",
+      4.01
+     ],
+     [
+      "Larsen & Toubro Limited",
+      "Equity",
+      "Construction",
+      3.27
+     ],
+     [
+      "Axis Bank Limited",
+      "Equity",
+      "Financial Services",
+      2.54
+     ],
+     [
+      "HDFC Life Insurance Company Limited",
+      "Equity",
+      "Financial Services",
+      2.46
+     ],
+     [
+      "Mahindra & Mahindra Limited",
+      "Equity",
+      "Automobile and Auto Components",
+      2.13
+     ],
+     [
+      "Cartrade Tech Limited",
+      "Equity",
+      "Consumer Services",
+      2.13
+     ],
+     [
+      "Bajaj Finance Limited",
+      "Equity",
+      "Financial Services",
+      2.1
+     ],
+     [
+      "Hindustan Unilever Limited",
+      "Equity",
+      "Fast Moving Consumer Goods",
+      1.64
+     ],
+     [
+      "Bharat Heavy Electricals Limited",
+      "Equity",
+      "Capital Goods",
+      1.61
+     ],
+     [
+      "Adani Ports and Special Economic Zone Limited",
+      "Equity",
+      "Services",
+      1.45
+     ],
+     [
+      "Maruti Suzuki India Limited",
+      "Equity",
+      "Automobile and Auto Components",
+      1.29
+     ],
+     [
+      "Eternal Limited",
+      "Equity",
+      "Consumer Services",
+      1.29
+     ],
+     [
+      "Hitachi Energy India Limited",
+      "Equity",
+      "Capital Goods",
+      1.26
+     ],
+     [
+      "Multi Commodity Exchange of India Limited",
+      "Equity",
+      "Financial Services",
+      1.25
+     ],
+     [
+      "ITC Limited",
+      "Equity",
+      "Fast Moving Consumer Goods",
+      1.16
+     ],
+     [
+      "Bosch Limited",
+      "Equity",
+      "Automobile and Auto Components",
+      1.11
+     ],
+     [
+      "Kotak Mahindra Bank Limited",
+      "Equity",
+      "Financial Services",
+      1.08
+     ],
+     [
+      "Tata Steel Limited",
+      "Equity",
+      "Metals & Mining",
+      1.08
+     ],
+     [
+      "SBI Life Insurance Company Limited",
+      "Equity",
+      "Financial Services",
+      1.03
+     ],
+     [
+      "Tata Consultancy Services Limited",
+      "Equity",
+      "Information Technology",
+      0.99
+     ],
+     [
+      "Sun Pharmaceutical Industries Limited",
+      "Equity",
+      "Healthcare",
+      0.98
+     ],
+     [
+      "Nestle India Limited",
+      "Equity",
+      "Fast Moving Consumer Goods",
+      0.96
+     ],
+     [
+      "Adani Enterprises Limited",
+      "Equity",
+      "Metals & Mining",
+      0.91
+     ],
+     [
+      "Hindustan Copper Limited",
+      "Equity",
+      "Metals & Mining",
+      0.89
+     ],
+     [
+      "Dr. Reddy's Laboratories Limited",
+      "Equity",
+      "Healthcare",
+      0.81
+     ],
+     [
+      "Inox Green Energy Services Limited",
+      "Equity",
+      "Services",
+      0.79
+     ],
+     [
+      "Vishal Mega Mart Limited",
+      "Equity",
+      "Consumer Services",
+      0.77
+     ],
+     [
+      "VA Tech Wabag Limited",
+      "Equity",
+      "Utilities",
+      0.74
+     ],
+     [
+      "Aster DM Quality Care Limited",
+      "Equity",
+      "Healthcare",
+      0.72
+     ],
+     [
+      "Mazagon Dock Shipbuilders Limited",
+      "Equity",
+      "Capital Goods",
+      0.71
+     ],
+     [
+      "Coal India Limited",
+      "Equity",
+      "Oil Gas & Consumable Fuels",
+      0.71
+     ],
+     [
+      "Samvardhana Motherson International Limited",
+      "Equity",
+      "Automobile and Auto Components",
+      0.69
+     ],
+     [
+      "Hindalco Industries Limited",
+      "Equity",
+      "Metals & Mining",
+      0.69
+     ],
+     [
+      "Hyundai Motor India Ltd",
+      "Equity",
+      "Automobile and Auto Components",
+      0.66
+     ],
+     [
+      "CG Power and Industrial Solutions Limited",
+      "Equity",
+      "Capital Goods",
+      0.62
+     ],
+     [
+      "Life Insurance Corporation Of India",
+      "Equity",
+      "Financial Services",
+      0.57
+     ],
+     [
+      "Hindustan Zinc Limited",
+      "Equity",
+      "Metals & Mining",
+      0.56
+     ],
+     [
+      "Minda Corporation Limited",
+      "Equity",
+      "Automobile and Auto Components",
+      0.54
+     ],
+     [
+      "Central Depository Services (India) Limited",
+      "Equity",
+      "Financial Services",
+      0.54
+     ],
+     [
+      "LG Electronics India Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.53
+     ],
+     [
+      "Oil & Natural Gas Corporation Limited",
+      "Equity",
+      "Oil Gas & Consumable Fuels",
+      0.53
+     ],
+     [
+      "Hindustan Aeronautics Limited",
+      "Equity",
+      "Capital Goods",
+      0.52
+     ],
+     [
+      "Bharat Forge Limited",
+      "Equity",
+      "Automobile and Auto Components",
+      0.51
+     ],
+     [
+      "Emami Limited",
+      "Equity",
+      "Fast Moving Consumer Goods",
+      0.51
+     ],
+     [
+      "Marico Limited",
+      "Equity",
+      "Fast Moving Consumer Goods",
+      0.5
+     ],
+     [
+      "Manappuram Finance Limited",
+      "Equity",
+      "Financial Services",
+      0.5
+     ],
+     [
+      "Apollo Hospitals Enterprise Limited",
+      "Equity",
+      "Healthcare",
+      0.48
+     ],
+     [
+      "NIFTY",
+      "Equity",
+      "Others",
+      0.48
+     ],
+     [
+      "National Stock Exchange Of India Ltd",
+      "Equity",
+      "Financial Services",
+      0.39
+     ],
+     [
+      "Jyoti CNC Automation Ltd",
+      "Equity",
+      "Capital Goods",
+      0.31
+     ],
+     [
+      "Bandhan Bank Limited",
+      "Equity",
+      "Financial Services",
+      0.3
+     ],
+     [
+      "Paras Defence and Space Technologies Limited",
+      "Equity",
+      "Capital Goods",
+      0.28
+     ],
+     [
+      "Computer Age Management Services Limited",
+      "Equity",
+      "Financial Services",
+      0.26
+     ],
+     [
+      "NTPC Limited",
+      "Equity",
+      "Power",
+      0.26
+     ],
+     [
+      "Max Healthcare Institute Limited",
+      "Equity",
+      "Healthcare",
+      0.24
+     ]
+    ],
+    "sectors": [],
+    "top10": 48.34,
+    "top5": 33.9
+   },
    "info": {
     "AMC": "ITI Mutual Fund",
     "Benchmark": "Nifty 50 (TRI) Index",
@@ -1121,6 +6429,75 @@
    "aum_cr": 428.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Mindspace Business Parks REIT",
+      "Hybrid",
+      "",
+      4.8
+     ],
+     [
+      "Knowledge Realty Trust",
+      "Hybrid",
+      "",
+      4.39
+     ],
+     [
+      "Embassy Office Parks REIT",
+      "Hybrid",
+      "",
+      4.34
+     ],
+     [
+      "Northern Arc Capital Limited CP (MD 04/03/2027)",
+      "Debt",
+      "",
+      4.07
+     ],
+     [
+      "5% GMR Airports Limited OP 2 (MD 13/08/2028)",
+      "Debt",
+      "",
+      3.75
+     ],
+     [
+      "8.95% Vedanta Limited NCD (MD 16/03/2029)",
+      "Debt",
+      "",
+      3.5
+     ],
+     [
+      "9% IKF Finance Limited RFV (MD 27/07/2029)",
+      "Debt",
+      "",
+      3.48
+     ],
+     [
+      "National Highways Infra Trust",
+      "Hybrid",
+      "",
+      3.25
+     ],
+     [
+      "Capital Infra Trust",
+      "Hybrid",
+      "",
+      3.13
+     ],
+     [
+      "Nexus Select Trust - REIT",
+      "Hybrid",
+      "",
+      2.63
+     ]
+    ],
+    "sectors": [],
+    "top10": 37.34,
+    "top5": 21.4
+   },
    "info": {
     "AMC": "360 ONE Asset",
     "Benchmark": "25% BSE SENSEX TRI + 60% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
@@ -1231,6 +6608,75 @@
    "aum_cr": 401.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Kotak Mahindra Bank Ltd",
+      "Equity",
+      "",
+      4.12
+     ],
+     [
+      "Voltamp Transformers Ltd",
+      "Equity",
+      "",
+      3.24
+     ],
+     [
+      "Premier Energies Limited",
+      "Equity",
+      "",
+      3.03
+     ],
+     [
+      "Indo-MIM Limited",
+      "Equity",
+      "",
+      3.01
+     ],
+     [
+      "Central Depository Services (India) Limited",
+      "Equity",
+      "",
+      2.99
+     ],
+     [
+      "ZF Comm Vehicle Control Systems India Ltd",
+      "Equity",
+      "",
+      2.98
+     ],
+     [
+      "One 97 Communications Limited",
+      "Equity",
+      "",
+      2.83
+     ],
+     [
+      "MTAR Technologies Limited",
+      "Equity",
+      "",
+      2.72
+     ],
+     [
+      "Behari Lal Engineering Limited",
+      "Equity",
+      "",
+      2.66
+     ],
+     [
+      "Tilaknagar Industries Ltd",
+      "Equity",
+      "",
+      2.59
+     ]
+    ],
+    "sectors": [],
+    "top10": 30.17,
+    "top5": 16.4
+   },
    "info": {
     "AMC": "360 ONE Asset",
     "Benchmark": "BSE500 TRI",
@@ -1339,6 +6785,75 @@
    "aum_cr": 401.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Bharti Airtel Ltd",
+      "Equity",
+      "",
+      4.37
+     ],
+     [
+      "Eternal Limited",
+      "Equity",
+      "",
+      3.51
+     ],
+     [
+      "Kotak Mahindra Bank Ltd",
+      "Equity",
+      "",
+      2.81
+     ],
+     [
+      "Premier Energies Limited",
+      "Equity",
+      "",
+      2.78
+     ],
+     [
+      "The Indian Hotels Company Limited",
+      "Equity",
+      "",
+      2.63
+     ],
+     [
+      "364 Days Tbill (MD 19/11/2026)",
+      "Debt",
+      "",
+      2.49
+     ],
+     [
+      "Axis Bank Ltd",
+      "Equity",
+      "",
+      2.44
+     ],
+     [
+      "ICICI Bank Ltd",
+      "Equity",
+      "",
+      2.21
+     ],
+     [
+      "Central Depository Services (India) Limited",
+      "Equity",
+      "",
+      2.21
+     ],
+     [
+      "Varun Beverages Ltd",
+      "Equity",
+      "",
+      2.02
+     ]
+    ],
+    "sectors": [],
+    "top10": 27.47,
+    "top5": 16.1
+   },
    "info": {
     "AMC": "360 ONE Asset",
     "Benchmark": "BSE 500 TRI",
@@ -1449,6 +6964,7 @@
    "aum_cr": null,
    "aum_date": null,
    "fetched": "2026-12-09",
+   "holdings": null,
    "info": {
     "AMC": "AlphaGrep Mutual Fund",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
@@ -1553,6 +7069,92 @@
    "aum_cr": 3841.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Debt",
+      45.24
+     ],
+     [
+      "Equity",
+      32.48
+     ],
+     [
+      "Cash And Cash Equivalent",
+      19.87
+     ],
+     [
+      "Infrastructure Investment Trusts",
+      2.41
+     ]
+    ],
+    "rows": [
+     [
+      "TREP/021126",
+      "Debt",
+      "TREP",
+      14.38
+     ],
+     [
+      "PERSISTENT SYSTEMS LIMITED",
+      "Equity",
+      "",
+      5.53
+     ],
+     [
+      "8.75% VEDANTA LIMITED 30/09/2029",
+      "Debt",
+      "",
+      3.89
+     ],
+     [
+      "07.42% SIDBI (SERIES VII OF FY 2024-25) 12/03/2029 (L)",
+      "Debt",
+      "",
+      3.2
+     ],
+     [
+      "364 DAYS TREASURY BILL 19/11/2026",
+      "Debt",
+      "SOV",
+      2.6
+     ],
+     [
+      "8.02% NOMURA CAPITAL (INDIA) PVT LTD 29/10/2027",
+      "Debt",
+      "",
+      2.58
+     ],
+     [
+      "7.44% NABARD (SERIES 25C) 24/02/2028 (L)",
+      "Debt",
+      "AAA",
+      2.57
+     ],
+     [
+      "7.60% POWER FINANCE CORPORATION LTD OPTION B (SERIES 261B) 08/09/2031 (L)",
+      "Debt",
+      "AAA",
+      2.54
+     ],
+     [
+      "PUNJAB NATIONAL BANK CD 12/03/2027 L 130326",
+      "Debt",
+      "A1+",
+      2.53
+     ],
+     [
+      "ITC Ltd.",
+      "Equity",
+      "",
+      2.51
+     ]
+    ],
+    "sectors": [],
+    "top10": 42.33,
+    "top5": 29.6
+   },
    "info": {
     "AMC": "Kotak Mahindra Mutual Fund",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
@@ -1665,6 +7267,452 @@
    "aum_cr": 1237.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Debt",
+      50.54
+     ],
+     [
+      "Equity",
+      45.99
+     ],
+     [
+      "Index Options (call Short)",
+      -35.55
+     ],
+     [
+      "Others",
+      3.47
+     ],
+     [
+      "Stock Options (call)",
+      -3.39
+     ],
+     [
+      "Index Options (put Short)",
+      2.92
+     ],
+     [
+      "Stock Futures (long)",
+      -1.49
+     ],
+     [
+      "Stock Futures (short)",
+      1.47
+     ],
+     [
+      "Stock Options (put Long)",
+      0.48
+     ],
+     [
+      "Stock Options (put Short)",
+      -0.05
+     ]
+    ],
+    "rows": [
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "Banks",
+      5.43
+     ],
+     [
+      "Life Insurance Corporation of India",
+      "Equity",
+      "Insurance",
+      4.49
+     ],
+     [
+      "06.94% GOI 2036",
+      "Debt",
+      "SOV",
+      4.3
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "Automobiles",
+      2.91
+     ],
+     [
+      "ITC Ltd.",
+      "Equity",
+      "Diversified Fmcg",
+      2.22
+     ],
+     [
+      "Aadhar Housing Finance Ltd.",
+      "Debt",
+      "ICRA AA+",
+      2.02
+     ],
+     [
+      "Piramal Capital & Housing Finance Ltd",
+      "Debt",
+      "ICRA AA+",
+      2.02
+     ],
+     [
+      "Godrej Industries Ltd.",
+      "Debt",
+      "CRISIL AA+",
+      1.96
+     ],
+     [
+      "Capital Infra Trust InvIT",
+      "Hybrid",
+      "",
+      1.69
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "Petroleum Products",
+      1.6
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Debt",
+      "CRISIL AAA",
+      1.59
+     ],
+     [
+      "07.55% Maharashtra SDL 2034",
+      "Debt",
+      "SOV",
+      1.53
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "Banks",
+      1.44
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "Telecom - Services",
+      1.43
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "Banks",
+      1.42
+     ],
+     [
+      "Apollo Hospitals Enterprise Ltd.",
+      "Equity",
+      "Healthcare Services",
+      1.37
+     ],
+     [
+      "Bharat Electronics Ltd.",
+      "Equity",
+      "Aerospace & Defense",
+      1.33
+     ],
+     [
+      "Hindustan Unilever Ltd.",
+      "Equity",
+      "Diversified Fmcg",
+      1.32
+     ],
+     [
+      "Bajaj Finserv Ltd.",
+      "Equity",
+      "Finance",
+      1.3
+     ],
+     [
+      "State Bank Of India",
+      "Equity",
+      "Banks",
+      1.24
+     ],
+     [
+      "Avenue Supermarts Ltd.",
+      "Equity",
+      "Retailing",
+      1.2
+     ],
+     [
+      "Torrent Power Ltd.",
+      "Debt",
+      "CRISIL AA+",
+      1.2
+     ],
+     [
+      "Gabriel India Ltd",
+      "Debt",
+      "CRISIL AA+",
+      1.19
+     ],
+     [
+      "SBI Life Insurance Company Ltd.",
+      "Equity",
+      "Insurance",
+      1.02
+     ],
+     [
+      "Hindalco Industries Ltd.",
+      "Equity",
+      "Non - Ferrous Metals",
+      1.0
+     ],
+     [
+      "Sagility India Ltd",
+      "Equity",
+      "It - Services",
+      0.96
+     ],
+     [
+      "Tata Steel Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      0.95
+     ],
+     [
+      "Hindustan Petroleum Corporation Ltd.",
+      "Equity",
+      "Petroleum Products",
+      0.85
+     ],
+     [
+      "Bharat Petroleum Corporation Ltd.",
+      "Equity",
+      "Petroleum Products",
+      0.81
+     ],
+     [
+      "Muthoot Finance Ltd.",
+      "Debt",
+      "CRISIL AA+",
+      0.81
+     ],
+     [
+      "NABARD",
+      "Debt",
+      "CRISIL AAA",
+      0.8
+     ],
+     [
+      "Lakshminarayan Securitization Trust",
+      "Debt",
+      "CRISIL AAA(SO)",
+      0.8
+     ],
+     [
+      "HDFC Life Insurance Company Ltd.",
+      "Equity",
+      "Insurance",
+      0.79
+     ],
+     [
+      "Indus Infra Trust",
+      "Hybrid",
+      "",
+      0.78
+     ],
+     [
+      "JSW Steel Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      0.77
+     ],
+     [
+      "07.18% Uttar Pradesh SDL 2035",
+      "Debt",
+      "SOV",
+      0.76
+     ],
+     [
+      "Godrej Consumer Products Ltd.",
+      "Equity",
+      "Personal Products",
+      0.66
+     ],
+     [
+      "NTPC Ltd.",
+      "Equity",
+      "Power",
+      0.64
+     ],
+     [
+      "Trent Ltd.",
+      "Equity",
+      "Retailing",
+      0.61
+     ],
+     [
+      "Maruti Suzuki India Ltd.",
+      "Equity",
+      "Automobiles",
+      0.58
+     ],
+     [
+      "Ultratech Cement Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      0.55
+     ],
+     [
+      "Rentomojo Ltd.",
+      "Equity",
+      "Commercial Services & Supplies",
+      0.54
+     ],
+     [
+      "Power Grid Corporation Of India Ltd.",
+      "Equity",
+      "Power",
+      0.54
+     ],
+     [
+      "Oberoi Realty Ltd.",
+      "Equity",
+      "Realty",
+      0.51
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.48
+     ],
+     [
+      "Mphasis Ltd.",
+      "Equity",
+      "It - Software",
+      0.46
+     ],
+     [
+      "Alkem Laboratories Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.44
+     ],
+     [
+      "PNB Housing Finance Ltd.",
+      "Equity",
+      "Finance",
+      0.43
+     ],
+     [
+      "SBI Funds Management Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.42
+     ],
+     [
+      "Manappuram Finance Ltd.",
+      "Debt",
+      "CRISIL AA",
+      0.4
+     ],
+     [
+      "Cube Highways Trust",
+      "Hybrid",
+      "",
+      0.4
+     ],
+     [
+      "IRB Infrastructure Developers Ltd.",
+      "Hybrid",
+      "",
+      0.4
+     ],
+     [
+      "Pfizer Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.39
+     ],
+     [
+      "Interglobe Aviation Ltd.",
+      "Equity",
+      "Transport Services",
+      0.39
+     ],
+     [
+      "07.47% Karnataka SDL 2036",
+      "Debt",
+      "SOV",
+      0.39
+     ],
+     [
+      "Titan Company Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.38
+     ],
+     [
+      "BSE Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.37
+     ],
+     [
+      "Vedanta Aluminium Metal Ltd.",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.33
+     ],
+     [
+      "Swiggy Ltd",
+      "Equity",
+      "Retailing",
+      0.32
+     ],
+     [
+      "Grindwell Norton Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.29
+     ],
+     [
+      "Cipla Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.28
+     ],
+     [
+      "Manipal Health Enterprises Ltd.",
+      "Equity",
+      "Healthcare Services",
+      0.23
+     ],
+     [
+      "Star Cement Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      0.21
+     ],
+     [
+      "Raajmarg Infra Investment Trust",
+      "Hybrid",
+      "",
+      0.19
+     ],
+     [
+      "Motherson Sumi Wiring India Ltd.",
+      "Equity",
+      "Auto Components",
+      0.1
+     ],
+     [
+      "Bharat Forge Ltd.",
+      "Equity",
+      "Auto Components",
+      0.01
+     ]
+    ],
+    "sectors": [],
+    "top10": 28.64,
+    "top5": 19.3
+   },
    "info": {
     "AMC": "ICICI Prudential Mutual Fund",
     "Benchmark": "50% Nifty 500 TRI + 40% Nifty Composite Debt Index + 7% Domestic Price of Gold + 3% Domestic Price of Silver",
@@ -1776,6 +7824,560 @@
    "aum_cr": 2650.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Equity",
+      81.37
+     ],
+     [
+      "Debt",
+      18.63
+     ],
+     [
+      "Stock Options (call)",
+      -11.75
+     ],
+     [
+      "Stock Options (put)",
+      2.59
+     ]
+    ],
+    "rows": [
+     [
+      "91 Days Treasury Bill 2026",
+      "Debt",
+      "SOV",
+      4.58
+     ],
+     [
+      "Info Edge (India) Ltd.",
+      "Equity",
+      "Retailing",
+      4.22
+     ],
+     [
+      "SBI Cards & Payment Services Ltd.",
+      "Equity",
+      "Finance",
+      2.88
+     ],
+     [
+      "364 Days Treasury Bill 2026",
+      "Debt",
+      "SOV",
+      2.52
+     ],
+     [
+      "UPL Ltd.",
+      "Equity",
+      "Fertilizers & Agrochemicals",
+      2.36
+     ],
+     [
+      "Swiggy Ltd",
+      "Equity",
+      "Retailing",
+      2.33
+     ],
+     [
+      "Bharti Hexacom Ltd.",
+      "Equity",
+      "Telecom - Services",
+      2.27
+     ],
+     [
+      "Avenue Supermarts Ltd.",
+      "Equity",
+      "Retailing",
+      2.2
+     ],
+     [
+      "Premier Energies Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      2.0
+     ],
+     [
+      "Hindustan Petroleum Corporation Ltd.",
+      "Equity",
+      "Petroleum Products",
+      1.96
+     ],
+     [
+      "Prestige Estates Projects Ltd.",
+      "Equity",
+      "Realty",
+      1.92
+     ],
+     [
+      "Bharat Heavy Electricals Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      1.8
+     ],
+     [
+      "Kirloskar Oil Engines Ltd.",
+      "Equity",
+      "Industrial Products",
+      1.69
+     ],
+     [
+      "ICICI Lombard General Insurance Company Ltd.",
+      "Equity",
+      "Insurance",
+      1.66
+     ],
+     [
+      "182 Days Treasury Bill 2026",
+      "Debt",
+      "SOV",
+      1.62
+     ],
+     [
+      "Godrej Consumer Products Ltd.",
+      "Equity",
+      "Personal Products",
+      1.53
+     ],
+     [
+      "Dabur India Ltd.",
+      "Equity",
+      "Personal Products",
+      1.52
+     ],
+     [
+      "LIC Housing Finance Ltd.",
+      "Equity",
+      "Finance",
+      1.46
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "Banks",
+      1.44
+     ],
+     [
+      "Jindal Stainless Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      1.43
+     ],
+     [
+      "Shree Cements Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      1.39
+     ],
+     [
+      "Delhivery Ltd.",
+      "Equity",
+      "Transport Services",
+      1.36
+     ],
+     [
+      "Alkem Laboratories Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.34
+     ],
+     [
+      "PNB Housing Finance Ltd.",
+      "Equity",
+      "Finance",
+      1.26
+     ],
+     [
+      "Balrampur Chini Mills Ltd.",
+      "Equity",
+      "Agricultural Food & Other Products",
+      1.24
+     ],
+     [
+      "Hero Motocorp Ltd.",
+      "Equity",
+      "Automobiles",
+      1.22
+     ],
+     [
+      "Canara HSBC Life Insurance Co Ltd",
+      "Equity",
+      "Insurance",
+      1.19
+     ],
+     [
+      "Colgate - Palmolive (India) Ltd.",
+      "Equity",
+      "Personal Products",
+      1.16
+     ],
+     [
+      "Life Insurance Corporation of India",
+      "Equity",
+      "Insurance",
+      1.15
+     ],
+     [
+      "Paradeep Phosphates Ltd.",
+      "Equity",
+      "Fertilizers & Agrochemicals",
+      1.12
+     ],
+     [
+      "Fortis Healthcare Ltd.",
+      "Equity",
+      "Healthcare Services",
+      1.12
+     ],
+     [
+      "Dr. Reddy's Laboratories Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.12
+     ],
+     [
+      "PI Industries Ltd.",
+      "Equity",
+      "Fertilizers & Agrochemicals",
+      1.09
+     ],
+     [
+      "MAS Financial Services Ltd.",
+      "Equity",
+      "Finance",
+      1.09
+     ],
+     [
+      "Supreme Industries Ltd.",
+      "Equity",
+      "Industrial Products",
+      1.09
+     ],
+     [
+      "HDB Financial Services Ltd.",
+      "Equity",
+      "Finance",
+      1.06
+     ],
+     [
+      "Blue Star Ltd.",
+      "Equity",
+      "Consumer Durables",
+      1.02
+     ],
+     [
+      "Physicswallah Ltd.",
+      "Equity",
+      "Other Consumer Services",
+      1.02
+     ],
+     [
+      "TBO Tek Ltd.",
+      "Equity",
+      "Leisure Services",
+      1.0
+     ],
+     [
+      "Steel Authority Of India Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      0.99
+     ],
+     [
+      "Shadowfax Technologies Ltd",
+      "Equity",
+      "Transport Services",
+      0.97
+     ],
+     [
+      "Interglobe Aviation Ltd.",
+      "Equity",
+      "Transport Services",
+      0.97
+     ],
+     [
+      "Credit Analysis And Research Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.95
+     ],
+     [
+      "Motherson Sumi Wiring India Ltd.",
+      "Equity",
+      "Auto Components",
+      0.94
+     ],
+     [
+      "Coal India Ltd.",
+      "Equity",
+      "Consumable Fuels",
+      0.94
+     ],
+     [
+      "Voltamp Transformers Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      0.93
+     ],
+     [
+      "Havells India Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.88
+     ],
+     [
+      "NMDC Ltd.",
+      "Equity",
+      "Minerals & Mining",
+      0.88
+     ],
+     [
+      "Medplus Health Services Ltd",
+      "Equity",
+      "Retailing",
+      0.88
+     ],
+     [
+      "Harsha Engineers International Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.81
+     ],
+     [
+      "ICICI Prudential Life Insurance Company Ltd.",
+      "Equity",
+      "Insurance",
+      0.81
+     ],
+     [
+      "Kanohar Electricals Ltd",
+      "Equity",
+      "Electrical Equipment",
+      0.72
+     ],
+     [
+      "Ge Vernova T&D India Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      0.68
+     ],
+     [
+      "Can Fin Homes Ltd.",
+      "Equity",
+      "Finance",
+      0.67
+     ],
+     [
+      "The Phoenix Mills Ltd.",
+      "Equity",
+      "Realty",
+      0.66
+     ],
+     [
+      "Biocon Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.64
+     ],
+     [
+      "CIE Automotive India Ltd",
+      "Equity",
+      "Auto Components",
+      0.58
+     ],
+     [
+      "Moneyview Ltd.",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.57
+     ],
+     [
+      "Sundaram Finance Ltd.",
+      "Equity",
+      "Finance",
+      0.52
+     ],
+     [
+      "Bank Of India",
+      "Equity",
+      "Banks",
+      0.49
+     ],
+     [
+      "JSW Cement Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      0.49
+     ],
+     [
+      "Pg Electroplast Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.48
+     ],
+     [
+      "Marico Ltd.",
+      "Equity",
+      "Agricultural Food & Other Products",
+      0.44
+     ],
+     [
+      "ZF Commercial Vehicle Control Systems India Ltd",
+      "Equity",
+      "Auto Components",
+      0.43
+     ],
+     [
+      "Archean Chemicals Ltd.",
+      "Equity",
+      "Chemicals & Petrochemicals",
+      0.42
+     ],
+     [
+      "Go Digit General Insurance Ltd",
+      "Equity",
+      "Insurance",
+      0.42
+     ],
+     [
+      "Aavas Financiers Ltd.",
+      "Equity",
+      "Finance",
+      0.41
+     ],
+     [
+      "JK Lakshmi Cement Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      0.4
+     ],
+     [
+      "Berger Paints India Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.39
+     ],
+     [
+      "Arvind Fashions Ltd.",
+      "Equity",
+      "Retailing",
+      0.39
+     ],
+     [
+      "Britannia Industries Ltd.",
+      "Equity",
+      "Food Products",
+      0.38
+     ],
+     [
+      "Aditya Birla Lifestyle Brands Ltd.",
+      "Equity",
+      "Retailing",
+      0.38
+     ],
+     [
+      "Red Tape Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.36
+     ],
+     [
+      "Kansai Nerolac Paints Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.35
+     ],
+     [
+      "PB Fintech Ltd.",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.28
+     ],
+     [
+      "JK Cement Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      0.24
+     ],
+     [
+      "Mahindra & Mahindra Financial Services Ltd.",
+      "Equity",
+      "Finance",
+      0.24
+     ],
+     [
+      "NCC Ltd.",
+      "Equity",
+      "Construction",
+      0.23
+     ],
+     [
+      "Kalpataru Projects International Ltd",
+      "Equity",
+      "Construction",
+      0.22
+     ],
+     [
+      "91 Days Treasury Bill 2027",
+      "Debt",
+      "SOV",
+      0.22
+     ],
+     [
+      "364 Days Treasury Bill 2027",
+      "Debt",
+      "SOV",
+      0.22
+     ],
+     [
+      "Dhoot Transmission Ltd",
+      "Equity",
+      "Auto Components",
+      0.19
+     ],
+     [
+      "Aditya Vision Ltd",
+      "Equity",
+      "Retailing",
+      0.18
+     ],
+     [
+      "360 One Wam Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.15
+     ],
+     [
+      "Sharda Motor Industries Ltd",
+      "Equity",
+      "Auto Components",
+      0.14
+     ],
+     [
+      "SBI Funds Management Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.08
+     ],
+     [
+      "Repco Home Finance Ltd.",
+      "Equity",
+      "Finance",
+      0.06
+     ],
+     [
+      "Bonfiglioli Transmissions Ltd.",
+      "Equity",
+      "Industrial Manufacturing",
+      0.01
+     ]
+    ],
+    "sectors": [],
+    "top10": 27.32,
+    "top5": 16.6
+   },
    "info": {
     "AMC": "ICICI Prudential Mutual Fund",
     "Benchmark": "Nifty 500 TRI",
@@ -1887,6 +8489,658 @@
    "aum_cr": 910.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Equity",
+      85.34
+     ],
+     [
+      "Debt",
+      14.66
+     ],
+     [
+      "Stock Options (put)",
+      -12.2
+     ],
+     [
+      "Stock Futures (short)",
+      6.97
+     ],
+     [
+      "Stock Options (call)",
+      1.24
+     ],
+     [
+      "Stock Futures (long)",
+      -0.49
+     ]
+    ],
+    "rows": [
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "Petroleum Products",
+      4.08
+     ],
+     [
+      "Cummins India Ltd.",
+      "Equity",
+      "Industrial Products",
+      3.89
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "Automobiles",
+      2.92
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "Banks",
+      2.85
+     ],
+     [
+      "Shree Cements Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      2.75
+     ],
+     [
+      "Apollo Hospitals Enterprise Ltd.",
+      "Equity",
+      "Healthcare Services",
+      2.03
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "Banks",
+      2.02
+     ],
+     [
+      "Life Insurance Corporation of India",
+      "Equity",
+      "Insurance",
+      1.89
+     ],
+     [
+      "TD Power Systems Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      1.86
+     ],
+     [
+      "JSW Energy Ltd",
+      "Equity",
+      "Power",
+      1.74
+     ],
+     [
+      "NTPC Ltd.",
+      "Equity",
+      "Power",
+      1.74
+     ],
+     [
+      "Adani Energy Solutions Ltd.",
+      "Equity",
+      "Power",
+      1.7
+     ],
+     [
+      "Avenue Supermarts Ltd.",
+      "Equity",
+      "Retailing",
+      1.58
+     ],
+     [
+      "Premier Energies Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      1.34
+     ],
+     [
+      "Eternal Ltd.",
+      "Equity",
+      "Retailing",
+      1.28
+     ],
+     [
+      "MAS Financial Services Ltd.",
+      "Equity",
+      "Finance",
+      1.24
+     ],
+     [
+      "Standard Engineering Technology Ltd.",
+      "Equity",
+      "Industrial Manufacturing",
+      1.22
+     ],
+     [
+      "364 Days Treasury Bill 2026",
+      "Debt",
+      "SOV",
+      1.1
+     ],
+     [
+      "182 Days Treasury Bill 2026",
+      "Debt",
+      "SOV",
+      1.1
+     ],
+     [
+      "Titan Company Ltd.",
+      "Equity",
+      "Consumer Durables",
+      1.07
+     ],
+     [
+      "Acutaas Chemicals Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.07
+     ],
+     [
+      "360 One Wam Ltd.",
+      "Equity",
+      "Capital Markets",
+      1.06
+     ],
+     [
+      "Healthcare Global Enterprises Ltd.",
+      "Equity",
+      "Healthcare Services",
+      1.03
+     ],
+     [
+      "Bharat Heavy Electricals Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      1.0
+     ],
+     [
+      "Ultratech Cement Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      0.99
+     ],
+     [
+      "Amrutanjan Health Care Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.98
+     ],
+     [
+      "SBI Life Insurance Company Ltd.",
+      "Equity",
+      "Insurance",
+      0.97
+     ],
+     [
+      "Orient Cables (India) Ltd.",
+      "Equity",
+      "Telecom - Equipment & Accessories",
+      0.97
+     ],
+     [
+      "Oil India Ltd.",
+      "Equity",
+      "Oil",
+      0.96
+     ],
+     [
+      "Finolex Cables Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.95
+     ],
+     [
+      "Cholamandalam Investment And Finance Company Ltd.",
+      "Equity",
+      "Finance",
+      0.93
+     ],
+     [
+      "Netweb Technologies India",
+      "Equity",
+      "It - Services",
+      0.93
+     ],
+     [
+      "Hd Fire Protect Ltd.",
+      "Equity",
+      "Industrial Manufacturing",
+      0.9
+     ],
+     [
+      "Mangalore Refinery and Petrochemicals Ltd.",
+      "Equity",
+      "Petroleum Products",
+      0.89
+     ],
+     [
+      "Juniper Green Energy Ltd.",
+      "Equity",
+      "Power",
+      0.87
+     ],
+     [
+      "Brainbees Solutions Ltd.",
+      "Equity",
+      "Retailing",
+      0.87
+     ],
+     [
+      "State Bank Of India",
+      "Equity",
+      "Banks",
+      0.85
+     ],
+     [
+      "Omnitech Engineering Ltd.",
+      "Equity",
+      "Industrial Manufacturing",
+      0.85
+     ],
+     [
+      "Marico Ltd.",
+      "Equity",
+      "Agricultural Food & Other Products",
+      0.84
+     ],
+     [
+      "Hindustan Unilever Ltd.",
+      "Equity",
+      "Diversified Fmcg",
+      0.83
+     ],
+     [
+      "NHPC Ltd.",
+      "Equity",
+      "Power",
+      0.83
+     ],
+     [
+      "Aavas Financiers Ltd.",
+      "Equity",
+      "Finance",
+      0.81
+     ],
+     [
+      "Kirloskar Oil Engines Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.81
+     ],
+     [
+      "Carborundum Universal Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.8
+     ],
+     [
+      "Grindwell Norton Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.76
+     ],
+     [
+      "Torrent Pharmaceuticals Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.75
+     ],
+     [
+      "Virtuoso Optoelectronics Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.74
+     ],
+     [
+      "Alkem Laboratories Ltd.",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.72
+     ],
+     [
+      "Interglobe Aviation Ltd.",
+      "Equity",
+      "Transport Services",
+      0.7
+     ],
+     [
+      "Supreme Industries Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.69
+     ],
+     [
+      "TVS Motor Company Ltd.",
+      "Equity",
+      "Automobiles",
+      0.68
+     ],
+     [
+      "RR Kabel Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.68
+     ],
+     [
+      "Aditya Vision Ltd",
+      "Equity",
+      "Retailing",
+      0.68
+     ],
+     [
+      "PDS Ltd",
+      "Equity",
+      "Textiles & Apparels",
+      0.67
+     ],
+     [
+      "Tata Steel Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      0.66
+     ],
+     [
+      "Canara HSBC Life Insurance Co Ltd",
+      "Equity",
+      "Insurance",
+      0.66
+     ],
+     [
+      "Triveni Turbine Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      0.64
+     ],
+     [
+      "Gulf Oil Lubricants India Ltd.",
+      "Equity",
+      "Petroleum Products",
+      0.62
+     ],
+     [
+      "Tata Motors Ltd.",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      0.6
+     ],
+     [
+      "International Gemmological Institute (India) Ltd.",
+      "Equity",
+      "Commercial Services & Supplies",
+      0.6
+     ],
+     [
+      "Shadowfax Technologies Ltd",
+      "Equity",
+      "Transport Services",
+      0.6
+     ],
+     [
+      "Paras Healthcare Ltd.",
+      "Equity",
+      "Healthcare Services",
+      0.59
+     ],
+     [
+      "Bharat Petroleum Corporation Ltd.",
+      "Equity",
+      "Petroleum Products",
+      0.58
+     ],
+     [
+      "Prestige Estates Projects Ltd.",
+      "Equity",
+      "Realty",
+      0.57
+     ],
+     [
+      "SBI Funds Management Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.55
+     ],
+     [
+      "Clean Max Enviro Energy Solutions Ltd.",
+      "Equity",
+      "Power",
+      0.55
+     ],
+     [
+      "Rolex Rings Ltd.",
+      "Equity",
+      "Auto Components",
+      0.54
+     ],
+     [
+      "Universal Cables Ltd",
+      "Equity",
+      "Industrial Products",
+      0.54
+     ],
+     [
+      "Fortis Healthcare Ltd.",
+      "Equity",
+      "Healthcare Services",
+      0.51
+     ],
+     [
+      "Coromandel International Ltd.",
+      "Equity",
+      "Fertilizers & Agrochemicals",
+      0.5
+     ],
+     [
+      "Star Cement Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      0.49
+     ],
+     [
+      "Tata Power Company Ltd.",
+      "Equity",
+      "Power",
+      0.49
+     ],
+     [
+      "BSE Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.46
+     ],
+     [
+      "Coal India Ltd.",
+      "Equity",
+      "Consumable Fuels",
+      0.46
+     ],
+     [
+      "Rainbow Childrens Medicare Ltd",
+      "Equity",
+      "Healthcare Services",
+      0.46
+     ],
+     [
+      "CYIENT DLM LTD",
+      "Equity",
+      "Aerospace & Defense",
+      0.45
+     ],
+     [
+      "Varun Beverages Ltd.",
+      "Equity",
+      "Beverages",
+      0.45
+     ],
+     [
+      "Indo-Mim Ltd.",
+      "Equity",
+      "Industrial Manufacturing",
+      0.45
+     ],
+     [
+      "CESC Ltd.",
+      "Equity",
+      "Power",
+      0.44
+     ],
+     [
+      "Manipal Health Enterprises Ltd.",
+      "Equity",
+      "Healthcare Services",
+      0.43
+     ],
+     [
+      "PCBL Chemical Ltd.",
+      "Equity",
+      "Chemicals & Petrochemicals",
+      0.41
+     ],
+     [
+      "Graphite India Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.4
+     ],
+     [
+      "UNO Minda Ltd.",
+      "Equity",
+      "Auto Components",
+      0.38
+     ],
+     [
+      "Thyrocare Technologies Ltd.",
+      "Equity",
+      "Healthcare Services",
+      0.37
+     ],
+     [
+      "HDFC Asset Management Company Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.35
+     ],
+     [
+      "Indus Towers Ltd.",
+      "Equity",
+      "Telecom - Services",
+      0.35
+     ],
+     [
+      "Ge Vernova T&D India Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      0.31
+     ],
+     [
+      "Bharat Electronics Ltd.",
+      "Equity",
+      "Aerospace & Defense",
+      0.29
+     ],
+     [
+      "Dhoot Transmission Ltd",
+      "Equity",
+      "Auto Components",
+      0.27
+     ],
+     [
+      "Apar Industries Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      0.27
+     ],
+     [
+      "Molbio Diagnostics Ltd",
+      "Equity",
+      "Healthcare Equipment & Supplies",
+      0.26
+     ],
+     [
+      "Arvind Fashions Ltd.",
+      "Equity",
+      "Retailing",
+      0.26
+     ],
+     [
+      "Medplus Health Services Ltd",
+      "Equity",
+      "Retailing",
+      0.23
+     ],
+     [
+      "Jindal Saw Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.2
+     ],
+     [
+      "Sona Blw Precision Forgings Ltd.",
+      "Equity",
+      "Auto Components",
+      0.18
+     ],
+     [
+      "PB Fintech Ltd.",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.16
+     ],
+     [
+      "Engineers India Ltd.",
+      "Equity",
+      "Construction",
+      0.15
+     ],
+     [
+      "Travel Food Services Ltd",
+      "Equity",
+      "Leisure Services",
+      0.12
+     ],
+     [
+      "Chalet Hotels Ltd.",
+      "Equity",
+      "Leisure Services",
+      0.11
+     ],
+     [
+      "Pg Electroplast Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.06
+     ],
+     [
+      "Rallis India Ltd.",
+      "Equity",
+      "Fertilizers & Agrochemicals",
+      0.06
+     ],
+     [
+      "Angel One Ltd.",
+      "Equity",
+      "Capital Markets",
+      0.05
+     ],
+     [
+      "Amber Enterprises India Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.01
+     ]
+    ],
+    "sectors": [],
+    "top10": 26.03,
+    "top5": 16.5
+   },
    "info": {
     "AMC": "ICICI Prudential Mutual Fund",
     "Benchmark": "NIFTY 500 TRI",
@@ -1999,6 +9253,500 @@
    "aum_cr": 1667.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Equity",
+      67.7
+     ],
+     [
+      "Debt",
+      32.3
+     ],
+     [
+      "Stock Options (call)",
+      -5.53
+     ],
+     [
+      "Stock Options (put)",
+      2.92
+     ],
+     [
+      "Index Options (call Long)",
+      0.9
+     ],
+     [
+      "Stock Futures (long)",
+      0.64
+     ],
+     [
+      "Index Futures (long)",
+      0.25
+     ]
+    ],
+    "rows": [
+     [
+      "TVS Motor Company Ltd.",
+      "Equity",
+      "Automobiles",
+      6.47
+     ],
+     [
+      "Rural Electrification Corporation Ltd.",
+      "Debt",
+      "CRISIL AAA",
+      3.89
+     ],
+     [
+      "06.94% GOI 2036",
+      "Debt",
+      "SOV",
+      3.19
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "Automobiles",
+      3.09
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "Banks",
+      2.64
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "Banks",
+      2.6
+     ],
+     [
+      "Shadowfax Technologies Ltd",
+      "Equity",
+      "Transport Services",
+      2.39
+     ],
+     [
+      "Maruti Suzuki India Ltd.",
+      "Equity",
+      "Automobiles",
+      2.38
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "Banks",
+      2.34
+     ],
+     [
+      "Interglobe Aviation Ltd.",
+      "Equity",
+      "Transport Services",
+      2.16
+     ],
+     [
+      "Tata Motors Ltd.",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      2.11
+     ],
+     [
+      "State Bank Of India",
+      "Equity",
+      "Banks",
+      1.92
+     ],
+     [
+      "NTPC Ltd.",
+      "Equity",
+      "Power",
+      1.83
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "Petroleum Products",
+      1.74
+     ],
+     [
+      "Life Insurance Corporation of India",
+      "Equity",
+      "Insurance",
+      1.69
+     ],
+     [
+      "Eternal Ltd.",
+      "Equity",
+      "Retailing",
+      1.67
+     ],
+     [
+      "Angel One Ltd.",
+      "Equity",
+      "Capital Markets",
+      1.53
+     ],
+     [
+      "Kotak Mahindra Bank Ltd.",
+      "Equity",
+      "Banks",
+      1.52
+     ],
+     [
+      "Piramal Capital & Housing Finance Ltd",
+      "Debt",
+      "ICRA AA+",
+      1.5
+     ],
+     [
+      "Avenue Supermarts Ltd.",
+      "Equity",
+      "Retailing",
+      1.49
+     ],
+     [
+      "Cholamandalam Investment And Finance Company Ltd.",
+      "Debt",
+      "ICRA AA+",
+      1.49
+     ],
+     [
+      "360 One Prime Ltd",
+      "Debt",
+      "ICRA AA",
+      1.48
+     ],
+     [
+      "Canara Bank",
+      "Debt",
+      "CRISIL A1+",
+      1.47
+     ],
+     [
+      "Gabriel India Ltd",
+      "Debt",
+      "CRISIL AA+",
+      1.47
+     ],
+     [
+      "Muthoot Finance Ltd.",
+      "Debt",
+      "CRISIL AA+",
+      1.47
+     ],
+     [
+      "The Ethos Ltd.",
+      "Equity",
+      "Consumer Durables",
+      1.46
+     ],
+     [
+      "Bonfiglioli Transmissions Ltd.",
+      "Equity",
+      "Industrial Manufacturing",
+      1.42
+     ],
+     [
+      "07.24% GOI 2055",
+      "Debt",
+      "SOV",
+      1.35
+     ],
+     [
+      "7.76% Telangana SDL 2039",
+      "Debt",
+      "SOV",
+      1.28
+     ],
+     [
+      "HDFC Asset Management Company Ltd.",
+      "Equity",
+      "",
+      1.27
+     ],
+     [
+      "Tata Steel Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      1.2
+     ],
+     [
+      "Infosys Ltd.",
+      "Equity",
+      "It - Software",
+      1.17
+     ],
+     [
+      "Omnitech Engineering Ltd.",
+      "Equity",
+      "Industrial Manufacturing",
+      1.16
+     ],
+     [
+      "Netweb Technologies India",
+      "Equity",
+      "It - Services",
+      1.1
+     ],
+     [
+      "Ultratech Cement Ltd.",
+      "Equity",
+      "Cement & Cement Products",
+      1.05
+     ],
+     [
+      "Bajaj Finance Ltd.",
+      "Equity",
+      "Finance",
+      1.0
+     ],
+     [
+      "RR Kabel Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.94
+     ],
+     [
+      "Standard Engineering Technology Ltd.",
+      "Equity",
+      "Industrial Manufacturing",
+      0.92
+     ],
+     [
+      "Britannia Industries Ltd.",
+      "Equity",
+      "Food Products",
+      0.91
+     ],
+     [
+      "Manappuram Finance Ltd.",
+      "Debt",
+      "CRISIL AA",
+      0.89
+     ],
+     [
+      "NABARD",
+      "Debt",
+      "CRISIL AAA",
+      0.89
+     ],
+     [
+      "Lakshminarayan Securitization Trust",
+      "Debt",
+      "CRISIL AAA(SO)",
+      0.89
+     ],
+     [
+      "Jindal Saw Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.85
+     ],
+     [
+      "Varun Beverages Ltd.",
+      "Equity",
+      "Beverages",
+      0.82
+     ],
+     [
+      "SBI Funds Management Ltd.",
+      "Equity",
+      "",
+      0.77
+     ],
+     [
+      "Sona Blw Precision Forgings Ltd.",
+      "Equity",
+      "Auto Components",
+      0.76
+     ],
+     [
+      "Rubicon Research Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.75
+     ],
+     [
+      "CEAT Ltd.",
+      "Equity",
+      "Auto Components",
+      0.74
+     ],
+     [
+      "360 One Wam Ltd.",
+      "Equity",
+      "",
+      0.69
+     ],
+     [
+      "Paras Healthcare Ltd.",
+      "Equity",
+      "Healthcare Services",
+      0.64
+     ],
+     [
+      "Pg Electroplast Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.61
+     ],
+     [
+      "Jindal Stainless Ltd.",
+      "Equity",
+      "Ferrous Metals",
+      0.6
+     ],
+     [
+      "Travel Food Services Ltd",
+      "Equity",
+      "Leisure Services",
+      0.59
+     ],
+     [
+      "TD Power Systems Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      0.57
+     ],
+     [
+      "Red Tape Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.56
+     ],
+     [
+      "Rolex Rings Ltd.",
+      "Equity",
+      "Auto Components",
+      0.55
+     ],
+     [
+      "Godrej Industries Ltd.",
+      "Debt",
+      "CRISIL AA+",
+      0.55
+     ],
+     [
+      "Orient Cables (India) Ltd.",
+      "Equity",
+      "Telecom - Equipment & Accessories",
+      0.53
+     ],
+     [
+      "PB Fintech Ltd.",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.5
+     ],
+     [
+      "Voltas Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.49
+     ],
+     [
+      "Virtuoso Optoelectronics Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.48
+     ],
+     [
+      "Maharashtra Seamless Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.45
+     ],
+     [
+      "Hyundai Motor India Ltd.",
+      "Equity",
+      "Automobiles",
+      0.43
+     ],
+     [
+      "Hindalco Industries Ltd.",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.42
+     ],
+     [
+      "Titan Company Ltd.",
+      "Equity",
+      "Consumer Durables",
+      0.4
+     ],
+     [
+      "Cummins India Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.37
+     ],
+     [
+      "Triveni Turbine Ltd.",
+      "Equity",
+      "Electrical Equipment",
+      0.36
+     ],
+     [
+      "7.78% Haryana SDL 2040",
+      "Debt",
+      "SOV",
+      0.36
+     ],
+     [
+      "Shriram Finance Ltd.",
+      "Equity",
+      "Finance",
+      0.26
+     ],
+     [
+      "Sun TV Network Ltd.",
+      "Equity",
+      "Entertainment",
+      0.19
+     ],
+     [
+      "Symbiotech Pharmalab Ltd.",
+      "Equity",
+      "",
+      0.15
+     ],
+     [
+      "Pondy Oxides & Chemical Ltd.",
+      "Equity",
+      "Diversified Metals",
+      0.0
+     ],
+     [
+      "Apollo Hospitals Enterprise Ltd.",
+      "Equity",
+      "Healthcare Services",
+      0.0
+     ],
+     [
+      "Polycab India Ltd.",
+      "Equity",
+      "Industrial Products",
+      0.0
+     ],
+     [
+      "HDFC Life Insurance Company Ltd",
+      "Equity",
+      "Insurance",
+      0.0
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "Telecom - Services",
+      0.0
+     ]
+    ],
+    "sectors": [],
+    "top10": 31.15,
+    "top5": 19.3
+   },
    "info": {
     "AMC": "ICICI Prudential Mutual Fund",
     "Benchmark": "CRISIL Hybrid 50+50 Moderate Index",
@@ -2112,6 +9860,88 @@
    "aum_cr": 1642.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [
+     [
+      "Derivatives",
+      11.18
+     ],
+     [
+      "Exchange Traded Funds",
+      2.81
+     ],
+     [
+      "Cash Cash Equivalents Derivative Margin And Others",
+      -0.96
+     ]
+    ],
+    "rows": [
+     [
+      "91 Day T-Bill 27.11.26",
+      "Debt",
+      "",
+      4.42
+     ],
+     [
+      "Navin Fluorine International Ltd.",
+      "Equity",
+      "",
+      3.85
+     ],
+     [
+      "The South Indian Bank Ltd.",
+      "Equity",
+      "",
+      3.58
+     ],
+     [
+      "Elgi Equipments Ltd.",
+      "Equity",
+      "",
+      3.54
+     ],
+     [
+      "Kotak Mahindra Bank Ltd.",
+      "Equity",
+      "",
+      3.52
+     ],
+     [
+      "Urban Company Ltd.",
+      "Equity",
+      "",
+      3.17
+     ],
+     [
+      "Sun Tv Network Ltd.",
+      "Equity",
+      "",
+      3.02
+     ],
+     [
+      "Cohance Lifesciences Ltd.",
+      "Equity",
+      "",
+      3.02
+     ],
+     [
+      "91 Day T-Bill 24.12.26",
+      "Debt",
+      "",
+      2.94
+     ],
+     [
+      "Blackbuck Ltd.",
+      "Equity",
+      "",
+      2.92
+     ]
+    ],
+    "sectors": [],
+    "top10": 33.98,
+    "top5": 18.9
+   },
    "info": {
     "AMC": "SBI Mutual Fund",
     "Benchmark": "BSE 500 TRI",
@@ -2221,6 +10051,104 @@
    "aum_cr": 3995.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [
+     [
+      "Equity Shares",
+      66.98
+     ],
+     [
+      "Non Convertible Debentures",
+      15.75
+     ],
+     [
+      "Treasury Bills",
+      6.34
+     ],
+     [
+      "Cash Cash Equivalents Derivative Margin And Others",
+      3.86
+     ],
+     [
+      "Infrastructure Investment",
+      3.75
+     ],
+     [
+      "Government Securities",
+      2.53
+     ],
+     [
+      "Real Estate Investment",
+      0.79
+     ]
+    ],
+    "rows": [
+     [
+      "Small Industries Development Bank Of India",
+      "Debt",
+      "",
+      4.04
+     ],
+     [
+      "Kotak Mahindra Bank Ltd.",
+      "Equity",
+      "",
+      3.97
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      3.66
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "",
+      3.07
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "",
+      2.8
+     ],
+     [
+      "Biocon Ltd.",
+      "Equity",
+      "",
+      2.77
+     ],
+     [
+      "Bharti Telecom Ltd.",
+      "Debt",
+      "",
+      2.69
+     ],
+     [
+      "Raajmarg Infra Investment Trust",
+      "Hybrid",
+      "",
+      2.65
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "",
+      2.56
+     ],
+     [
+      "Government Of India",
+      "Debt",
+      "",
+      2.53
+     ]
+    ],
+    "sectors": [],
+    "top10": 30.74,
+    "top5": 17.5
+   },
    "info": {
     "AMC": "SBI Mutual Fund",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index TRI",
@@ -2335,6 +10263,7 @@
    "aum_cr": null,
    "aum_date": null,
    "fetched": "2026-12-09",
+   "holdings": null,
    "info": {
     "AMC": "Mahindra Manulife Mutual Fund",
     "Benchmark": "Nifty 500 TRI",
@@ -2439,6 +10368,194 @@
    "aum_cr": 385.0,
    "aum_date": "30 Sept 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Sept 2026",
+    "mix": [
+     [
+      "Collar Strategy",
+      39.09
+     ],
+     [
+      "Arbitrage",
+      23.76
+     ],
+     [
+      "Aaa Equivalent",
+      16.71
+     ],
+     [
+      "Sovereign",
+      8.93
+     ],
+     [
+      "Cash Cash Equivalents Derivative Margin And Others",
+      5.37
+     ],
+     [
+      "Aa",
+      3.88
+     ],
+     [
+      "Special Situations Tactical Plays",
+      2.26
+     ]
+    ],
+    "rows": [
+     [
+      "6.36% Government of India (MD 16/02/2031)",
+      "Debt",
+      "Sovereign",
+      6.36
+     ],
+     [
+      "7.35% Bharti Telecom Ltd. (MD 15/10/2027)",
+      "Debt",
+      "CRISIL AAA",
+      3.86
+     ],
+     [
+      "8.60% Muthoot Finance Ltd. (MD 02/03/2028)",
+      "Debt",
+      "CRISIL AA+",
+      2.59
+     ],
+     [
+      "364 Days Treasury Bills (MD 17/12/2026)",
+      "Debt",
+      "Sovereign",
+      2.57
+     ],
+     [
+      "7.83% Small Industries Development Bank of India (MD 24/11/2028)",
+      "Debt",
+      "CRISIL AAA",
+      1.3
+     ],
+     [
+      "8.20% Cholamandalam Investment & Finance Co. Ltd. (MD 17/02/2028)",
+      "Debt",
+      "[ICRA]AA+",
+      1.29
+     ],
+     [
+      "7.60% Poonawalla Fincorp Ltd. (MD 28/05/2027)",
+      "Debt",
+      "CRISIL AAA",
+      1.29
+     ],
+     [
+      "7.40% Export-Import Bank of India (MD 14/03/2029)",
+      "Debt",
+      "CRISIL AAA",
+      1.29
+     ],
+     [
+      "7.48% National Bank for Agriculture and Rural Development (MD 15/09/2028)",
+      "Debt",
+      "CRISIL AAA",
+      1.29
+     ],
+     [
+      "6.96% Power Finance Corporation Ltd. (MD 02/03/2028)",
+      "Debt",
+      "CRISIL AAA",
+      1.29
+     ],
+     [
+      "6.95% REC Ltd. (MD 18/02/2028)",
+      "Debt",
+      "CRISIL AAA",
+      1.28
+     ],
+     [
+      "7.24% Sundaram Finance Ltd. (MD 14/02/2028)",
+      "Debt",
+      "[ICRA]AAA",
+      1.28
+     ],
+     [
+      "7.38% Bajaj Finance Ltd. (MD 26/06/2028)",
+      "Debt",
+      "CRISIL AAA",
+      1.28
+     ],
+     [
+      "7.01% National Bank for Agriculture and Rural Development (MD 16/03/2029)",
+      "Debt",
+      "CRISIL AAA",
+      1.27
+     ],
+     [
+      "6.66% National Bank for Agriculture and Rural Development (MD 12/10/2028)",
+      "Debt",
+      "[ICRA]AAA",
+      1.27
+     ],
+     [
+      "Hindalco Industries Ltd.",
+      "Equity",
+      "",
+      0.85
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      0.77
+     ],
+     [
+      "Billionbrains Garage Ventures Ltd.",
+      "Equity",
+      "",
+      0.73
+     ],
+     [
+      "Tata Steel Ltd.",
+      "Equity",
+      "",
+      0.59
+     ],
+     [
+      "SBI Life Insurance Company Ltd.",
+      "Equity",
+      "",
+      0.45
+     ],
+     [
+      "Vedanta Aluminium Metal Ltd.",
+      "Equity",
+      "",
+      0.2
+     ],
+     [
+      "Apollo Hospitals Enterprise Ltd.",
+      "Equity",
+      "",
+      0.08
+     ],
+     [
+      "Tata Motors Passenger Vehicles Ltd.",
+      "Equity",
+      "",
+      0.06
+     ],
+     [
+      "Tech Mahindra Ltd.",
+      "Equity",
+      "",
+      0.05
+     ],
+     [
+      "Shriram Finance Ltd.",
+      "Equity",
+      "",
+      0.04
+     ]
+    ],
+    "sectors": [],
+    "top10": 23.13,
+    "top5": 16.7
+   },
    "info": {
     "AMC": "Mirae Asset Mutual Fund",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
@@ -2552,6 +10669,1044 @@
    "aum_cr": 617.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Fixed Income",
+      43.6
+     ],
+     [
+      "Collar Strategies",
+      24.9
+     ],
+     [
+      "Merger Arbitrage",
+      8.7
+     ],
+     [
+      "Reits",
+      5.8
+     ],
+     [
+      "Invits",
+      5.3
+     ]
+    ],
+    "rows": [
+     [
+      "8.05% Tata Capital Ltd (07-Sep-2029)",
+      "Debt",
+      "CRISIL AAA",
+      4.0
+     ],
+     [
+      "7.48% National Bank For Agriculture & Rural Development (15-Sep-2028)",
+      "Debt",
+      "CRISIL AAA",
+      4.0
+     ],
+     [
+      "8.1% John Deere Financial India Pvt Ltd (19-Aug-2029)",
+      "Debt",
+      "CRISIL AAA",
+      3.97
+     ],
+     [
+      "7.1% Bajaj Housing Finance Ltd (16-Oct-2028)",
+      "Debt",
+      "CRISIL AAA",
+      3.95
+     ],
+     [
+      "Orient Cement Ltd",
+      "Equity",
+      "Cement & Cement Products",
+      3.62
+     ],
+     [
+      "7.9% Bajaj Finance Ltd (13-Apr-2028)",
+      "Debt",
+      "CRISIL AAA",
+      3.21
+     ],
+     [
+      "Oriental Hotels Ltd",
+      "Equity",
+      "Leisure Services",
+      3.13
+     ],
+     [
+      "Knowledge Realty Trust",
+      "Equity",
+      "Realty",
+      2.44
+     ],
+     [
+      "ACC Ltd",
+      "Equity",
+      "Cement & Cement Products",
+      1.98
+     ],
+     [
+      "Brookfield India Real Estate Trust",
+      "Equity",
+      "Realty",
+      1.85
+     ],
+     [
+      "Embassy Office Parks REIT",
+      "Equity",
+      "Realty",
+      1.49
+     ],
+     [
+      "Reliance Industries Ltd",
+      "Equity",
+      "Petroleum Products",
+      1.15
+     ],
+     [
+      "Bharti Airtel Ltd",
+      "Equity",
+      "Telecom - Services",
+      1.03
+     ],
+     [
+      "Wipro Ltd",
+      "Equity",
+      "IT - Software",
+      0.87
+     ],
+     [
+      "Laurus Labs Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.86
+     ],
+     [
+      "Britannia Industries Ltd",
+      "Equity",
+      "Food Products",
+      0.86
+     ],
+     [
+      "HDFC Asset Management Co Ltd",
+      "Equity",
+      "Capital Markets",
+      0.85
+     ],
+     [
+      "Cummins India Ltd",
+      "Equity",
+      "Industrial Products",
+      0.85
+     ],
+     [
+      "Coal India Ltd",
+      "Equity",
+      "Consumable Fuels",
+      0.85
+     ],
+     [
+      "Oil & Natural Gas Corporation Ltd",
+      "Equity",
+      "Oil",
+      0.85
+     ],
+     [
+      "Lupin Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.85
+     ],
+     [
+      "Hindustan Zinc Ltd",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.84
+     ],
+     [
+      "Indian Oil Corporation Ltd",
+      "Equity",
+      "Petroleum Products",
+      0.84
+     ],
+     [
+      "HCL Technologies Ltd",
+      "Equity",
+      "IT - Software",
+      0.84
+     ],
+     [
+      "ICICI Bank Ltd",
+      "Equity",
+      "Banks",
+      0.84
+     ],
+     [
+      "GAIL (India) Ltd",
+      "Equity",
+      "Gas",
+      0.84
+     ],
+     [
+      "Adani Ports and Special Economic Zone Ltd",
+      "Equity",
+      "Transport Infrastructure",
+      0.84
+     ],
+     [
+      "Tata Consultancy Services Ltd",
+      "Equity",
+      "IT - Software",
+      0.84
+     ],
+     [
+      "Bank of Baroda",
+      "Equity",
+      "Banks",
+      0.84
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.84
+     ],
+     [
+      "Tech Mahindra Ltd",
+      "Equity",
+      "IT - Software",
+      0.84
+     ],
+     [
+      "Canara Bank",
+      "Equity",
+      "Banks",
+      0.84
+     ],
+     [
+      "Dr. Reddy's Laboratories Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.84
+     ],
+     [
+      "Ashok Leyland Ltd",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      0.83
+     ],
+     [
+      "Manappuram Finance Ltd",
+      "Equity",
+      "Finance",
+      0.83
+     ],
+     [
+      "Federal Bank Ltd",
+      "Equity",
+      "Banks",
+      0.83
+     ],
+     [
+      "One 97 Communications Ltd",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.83
+     ],
+     [
+      "SBI Cards and Payment Services Ltd",
+      "Equity",
+      "Finance",
+      0.82
+     ],
+     [
+      "Tata Elxsi Ltd",
+      "Equity",
+      "IT - Software",
+      0.68
+     ],
+     [
+      "Bandhan Bank Ltd",
+      "Equity",
+      "Banks",
+      0.67
+     ],
+     [
+      "Punjab National Bank",
+      "Equity",
+      "Banks",
+      0.61
+     ],
+     [
+      "Ambuja Cements Ltd",
+      "Equity",
+      "Cement & Cement Products",
+      0.32
+     ],
+     [
+      "Infosys Ltd",
+      "Equity",
+      "IT - Software",
+      0.31
+     ],
+     [
+      "Oberoi Realty Ltd",
+      "Equity",
+      "Realty",
+      0.06
+     ],
+     [
+      "Indus Towers Ltd",
+      "Equity",
+      "Telecom - Services",
+      0.05
+     ],
+     [
+      "Godrej Properties Ltd",
+      "Equity",
+      "Realty",
+      0.04
+     ],
+     [
+      "Hindalco Industries Ltd",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.04
+     ],
+     [
+      "HDFC Life Insurance Co Ltd",
+      "Equity",
+      "Insurance",
+      0.04
+     ],
+     [
+      "Steel Authority of India Ltd",
+      "Equity",
+      "Ferrous Metals",
+      0.04
+     ],
+     [
+      "Tata Steel Ltd",
+      "Equity",
+      "Ferrous Metals",
+      0.03
+     ],
+     [
+      "Ultratech Cement Ltd",
+      "Equity",
+      "Cement & Cement Products",
+      0.03
+     ],
+     [
+      "Indian Hotels Co Ltd",
+      "Equity",
+      "Leisure Services",
+      0.03
+     ],
+     [
+      "Titan Co Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.03
+     ],
+     [
+      "NIFTY (Put Option)",
+      "Equity",
+      "Index",
+      0.03
+     ],
+     [
+      "Max Financial Services Ltd",
+      "Equity",
+      "Insurance",
+      0.02
+     ],
+     [
+      "Voltas Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.02
+     ],
+     [
+      "NIFTY (Put Option)",
+      "Equity",
+      "Index",
+      0.02
+     ],
+     [
+      "Tata Motors Passenger Vehicles Ltd",
+      "Equity",
+      "Automobiles",
+      0.01
+     ],
+     [
+      "JSW Steel Ltd",
+      "Equity",
+      "Ferrous Metals",
+      0.01
+     ],
+     [
+      "Crompton Greaves Consumer Electricals Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.01
+     ],
+     [
+      "PB Fintech Ltd",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.01
+     ],
+     [
+      "Tata Consumer Products Ltd",
+      "Equity",
+      "Agricultural Food & Other Products",
+      0.01
+     ],
+     [
+      "NIFTY (Put Option)",
+      "Equity",
+      "Index",
+      0.01
+     ],
+     [
+      "Bandhan Bank Ltd(Put Option)",
+      "Equity",
+      "Banks",
+      0.01
+     ],
+     [
+      "Coal India Ltd(Put Option)",
+      "Equity",
+      "Consumable Fuels",
+      0.01
+     ],
+     [
+      "SBI Cards and Payment Services Ltd(Put Option)",
+      "Equity",
+      "Finance",
+      0.01
+     ],
+     [
+      "Dabur India Ltd",
+      "Equity",
+      "Personal Products",
+      0.0
+     ],
+     [
+      "NIFTY (Put Option)",
+      "Equity",
+      "Index",
+      0.0
+     ],
+     [
+      "NIFTY (Put Option)",
+      "Equity",
+      "Index",
+      0.0
+     ],
+     [
+      "NIFTY (Put Option)",
+      "Equity",
+      "Index",
+      0.0
+     ],
+     [
+      "One 97 Communications Ltd(Put Option)",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.0
+     ],
+     [
+      "Reliance Industries Ltd(Put Option)",
+      "Equity",
+      "Petroleum Products",
+      0.0
+     ],
+     [
+      "Ashok Leyland Ltd(Put Option)",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      0.0
+     ],
+     [
+      "Cummins India Ltd(Put Option)",
+      "Equity",
+      "Industrial Products",
+      0.0
+     ],
+     [
+      "Federal Bank Ltd(Put Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Manappuram Finance Ltd(Put Option)",
+      "Equity",
+      "Finance",
+      0.0
+     ],
+     [
+      "Canara Bank(Put Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Tata Consultancy Services Ltd(Put Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "Hindustan Zinc Ltd(Put Option)",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.0
+     ],
+     [
+      "Indian Oil Corporation Ltd(Put Option)",
+      "Equity",
+      "Petroleum Products",
+      0.0
+     ],
+     [
+      "Britannia Industries Ltd(Put Option)",
+      "Equity",
+      "Food Products",
+      0.0
+     ],
+     [
+      "HCL Technologies Ltd(Put Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "Tata Elxsi Ltd(Put Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "Tech Mahindra Ltd(Put Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "GAIL (India) Ltd(Put Option)",
+      "Equity",
+      "Gas",
+      0.0
+     ],
+     [
+      "Oil & Natural Gas Corporation Ltd(Put Option)",
+      "Equity",
+      "Oil",
+      0.0
+     ],
+     [
+      "HDFC Asset Management Co Ltd(Put Option)",
+      "Equity",
+      "Capital Markets",
+      0.0
+     ],
+     [
+      "Bank of Baroda(Put Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Punjab National Bank(Put Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Bharti Airtel Ltd(Put Option)",
+      "Equity",
+      "Telecom - Services",
+      0.0
+     ],
+     [
+      "Lupin Ltd(Put Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "Manappuram Finance Ltd(Put Option)",
+      "Equity",
+      "Finance",
+      0.0
+     ],
+     [
+      "One 97 Communications Ltd(Put Option)",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.0
+     ],
+     [
+      "Dr. Reddy's Laboratories Ltd(Put Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd(Put Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "Wipro Ltd(Put Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "Cummins India Ltd(Put Option)",
+      "Equity",
+      "Industrial Products",
+      0.0
+     ],
+     [
+      "Adani Ports and Special Economic Zone Ltd(Put Option)",
+      "Equity",
+      "Transport Infrastructure",
+      0.0
+     ],
+     [
+      "Bank of Baroda(Put Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Tech Mahindra Ltd(Put Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "ICICI Bank Ltd(Put Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Federal Bank Ltd(Put Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Lupin Ltd(Put Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "HDFC Asset Management Co Ltd(Put Option)",
+      "Equity",
+      "Capital Markets",
+      0.0
+     ],
+     [
+      "Reliance Industries Ltd(Put Option)",
+      "Equity",
+      "Petroleum Products",
+      0.0
+     ],
+     [
+      "Wipro Ltd(Put Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "Dr. Reddy's Laboratories Ltd(Put Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "GAIL (India) Ltd(Put Option)",
+      "Equity",
+      "Gas",
+      0.0
+     ],
+     [
+      "Laurus Labs Ltd(Put Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd(Put Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "ICICI Bank Ltd(Put Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Adani Ports and Special Economic Zone Ltd(Put Option)",
+      "Equity",
+      "Transport Infrastructure",
+      0.0
+     ],
+     [
+      "Bharti Airtel Ltd(Put Option)",
+      "Equity",
+      "Telecom - Services",
+      0.0
+     ],
+     [
+      "Laurus Labs Ltd(Put Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "Coal India Ltd(Put Option)",
+      "Equity",
+      "Consumable Fuels",
+      0.0
+     ],
+     [
+      "Canara Bank(Call Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Hindustan Zinc Ltd(Call Option)",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.0
+     ],
+     [
+      "Coal India Ltd(Call Option)",
+      "Equity",
+      "Consumable Fuels",
+      0.0
+     ],
+     [
+      "Adani Ports and Special Economic Zone Ltd(Call Option)",
+      "Equity",
+      "Transport Infrastructure",
+      0.0
+     ],
+     [
+      "Indian Oil Corporation Ltd(Call Option)",
+      "Equity",
+      "Petroleum Products",
+      0.0
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd(Call Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "Laurus Labs Ltd(Call Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "ICICI Bank Ltd(Call Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Dr. Reddy's Laboratories Ltd(Call Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "Bank of Baroda(Call Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "HCL Technologies Ltd(Call Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "Lupin Ltd(Call Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.0
+     ],
+     [
+      "Wipro Ltd(Call Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "Coal India Ltd(Call Option)",
+      "Equity",
+      "Consumable Fuels",
+      0.0
+     ],
+     [
+      "Tech Mahindra Ltd(Call Option)",
+      "Equity",
+      "IT - Software",
+      0.0
+     ],
+     [
+      "HDFC Asset Management Co Ltd(Call Option)",
+      "Equity",
+      "Capital Markets",
+      0.0
+     ],
+     [
+      "Oil & Natural Gas Corporation Ltd(Call Option)",
+      "Equity",
+      "Oil",
+      0.0
+     ],
+     [
+      "GAIL (India) Ltd(Call Option)",
+      "Equity",
+      "Gas",
+      0.0
+     ],
+     [
+      "Reliance Industries Ltd(Call Option)",
+      "Equity",
+      "Petroleum Products",
+      0.0
+     ],
+     [
+      "Ashok Leyland Ltd(Call Option)",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      0.0
+     ],
+     [
+      "One 97 Communications Ltd(Call Option)",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.0
+     ],
+     [
+      "Manappuram Finance Ltd(Call Option)",
+      "Equity",
+      "Finance",
+      0.0
+     ],
+     [
+      "Britannia Industries Ltd(Call Option)",
+      "Equity",
+      "Food Products",
+      0.0
+     ],
+     [
+      "Cummins India Ltd(Call Option)",
+      "Equity",
+      "Industrial Products",
+      0.0
+     ],
+     [
+      "Federal Bank Ltd(Call Option)",
+      "Equity",
+      "Banks",
+      0.0
+     ],
+     [
+      "Reliance Industries Ltd(Call Option)",
+      "Equity",
+      "Petroleum Products",
+      0.0
+     ],
+     [
+      "Oil & Natural Gas Corporation Ltd(Call Option)",
+      "Equity",
+      "Oil",
+      0.0
+     ],
+     [
+      "ICICI Bank Ltd(Call Option)",
+      "Equity",
+      "Banks",
+      -0.01
+     ],
+     [
+      "Bharti Airtel Ltd(Call Option)",
+      "Equity",
+      "Telecom - Services",
+      -0.01
+     ],
+     [
+      "Tech Mahindra Ltd(Call Option)",
+      "Equity",
+      "IT - Software",
+      -0.01
+     ],
+     [
+      "Punjab National Bank(Call Option)",
+      "Equity",
+      "Banks",
+      -0.01
+     ],
+     [
+      "GAIL (India) Ltd(Call Option)",
+      "Equity",
+      "Gas",
+      -0.01
+     ],
+     [
+      "Tata Consultancy Services Ltd(Call Option)",
+      "Equity",
+      "IT - Software",
+      -0.02
+     ],
+     [
+      "Indian Oil Corporation Ltd(Call Option)",
+      "Equity",
+      "Petroleum Products",
+      -0.02
+     ],
+     [
+      "HCL Technologies Ltd(Call Option)",
+      "Equity",
+      "IT - Software",
+      -0.02
+     ],
+     [
+      "Dr. Reddy's Laboratories Ltd(Call Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      -0.02
+     ],
+     [
+      "Hindustan Zinc Ltd(Call Option)",
+      "Equity",
+      "Non - Ferrous Metals",
+      -0.02
+     ],
+     [
+      "Bandhan Bank Ltd(Call Option)",
+      "Equity",
+      "Banks",
+      -0.02
+     ],
+     [
+      "HDFC Asset Management Co Ltd(Call Option)",
+      "Equity",
+      "Capital Markets",
+      -0.02
+     ],
+     [
+      "Tata Elxsi Ltd(Call Option)",
+      "Equity",
+      "IT - Software",
+      -0.02
+     ],
+     [
+      "Cummins India Ltd(Call Option)",
+      "Equity",
+      "Industrial Products",
+      -0.02
+     ],
+     [
+      "SBI Cards and Payment Services Ltd(Call Option)",
+      "Equity",
+      "Finance",
+      -0.02
+     ],
+     [
+      "Canara Bank(Call Option)",
+      "Equity",
+      "Banks",
+      -0.02
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd(Call Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      -0.03
+     ],
+     [
+      "Britannia Industries Ltd(Call Option)",
+      "Equity",
+      "Food Products",
+      -0.03
+     ],
+     [
+      "Bank of Baroda(Call Option)",
+      "Equity",
+      "Banks",
+      -0.03
+     ],
+     [
+      "Ashok Leyland Ltd(Call Option)",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      -0.03
+     ],
+     [
+      "One 97 Communications Ltd(Call Option)",
+      "Equity",
+      "Financial Technology (Fintech)",
+      -0.03
+     ],
+     [
+      "Lupin Ltd(Call Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      -0.03
+     ],
+     [
+      "Manappuram Finance Ltd(Call Option)",
+      "Equity",
+      "Finance",
+      -0.04
+     ],
+     [
+      "Adani Ports and Special Economic Zone Ltd(Call Option)",
+      "Equity",
+      "Transport Infrastructure",
+      -0.04
+     ],
+     [
+      "Wipro Ltd(Call Option)",
+      "Equity",
+      "IT - Software",
+      -0.04
+     ],
+     [
+      "Laurus Labs Ltd(Call Option)",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      -0.07
+     ]
+    ],
+    "sectors": [],
+    "top10": 32.15,
+    "top5": 19.5
+   },
    "info": {
     "AMC": "Jio BlackRock Mutual Fund",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index (TRI)",
@@ -2664,6 +11819,88 @@
    "aum_cr": 1099.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [
+     [
+      "Equity",
+      64.0
+     ],
+     [
+      "Debt",
+      6.8
+     ],
+     [
+      "Etcd",
+      2.8
+     ]
+    ],
+    "rows": [
+     [
+      "INDUS TOWERS LIMITED",
+      "Equity",
+      "",
+      8.74
+     ],
+     [
+      "ITC LIMITED",
+      "Equity",
+      "",
+      8.69
+     ],
+     [
+      "JIO PLATFORMS LIMITED",
+      "Equity",
+      "",
+      5.99
+     ],
+     [
+      "LIC HOUSING FINANCE LTD",
+      "Equity",
+      "",
+      4.68
+     ],
+     [
+      "LG ELECTRONICS INDIA LIMITED",
+      "Equity",
+      "",
+      3.89
+     ],
+     [
+      "BHARTI AIRTEL LIMITED",
+      "Equity",
+      "",
+      3.84
+     ],
+     [
+      "GLENMARK PHARMACEUTICALS LTD",
+      "Equity",
+      "",
+      3.45
+     ],
+     [
+      "CAPRI GLOBAL CAPITAL LTD CP",
+      "Debt",
+      "AA+",
+      3.11
+     ],
+     [
+      "ESDS SOFTWARE SOLUTION LIMITED",
+      "Equity",
+      "",
+      2.95
+     ],
+     [
+      "GOLD .995 ETCD 04 DEC 2026",
+      "Hybrid",
+      "",
+      2.77
+     ]
+    ],
+    "sectors": [],
+    "top10": 48.11,
+    "top5": 32.0
+   },
    "info": {
     "AMC": "quant Mutual Fund",
     "Benchmark": "40% NSE 500 TRI + 30% CRISIL Short Term Bond Fund Index + 30% iCOMDEX Composite Index.",
@@ -2775,6 +12012,136 @@
    "aum_cr": 1264.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "INDUS TOWERS LIMITED",
+      "Equity",
+      "",
+      9.14
+     ],
+     [
+      "PERSISTENT SYSTEMS LIMITED",
+      "Equity",
+      "",
+      8.96
+     ],
+     [
+      "JIO PLATFORMS LIMITED",
+      "Equity",
+      "",
+      5.69
+     ],
+     [
+      "BHARTI AIRTEL LIMITED",
+      "Equity",
+      "",
+      4.89
+     ],
+     [
+      "GUJARAT THEMIS BIOSYN LTD",
+      "Equity",
+      "",
+      4.31
+     ],
+     [
+      "SONA BLW PRECISION FORGINGS LIMITED",
+      "Equity",
+      "",
+      4.11
+     ],
+     [
+      "ZYDUS LIFESCIENCES LIMITED",
+      "Equity",
+      "",
+      4.08
+     ],
+     [
+      "COLGATE-PALMOLIVE (INDIA) LTD",
+      "Equity",
+      "",
+      3.57
+     ],
+     [
+      "LG ELECTRONICS INDIA LIMITED",
+      "Equity",
+      "",
+      3.51
+     ],
+     [
+      "INDEGENE LIMITED",
+      "Equity",
+      "",
+      3.4
+     ]
+    ],
+    "sectors": [
+     [
+      "Telecom",
+      20.0
+     ],
+     [
+      "Healthcare",
+      19.0
+     ],
+     [
+      "Financial Services",
+      13.0
+     ],
+     [
+      "IT",
+      10.0
+     ],
+     [
+      "Capital Goods",
+      7.0
+     ],
+     [
+      "FMCG",
+      5.0
+     ],
+     [
+      "Auto",
+      4.0
+     ],
+     [
+      "Others",
+      4.0
+     ],
+     [
+      "Consumer Services",
+      4.0
+     ],
+     [
+      "Consumer Durables",
+      3.0
+     ],
+     [
+      "Services",
+      3.0
+     ],
+     [
+      "Construction",
+      3.0
+     ],
+     [
+      "Power",
+      3.0
+     ],
+     [
+      "Metals",
+      2.0
+     ],
+     [
+      "Oil & Gas",
+      1.0
+     ]
+    ],
+    "top10": 51.66,
+    "top5": 33.0
+   },
    "info": {
     "AMC": "quant Mutual Fund",
     "Benchmark": "NIFTY 500 Total Return Index",
@@ -2886,6 +12253,116 @@
    "aum_cr": 1098.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "BHARTI AIRTEL LIMITED",
+      "Equity",
+      "",
+      9.48
+     ],
+     [
+      "INDUS TOWERS LIMITED",
+      "Equity",
+      "",
+      9.11
+     ],
+     [
+      "ITC LIMITED",
+      "Equity",
+      "",
+      8.41
+     ],
+     [
+      "JIO PLATFORMS LIMITED",
+      "Equity",
+      "",
+      6.53
+     ],
+     [
+      "ADANI GREEN ENERGY LIMITED",
+      "Equity",
+      "",
+      5.45
+     ],
+     [
+      "PERSISTENT SYSTEMS LIMITED",
+      "Equity",
+      "",
+      5.36
+     ],
+     [
+      "INDEGENE LIMITED",
+      "Equity",
+      "",
+      4.47
+     ],
+     [
+      "INFO EDGE (INDIA) LTD",
+      "Equity",
+      "",
+      3.93
+     ],
+     [
+      "NATIONAL STOCK EXCHANGE OF INDIA LIMITED",
+      "Equity",
+      "",
+      3.86
+     ],
+     [
+      "LG ELECTRONICS INDIA LIMITED",
+      "Equity",
+      "",
+      3.49
+     ]
+    ],
+    "sectors": [
+     [
+      "Telecom",
+      25.0
+     ],
+     [
+      "Financial Services",
+      15.0
+     ],
+     [
+      "Power",
+      10.0
+     ],
+     [
+      "FMCG",
+      8.0
+     ],
+     [
+      "IT",
+      5.0
+     ],
+     [
+      "Others",
+      4.0
+     ],
+     [
+      "Consumer Durables",
+      3.0
+     ],
+     [
+      "Healthcare",
+      2.0
+     ],
+     [
+      "Oil & Gas",
+      2.0
+     ],
+     [
+      "Services",
+      1.0
+     ]
+    ],
+    "top10": 60.09,
+    "top5": 39.0
+   },
    "info": {
     "AMC": "quant Mutual Fund",
     "Benchmark": "NIFTY 500 Total Return Index",
@@ -2998,6 +12475,88 @@
    "aum_cr": 843.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [
+     [
+      "Equity",
+      64.1
+     ],
+     [
+      "Debt",
+      25.3
+     ],
+     [
+      "INVIT",
+      7.2
+     ]
+    ],
+    "rows": [
+     [
+      "BHARTI AIRTEL LIMITED",
+      "Equity",
+      "",
+      9.34
+     ],
+     [
+      "INDUS TOWERS LIMITED",
+      "Equity",
+      "",
+      8.38
+     ],
+     [
+      "CAPRI GLOBAL CAPITAL LTD CP",
+      "Debt",
+      "AA+",
+      7.54
+     ],
+     [
+      "ICICI BANK LTD CD",
+      "Debt",
+      "AAA",
+      6.92
+     ],
+     [
+      "ITC LIMITED",
+      "Equity",
+      "",
+      6.77
+     ],
+     [
+      "JIO PLATFORMS LIMITED",
+      "Equity",
+      "",
+      6.38
+     ],
+     [
+      "IRB INVIT FUND (INVIT)",
+      "Hybrid",
+      "",
+      5.24
+     ],
+     [
+      "91 DAYS TREASURY BILL",
+      "Debt",
+      "Sovereign",
+      4.7
+     ],
+     [
+      "ESDS SOFTWARE SOLUTION LIMITED",
+      "Equity",
+      "",
+      3.86
+     ],
+     [
+      "MONEYVIEW LIMITED",
+      "Equity",
+      "",
+      3.12
+     ]
+    ],
+    "sectors": [],
+    "top10": 62.25,
+    "top5": 39.0
+   },
    "info": {
     "AMC": "quant Mutual Fund",
     "Benchmark": "NIFTY 50 HYBRID COMPOSITE DEBT 50:50 INDEX",
@@ -3112,6 +12671,88 @@
    "aum_cr": 72.0,
    "aum_date": "30 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "ZYDUS LIFESCIENCES LIMITED",
+      "Equity",
+      "",
+      9.56
+     ],
+     [
+      "JIO PLATFORMS LIMITED",
+      "Equity",
+      "",
+      9.48
+     ],
+     [
+      "DIVI’S LABORATORIES LIMITED",
+      "Equity",
+      "",
+      9.35
+     ],
+     [
+      "ITC LIMITED",
+      "Equity",
+      "",
+      9.35
+     ],
+     [
+      "BHARTI AIRTEL LIMITED",
+      "Equity",
+      "",
+      9.3
+     ],
+     [
+      "INDUS TOWERS LIMITED",
+      "Equity",
+      "",
+      9.17
+     ],
+     [
+      "AUROBINDO PHARMA LIMITED",
+      "Equity",
+      "",
+      6.28
+     ],
+     [
+      "GLENMARK PHARMACEUTICALS LTD",
+      "Equity",
+      "",
+      4.77
+     ],
+     [
+      "GUJARAT THEMIS BIOSYN LTD",
+      "Equity",
+      "",
+      4.69
+     ],
+     [
+      "INDEGENE LIMITED",
+      "Equity",
+      "",
+      1.58
+     ]
+    ],
+    "sectors": [
+     [
+      "Healthcare",
+      36.0
+     ],
+     [
+      "Telecom",
+      28.0
+     ],
+     [
+      "FMCG",
+      9.0
+     ]
+    ],
+    "top10": 73.53,
+    "top5": 47.0
+   },
    "info": {
     "AMC": "quant Mutual Fund",
     "Benchmark": "NIFTY 500 Total Return Index (TRI)",
@@ -3223,6 +12864,572 @@
    "aum_cr": 1781.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Equity Arbitrage",
+      26.1
+     ],
+     [
+      "High Yielding Ncds",
+      18.8
+     ],
+     [
+      "Invits",
+      14.1
+     ],
+     [
+      "Hsbc Money Market Fund For Margin Money And Treps",
+      12.3
+     ],
+     [
+      "Liquid Fixed Income",
+      9.6
+     ],
+     [
+      "Retail Loan Securitisation Ptcs",
+      9.6
+     ],
+     [
+      "Reits",
+      9.5
+     ]
+    ],
+    "rows": [
+     [
+      "HSBC Money Market Fund - Direct Growth",
+      "Hybrid",
+      "",
+      6.48
+     ],
+     [
+      "TREPS *",
+      "Hybrid",
+      "",
+      6.14
+     ],
+     [
+      "Capital Infra Trust InvIT",
+      "Hybrid",
+      "",
+      4.35
+     ],
+     [
+      "GMR Airports Limited",
+      "Debt",
+      "CRISIL AA-",
+      3.99
+     ],
+     [
+      "Oxyzo Financial Services Pvt Limited",
+      "Debt",
+      "ICRA A+",
+      3.98
+     ],
+     [
+      "Cube Highway Trust",
+      "Hybrid",
+      "",
+      3.82
+     ],
+     [
+      "Incred Financial Services Ltd",
+      "Debt",
+      "CRISIL AA-",
+      3.35
+     ],
+     [
+      "Mindspace Business Parks REIT",
+      "Hybrid",
+      "",
+      3.03
+     ],
+     [
+      "IRB InvIT Fund",
+      "Hybrid",
+      "",
+      3.02
+     ],
+     [
+      "Knowledge Realty Trust",
+      "Hybrid",
+      "",
+      2.9
+     ],
+     [
+      "ICICI Bank Limited",
+      "Equity",
+      "Banks",
+      2.85
+     ],
+     [
+      "REC Limited",
+      "Debt",
+      "ICRA AAA",
+      2.85
+     ],
+     [
+      "NABARD",
+      "Debt",
+      "CRISIL AAA",
+      2.79
+     ],
+     [
+      "MUTHOOT HOUSING FINANCE",
+      "Debt",
+      "CRISIL AA-",
+      2.79
+     ],
+     [
+      "TRIUMPH COMPOSITES PVT LTD",
+      "Debt",
+      "IND AA-",
+      2.77
+     ],
+     [
+      "Liquid Gold Series 24 (Pool of Gold Loansoriginated by IIFL Finance Ltd.)",
+      "Debt",
+      "CRISIL A(SO)",
+      2.76
+     ],
+     [
+      "Indigo 053 (Pool of retail loans originated byEarlsalary Services Pvt. Ltd.)",
+      "Debt",
+      "CARE AA(SO)",
+      2.42
+     ],
+     [
+      "Cedric 07 2026 (Pool of retail loans originated by Earlsalary Services Pvt. Ltd.)",
+      "Debt",
+      "CRISIL AA(SO)",
+      2.25
+     ],
+     [
+      "ARIEL TRUST 2026 (Pool of hypothecatedloans originated by Aye Finance Ltd.)",
+      "Debt",
+      "IND AA+(SO)",
+      2.14
+     ],
+     [
+      "Krazybee Services Limited",
+      "Debt",
+      "CARE A+",
+      2.1
+     ],
+     [
+      "Embassy Office Parks REIT",
+      "Hybrid",
+      "",
+      2.1
+     ],
+     [
+      "LIC Housing Finance Limited",
+      "Debt",
+      "CRISIL AAA",
+      1.97
+     ],
+     [
+      "Bharat Electronics Limited",
+      "Equity",
+      "Aerospace & Defense",
+      1.83
+     ],
+     [
+      "Reliance Industries Limited",
+      "Equity",
+      "Petroleum Products",
+      1.69
+     ],
+     [
+      "Steel Authority of India Limited",
+      "Equity",
+      "Ferrous Metals",
+      1.57
+     ],
+     [
+      "Indus Towers Limited",
+      "Equity",
+      "Telecom - Services",
+      1.53
+     ],
+     [
+      "Raajmarg Infra Investment Trust",
+      "Hybrid",
+      "",
+      1.47
+     ],
+     [
+      "Bagmane Prime Office REIT",
+      "Hybrid",
+      "",
+      1.46
+     ],
+     [
+      "Canara Bank",
+      "Equity",
+      "Banks",
+      1.45
+     ],
+     [
+      "SIDBI",
+      "Debt",
+      "CRISIL AAA",
+      1.42
+     ],
+     [
+      "National Highways Infra Trust",
+      "Hybrid",
+      "",
+      1.42
+     ],
+     [
+      "HDFC Bank Limited",
+      "Equity",
+      "Banks",
+      1.35
+     ],
+     [
+      "Godrej Properties Limited",
+      "Equity",
+      "Realty",
+      1.21
+     ],
+     [
+      "TVS Motor Company Limited",
+      "Equity",
+      "Automobiles",
+      1.06
+     ],
+     [
+      "Bharti Airtel Limited",
+      "Equity",
+      "Telecom - Services",
+      1.01
+     ],
+     [
+      "Bajaj Finance Limited",
+      "Equity",
+      "Finance",
+      0.98
+     ],
+     [
+      "Adani Power Limited",
+      "Equity",
+      "Power",
+      0.86
+     ],
+     [
+      "IndusInd Bank Limited",
+      "Equity",
+      "Banks",
+      0.86
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "Banks",
+      0.72
+     ],
+     [
+      "Adani Energy Solutions Limited",
+      "Equity",
+      "Power",
+      0.58
+     ],
+     [
+      "7.06% GOI - 10-Apr-2028",
+      "Debt",
+      "Sovereign",
+      0.57
+     ],
+     [
+      "Tata Steel Limited",
+      "Equity",
+      "Ferrous Metals",
+      0.54
+     ],
+     [
+      "Indian Energy Exchange Limited",
+      "Equity",
+      "Capital Markets",
+      0.43
+     ],
+     [
+      "Hindustan Zinc Limited",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.41
+     ],
+     [
+      "Hindustan Petroleum Corporation Limited",
+      "Equity",
+      "Petroleum Products",
+      0.36
+     ],
+     [
+      "One 97 Communications Limited",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.33
+     ],
+     [
+      "Mahindra & Mahindra Limited",
+      "Equity",
+      "Automobiles",
+      0.29
+     ],
+     [
+      "JSW Steel Limited",
+      "Equity",
+      "Ferrous Metals",
+      0.29
+     ],
+     [
+      "KALYAN JEWELLERS INDIA LIMITED",
+      "Equity",
+      "Consumer Durables",
+      0.26
+     ],
+     [
+      "Varun Beverages Limited",
+      "Equity",
+      "Beverages",
+      0.25
+     ],
+     [
+      "Container Corporation of India Limited",
+      "Equity",
+      "Transport Services",
+      0.24
+     ],
+     [
+      "Dabur India Limited",
+      "Equity",
+      "Personal Products",
+      0.23
+     ],
+     [
+      "Bank of India",
+      "Equity",
+      "Banks",
+      0.21
+     ],
+     [
+      "Crompton Greaves Consumer Electrical Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.2
+     ],
+     [
+      "Bajaj Finserv Limited",
+      "Equity",
+      "Finance",
+      0.2
+     ],
+     [
+      "PB Fintech Limited",
+      "Equity",
+      "Financial Technology (Fintech)",
+      0.2
+     ],
+     [
+      "Manappuram Finance Limited",
+      "Equity",
+      "Finance",
+      0.19
+     ],
+     [
+      "Jio Financial Services Limited",
+      "Equity",
+      "Finance",
+      0.19
+     ],
+     [
+      "Bandhan Bank Limited",
+      "Equity",
+      "Banks",
+      0.17
+     ],
+     [
+      "The Federal Bank Limited",
+      "Equity",
+      "Banks",
+      0.17
+     ],
+     [
+      "Punjab National Bank",
+      "Equity",
+      "Banks",
+      0.17
+     ],
+     [
+      "Biocon Limited",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.13
+     ],
+     [
+      "The Indian Hotels Company Limited",
+      "Equity",
+      "Leisure Services",
+      0.11
+     ],
+     [
+      "Ambuja Cements Limited",
+      "Equity",
+      "Cement & Cement Products",
+      0.11
+     ],
+     [
+      "Eicher Motors Limited",
+      "Equity",
+      "Automobiles",
+      0.1
+     ],
+     [
+      "Aurobindo Pharma Limited",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.09
+     ],
+     [
+      "Sun Pharmaceutical Industries Limited",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.09
+     ],
+     [
+      "HDFC Asset Management Company Limited",
+      "Equity",
+      "Capital Markets",
+      0.09
+     ],
+     [
+      "Adani Port & Special Economic Zone Ltd",
+      "Equity",
+      "Transport Infrastructure",
+      0.07
+     ],
+     [
+      "Cipla Limited",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.05
+     ],
+     [
+      "ITC Limited",
+      "Equity",
+      "Diversified FMCG",
+      0.05
+     ],
+     [
+      "Divi's Laboratories Limited",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.04
+     ],
+     [
+      "Ashok Leyland Limited",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      0.04
+     ],
+     [
+      "Maruti Suzuki India Limited",
+      "Equity",
+      "Automobiles",
+      0.04
+     ],
+     [
+      "Axis Bank Limited",
+      "Equity",
+      "Banks",
+      0.03
+     ],
+     [
+      "Godrej Consumer Products Limited",
+      "Equity",
+      "Personal Products",
+      0.03
+     ],
+     [
+      "NTPC Limited",
+      "Equity",
+      "Power",
+      0.03
+     ],
+     [
+      "Vodafone Idea Limited",
+      "Equity",
+      "Telecom - Services",
+      0.02
+     ],
+     [
+      "Kotak Mahindra Bank Limited",
+      "Equity",
+      "Banks",
+      0.02
+     ],
+     [
+      "Bharat Heavy Electricals Limited",
+      "Equity",
+      "Electrical Equipment",
+      0.01
+     ],
+     [
+      "Marico Limited",
+      "Equity",
+      "Agricultural Food & other Products",
+      0.01
+     ],
+     [
+      "Coal India Limited",
+      "Equity",
+      "Consumable Fuels",
+      0.01
+     ],
+     [
+      "Vedanta Limited",
+      "Equity",
+      "Diversified Metals",
+      0.01
+     ],
+     [
+      "Apollo Hospitals Enterprise Limited",
+      "Equity",
+      "Healthcare Services",
+      0.01
+     ],
+     [
+      "SBI Life Insurance Company Limited",
+      "Equity",
+      "Insurance",
+      0.0
+     ],
+     [
+      "National Aluminium Company Limited",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.0
+     ],
+     [
+      "TUBE INVESTMENTS OF INDIA LTD",
+      "Equity",
+      "Auto Components",
+      0.0
+     ],
+     [
+      "Net Current Assets:",
+      "Hybrid",
+      "",
+      -0.41
+     ]
+    ],
+    "sectors": [],
+    "top10": 41.06,
+    "top5": 24.9
+   },
    "info": {
     "AMC": "HSBC Mutual Fund",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
@@ -3335,6 +13542,852 @@
    "aum_cr": 211.0,
    "aum_date": "30 Sept 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "30 Sept 2026",
+    "mix": [],
+    "rows": [
+     [
+      "HDFC Bank Ltd",
+      "Equity",
+      "Banks",
+      4.81
+     ],
+     [
+      "ICICI Bank Ltd",
+      "Equity",
+      "Banks",
+      4.31
+     ],
+     [
+      "Reliance Industries Ltd",
+      "Equity",
+      "Petroleum Products",
+      4.14
+     ],
+     [
+      "Bharti Airtel Ltd",
+      "Equity",
+      "Telecom - Services",
+      2.94
+     ],
+     [
+      "Infosys Ltd",
+      "Equity",
+      "IT - Software",
+      2.55
+     ],
+     [
+      "Larsen & Toubro Ltd",
+      "Equity",
+      "Construction",
+      2.5
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "Banks",
+      2.33
+     ],
+     [
+      "Bajaj Finance Ltd",
+      "Equity",
+      "Finance",
+      1.86
+     ],
+     [
+      "Axis Bank Ltd",
+      "Equity",
+      "Banks",
+      1.83
+     ],
+     [
+      "ITC Ltd",
+      "Equity",
+      "Diversified FMCG",
+      1.75
+     ],
+     [
+      "Tata Consultancy Services Ltd",
+      "Equity",
+      "IT - Software",
+      1.72
+     ],
+     [
+      "Sun Pharmaceutical Industries Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.51
+     ],
+     [
+      "Titan Co Ltd",
+      "Equity",
+      "Consumer Durables",
+      1.44
+     ],
+     [
+      "Tata Motors Ltd",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      1.39
+     ],
+     [
+      "Nestle India Ltd",
+      "Equity",
+      "Food Products",
+      1.37
+     ],
+     [
+      "Laurus Labs Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.36
+     ],
+     [
+      "Adani Power Ltd",
+      "Equity",
+      "Power",
+      1.34
+     ],
+     [
+      "Trent Ltd",
+      "Equity",
+      "Retailing",
+      1.33
+     ],
+     [
+      "Samvardhana Motherson International Ltd",
+      "Equity",
+      "Auto Components",
+      1.3
+     ],
+     [
+      "Bajaj Auto Ltd",
+      "Equity",
+      "Automobiles",
+      1.27
+     ],
+     [
+      "Hero MotoCorp Ltd",
+      "Equity",
+      "Automobiles",
+      1.26
+     ],
+     [
+      "Lupin Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.21
+     ],
+     [
+      "Coal India Ltd",
+      "Equity",
+      "Consumable Fuels",
+      1.2
+     ],
+     [
+      "Aurobindo Pharma Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      1.14
+     ],
+     [
+      "Solar Industries India Ltd",
+      "Equity",
+      "Chemicals & Petrochemicals",
+      1.13
+     ],
+     [
+      "Hindustan Aeronautics Ltd",
+      "Equity",
+      "Aerospace & Defense",
+      1.04
+     ],
+     [
+      "Indian Hotels Co Ltd",
+      "Equity",
+      "Leisure Services",
+      1.04
+     ],
+     [
+      "Welspun Corp Ltd",
+      "Equity",
+      "Industrial Products",
+      1.03
+     ],
+     [
+      "Hindalco Industries Ltd",
+      "Equity",
+      "Non - Ferrous Metals",
+      1.0
+     ],
+     [
+      "Mahindra & Mahindra Ltd",
+      "Equity",
+      "Automobiles",
+      0.99
+     ],
+     [
+      "Apar Industries Ltd",
+      "Equity",
+      "Electrical Equipment",
+      0.99
+     ],
+     [
+      "Steel Authority of India Ltd",
+      "Equity",
+      "Ferrous Metals",
+      0.98
+     ],
+     [
+      "Life Insurance Corporation Of India",
+      "Equity",
+      "Insurance",
+      0.97
+     ],
+     [
+      "Divi's Laboratories Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.97
+     ],
+     [
+      "Bank Of Maharashtra",
+      "Equity",
+      "Banks",
+      0.94
+     ],
+     [
+      "HCL Technologies Ltd",
+      "Equity",
+      "IT - Software",
+      0.87
+     ],
+     [
+      "Great Eastern Shipping Co Ltd",
+      "Equity",
+      "Transport Services",
+      0.84
+     ],
+     [
+      "Radico Khaitan Ltd",
+      "Equity",
+      "Beverages",
+      0.82
+     ],
+     [
+      "Lodha Developers Ltd",
+      "Equity",
+      "Realty",
+      0.82
+     ],
+     [
+      "Eternal Ltd",
+      "Equity",
+      "Retailing",
+      0.82
+     ],
+     [
+      "Power Finance Corporation Ltd",
+      "Equity",
+      "Finance",
+      0.78
+     ],
+     [
+      "Hitachi Energy India Ltd",
+      "Equity",
+      "Electrical Equipment",
+      0.77
+     ],
+     [
+      "Dixon Technologies (India) Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.76
+     ],
+     [
+      "Polycab India Ltd",
+      "Equity",
+      "Industrial Products",
+      0.75
+     ],
+     [
+      "Adani Energy Solutions Ltd",
+      "Equity",
+      "Power",
+      0.75
+     ],
+     [
+      "Punjab National Bank",
+      "Equity",
+      "Banks",
+      0.74
+     ],
+     [
+      "Karur Vysya Bank Ltd",
+      "Equity",
+      "Banks",
+      0.74
+     ],
+     [
+      "Canara Bank",
+      "Equity",
+      "Banks",
+      0.73
+     ],
+     [
+      "Kalpataru Projects International Ltd",
+      "Equity",
+      "Construction",
+      0.73
+     ],
+     [
+      "Aditya Birla Capital Ltd",
+      "Equity",
+      "Finance",
+      0.71
+     ],
+     [
+      "Bharat Electronics Ltd",
+      "Equity",
+      "Aerospace & Defense",
+      0.66
+     ],
+     [
+      "SBI Life Insurance Co Ltd",
+      "Equity",
+      "Insurance",
+      0.66
+     ],
+     [
+      "Vedanta Aluminium Metal Ltd",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.66
+     ],
+     [
+      "Ultratech Cement Ltd",
+      "Equity",
+      "Cement & Cement Products",
+      0.62
+     ],
+     [
+      "Redington Ltd",
+      "Equity",
+      "Commercial Services & Supplies",
+      0.62
+     ],
+     [
+      "Kotak Mahindra Bank Ltd",
+      "Equity",
+      "Banks",
+      0.61
+     ],
+     [
+      "REC Ltd",
+      "Equity",
+      "Finance",
+      0.59
+     ],
+     [
+      "General Insurance Corporation Of India",
+      "Equity",
+      "Insurance",
+      0.57
+     ],
+     [
+      "Dabur India Ltd",
+      "Equity",
+      "Personal Products",
+      0.57
+     ],
+     [
+      "Colgate Palmolive (India) Ltd",
+      "Equity",
+      "Personal Products",
+      0.56
+     ],
+     [
+      "Oracle Financial Services Software Ltd",
+      "Equity",
+      "IT - Software",
+      0.55
+     ],
+     [
+      "Vodafone Idea Ltd",
+      "Equity",
+      "Telecom - Services",
+      0.55
+     ],
+     [
+      "LG Electronics India Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.53
+     ],
+     [
+      "Kajaria Ceramics Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.53
+     ],
+     [
+      "NMDC Ltd",
+      "Equity",
+      "Minerals & Mining",
+      0.53
+     ],
+     [
+      "Anand Rathi Wealth Ltd",
+      "Equity",
+      "Capital Markets",
+      0.52
+     ],
+     [
+      "Multi Commodity Exchange Of India Ltd",
+      "Equity",
+      "Capital Markets",
+      0.52
+     ],
+     [
+      "Elgi Equipments Ltd",
+      "Equity",
+      "Industrial Products",
+      0.5
+     ],
+     [
+      "Bharat Petroleum Corporation Ltd",
+      "Equity",
+      "Petroleum Products",
+      0.5
+     ],
+     [
+      "Apollo Hospitals Enterprise Ltd",
+      "Equity",
+      "Healthcare Services",
+      0.48
+     ],
+     [
+      "Cummins India Ltd",
+      "Equity",
+      "Industrial Products",
+      0.48
+     ],
+     [
+      "Indegene Ltd",
+      "Equity",
+      "Healthcare Services",
+      0.46
+     ],
+     [
+      "Lenskart Solutions Ltd",
+      "Equity",
+      "Retailing",
+      0.46
+     ],
+     [
+      "NLC India Ltd",
+      "Equity",
+      "Power",
+      0.45
+     ],
+     [
+      "Granules India Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.44
+     ],
+     [
+      "Tata Motors Passenger Vehicles Ltd",
+      "Equity",
+      "Automobiles",
+      0.43
+     ],
+     [
+      "LIC Housing Finance Ltd",
+      "Equity",
+      "Finance",
+      0.43
+     ],
+     [
+      "Natco Pharma Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.41
+     ],
+     [
+      "Atul Ltd",
+      "Equity",
+      "Chemicals & Petrochemicals",
+      0.39
+     ],
+     [
+      "Castrol India Ltd",
+      "Equity",
+      "Petroleum Products",
+      0.39
+     ],
+     [
+      "Indus Towers Ltd",
+      "Equity",
+      "Telecom - Services",
+      0.38
+     ],
+     [
+      "Bosch Ltd",
+      "Equity",
+      "Auto Components",
+      0.36
+     ],
+     [
+      "Navin Fluorine International Ltd",
+      "Equity",
+      "Chemicals & Petrochemicals",
+      0.36
+     ],
+     [
+      "Creditaccess Grameen Ltd",
+      "Equity",
+      "Finance",
+      0.35
+     ],
+     [
+      "Honasa Consumer Ltd",
+      "Equity",
+      "Personal Products",
+      0.33
+     ],
+     [
+      "Chennai Petroleum Corporation Ltd",
+      "Equity",
+      "Petroleum Products",
+      0.32
+     ],
+     [
+      "Tata Capital Ltd",
+      "Equity",
+      "Finance",
+      0.29
+     ],
+     [
+      "Vijaya Diagnostic Centre Ltd",
+      "Equity",
+      "Healthcare Services",
+      0.29
+     ],
+     [
+      "ITC Hotels Ltd",
+      "Equity",
+      "Leisure Services",
+      0.26
+     ],
+     [
+      "Indian Oil Corporation Ltd",
+      "Equity",
+      "Petroleum Products",
+      0.26
+     ],
+     [
+      "Tata Steel Ltd",
+      "Equity",
+      "Ferrous Metals",
+      0.25
+     ],
+     [
+      "IIFL Finance Ltd",
+      "Equity",
+      "Finance",
+      0.25
+     ],
+     [
+      "JM Financial Ltd",
+      "Equity",
+      "Finance",
+      0.25
+     ],
+     [
+      "Canara HSBC Life Insurance Co Ltd",
+      "Equity",
+      "Insurance",
+      0.25
+     ],
+     [
+      "Bank of Baroda",
+      "Equity",
+      "Banks",
+      0.24
+     ],
+     [
+      "HDFC Asset Management Co Ltd",
+      "Equity",
+      "Capital Markets",
+      0.24
+     ],
+     [
+      "National Aluminium Co Ltd",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.24
+     ],
+     [
+      "Torrent Power Ltd",
+      "Equity",
+      "Power",
+      0.23
+     ],
+     [
+      "Anthem Biosciences Ltd",
+      "Equity",
+      "Pharmaceuticals & Biotechnology",
+      0.21
+     ],
+     [
+      "Tenneco Clean Air India Ltd",
+      "Equity",
+      "Auto Components",
+      0.2
+     ],
+     [
+      "Asian Paints Ltd",
+      "Equity",
+      "Consumer Durables",
+      0.2
+     ],
+     [
+      "Hindustan Unilever Ltd",
+      "Equity",
+      "Diversified FMCG",
+      0.2
+     ],
+     [
+      "Hindustan Zinc Ltd",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.2
+     ],
+     [
+      "Union Bank Of India",
+      "Equity",
+      "Banks",
+      0.19
+     ],
+     [
+      "Nippon Life India Asset Management Ltd",
+      "Equity",
+      "Capital Markets",
+      0.19
+     ],
+     [
+      "Bajaj Holdings & Investment Ltd",
+      "Equity",
+      "Finance",
+      0.19
+     ],
+     [
+      "HDB Financial Services Ltd",
+      "Equity",
+      "Finance",
+      0.19
+     ],
+     [
+      "Capri Global Capital Ltd",
+      "Equity",
+      "Finance",
+      0.19
+     ],
+     [
+      "Cemindia Projects Ltd",
+      "Equity",
+      "Construction",
+      0.18
+     ],
+     [
+      "Hindustan Copper Ltd",
+      "Equity",
+      "Non - Ferrous Metals",
+      0.17
+     ],
+     [
+      "GSPL Transmission Ltd",
+      "Equity",
+      "Gas",
+      0.03
+     ],
+     [
+      "Tata Consumer Products Ltd",
+      "Equity",
+      "Agricultural, Commercial & Construction Vehicles",
+      0.0
+     ],
+     [
+      "Jindal Steel Ltd",
+      "Equity",
+      "Ferrous Metals",
+      0.0
+     ],
+     [
+      "Britannia Industries Ltd",
+      "Equity",
+      "Food Products",
+      0.0
+     ],
+     [
+      "Oil India Ltd",
+      "Equity",
+      "Gas",
+      0.0
+     ],
+     [
+      "APL Apollo Tubes Ltd",
+      "Equity",
+      "Industrial Products",
+      0.0
+     ]
+    ],
+    "sectors": [
+     [
+      "Banks",
+      17.47
+     ],
+     [
+      "Pharma & Biotech",
+      7.24
+     ],
+     [
+      "Cash & Other Current Assets",
+      6.25
+     ],
+     [
+      "Finance",
+      6.08
+     ],
+     [
+      "IT Software",
+      5.7
+     ],
+     [
+      "Petroleum Products",
+      5.61
+     ],
+     [
+      "Automobiles",
+      3.96
+     ],
+     [
+      "Telecom Services",
+      3.88
+     ],
+     [
+      "Consumer Durables",
+      3.45
+     ],
+     [
+      "Construction",
+      3.41
+     ],
+     [
+      "Power",
+      2.77
+     ],
+     [
+      "Industrial Products",
+      2.77
+     ],
+     [
+      "Retailing",
+      2.61
+     ],
+     [
+      "Insurance",
+      2.45
+     ],
+     [
+      "Non Ferrous Metals",
+      2.27
+     ],
+     [
+      "Diversified FMCG",
+      1.95
+     ],
+     [
+      "Chemicals Petrochemicals",
+      1.88
+     ],
+     [
+      "Auto Components",
+      1.86
+     ],
+     [
+      "Electrical Equipment",
+      1.76
+     ],
+     [
+      "Aerospace Defense",
+      1.69
+     ],
+     [
+      "Capital Markets",
+      1.48
+     ],
+     [
+      "Personal Products",
+      1.46
+     ],
+     [
+      "Agricultural Commercial Construction Vehicles",
+      1.39
+     ],
+     [
+      "Food Products",
+      1.37
+     ],
+     [
+      "Leisure Services",
+      1.3
+     ],
+     [
+      "Healthcare Services",
+      1.24
+     ],
+     [
+      "Ferrous Metals",
+      1.23
+     ],
+     [
+      "Consumable Fuels",
+      1.2
+     ],
+     [
+      "Transport Services",
+      0.84
+     ],
+     [
+      "Realty",
+      0.82
+     ],
+     [
+      "Beverages",
+      0.82
+     ],
+     [
+      "Commercial Services Supplies",
+      0.62
+     ],
+     [
+      "Cement Cement Products",
+      0.62
+     ],
+     [
+      "Minerals Mining",
+      0.53
+     ],
+     [
+      "Gas",
+      0.03
+     ]
+    ],
+    "top10": 29.02,
+    "top5": 18.8
+   },
    "info": {
     "AMC": "Franklin Templeton Mutual Fund",
     "Benchmark": "NIFTY 500 Total Return Index (TRI)",
@@ -3447,6 +14500,7 @@
    "aum_cr": null,
    "aum_date": null,
    "fetched": "2026-12-09",
+   "holdings": null,
    "info": {
     "AMC": "Sundaram Mutual Fund",
     "Benchmark": "Nifty MidSmall Cap 400 TRI",
@@ -3549,6 +14603,7 @@
    "aum_cr": null,
    "aum_date": null,
    "fetched": "2026-12-09",
+   "holdings": null,
    "info": {
     "AMC": "Invesco Mutual Fund",
     "Benchmark": "40% Nifty 500 TRI + 40% CRISIL Short Term Bond Fund Index + 20% iCOMDEX Composite Index",
@@ -3652,6 +14707,75 @@
    "aum_cr": 417.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "ICICI Bank Ltd",
+      "Equity",
+      "",
+      6.51
+     ],
+     [
+      "Bharti Airtel Ltd",
+      "Equity",
+      "",
+      4.06
+     ],
+     [
+      "Manipal Health Enterprises Ltd",
+      "Equity",
+      "",
+      3.37
+     ],
+     [
+      "Eternal Limited",
+      "Equity",
+      "",
+      3.3
+     ],
+     [
+      "Coforge Limited",
+      "Equity",
+      "",
+      3.1
+     ],
+     [
+      "Interglobe Aviation Ltd",
+      "Equity",
+      "",
+      3.01
+     ],
+     [
+      "Indo-MIM Limited",
+      "Equity",
+      "",
+      2.96
+     ],
+     [
+      "Abbott India Ltd",
+      "Equity",
+      "",
+      2.95
+     ],
+     [
+      "Indian Bank",
+      "Equity",
+      "",
+      2.91
+     ],
+     [
+      "Larsen & Toubro Ltd",
+      "Equity",
+      "",
+      2.51
+     ]
+    ],
+    "sectors": [],
+    "top10": 34.68,
+    "top5": 20.3
+   },
    "info": {
     "AMC": "Invesco Mutual Fund",
     "Benchmark": "BSE 500 TRI",
@@ -3761,6 +14885,43 @@
    "aum_cr": 340.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Equity",
+      37.8
+     ],
+     [
+      "Repo",
+      22.6
+     ],
+     [
+      "Money Market Instruments",
+      15.3
+     ],
+     [
+      "Non Convertible Debentures Bonds Zcb",
+      14.6
+     ],
+     [
+      "Invits",
+      9.9
+     ],
+     [
+      "Net Current Assets",
+      -0.2
+     ],
+     [
+      "Government Securities",
+      0.0
+     ]
+    ],
+    "rows": [],
+    "sectors": [],
+    "top10": null,
+    "top5": null
+   },
    "info": {
     "AMC": "Tata Mutual Fund",
     "Benchmark": "35% BSE 200 TRI + 50% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
@@ -3866,6 +15027,100 @@
    "aum_cr": 341.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Equity",
+      84.3
+     ],
+     [
+      "Money Market Instruments",
+      11.7
+     ],
+     [
+      "Repo",
+      2.5
+     ],
+     [
+      "Net Current Assets",
+      1.5
+     ],
+     [
+      "Government Securities",
+      0.0
+     ],
+     [
+      "Non Convertible Debentures Bonds Zcb",
+      0.0
+     ]
+    ],
+    "rows": [
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      5.18
+     ],
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "",
+      3.07
+     ],
+     [
+      "Axis Bank Ltd.",
+      "Equity",
+      "",
+      3.03
+     ],
+     [
+      "NTPC Ltd.",
+      "Equity",
+      "",
+      2.97
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "",
+      2.67
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "",
+      2.6
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "",
+      2.56
+     ],
+     [
+      "Infosys Ltd.",
+      "Equity",
+      "",
+      2.08
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "",
+      1.97
+     ],
+     [
+      "Abbott India Ltd.",
+      "Equity",
+      "",
+      1.95
+     ]
+    ],
+    "sectors": [],
+    "top10": 28.08,
+    "top5": 16.9
+   },
    "info": {
     "AMC": "Tata Mutual Fund",
     "Benchmark": "NIFTY 500 TRI",
@@ -3977,6 +15232,104 @@
    "aum_cr": 522.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [
+     [
+      "Equity",
+      55.7
+     ],
+     [
+      "Non Convertible Debentures Bonds Zcb",
+      20.9
+     ],
+     [
+      "Money Market Instruments",
+      9.5
+     ],
+     [
+      "Repo",
+      4.9
+     ],
+     [
+      "Government Securities Sdls",
+      3.8
+     ],
+     [
+      "Net Current Assets",
+      3.4
+     ],
+     [
+      "Reits",
+      1.8
+     ]
+    ],
+    "rows": [
+     [
+      "ICICI Bank Ltd.",
+      "Equity",
+      "",
+      4.82
+     ],
+     [
+      "HDFC Bank Ltd.",
+      "Equity",
+      "",
+      4.38
+     ],
+     [
+      "Bharti Airtel Ltd.",
+      "Equity",
+      "",
+      3.4
+     ],
+     [
+      "Mahindra & Mahindra Ltd.",
+      "Equity",
+      "",
+      3.0
+     ],
+     [
+      "Reliance Industries Ltd.",
+      "Equity",
+      "",
+      2.68
+     ],
+     [
+      "Larsen & Toubro Ltd.",
+      "Equity",
+      "",
+      2.67
+     ],
+     [
+      "Life Insurance Corporation of India",
+      "Equity",
+      "",
+      2.13
+     ],
+     [
+      "State Bank of India",
+      "Equity",
+      "",
+      2.03
+     ],
+     [
+      "NTPC Ltd.",
+      "Equity",
+      "",
+      2.0
+     ],
+     [
+      "Tonbo Imaging India Ltd.",
+      "Equity",
+      "",
+      1.79
+     ]
+    ],
+    "sectors": [],
+    "top10": 28.9,
+    "top5": 18.3
+   },
    "info": {
     "AMC": "Tata Mutual Fund",
     "Benchmark": "CRISIL Hybrid 50+50 - Moderate Index (TRI)",
@@ -4090,6 +15443,168 @@
    "aum_cr": 79.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Zetwerk Manufacturing Business Limited",
+      "Equity",
+      "",
+      7.54
+     ],
+     [
+      "HDFC Bank Limited",
+      "Equity",
+      "",
+      4.75
+     ],
+     [
+      "Dixon Technologies (India) Ltd.",
+      "Equity",
+      "",
+      4.19
+     ],
+     [
+      "ITC Hotels Limited",
+      "Equity",
+      "",
+      3.18
+     ],
+     [
+      "Syngene International Limited",
+      "Equity",
+      "",
+      3.01
+     ],
+     [
+      "Amber Enterprises India Ltd",
+      "Equity",
+      "",
+      2.98
+     ],
+     [
+      "Lemon Tree Hotels Limited",
+      "Equity",
+      "",
+      2.65
+     ],
+     [
+      "Niva Bupa Health Insurance Company Ltd",
+      "Equity",
+      "",
+      2.65
+     ],
+     [
+      "Balkrishna Industries Limited",
+      "Equity",
+      "",
+      2.63
+     ],
+     [
+      "Bharat Heavy Electricals Limited",
+      "Equity",
+      "",
+      2.6
+     ],
+     [
+      "Crompton Greaves Consumer Elec Ltd",
+      "Equity",
+      "",
+      2.54
+     ],
+     [
+      "Godrej Consumer Products Limited",
+      "Equity",
+      "",
+      0.51
+     ]
+    ],
+    "sectors": [
+     [
+      "Consumer Durables",
+      12.44
+     ],
+     [
+      "Industrial Manufacturing",
+      9.2
+     ],
+     [
+      "Auto Components",
+      8.96
+     ],
+     [
+      "Leisure Services",
+      8.36
+     ],
+     [
+      "Insurance",
+      7.21
+     ],
+     [
+      "Chemicals Petrochemicals",
+      7.11
+     ],
+     [
+      "Others",
+      5.21
+     ],
+     [
+      "Banks",
+      4.75
+     ],
+     [
+      "Industrial Products",
+      4.34
+     ],
+     [
+      "Pharma & Biotech",
+      4.24
+     ],
+     [
+      "Cement Cement Products",
+      3.59
+     ],
+     [
+      "Transport Services",
+      3.34
+     ],
+     [
+      "Healthcare Services",
+      3.01
+     ],
+     [
+      "Fertilizers Agrochemicals",
+      2.48
+     ],
+     [
+      "Retailing",
+      2.27
+     ],
+     [
+      "Electrical Equipment",
+      1.97
+     ],
+     [
+      "Capital Markets",
+      1.86
+     ],
+     [
+      "Agricultural Commercial Construction Vehicles",
+      1.26
+     ],
+     [
+      "Personal Products",
+      1.09
+     ],
+     [
+      "Finance",
+      1.07
+     ]
+    ],
+    "top10": 36.18,
+    "top5": 22.7
+   },
    "info": {
     "AMC": "The Wealth Company Mutual Fund",
     "Benchmark": "Nifty 500 TRI",
@@ -4201,6 +15716,182 @@
    "aum_cr": 42.0,
    "aum_date": "31 Oct 2026",
    "fetched": "2026-12-09",
+   "holdings": {
+    "asof": "31 Oct 2026",
+    "mix": [],
+    "rows": [
+     [
+      "Zetwerk Manufacturing Business Limited",
+      "Equity",
+      "",
+      7.64
+     ],
+     [
+      "HDFC Bank Limited",
+      "Equity",
+      "",
+      5.72
+     ],
+     [
+      "Dixon Technologies (India) Ltd.",
+      "Equity",
+      "",
+      5.19
+     ],
+     [
+      "Life Insurance Corporation Of India",
+      "Equity",
+      "",
+      4.52
+     ],
+     [
+      "Larsen & Toubro Limited",
+      "Equity",
+      "",
+      3.47
+     ],
+     [
+      "ITC Hotels Limited",
+      "Equity",
+      "",
+      3.16
+     ],
+     [
+      "Amber Enterprises India Ltd",
+      "Equity",
+      "",
+      3.11
+     ],
+     [
+      "Bharat Electronics Ltd",
+      "Equity",
+      "",
+      2.62
+     ],
+     [
+      "Reliance Industries Limited",
+      "Equity",
+      "",
+      2.53
+     ],
+     [
+      "Niva Bupa Health Insurance Company Ltd",
+      "Equity",
+      "",
+      2.51
+     ],
+     [
+      "Godrej Consumer Products Limited",
+      "Equity",
+      "",
+      0.95
+     ]
+    ],
+    "sectors": [
+     [
+      "Consumer Durables",
+      12.35
+     ],
+     [
+      "Insurance",
+      9.82
+     ],
+     [
+      "Industrial Manufacturing",
+      7.64
+     ],
+     [
+      "Leisure Services",
+      6.88
+     ],
+     [
+      "Auto Components",
+      6.33
+     ],
+     [
+      "Chemicals Petrochemicals",
+      6.21
+     ],
+     [
+      "Banks",
+      5.72
+     ],
+     [
+      "Cement Cement Products",
+      4.36
+     ],
+     [
+      "Automobiles",
+      4.16
+     ],
+     [
+      "Construction",
+      3.47
+     ],
+     [
+      "Industrial Products",
+      2.91
+     ],
+     [
+      "Transport Services",
+      2.78
+     ],
+     [
+      "Aerospace Defense",
+      2.62
+     ],
+     [
+      "Petroleum Products",
+      2.53
+     ],
+     [
+      "Fertilizers Agrochemicals",
+      2.13
+     ],
+     [
+      "Healthcare Services",
+      2.09
+     ],
+     [
+      "Others",
+      2.09
+     ],
+     [
+      "Diversified FMCG",
+      2.01
+     ],
+     [
+      "Power",
+      1.95
+     ],
+     [
+      "Fintech",
+      1.59
+     ],
+     [
+      "Electrical Equipment",
+      1.47
+     ],
+     [
+      "Retailing",
+      1.23
+     ],
+     [
+      "Pharma & Biotech",
+      1.21
+     ],
+     [
+      "Non Ferrous Metals",
+      1.04
+     ],
+     [
+      "Capital Markets",
+      1.01
+     ]
+    ],
+    "top10": 40.47,
+    "top5": 26.5
+   },
    "info": {
     "AMC": "The Wealth Company Mutual Fund",
     "Benchmark": "NIFTY 500 Total Return Index (TRI)",
