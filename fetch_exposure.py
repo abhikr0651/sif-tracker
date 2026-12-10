@@ -119,11 +119,25 @@ def refresh_disclosed(log=print, today=None):
 
 
 # ------------------------------------------------------------------ estimated (beta from NAVs)
+def _yahoo(symbol):
+    """Yahoo chart API, trying both hosts with backoff (it rate-limits shared CI addresses)."""
+    import time
+    err = None
+    for attempt, host in enumerate(["query1", "query2", "query1", "query2"]):
+        if attempt:
+            time.sleep(10 * attempt)
+        try:
+            return json.loads(_get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{symbol}?range=1y&interval=1d", 30))
+        except Exception as e:
+            err = e
+    raise err
+
+
 def refresh_index(log=print):
     """Nifty 500 daily closes {YYYY-MM-DD: close}, merged into the cached copy."""
     hist = _load(INDEX_STORE, {})
     try:
-        raw = json.loads(_get("https://query1.finance.yahoo.com/v8/finance/chart/%5ECRSLDX?range=1y&interval=1d", 30))
+        raw = _yahoo("%5ECRSLDX")
         res = raw["chart"]["result"][0]
         ts, closes = res["timestamp"], res["indicators"]["quote"][0]["close"]
         added = 0
