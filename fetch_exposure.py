@@ -123,7 +123,7 @@ def _yahoo(symbol):
     """Yahoo chart API, trying both hosts with backoff (it rate-limits shared CI addresses)."""
     import time
     err = None
-    for attempt, host in enumerate(["query1", "query2", "query1", "query2"]):
+    for attempt, host in enumerate(["query1", "query2"]):
         if attempt:
             time.sleep(10 * attempt)
         try:
@@ -151,7 +151,29 @@ def refresh_index(log=print):
         _save(INDEX_STORE, dict(sorted(hist.items())))
         log(f"  Nifty 500 history: {len(hist)} days ({added} new/updated)")
     except Exception as e:
-        log(f"  Nifty 500 history: fetch failed, using saved copy ({str(e)[:60]})")
+        log(f"  Nifty 500 history: Yahoo failed ({str(e)[:40]}), trying NSE daily files")
+    # NSE's daily index-close file fills any recent gap (Yahoo rate-limits CI servers).
+    filled = 0
+    today = date.today()
+    for back in range(0, 15):
+        d = today - timedelta(days=back)
+        if d.weekday() >= 5 or d.isoformat() in hist:
+            continue
+        try:
+            txt = _get(f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{d.strftime('%d%m%Y')}.csv", 20).decode("utf-8", "ignore")
+        except Exception:
+            continue  # holiday, not published yet, or blocked
+        for line in txt.splitlines():
+            parts = line.split(",")
+            if parts and parts[0].strip().lower() == "nifty 500" and len(parts) > 5:
+                try:
+                    hist[d.isoformat()] = round(float(parts[5]), 2)
+                    filled += 1
+                except ValueError:
+                    pass
+    if filled:
+        _save(INDEX_STORE, dict(sorted(hist.items())))
+    log(f"  Nifty 500 history: {len(hist)} days, latest {max(hist) if hist else '-'} ({filled} from NSE)")
     return hist
 
 
