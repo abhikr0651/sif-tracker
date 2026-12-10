@@ -358,8 +358,31 @@ def write_workbook(path, ctx):
         st.cell(row=rr, column=1).font = F_BOLD
     st.freeze_panes = "B5"
 
+    # ------------------------------------------------------------- Holdings
+    hs = wb.create_sheet("Holdings", 4)
+    _title(hs, "Portfolio holdings",
+           "Latest month-end portfolio disclosed by each AMC. Some AMCs disclose only their top 10 holdings. "
+           "Negative weights are short positions. Use the filters to look up a stock across funds.")
+    hrows = []
+    for f in sorted(funds, key=lambda x: (corder.index(x["category"]) if x["category"] in corder else 99, x["brand"])):
+        h = f.get("holdings")
+        if not h:
+            hrows.append({"name": f["name"], "category": f["category"], "asof": "", "hold": "Portfolio not yet published"})
+            continue
+        for r in h["rows"]:
+            hrows.append({"name": f["name"], "category": f["category"], "asof": h["asof"], "hold": r[0], "cls": r[1],
+                          "sec": r[2], "w": r[3] / 100, "pos": "Short" if r[3] < 0 else "Long"})
+        if not h["rows"]:
+            for n, v in (h.get("mix") or h.get("sectors") or []):
+                hrows.append({"name": f["name"], "category": f["category"], "asof": h["asof"], "hold": f"{n} (asset mix; holdings not disclosed)", "w": v / 100})
+    hcols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Portfolio as on", "asof", None),
+             ("Holding", "hold", None), ("Asset class", "cls", None), ("Sector / rating", "sec", None),
+             ("Weight", "w", "0.00%"), ("Long / short", "pos", None)]
+    _table(hs, 4, hcols, hrows, [40, 26, 14, 44, 12, 34, 10, 11])
+    hs.freeze_panes = "B5"
+
     for s in wb.worksheets:
-        s.sheet_properties.tabColor = NAVY if s.title in ("Summary", "Performance", "Allocation", "Strategy") else GOLD
+        s.sheet_properties.tabColor = NAVY if s.title in ("Summary", "Performance", "Allocation", "Strategy", "Holdings") else GOLD
         s.page_setup.orientation = "landscape"
         s.page_setup.fitToWidth = 1
         s.page_setup.fitToHeight = 0

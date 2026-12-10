@@ -86,6 +86,10 @@ dd{margin:0;padding:1.5mm 0;border-top:.25mm solid #DDDEE6;font-size:7.9pt;color
 .expo{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm;margin-top:2mm}
 .expo div{background:#F3F3F8;padding:1.6mm 2.2mm}.expo b{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:13pt;font-weight:400;color:#2E3192}
 .expo small{font-size:6.3pt;color:#6B6D7C;line-height:1.3;display:block}
+.hcols{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}
+.hr{display:flex;justify-content:space-between;gap:2mm;font-size:7.4pt;padding:.9mm 0;border-bottom:.25mm solid #ECECF2}
+.hr span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+h3 .asof{font-family:Inter,Arial,sans-serif;font-size:7pt;color:#7C7E8C;margin-left:2mm;letter-spacing:.02em}
 .tax{background:#F5ECE0;border-left:1mm solid #CF9C51;padding:2.2mm 3mm;margin-top:2.6mm}
 .tax .h{font-family:'Source Serif 4',Georgia,serif;font-size:11pt;color:#2E3192;margin-bottom:1mm}
 .tax p{margin:.7mm 0;font-size:7.4pt;color:#3D3F50;line-height:1.4}.tax p b{color:#1B1C2E;font-weight:600}
@@ -201,6 +205,24 @@ def page_html(f, peers, tax, ctx):
                     f'<p><b>Short-term:</b> {e(reg["stcg"])}</p><p><b>Long-term:</b> {e(reg["ltcg"])}</p>'
                     f'<p class="n">{e(reg["note"])} Basis: {e(tax[f["slug"]].get("basis"))}. {e(tax.get("_common"))}</p></div>')
 
+    # portfolio: top 10 holdings in two columns + largest sectors / asset mix
+    port = ""
+    h = f.get("holdings")
+    if h:
+        top = [r for r in h["rows"] if r[3] > 0][:10]
+        cell = lambda r: f'<div class="hr"><span>{e(r[0])}</span><span class="rg">{r[3]:.2f}%</span></div>'
+        half = (len(top) + 1) // 2
+        hold = (f'<div class="hcols"><div>{"".join(cell(r) for r in top[:half])}</div><div>{"".join(cell(r) for r in top[half:])}</div></div>'
+                if top else '<div class="hr"><span class="na">Holdings not disclosed</span></div>')
+        secs = (h.get("sectors") or h.get("mix") or [])[:6]
+        mx = max([abs(v) for _, v in secs] or [1])
+        sec = "".join(f'<div class="sl"><span>{e(n)}</span><div class="trk"><i style="left:0;width:{abs(v) / mx * 100:.0f}%{";background:#B3261E" if v < 0 else ""}"></i></div><span class="rg">{v:.1f}%</span></div>' for n, v in secs)
+        stats = " · ".join(x for x in [f"{h['n']} holdings" if h.get("n") else "", f"{h['shorts']} short" if h.get("shorts") else "",
+                                        f"top 10 = {h['top10']:.1f}%" if h.get("top10") is not None else ""] if x)
+        port = (f'<h3>Portfolio <span class="asof">as on {e(h["asof"])}{" · " + stats if stats else ""}</span></h3>'
+                f'<div class="cols"><div><div class="lbl">Top 10 holdings · % of net assets</div>{hold}</div>'
+                f'<div><div class="lbl">{"Largest sectors" if h.get("sectors") else "Asset mix"}</div>{sec or "<span class=na>–</span>"}</div></div>')
+
     lead = e(p.get("engine") or f.get("objective"))
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>{e(f['name'])}</title><style>{CSS.replace('__FONTS__', fonts)}</style></head>
 <body><div class="page"><div class="topbar"></div>
@@ -213,6 +235,7 @@ def page_html(f, peers, tax, ctx):
 <h3>Performance</h3>{perf}
 <div class="cols"><div><h3>Strategy</h3><dl>{strat}</dl></div>
 <div><h3>Strategic allocation</h3><div class="lbl">{e(basis)} · % of net assets</div>{sl}{expo}{tax_html}</div></div>
+{port}
 </div></div>
 <div class="foot"><div class="disc"><b>Disclaimer</b>{e(DISCLAIMER)} {e(COMPANY)}</div>
 <div class="risk">Investments are subject to market risks. Read all scheme-related documents carefully.</div>
