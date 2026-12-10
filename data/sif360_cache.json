@@ -4318,12 +4318,12 @@
      "label": "BSE 500",
      "metrics": {
       "latestDate": "2026-12-10",
-      "latestNav": "38112.56",
-      "r1d": 0.24,
-      "r1m": 3.36,
-      "r1w": 1.33,
-      "r3m": 6.54,
-      "r6m": 7.84,
+      "latestNav": "37980.24",
+      "r1d": -0.11,
+      "r1m": 3,
+      "r1w": 0.98,
+      "r3m": 6.17,
+      "r6m": 7.46,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -4333,12 +4333,12 @@
      "label": "NIFTY 50",
      "metrics": {
       "latestDate": "2026-12-10",
-      "latestNav": "25905.05",
-      "r1d": -0.22,
-      "r1m": 3.44,
-      "r1w": 1,
-      "r3m": 10.71,
-      "r6m": 9.66,
+      "latestNav": "25868.60",
+      "r1d": -0.36,
+      "r1m": 3.29,
+      "r1w": 0.86,
+      "r3m": 10.56,
+      "r6m": 9.51,
       "si": null
      },
      "subtitle": "Broad Market Index"
