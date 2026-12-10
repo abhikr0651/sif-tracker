@@ -326,7 +326,7 @@ def write_workbook(path, ctx):
     st = wb.create_sheet("Strategy", 3)
     _title(st, "Strategy and differentiators",
            "How each SIF invests, from AMC presentations, factsheets and scheme documents. "
-           "Net equity = latest disclosed equity exposure after derivative hedges, with its date.")
+           "Disclosed net equity = equity after derivative hedges from the latest factsheet. Est. equity exposure = beta of daily NAV to the Nifty 500 over the last 3 months, recalculated daily.")
     rows = []
     why = ctx.get("why", {})
     seen = set()
@@ -336,7 +336,7 @@ def write_workbook(path, ctx):
         net = p.get("net")
         cat = f["category"]
         rows.append({"name": f["name"], "category": cat, "style": p.get("style", ""),
-                     "net": (net["v"] / 100) if net else None, "net_asof": net["asof"] if net else "",
+                     "net": (net["v"] / 100) if net else None, "net_asof": net["asof"] if net else "", "beta": (p["beta"]["v"] / 100) if p.get("beta") else None,
                      "r3m": f.get("r3m"), "r6m": f.get("r6m"), "vol": f.get("vol"),
                      "engine": p.get("engine", ""), "exposure": p.get("exposure", ""), "shorts": p.get("shorts", ""),
                      "selection": p.get("selection", ""), "edge": p.get("edge", ""), "watch": p.get("watch", ""),
@@ -344,17 +344,17 @@ def write_workbook(path, ctx):
                      "why": "\n".join("• " + w for w in why.get(cat, [])) if cat not in seen else ""})
         seen.add(cat)
     cols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Style", "style", None),
-            ("Net equity", "net", "0%"), ("As of", "net_asof", None), ("3M", "r3m", "0.00%"), ("6M", "r6m", "0.00%"),
+            ("Disclosed net equity", "net", "0%"), ("As of", "net_asof", None), ("Est. equity exposure (beta to Nifty 500, 3M)", "beta", "0%"), ("3M", "r3m", "0.00%"), ("6M", "r6m", "0.00%"),
             ("Volatility", "vol", "0.0%"), ("Return engine", "engine", None), ("Net exposure", "exposure", None),
             ("Shorts & hedges", "shorts", None), ("Stock selection", "selection", None),
             ("What sets it apart", "edge", None), ("How it behaves", "watch", None), ("Source", "src", None),
             ("Why returns differ in this category", "why", None)]
     wrap = ("style", "engine", "exposure", "shorts", "selection", "edge", "watch", "src", "why", "category")
-    first_s, last_s = _table(st, 4, cols, rows, [40, 22, 18, 9, 11, 9, 9, 9, 40, 44, 40, 40, 40, 40, 32, 70], wrap_cols=wrap)
+    first_s, last_s = _table(st, 4, cols, rows, [40, 22, 18, 10, 11, 12, 9, 9, 9, 40, 44, 40, 40, 40, 40, 32, 70], wrap_cols=wrap)
     for rr in range(first_s, last_s + 1):
         for j in range(1, len(cols) + 1):
             c = st.cell(row=rr, column=j)
-            c.alignment = Alignment(wrap_text=True, vertical="top", horizontal="right" if j in (4, 6, 7, 8) else None)
+            c.alignment = Alignment(wrap_text=True, vertical="top", horizontal="right" if j in (4, 6, 7, 8, 9) else None)
         st.cell(row=rr, column=1).font = F_BOLD
     st.freeze_panes = "B5"
 
