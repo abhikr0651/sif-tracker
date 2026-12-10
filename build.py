@@ -12,6 +12,7 @@ Outputs (in ./output):
 """
 import json
 import os
+import re
 import shutil
 import sys
 from datetime import date, datetime, timedelta
@@ -131,6 +132,25 @@ def build(offline=False):
             disclosed = load_json(fetch_exposure.STORE, {}).get("funds", {})
         index_hist = fetch_exposure.refresh_index(log)
 
+    cached_facts = load_json(os.path.join(DATA, "sif360_cache.json"), {}).get("facts", {})
+
+    def holdings_for(slug, fd):
+        """Latest monthly portfolio: names tidied, sorted by weight, shorts kept with negative weights."""
+        h = fd.get("holdings") or (cached_facts.get(slug) or {}).get("holdings")
+        if not h:
+            return None
+        def tidy(n):
+            if n.isupper() and len(n) > 5:
+                keep = lambda w: len(w) <= 3 and w not in ("AND", "OF", "THE", "LTD", "CO") or not re.search("[AEIOU]", w)
+                n = " ".join(w if keep(w) else w.title() for w in n.split())
+                n = re.sub(r"\bLimited$|\bLtd\.?$|\bLTD\.?$", "Ltd.", n).replace(" Of ", " of ").replace(" And ", " and ").replace(" The ", " the ")
+            return n
+        lbl = lambda n: re.sub(r"\bReits\s*Inv\s*Its\b|\bReits\b|\bInvits\b", lambda m: {"reits": "REITs"}.get(m.group(0).lower(), "REITs / InvITs" if "inv" in m.group(0).lower() and "reit" in m.group(0).lower() else "InvITs"), n)
+        rows = sorted(([tidy(r[0]), r[1], r[2], r[3]] for r in h.get("rows") or []), key=lambda r: -r[3])
+        return {"asof": h.get("asof") or "", "top5": h.get("top5"), "top10": h.get("top10"),
+                "sectors": [[lbl(x[0]), x[1]] for x in h.get("sectors") or [] if x[1]][:12], "mix": [[lbl(x[0]), x[1]] for x in h.get("mix") or []],
+                "rows": rows, "n": len(rows), "shorts": sum(1 for r in rows if r[3] < 0)}
+
     def strategy_for(slug, navs):
         p = profiles.get(slug)
         if not p:
@@ -187,6 +207,7 @@ def build(offline=False):
             "is_new": is_new, "status": "NEW" if is_new else "", "first_seen": first_seen,
             "allocation": allocation.allocation_for(slug, info.get("Category", ""), info.get("Portfolio"), curated),
             "strategy": strategy_for(slug, fd["navs"]),
+            "holdings": holdings_for(slug, fd),
             "monthly": metrics.monthly_returns(fd["navs"]),
             "navs": fd["navs"],
         }

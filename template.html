@@ -171,6 +171,13 @@ td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transfor
 .scale{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 64px;gap:12px;font-size:11px;color:var(--ink3);margin-top:2px}
 .scale div:nth-child(2){display:flex;justify-content:space-between}
 @media(max-width:560px){.sl{grid-template-columns:minmax(0,1fr) 64px}.sl .trk{grid-column:1/-1;grid-row:2}.scale{display:none}}
+.hstat{display:flex;gap:26px;margin:10px 0 4px}.hstat .l{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}.hstat .v{font:600 18px var(--f);color:var(--ink)}.hstat small{font-size:12px;color:var(--ink3);font-weight:500}
+.hb{margin:12px 0 4px}.hb .l{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);margin-bottom:4px}
+.hbr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:13px;padding:3px 0}.hbr .r{text-align:right;font-variant-numeric:tabular-nums}
+table.cmp td.small{white-space:normal;font-size:13px;line-height:1.55}@media(min-width:701px){table.hw td:last-child{min-width:320px}}
+table.htab{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}table.htab th{font:600 11px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:6px 4px;border-bottom:1px solid var(--rule2)}
+table.htab td{padding:6px 4px;border-bottom:1px solid var(--rule);vertical-align:top}table.htab .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}table.htab td.muted{font-size:12px}
+.neg{color:var(--dn)}table.htab small{font-size:11px}
 .opbtn{display:inline-block;margin-top:12px;background:var(--gold);color:#fff;font:600 13.5px var(--f);padding:8px 14px;border-radius:2px;text-decoration:none}.opbtn:hover{background:var(--bronze)}
 .oplink{display:inline-block;margin-top:10px;font:600 13px var(--f);color:var(--blue);text-decoration:none;border:1px solid var(--blue20);padding:5px 10px;border-radius:2px}.oplink:hover{background:var(--blue08)}
 .intro{font-size:14.5px;color:var(--ink2);max-width:860px;line-height:1.55;margin:6px 0 4px}
@@ -281,6 +288,18 @@ footer b{color:#fff;font-weight:600}
   <div id="slist"></div>
 </section>
 
+<section id="holdings">
+  <div class="sh"><h2>Portfolios and top holdings</h2><span class="dek">Latest monthly portfolio disclosed by each AMC</span></div>
+  <p class="intro">Search any stock to see which SIFs hold it and how much. Below are the stocks held by the most SIFs, then each fund's concentration, biggest sectors and top holdings. Tap a fund for its full portfolio. Negative weights are short positions.</p>
+  <div class="toolbar"><div class="fld" style="flex:1;max-width:420px"><label for="hq">Find a stock</label><input id="hq" type="search" placeholder="e.g. HDFC Bank, Bharti Airtel, Coforge"></div></div>
+  <div id="hres"></div>
+  <h3 class="cat">Most widely held stocks <span>long positions in equity, latest portfolios</span></h3>
+  <div class="cmpw"><table class="cmp hw" id="hwide"></table></div>
+  <div class="chips" id="hcats" style="margin-top:22px"></div>
+  <div id="hlist"></div>
+  <p class="muted small" id="hnote"></p>
+</section>
+
 <section id="performance">
   <div class="sh"><h2>Fund performance</h2><span class="dek">Regular plan, growth option. Returns under one year are absolute. Tap a fund for its factsheet.</span></div>
   <div class="chips" id="pcats"></div>
@@ -334,7 +353,7 @@ $("#dateline").innerHTML=`Data as of <b>${esc(D.asof)}</b> &nbsp;·&nbsp; Update
 $("#ticker").innerHTML=D.benchmarks.map(b=>`<div class="tk"><span class="n">${esc(b.label)}</span>${pc(b.r1d)}<span class="m">1D</span>${pc(b.r1m)}<span class="m">1M</span>${pc(b.r3m)}<span class="m">3M</span></div>`).join("")+
  `<div class="tk"><span class="n">Open NFOs</span><b>${D.live.length}</b></div>`;
 
-const TABS=[["overview","Overview"],["allocation","Allocation"],["strategy","Strategy"],["performance","Performance"],["monthly","Monthly returns"],["nfo","NFOs & pipeline"]];
+const TABS=[["overview","Overview"],["allocation","Allocation"],["strategy","Strategy"],["holdings","Portfolios"],["performance","Performance"],["monthly","Monthly returns"],["nfo","NFOs & pipeline"]];
 $("#tabs").innerHTML=TABS.map(([id,l],i)=>`<button data-t="${id}" class="${i?"":"on"}">${l}</button>`).join("");
 function show(id){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===id));document.querySelectorAll("main section").forEach(s=>s.classList.toggle("on",s.id===id));if(history.replaceState)history.replaceState(null,"","#"+id);window.scrollTo({top:Math.min(window.scrollY,$(".tabs").offsetTop)})}
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>show(b.dataset.t));
@@ -489,6 +508,7 @@ function drawD(f){
  <div class="dsec"><b>Strategic allocation <span class="tag ${a.basis}" style="margin-left:8px;vertical-align:2px">${BASIS[a.basis]||""}</span></b>
  ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${sleeves(a)}
  ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${srcs(a)?`<div class="srcs">Source: ${srcs(a)}</div>`:""}</div>
+ ${portSec(f)}
  ${f.tax?`<div class="dsec"><b>Taxation <span class="sty" style="margin-left:8px;vertical-align:2px">${esc(f.tax.label)}</span></b><dl class="sp"><dt>Short-term</dt><dd>${esc(f.tax.stcg)}</dd><dt>Long-term</dt><dd>${esc(f.tax.ltcg)}</dd><dt>Note</dt><dd>${esc(f.tax.note)} ${esc(f.tax.common)}</dd><dt>Basis</dt><dd>${esc(f.tax.basis)}</dd></dl></div>`:""}
  <div class="dsec"><b>Monthly returns</b><div class="mbar" id="mbar"></div></div>
  <div class="dsec"><b>Fund facts</b><dl class="facts">${fact("Objective",esc(f.objective))}${fact("Benchmark",esc(f.benchmark))}${fact("Fund managers",esc(f.managers))}
@@ -497,6 +517,38 @@ function drawD(f){
  <div class="dlinks"><a href="https://www.amfiindia.com/sif/latest-nav/nav-history" target="_blank" rel="noopener">NAV history on AMFI${f.amfi_code?" ("+esc(f.amfi_code)+")":""}</a>${f.factsheet?`<a href="${esc(f.factsheet)}" target="_blank" rel="noopener">AMC factsheet</a>`:""}</div>
  </div>`;
  monthBars(f)}
+function portSec(f){const h=f.holdings;if(!h)return`<div class="dsec"><b>Portfolio</b><div class="muted small" style="margin-top:6px">The AMC has not yet published a portfolio for this fund.</div></div>`;
+ const bars=(xs,t)=>{if(!xs.length)return"";const mx=Math.max(...xs.map(x=>Math.abs(x[1])));return`<div class="hb"><div class="l">${t}</div>${xs.slice(0,8).map(([n,v])=>`<div class="hbr"><span>${esc(n)}</span><div class="trk"><i style="left:0;width:${Math.abs(v)/mx*100}%${v<0?";background:var(--dn)":""}"></i></div><span class="r">${v.toFixed(1)}%</span></div>`).join("")}</div>`};
+ const rows=h.rows,top=rows.slice(0,10);
+ return`<div class="dsec"><b>Portfolio <span class="sty" style="margin-left:8px;vertical-align:2px">as on ${esc(h.asof)}</span></b>
+ <div class="hstat">${h.n?`<div><span class="l">Holdings</span><span class="v">${h.n}${h.shorts?` <small>(${h.shorts} short)</small>`:""}</span></div>`:""}${h.top5!=null?`<div><span class="l">Top 5</span><span class="v">${h.top5.toFixed(1)}%</span></div>`:""}${h.top10!=null?`<div><span class="l">Top 10</span><span class="v">${h.top10.toFixed(1)}%</span></div>`:""}</div>
+ ${bars(h.sectors,"Sector allocation")}${bars(h.mix,"Asset mix")}
+ ${rows.length?`<table class="htab"><thead><tr><th>Holding</th><th>Type / sector</th><th class="r">Weight</th></tr></thead><tbody id="hrows">${hRows(top)}</tbody></table>
+ ${rows.length>10?`<button class="oplink" style="cursor:pointer;background:none" onclick="this.previousElementSibling.querySelector('tbody').innerHTML=hRows(F.find(x=>x.slug==='${f.slug}').holdings.rows);this.remove()">Show all ${rows.length} holdings</button>`:""}
+ ${h.shorts?`<div class="hb"><div class="l">Largest short positions</div><table class="htab" style="margin-top:2px"><tbody>${hRows(rows.filter(r=>r[3]<0).sort((a,b)=>a[3]-b[3]).slice(0,5))}</tbody></table></div>`:""}
+ ${h.n<=12&&h.top10!=null?`<div class="muted small" style="margin-top:6px">This AMC discloses only its top 10 holdings in the factsheet.</div>`:""}`:""}</div>`}
+const hRows=rs=>rs.map(r=>`<tr><td>${esc(r[0])}</td><td class="muted">${esc(r[1])}${r[2]?" · "+esc(r[2]):""}</td><td class="r ${r[3]<0?"neg":""}">${r[3].toFixed(2)}%${r[3]<0?" <small>short</small>":""}</td></tr>`).join("");
+
+/* ---------- portfolios tab ---------- */
+const hkey=n=>(n||"").toLowerCase().replace(/&/g," and ").replace(/\b(ltd|limited|the|co|corp|corporation|inc|plc)\b/g," ").replace(/[^a-z0-9]+/g," ").trim();
+const HOLD=(()=>{const m={};F.forEach(f=>((f.holdings||{}).rows||[]).forEach(r=>{if(r[1]!=="Equity"||r[3]<=0)return;const k=hkey(r[0]);if(!k)return;(m[k]=m[k]||{name:r[0],sector:r[2],funds:[]});if(!m[k].sector&&r[2])m[k].sector=r[2];if(!m[k].funds.some(x=>x.f===f))m[k].funds.push({f,w:r[3]})}));return Object.values(m)})();
+function hFundList(x){return x.funds.sort((a,b)=>b.w-a.w).map(o=>`<a href="javascript:void 0" onclick="openD('${o.f.slug}')">${esc(o.f.brand)} ${esc(short(o.f.category).replace(/ Long-Short$/,""))}</a> <span class="muted">${o.w.toFixed(2)}%</span>`).join(" · ")}
+function renderHold(){
+ const top=HOLD.slice().sort((a,b)=>b.funds.length-a.funds.length||b.funds.reduce((s,o)=>s+o.w,0)-a.funds.reduce((s,o)=>s+o.w,0)).slice(0,25);
+ $("#hwide").innerHTML=`<thead><tr><th>Stock</th><th>Sector</th><th class="r">SIFs holding</th><th class="r">Avg weight</th><th>Held by (weight)</th></tr></thead><tbody>${top.map(x=>`<tr><td class="full"><div class="fn">${esc(x.name)}</div></td><td data-l="Sector">${esc(x.sector||"–")}</td><td class="r" data-l="SIFs">${x.funds.length}</td><td class="r" data-l="Avg weight">${(x.funds.reduce((s,o)=>s+o.w,0)/x.funds.length).toFixed(2)}%</td><td class="full small">${hFundList(x)}</td></tr>`).join("")}</tbody>`;
+ const g=byCat(F.filter(f=>!hCat||f.category===hCat).slice().sort((a,b)=>(b.aum_cr||0)-(a.aum_cr||0)));
+ $("#hlist").innerHTML=g.map(([c,fs])=>`<h3 class="cat">${esc(short(c))} <span>${fs.length} fund${fs.length>1?"s":""}</span></h3><div class="cmpw"><table class="cmp"><thead><tr><th>Fund</th><th>As on</th><th class="r">Holdings</th><th class="r">Top 5</th><th class="r">Top 10</th><th>Largest sectors / asset mix</th><th>Top 5 holdings</th></tr></thead><tbody>
+ ${fs.map(f=>{const h=f.holdings;if(!h)return`<tr class="rw" onclick="openD('${f.slug}')"><td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td><td class="full muted small" colspan="6">Portfolio not yet published</td></tr>`;
+  const sec=(h.sectors.length?h.sectors:h.mix).slice(0,3).map(([n,v])=>`${esc(n)} ${v.toFixed(1)}%`).join("<br>");
+  return`<tr class="rw" onclick="openD('${f.slug}')"><td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td><td data-l="As on" class="small">${esc(h.asof)}</td><td class="r" data-l="Holdings">${h.n||"–"}${h.shorts?`<div class="muted small">${h.shorts} short</div>`:""}</td><td class="r" data-l="Top 5">${h.top5!=null?h.top5.toFixed(1)+"%":"–"}</td><td class="r" data-l="Top 10">${h.top10!=null?h.top10.toFixed(1)+"%":"–"}</td><td class="small full" data-l="Largest sectors">${sec||"–"}</td><td class="small full" data-l="Top 5 holdings">${h.rows.slice(0,5).map(r=>`${esc(r[0])} <span class="${r[3]<0?"neg":"muted"}">${r[3].toFixed(1)}%</span>`).join("<br>")||"–"}</td></tr>`}).join("")}</tbody></table></div>`).join("");
+ const n=F.filter(f=>f.holdings).length,ds=F.map(f=>(f.holdings||{}).asof).filter(Boolean);
+ $("#hnote").textContent=`Portfolios for ${n} of ${F.length} funds. Some AMCs publish only their top 10 holdings; the rest publish the full list. Portfolios are month-end disclosures, so they lag by a few weeks.`;
+}
+function hSearch(){const q=hkey($("#hq").value);if(q.length<2){$("#hres").innerHTML="";return}
+ const hits=HOLD.filter(x=>hkey(x.name).includes(q)).sort((a,b)=>b.funds.length-a.funds.length).slice(0,12);
+ $("#hres").innerHTML=hits.length?`<div class="why" style="margin-top:12px">${hits.map(x=>`<div style="margin:6px 0"><b style="font-weight:600;color:var(--ink)">${esc(x.name)}</b> <span class="muted small">· ${esc(x.sector||"")} · held by ${x.funds.length} SIF${x.funds.length>1?"s":""}</span><div class="small" style="margin-top:2px">${hFundList(x)}</div></div>`).join("")}</div>`:`<div class="muted small" style="margin-top:12px">No SIF lists this stock in its latest disclosed portfolio.</div>`}
+let hCat="";chips($("#hcats"),"",v=>{hCat=v;renderHold()});$("#hq").oninput=hSearch;renderHold();
+
 function monthBars(f){const M=D.months.filter(m=>f.monthly[m.key]!=null);const box=$("#mbar");
  if(!M.length){box.innerHTML=`<p class="muted">Not enough history yet.</p>`;return}
  const W=box.clientWidth||690,H=170,T=18,B=24,vals=M.map(m=>f.monthly[m.key]),mx=Math.max(...vals.map(Math.abs),.005);

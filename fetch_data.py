@@ -131,6 +131,62 @@ def launched_slugs():
     return slugs
 
 
+def _pct(s):
+    m = re.match(r"^([−\-+]?)\s*([\d,]*\.?\d+)\s*%$", (s or "").strip())
+    return None if not m else (-1 if m.group(1) in "−-" and m.group(1) else 1) * float(m.group(2).replace(",", ""))
+
+
+def _pairs(lines, i, stop):
+    """Read (label, pct) pairs from lines[i:] until a line in stop."""
+    out = []
+    while i + 1 < len(lines) and lines[i] not in stop:
+        v = _pct(lines[i + 1])
+        if v is None:
+            break
+        out.append([lines[i], v])
+        i += 2
+    return out
+
+
+def parse_holdings(html):
+    """The 'Allocation and holdings' block of a sif360 fund page: portfolio date, concentration,
+    sector split or asset mix, and the holdings table. None if the page has no portfolio."""
+    lines = text_lines(html)
+    if "Allocation and holdings" not in lines:
+        return None
+    a = lines.index("Allocation and holdings")
+    sec = lines[a:a + 400]
+    end = sec.index("Risk") if "Risk" in sec else len(sec)
+    sec = sec[:end]
+    after = lambda k: sec[sec.index(k) + 1] if k in sec and sec.index(k) + 1 < len(sec) else None
+    out = {"asof": after("Portfolio as on"), "top5": _pct(after("Top 5 holdings") or ""),
+           "top10": _pct(after("Top 10 concentration") or ""), "sectors": [], "mix": [], "rows": []}
+    stop = {"All holdings", "Top portfolio holdings", "Centre shows the net total, with negative (short) positions subtracted. Slice size reflects the absolute size of each position."}
+    if "Sector allocation" in sec:
+        i = sec.index("Sector allocation") + 1
+        if i + 1 < len(sec) and sec[i + 1] == "Total":
+            i += 2
+        out["sectors"] = _pairs(sec, i, stop)
+    if "Asset Mix" in sec:
+        out["mix"] = _pairs(sec, sec.index("Asset Mix") + 1, stop)
+    i = html.find("% Weight</th>")
+    if i >= 0:
+        body = html[i:html.find("</tbody>", i)]
+        clean = lambda x: " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", x)).split())
+        for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
+            tds = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
+            if len(tds) < 4:
+                continue
+            w = _pct(clean(tds[-1]))
+            if w is None:
+                continue
+            sector = clean(tds[2])
+            out["rows"].append([clean(re.split(r"<div", tds[0])[0]), clean(tds[1]), "" if sector == "-" else sector, w])
+    if not (out["rows"] or out["sectors"] or out["mix"]):
+        return None
+    return out
+
+
 def fund_detail(slug):
     html = fetch(f"/sifs/{slug}")
     rows = rsc_rows(html)
@@ -170,7 +226,7 @@ def fund_detail(slug):
     navs = sorted(({"date": n["date"], "nav": float(n["nav"])} for n in navs if n.get("nav") is not None),
                   key=lambda n: n["date"])
     return {"slug": slug, "info": info, "navs": navs, "ter": ter[0] if ter else None,
-            "snapshot": snap, "aum_cr": aum, "aum_date": aum_date}
+            "snapshot": snap, "aum_cr": aum, "aum_date": aum_date, "holdings": parse_holdings(html)}
 
 
 # ---------------------------------------------------------------- NFO pages
@@ -382,6 +438,7 @@ def fetch_everything(log=print):
                 aum, aum_date = a["amfi_aum_cr"], f"avg {a['amfi_aum_period']} (AMFI)"
             funds.append({"slug": a["slug"], "info": info, "navs": a["navs"], "ter": c.get("ter"),
                           "snapshot": c.get("snapshot") or {}, "aum_cr": aum, "aum_date": aum_date,
+                          "holdings": c.get("holdings"),
                           "structure": a["structure"], "amfi_code": a["sd_id"], "nav_source": "AMFI",
                           "on_sif360": bool(c)})
 
