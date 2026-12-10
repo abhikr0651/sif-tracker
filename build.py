@@ -20,6 +20,7 @@ import allocation
 import fetch_data
 import fetch_exposure
 import metrics
+import onepager
 from excel_report import write_workbook
 from html_report import write_html
 
@@ -274,6 +275,18 @@ def build(offline=False):
         "generated": datetime.now().strftime("%d %b %Y %H:%M"), "errors": raw.get("errors", []),
         "why": profiles.get("_categories", {}),
     }
+
+    # taxation (data/taxation.json) and the one-page PDF per fund
+    tax = load_json(os.path.join(DATA, "taxation.json"), {})
+    for f in funds:
+        t = tax.get(f["slug"]) or {}
+        reg = tax.get("_regimes", {}).get(t.get("regime"))
+        f["tax"] = {**reg, "regime": t["regime"], "basis": t.get("basis", ""), "common": tax.get("_common", "")} if reg else None
+    if "--no-pdf" not in sys.argv:
+        log("One-pagers")
+        pdfs = onepager.write_all(funds, ctx, OUT, tax, log)
+        for f in funds:
+            f["onepager"] = pdfs.get(f["slug"], "")
 
     xlsx_dated = os.path.join(OUT, f"SIF_Tracker_{today}.xlsx")
     xlsx_latest = os.path.join(OUT, "SIF_Tracker_latest.xlsx")

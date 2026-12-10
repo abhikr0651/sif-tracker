@@ -1,0 +1,189 @@
+{
+ "_regimes": {
+  "equity": {
+   "label": "Equity taxation",
+   "stcg": "20% if held up to 12 months",
+   "ltcg": "12.5% if held over 12 months, on gains above ₹1.25 lakh a year (no indexation)",
+   "note": "Applies while the fund keeps at least 65% in domestic equity (hedged arbitrage positions count as equity)."
+  },
+  "nonequity12": {
+   "label": "Non-equity (listed units)",
+   "stcg": "Taxed at your income-tax slab rate if held up to 12 months",
+   "ltcg": "12.5% if held over 12 months (no indexation)",
+   "note": "The fund keeps less than 65% in equity; its units are listed, so the 12-month holding period applies."
+  },
+  "nonequity24": {
+   "label": "Non-equity",
+   "stcg": "Taxed at your income-tax slab rate if held up to 24 months",
+   "ltcg": "12.5% if held over 24 months (no indexation)",
+   "note": "The fund keeps less than 65% in equity."
+  },
+  "depends": {
+   "label": "Depends on equity share",
+   "stcg": "20% if the fund is equity-oriented (65%+ equity); otherwise your slab rate",
+   "ltcg": "12.5% after 12 months if equity-oriented; otherwise 12.5% after 12 months (listed units) or 24 months",
+   "note": "The AMC has not published a fixed tax status; it depends on the fund's average equity share in the year. Confirm with the AMC before advising."
+  }
+ },
+ "_common": "Rates exclude surcharge and 4% cess. IDCW payouts are taxed at your slab rate. No tax at fund level (Section 10(23D)). Kindly consult your tax advisor.",
+ "altiva-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "apex-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (Apex leaflet)"
+ },
+ "arthaya-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "arudha-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "diviniti-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "dyna-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (DynaSIF factsheet)"
+ },
+ "isif-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (iSIF factsheet, November 2026)"
+ },
+ "msif-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "qsif-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "sapphire-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "summit-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "titanium-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "wsif-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "altiva-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "apex-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (Apex leaflet)"
+ },
+ "dyna-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "isif-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (iSIF factsheet, November 2026)"
+ },
+ "magnum-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "qsif-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "select-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "wsif-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "qsif-sector-rotation-long-short-fund": {
+  "regime": "equity",
+  "basis": "SEBI category requires at least 65–80% in equity"
+ },
+ "isif-hybrid-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (iSIF factsheet, November 2026)"
+ },
+ "magnum-hybrid-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (equity exposure above 65%)"
+ },
+ "platinum-hybrid-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (Platinum presentation)"
+ },
+ "apex-hybrid-long-short-fund": {
+  "regime": "equity",
+  "basis": "Indicated by AMC (Apex Hybrid leaflet: LTCG 12.5% after one year)"
+ },
+ "isif-active-asset-allocator-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (iSIF Active Asset Allocator presentation)"
+ },
+ "summit-active-asset-allocator-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (Summit presentation: equity MF taxation)"
+ },
+ "redhex-hybrid-long-short-fund": {
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (RedHex note: 12.5% after 1 year for listed units)"
+ },
+ "titanium-hybrid-long-short-fund": {
+  "regime": "nonequity12",
+  "basis": "Stated in Titanium ISID (STCG at slab, LTCG 12.5% after 12 months)"
+ },
+ "altiva-hybrid-long-short-fund": {
+  "regime": "nonequity24",
+  "basis": "Stated by AMC (Altiva leaflet: STCG slab, LTCG 12.5%, 24 months)"
+ },
+ "infinity-hybrid-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ },
+ "arudha-hybrid-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ },
+ "prism-hybrid-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ },
+ "qsif-hybrid-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ },
+ "eminence-hybrid-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ },
+ "h-sif-hybrid-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ },
+ "dyna-active-asset-allocator-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ },
+ "qsif-active-asset-allocator-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ },
+ "titanium-active-asset-allocator-long-short-fund": {
+  "regime": "depends",
+  "basis": "No tax status published by the AMC; based on its equity range"
+ }
+}

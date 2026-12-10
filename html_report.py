@@ -9,7 +9,7 @@ def _clean(f):
             "r1m", "r3m", "r6m", "r1y", "si_abs", "si_cagr", "vol", "max_dd", "cur_dd", "aum_cr", "aum_date",
             "ter_reg", "ter_dir", "min_inv", "exit_load", "subscription", "redemption", "risk_band", "benchmark",
             "managers", "objective", "portfolio", "return_profile", "factsheet", "amfi_code", "is_new",
-            "allocation", "monthly", "strategy"]
+            "allocation", "monthly", "strategy", "tax", "onepager"]
     d = {k: f.get(k) for k in keep}
     if d.get("allocation"):
         d["allocation"] = {**d["allocation"], "src": [x for x in d["allocation"].get("src", []) if "sif360" not in x.lower()]}

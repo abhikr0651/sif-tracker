@@ -340,17 +340,17 @@ def write_workbook(path, ctx):
                      "r3m": f.get("r3m"), "r6m": f.get("r6m"), "vol": f.get("vol"),
                      "engine": p.get("engine", ""), "exposure": p.get("exposure", ""), "shorts": p.get("shorts", ""),
                      "selection": p.get("selection", ""), "edge": p.get("edge", ""), "watch": p.get("watch", ""),
-                     "src": "\n".join(p.get("src", [])),
+                     "src": "\n".join(p.get("src", [])), "tax": ((f.get("tax") or {}).get("label", "") + ": STCG " + (f.get("tax") or {}).get("stcg", "") + "; LTCG " + (f.get("tax") or {}).get("ltcg", "") + ". Basis: " + (f.get("tax") or {}).get("basis", "")) if f.get("tax") else "",
                      "why": "\n".join("• " + w for w in why.get(cat, [])) if cat not in seen else ""})
         seen.add(cat)
     cols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Style", "style", None),
             ("Disclosed net equity", "net", "0%"), ("As of", "net_asof", None), ("Est. equity exposure (beta to Nifty 500, 3M)", "beta", "0%"), ("3M", "r3m", "0.00%"), ("6M", "r6m", "0.00%"),
             ("Volatility", "vol", "0.0%"), ("Return engine", "engine", None), ("Net exposure", "exposure", None),
             ("Shorts & hedges", "shorts", None), ("Stock selection", "selection", None),
-            ("What sets it apart", "edge", None), ("How it behaves", "watch", None), ("Source", "src", None),
+            ("What sets it apart", "edge", None), ("How it behaves", "watch", None), ("Taxation", "tax", None), ("Source", "src", None),
             ("Why returns differ in this category", "why", None)]
-    wrap = ("style", "engine", "exposure", "shorts", "selection", "edge", "watch", "src", "why", "category")
-    first_s, last_s = _table(st, 4, cols, rows, [40, 22, 18, 10, 11, 12, 9, 9, 9, 40, 44, 40, 40, 40, 40, 32, 70], wrap_cols=wrap)
+    wrap = ("tax", "style", "engine", "exposure", "shorts", "selection", "edge", "watch", "src", "why", "category")
+    first_s, last_s = _table(st, 4, cols, rows, [40, 22, 18, 10, 11, 12, 9, 9, 9, 40, 44, 40, 40, 40, 40, 44, 32, 70], wrap_cols=wrap)
     for rr in range(first_s, last_s + 1):
         for j in range(1, len(cols) + 1):
             c = st.cell(row=rr, column=j)
