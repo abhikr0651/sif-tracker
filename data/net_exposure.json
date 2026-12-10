@@ -1,0 +1,27 @@
+{
+ "funds": {
+  "isif-equity-long-short-fund": {
+   "v": 88.5,
+   "asof": "2026-11-30",
+   "src": "iSIF factsheet, November 2026"
+  },
+  "isif-equity-ex-top-100-long-short-fund": {
+   "v": 64.1,
+   "asof": "2026-11-30",
+   "src": "iSIF factsheet, November 2026"
+  },
+  "isif-hybrid-long-short-fund": {
+   "v": 61.5,
+   "asof": "2026-11-30",
+   "src": "iSIF factsheet, November 2026"
+  },
+  "isif-active-asset-allocator-long-short-fund": {
+   "v": 11.7,
+   "asof": "2026-11-30",
+   "src": "iSIF factsheet, November 2026"
+  }
+ },
+ "checked": {
+  "isif:2026-11": "2026-12-10"
+ }
+}

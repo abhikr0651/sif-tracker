@@ -175,7 +175,7 @@ td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transfor
 .why{background:var(--blue04);border-left:3px solid var(--gold);padding:12px 16px 10px;margin:0 0 14px}
 .why b{font:600 12px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
 .why ul{margin:6px 0 0;padding-left:18px}.why li{font-size:14px;color:var(--ink2);line-height:1.5;margin:3px 0}
-.cmpw{overflow-x:auto;margin:0 0 16px}table.cmp{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
+.cmpw{overflow-x:auto;margin:0 0 16px}table.cmp{width:100%;border-collapse:collapse;font-size:14px;min-width:820px}
 table.cmp th{font:600 11.5px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule2);white-space:nowrap}
 table.cmp td{padding:8px;border-bottom:1px solid var(--rule);vertical-align:top}table.cmp .r{text-align:right;white-space:nowrap}
 table.cmp tr.rw{cursor:pointer}table.cmp tr.rw:hover td{background:var(--blue04)}
@@ -398,20 +398,21 @@ chips($("#acats"),"",v=>{aCat=v;renderAlloc()});sortBar($("#asort"),AS,SORTS,ren
 
 /* ---------- strategy ---------- */
 let sCat="";const SS={k:"",d:-1};
+const betaCell=f=>{const b=(f.strategy||{}).beta;return b?`<b>${b.v}%</b>`:'<span class="na">–</span>'};
 const netCell=f=>{const n=(f.strategy||{}).net;return n?`<span class="netv"><b>${n.v}%</b><small>${fdt(n.asof)}</small></span>`:'<span class="na">–</span>'};
 function renderStrat(){
  $("#slist").innerHTML=byCat(sortRows(F.filter(f=>!sCat||f.category===sCat),SS)).map(([c,g])=>{const why=(D.why||{})[c]||[];
   return`<h3 class="cat">${esc(short(c))} <span>${g.length} fund${g.length>1?"s":""}</span></h3>
   ${why.length?`<div class="why"><b>Why returns differ in this category</b><ul>${why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:""}
-  <div class="cmpw"><table class="cmp"><thead><tr><th>Fund</th><th>Style</th><th class="r">Net equity*</th><th class="r">1M</th><th class="r">3M</th><th class="r">6M</th><th class="r">Volatility</th><th class="r">Max DD</th></tr></thead><tbody>
-  ${g.map(f=>{const p=f.strategy||{};return`<tr class="rw" onclick="openD('${f.slug}')"><td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td><td class="full"><span class="sty">${esc(p.style||"–")}</span></td><td class="r" data-l="Net equity">${netCell(f)}</td><td class="r" data-l="1M">${pc(f.r1m)}</td><td class="r" data-l="3M">${pc(f.r3m)}</td><td class="r" data-l="6M">${pc(f.r6m)}</td><td class="r" data-l="Volatility">${pp(f.vol,1)}</td><td class="r" data-l="Max DD">${pc(f.max_dd,1)}</td></tr>`}).join("")}</tbody></table></div>
+  <div class="cmpw"><table class="cmp"><thead><tr><th>Fund</th><th>Style</th><th class="r">Disclosed net equity*</th><th class="r">Est. equity exposure†</th><th class="r">1M</th><th class="r">3M</th><th class="r">6M</th><th class="r">Volatility</th><th class="r">Max DD</th></tr></thead><tbody>
+  ${g.map(f=>{const p=f.strategy||{};return`<tr class="rw" onclick="openD('${f.slug}')"><td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td><td class="full"><span class="sty">${esc(p.style||"–")}</span></td><td class="r" data-l="Disclosed net eq.">${netCell(f)}</td><td class="r" data-l="Est. exposure">${betaCell(f)}</td><td class="r" data-l="1M">${pc(f.r1m)}</td><td class="r" data-l="3M">${pc(f.r3m)}</td><td class="r" data-l="6M">${pc(f.r6m)}</td><td class="r" data-l="Volatility">${pp(f.vol,1)}</td><td class="r" data-l="Max DD">${pc(f.max_dd,1)}</td></tr>`}).join("")}</tbody></table></div>
   <div class="sgrid">${g.map(f=>{const p=f.strategy;if(!p)return"";
    const row=(l,v,h)=>v?`<dt>${l}</dt><dd${h?' class="hl"':""}>${esc(v)}</dd>`:"";
    return`<div class="scard"><div class="t"><div><b onclick="openD('${f.slug}')">${esc(f.brand)}</b><div class="am">${esc(f.amc)} · ${esc(f.benchmark||"")}</div></div><span class="sty">${esc(p.style)}</span></div>
-   <div class="mini"><span>3M<b>${pc(f.r3m)}</b></span><span>6M<b>${pc(f.r6m)}</b></span><span>Volatility<b>${pp(f.vol,1)}</b></span>${p.net?`<span>Net equity<b>${p.net.v}%</b> (${fdt(p.net.asof)})</span>`:""}</div>
+   <div class="mini"><span>3M<b>${pc(f.r3m)}</b></span><span>6M<b>${pc(f.r6m)}</b></span><span>Volatility<b>${pp(f.vol,1)}</b></span>${p.beta?`<span>Est. equity exposure<b>${p.beta.v}%</b></span>`:""}${p.net?`<span>Disclosed net equity<b>${p.net.v}%</b> (${fdt(p.net.asof)})</span>`:""}</div>
    <dl class="sp">${row("Return engine",p.engine)}${row("Net exposure",p.exposure)}${row("Shorts & hedges",p.shorts)}${row("Stock selection",p.selection)}${row("What sets it apart",p.edge,1)}${row("How it behaves",p.watch,1)}</dl>
    ${(p.src||[]).length?`<div class="srcs">Source: ${p.src.map(esc).join(" · ")}</div>`:""}</div>`}).join("")}</div>`}).join("")+
- `<p class="muted small" style="margin-top:14px">*Net equity is equity exposure after derivative hedges, as disclosed in the latest AMC factsheet we found, with its date. Funds without a recent figure show –. Volatility and max drawdown are computed from daily NAVs since launch.</p>`}
+ `<p class="muted small" style="margin-top:14px">*Disclosed net equity: equity after derivative hedges, from the latest AMC factsheet, with its date. iSIF figures are read automatically each month. Others are updated when a new factsheet is found; – means no recent figure. †Estimated equity exposure: how much the fund's daily NAV has moved for each 1% move in the Nifty 500 over the last 3 months (beta). Around 90% means it behaves like a nearly fully invested equity fund; near 0% means it barely reacts to the market. It is recalculated every morning and needs at least 30 trading days of NAVs. A small-cap fund can read higher or lower than its true net equity because small caps do not move one-for-one with the Nifty 500. Volatility and max drawdown are from daily NAVs since launch.</p>`}
 chips($("#scats"),"",v=>{sCat=v;renderStrat()});sortBar($("#ssort"),SS,SORTS,renderStrat);renderStrat();
 
 /* ---------- performance ---------- */
@@ -481,7 +482,7 @@ function drawD(f){
  <div><div class="l">Volatility</div><div class="v">${pp(f.vol,1)}</div><div class="muted small">annualised</div></div>
  <div><div class="l">Max drawdown</div><div class="v">${pcT(f.max_dd,1)}</div><div class="muted small">since launch</div></div></div>
  <div class="ret">${[["1D","r1d"],["1W","r1w"],["1M","r1m"],["3M","r3m"],["6M","r6m"],["1Y","r1y"],["Launch","si_abs"]].map(([l,k])=>`<div><div class="l">${l}</div><div class="v">${pc(f[k])}</div></div>`).join("")}</div>
- ${f.strategy?`<div class="dsec"><b>Strategy <span class="sty" style="margin-left:8px;vertical-align:2px">${esc(f.strategy.style)}</span></b><dl class="sp">${[["Return engine","engine"],["Net exposure","exposure"],["Shorts & hedges","shorts"],["What sets it apart","edge"],["How it behaves","watch"]].map(([l,k])=>f.strategy[k]?`<dt>${l}</dt><dd>${esc(f.strategy[k])}</dd>`:"").join("")}</dl></div>`:""}
+ ${f.strategy?`<div class="dsec"><b>Strategy <span class="sty" style="margin-left:8px;vertical-align:2px">${esc(f.strategy.style)}</span></b>${f.strategy.beta||f.strategy.net?`<div class="muted small" style="margin-top:6px">${f.strategy.beta?`Est. equity exposure (beta to Nifty 500, last 3 months): <b>${f.strategy.beta.v}%</b>`:""}${f.strategy.beta&&f.strategy.net?" · ":""}${f.strategy.net?`Disclosed net equity: <b>${f.strategy.net.v}%</b> (${fdt(f.strategy.net.asof)})`:""}</div>`:""}<dl class="sp">${[["Return engine","engine"],["Net exposure","exposure"],["Shorts & hedges","shorts"],["What sets it apart","edge"],["How it behaves","watch"]].map(([l,k])=>f.strategy[k]?`<dt>${l}</dt><dd>${esc(f.strategy[k])}</dd>`:"").join("")}</dl></div>`:""}
  <div class="dsec"><b>Strategic allocation <span class="tag ${a.basis}" style="margin-left:8px;vertical-align:2px">${BASIS[a.basis]||""}</span></b>
  ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${sleeves(a)}
  ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${srcs(a)?`<div class="srcs">Source: ${srcs(a)}</div>`:""}</div>

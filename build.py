@@ -18,6 +18,7 @@ from datetime import date, datetime, timedelta
 
 import allocation
 import fetch_data
+import fetch_exposure
 import metrics
 from excel_report import write_workbook
 from html_report import write_html
@@ -117,6 +118,30 @@ def build(offline=False):
             profiles = json.load(fh)
     except (OSError, ValueError):
         profiles = {}
+    if offline:
+        disclosed = load_json(fetch_exposure.STORE, {}).get("funds", {})
+        index_hist = load_json(fetch_exposure.INDEX_STORE, {})
+    else:
+        log("Equity exposure")
+        try:
+            disclosed = fetch_exposure.refresh_disclosed(log)
+        except Exception as e:  # never let this block the daily build
+            log(f"  disclosed net equity skipped: {e}")
+            disclosed = load_json(fetch_exposure.STORE, {}).get("funds", {})
+        index_hist = fetch_exposure.refresh_index(log)
+
+    def strategy_for(slug, navs):
+        p = profiles.get(slug)
+        if not p:
+            return None
+        p = dict(p)
+        auto = disclosed.get(slug)
+        if auto and auto.get("asof", "") >= (p.get("net") or {}).get("asof", ""):
+            p["net"] = {"v": round(auto["v"]), "asof": auto["asof"], "src": auto.get("src", "")}
+        b, n, last = fetch_exposure.beta(navs, index_hist)
+        if b is not None:
+            p["beta"] = {"v": round(b * 100), "days": n, "asof": last}
+        return p
     funds = []
     for fd in raw["funds"]:
         info = fd["info"]
@@ -160,7 +185,7 @@ def build(offline=False):
             "amfi_code": fd.get("amfi_code", ""), "nav_source": fd.get("nav_source", "sif360.com"),
             "is_new": is_new, "status": "NEW" if is_new else "", "first_seen": first_seen,
             "allocation": allocation.allocation_for(slug, info.get("Category", ""), info.get("Portfolio"), curated),
-            "strategy": profiles.get(slug),
+            "strategy": strategy_for(slug, fd["navs"]),
             "monthly": metrics.monthly_returns(fd["navs"]),
             "navs": fd["navs"],
         }
