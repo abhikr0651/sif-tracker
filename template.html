@@ -171,6 +171,30 @@ td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transfor
 .scale{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 64px;gap:12px;font-size:11px;color:var(--ink3);margin-top:2px}
 .scale div:nth-child(2){display:flex;justify-content:space-between}
 @media(max-width:560px){.sl{grid-template-columns:minmax(0,1fr) 64px}.sl .trk{grid-column:1/-1;grid-row:2}.scale{display:none}}
+.intro{font-size:14.5px;color:var(--ink2);max-width:860px;line-height:1.55;margin:6px 0 4px}
+.why{background:var(--blue04);border-left:3px solid var(--gold);padding:12px 16px 10px;margin:0 0 14px}
+.why b{font:600 12px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.why ul{margin:6px 0 0;padding-left:18px}.why li{font-size:14px;color:var(--ink2);line-height:1.5;margin:3px 0}
+.cmpw{overflow-x:auto;margin:0 0 16px}table.cmp{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
+table.cmp th{font:600 11.5px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule2);white-space:nowrap}
+table.cmp td{padding:8px;border-bottom:1px solid var(--rule);vertical-align:top}table.cmp .r{text-align:right;white-space:nowrap}
+table.cmp tr.rw{cursor:pointer}table.cmp tr.rw:hover td{background:var(--blue04)}
+.sty{display:inline-block;font:600 11px var(--f);letter-spacing:.04em;background:var(--gold20);color:var(--bronze);padding:2px 7px;border-radius:2px;white-space:nowrap}
+.netv b{font-weight:600}.netv small{display:block;color:var(--ink3);font-size:11.5px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:20px;margin-bottom:8px}
+@media(max-width:560px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+.scard{border:1px solid var(--rule);padding:16px 18px 14px;min-width:0}
+.scard .t{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:flex-start}
+.scard .t b{font:600 16.5px var(--f);color:var(--blue);cursor:pointer}.scard .t b:hover{text-decoration:underline;text-underline-offset:3px}
+.scard .mini{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 4px;font-size:13px;color:var(--ink3)}.scard .mini span b{color:var(--ink);font-weight:600;margin-left:4px}
+dl.sp{margin:8px 0 0;display:grid;grid-template-columns:128px minmax(0,1fr);gap:0}
+dl.sp dt{font:600 12px var(--f);color:var(--ink3);padding:7px 10px 7px 0;border-top:1px solid var(--rule)}
+dl.sp dd{margin:0;font-size:14px;color:var(--ink2);line-height:1.5;padding:7px 0;border-top:1px solid var(--rule)}
+dl.sp dd.hl{color:var(--ink)}
+@media(max-width:560px){dl.sp{grid-template-columns:minmax(0,1fr)}dl.sp dt{padding-bottom:0}dl.sp dd{border-top:0;padding-top:2px}}
+@media(max-width:700px){table.cmp{min-width:0}
+ table.cmp thead{display:none}table.cmp tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--rule);padding:8px 0}
+ table.cmp td{border:0;padding:3px 6px}table.cmp td.full{grid-column:1/-1}table.cmp td[data-l]::before{content:attr(data-l);display:block;font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em}table.cmp .r{text-align:left}}
 .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .tools span{font-size:12.5px;border:1px solid var(--rule2);border-radius:12px;padding:2px 9px;color:var(--ink2)}
 .srcs{font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6}.srcs a{color:var(--ink2);text-decoration:underline;text-decoration-color:var(--lgrey)}
@@ -247,6 +271,14 @@ footer b{color:#fff;font-weight:600}
   <div id="alist"></div>
 </section>
 
+<section id="strategy">
+  <div class="sh"><h2>Strategy and what sets each fund apart</h2><span class="dek">From AMC presentations, factsheets and scheme documents</span></div>
+  <p class="intro">Funds in the same SEBI category can post very different returns because they take very different amounts of market risk and earn returns in different ways. Each category opens with the main reasons, then a side-by-side comparison, then a profile of every fund.</p>
+  <div class="chips" id="scats"></div>
+  <div class="toolbar" id="ssort"></div>
+  <div id="slist"></div>
+</section>
+
 <section id="performance">
   <div class="sh"><h2>Fund performance</h2><span class="dek">Regular plan, growth option. Returns under one year are absolute. Tap a fund for its factsheet.</span></div>
   <div class="chips" id="pcats"></div>
@@ -300,7 +332,7 @@ $("#dateline").innerHTML=`Data as of <b>${esc(D.asof)}</b> &nbsp;·&nbsp; Update
 $("#ticker").innerHTML=D.benchmarks.map(b=>`<div class="tk"><span class="n">${esc(b.label)}</span>${pc(b.r1d)}<span class="m">1D</span>${pc(b.r1m)}<span class="m">1M</span>${pc(b.r3m)}<span class="m">3M</span></div>`).join("")+
  `<div class="tk"><span class="n">Open NFOs</span><b>${D.live.length}</b></div>`;
 
-const TABS=[["overview","Overview"],["allocation","Allocation"],["performance","Performance"],["monthly","Monthly returns"],["nfo","NFOs & pipeline"]];
+const TABS=[["overview","Overview"],["allocation","Allocation"],["strategy","Strategy"],["performance","Performance"],["monthly","Monthly returns"],["nfo","NFOs & pipeline"]];
 $("#tabs").innerHTML=TABS.map(([id,l],i)=>`<button data-t="${id}" class="${i?"":"on"}">${l}</button>`).join("");
 function show(id){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===id));document.querySelectorAll("main section").forEach(s=>s.classList.toggle("on",s.id===id));if(history.replaceState)history.replaceState(null,"","#"+id);window.scrollTo({top:Math.min(window.scrollY,$(".tabs").offsetTop)})}
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>show(b.dataset.t));
@@ -363,6 +395,24 @@ function renderAlloc(){
   ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
   ${srcs(a)?`<div class="srcs">Source: ${srcs(a)}</div>`:""}</div>`}).join("")}</div>`).join("")}
 chips($("#acats"),"",v=>{aCat=v;renderAlloc()});sortBar($("#asort"),AS,SORTS,renderAlloc);renderAlloc();
+
+/* ---------- strategy ---------- */
+let sCat="";const SS={k:"",d:-1};
+const netCell=f=>{const n=(f.strategy||{}).net;return n?`<span class="netv"><b>${n.v}%</b><small>${fdt(n.asof)}</small></span>`:'<span class="na">–</span>'};
+function renderStrat(){
+ $("#slist").innerHTML=byCat(sortRows(F.filter(f=>!sCat||f.category===sCat),SS)).map(([c,g])=>{const why=(D.why||{})[c]||[];
+  return`<h3 class="cat">${esc(short(c))} <span>${g.length} fund${g.length>1?"s":""}</span></h3>
+  ${why.length?`<div class="why"><b>Why returns differ in this category</b><ul>${why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:""}
+  <div class="cmpw"><table class="cmp"><thead><tr><th>Fund</th><th>Style</th><th class="r">Net equity*</th><th class="r">1M</th><th class="r">3M</th><th class="r">6M</th><th class="r">Volatility</th><th class="r">Max DD</th></tr></thead><tbody>
+  ${g.map(f=>{const p=f.strategy||{};return`<tr class="rw" onclick="openD('${f.slug}')"><td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td><td class="full"><span class="sty">${esc(p.style||"–")}</span></td><td class="r" data-l="Net equity">${netCell(f)}</td><td class="r" data-l="1M">${pc(f.r1m)}</td><td class="r" data-l="3M">${pc(f.r3m)}</td><td class="r" data-l="6M">${pc(f.r6m)}</td><td class="r" data-l="Volatility">${pp(f.vol,1)}</td><td class="r" data-l="Max DD">${pc(f.max_dd,1)}</td></tr>`}).join("")}</tbody></table></div>
+  <div class="sgrid">${g.map(f=>{const p=f.strategy;if(!p)return"";
+   const row=(l,v,h)=>v?`<dt>${l}</dt><dd${h?' class="hl"':""}>${esc(v)}</dd>`:"";
+   return`<div class="scard"><div class="t"><div><b onclick="openD('${f.slug}')">${esc(f.brand)}</b><div class="am">${esc(f.amc)} · ${esc(f.benchmark||"")}</div></div><span class="sty">${esc(p.style)}</span></div>
+   <div class="mini"><span>3M<b>${pc(f.r3m)}</b></span><span>6M<b>${pc(f.r6m)}</b></span><span>Volatility<b>${pp(f.vol,1)}</b></span>${p.net?`<span>Net equity<b>${p.net.v}%</b> (${fdt(p.net.asof)})</span>`:""}</div>
+   <dl class="sp">${row("Return engine",p.engine)}${row("Net exposure",p.exposure)}${row("Shorts & hedges",p.shorts)}${row("Stock selection",p.selection)}${row("What sets it apart",p.edge,1)}${row("How it behaves",p.watch,1)}</dl>
+   ${(p.src||[]).length?`<div class="srcs">Source: ${p.src.map(esc).join(" · ")}</div>`:""}</div>`}).join("")}</div>`}).join("")+
+ `<p class="muted small" style="margin-top:14px">*Net equity is equity exposure after derivative hedges, as disclosed in the latest AMC factsheet we found, with its date. Funds without a recent figure show –. Volatility and max drawdown are computed from daily NAVs since launch.</p>`}
+chips($("#scats"),"",v=>{sCat=v;renderStrat()});sortBar($("#ssort"),SS,SORTS,renderStrat);renderStrat();
 
 /* ---------- performance ---------- */
 // [key,label,type(0 text,2 return,3 plain %,1 number),mobile:false hides on phones]
@@ -431,6 +481,7 @@ function drawD(f){
  <div><div class="l">Volatility</div><div class="v">${pp(f.vol,1)}</div><div class="muted small">annualised</div></div>
  <div><div class="l">Max drawdown</div><div class="v">${pcT(f.max_dd,1)}</div><div class="muted small">since launch</div></div></div>
  <div class="ret">${[["1D","r1d"],["1W","r1w"],["1M","r1m"],["3M","r3m"],["6M","r6m"],["1Y","r1y"],["Launch","si_abs"]].map(([l,k])=>`<div><div class="l">${l}</div><div class="v">${pc(f[k])}</div></div>`).join("")}</div>
+ ${f.strategy?`<div class="dsec"><b>Strategy <span class="sty" style="margin-left:8px;vertical-align:2px">${esc(f.strategy.style)}</span></b><dl class="sp">${[["Return engine","engine"],["Net exposure","exposure"],["Shorts & hedges","shorts"],["What sets it apart","edge"],["How it behaves","watch"]].map(([l,k])=>f.strategy[k]?`<dt>${l}</dt><dd>${esc(f.strategy[k])}</dd>`:"").join("")}</dl></div>`:""}
  <div class="dsec"><b>Strategic allocation <span class="tag ${a.basis}" style="margin-left:8px;vertical-align:2px">${BASIS[a.basis]||""}</span></b>
  ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${sleeves(a)}
  ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${srcs(a)?`<div class="srcs">Source: ${srcs(a)}</div>`:""}</div>

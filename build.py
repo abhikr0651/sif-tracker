@@ -112,6 +112,11 @@ def build(offline=False):
     # ---------------------------------------------------------------- funds
     ter_by_name = {norm(t["schemeName"]): t for t in raw.get("ter", [])}
     curated = allocation.load_curated()
+    try:
+        with open(os.path.join(HERE, "data", "strategy_profiles.json"), encoding="utf-8") as fh:
+            profiles = json.load(fh)
+    except (OSError, ValueError):
+        profiles = {}
     funds = []
     for fd in raw["funds"]:
         info = fd["info"]
@@ -155,6 +160,7 @@ def build(offline=False):
             "amfi_code": fd.get("amfi_code", ""), "nav_source": fd.get("nav_source", "sif360.com"),
             "is_new": is_new, "status": "NEW" if is_new else "", "first_seen": first_seen,
             "allocation": allocation.allocation_for(slug, info.get("Category", ""), info.get("Portfolio"), curated),
+            "strategy": profiles.get(slug),
             "monthly": metrics.monthly_returns(fd["navs"]),
             "navs": fd["navs"],
         }
@@ -241,6 +247,7 @@ def build(offline=False):
         "filings": filings, "benchmarks": bms, "ter_rows": ter_rows, "months": months, "events": events,
         "asof": asof, "asof_label": datetime.strptime(asof, "%Y-%m-%d").strftime("%d %b %Y"),
         "generated": datetime.now().strftime("%d %b %Y %H:%M"), "errors": raw.get("errors", []),
+        "why": profiles.get("_categories", {}),
     }
 
     xlsx_dated = os.path.join(OUT, f"SIF_Tracker_{today}.xlsx")

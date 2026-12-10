@@ -1,0 +1,557 @@
+{
+ "_note": "Strategy profiles from AMC presentations, factsheets and scheme documents. 'net' is the latest disclosed net equity (after derivatives) with its date.",
+ "_categories": {
+  "Equity Long-Short Fund": [
+   "Net equity is the biggest reason returns differ. A fund running 95–100% net long behaves like a long-only fund. One at 60–70% (qsif in April 2026, Diviniti in May 2026) gains less in a rally and falls less in a sell-off.",
+   "Market-cap mix comes next. Altiva (Nifty 100), Diviniti (Nifty 50) and Arthaya (Nifty 200) lean to large caps. iSIF had about a third of its book in small caps at 30 Nov 2026.",
+   "Process matters. Quant funds (qsif, Sapphire) change exposure fast on signals. Valuation and multi-signal funds (Titanium, Apex) cut exposure when markets look expensive. Fundamental funds mostly ride stock picks.",
+   "How a fund shorts changes the result. Index hedges simply reduce market sensitivity. Single-stock shorts (Summit, MSIF) add or subtract alpha on their own. Pair trades (Diviniti, Titanium) isolate stock selection.",
+   "Funds launched months apart. Compare the same window (1M, 3M) rather than since-launch returns."
+  ],
+  "Equity Ex-Top 100 Long-Short Fund": [
+   "Net exposure ranges widely: from about 64% (iSIF, 30 Nov 2026) to near 99% (Altiva, per an industry comparison). In a small-cap rally the fully invested funds lead. In a sell-off the hedged ones hold up.",
+   "The mid-cap versus small-cap split matters. Small caps have swung more than mid caps, so a fund's tilt drives its volatility.",
+   "Concentration differs. Select holds 25–40 stocks, while others hold diversified books, so stock-specific results weigh more in concentrated funds.",
+   "Extra levers: Magnum can hold up to 35% overseas, Apex has a special-situations sleeve, and iSIF and quant can hold up to 35% in large caps."
+  ],
+  "Hybrid Long-Short Fund": [
+   "This category is the widest. It runs from near-zero net equity (Arudha, RedHex, Altiva) to about 61% (iSIF, 30 Nov 2026), so returns can differ a lot in the same month.",
+   "Return engines differ. Arbitrage spreads and debt accrual give steady returns. Covered calls and collars (Magnum, Platinum, Prism) earn premium but cap upside in sharp rallies. Directional equity (iSIF, Titanium) follows the market.",
+   "Special situations (IPOs, merger arbitrage, buybacks) add lumpy, one-off gains, which can make one month stand out.",
+   "Debt duration and credit choices also matter, especially for funds with 50% or more in debt."
+  ],
+  "Active Asset Allocator Long-Short Fund": [
+   "Mandates differ a lot. Some are essentially enhanced arbitrage (Summit, Titanium). Others swing freely between equity and debt (quant), or hold low net equity plus gold and silver (iSIF, about 12% net equity at 30 Nov 2026).",
+   "A commodity sleeve (gold and silver derivatives) can drive returns on its own, independent of the stock market.",
+   "Benchmarks are composites with different equity weights (25–50%), a quick sign of how much equity risk each fund intends to take."
+  ],
+  "Sector Rotation Long-Short Fund": [
+   "There is only one fund so far (qsif), so there are no peers to compare. Its returns depend on whether its model picks the leading sectors."
+  ]
+ },
+ "isif-equity-long-short-fund": {
+  "style": "Fundamental + macro overlay",
+  "engine": "Long book of stocks across market caps, picked from a coverage list of 650+ companies.",
+  "exposure": "Equity is set between 80% and 100%. A macro overlay (crude, current account deficit, Fed rates, US 10-year yield) and earnings outlook decide how much is hedged.",
+  "shorts": "Index puts or short index futures to hedge, and covered calls for income. Unhedged shorts of up to 25%.",
+  "selection": "Bottom-up stock picks on business fundamentals, industry structure, management quality and earnings drivers, at reasonable valuations. Can hold up to 35% overseas.",
+  "edge": "A clear small-cap tilt for a Nifty 500 fund: at 30 Nov 2026 net exposure was about 38% large, 17% mid and 34% small cap.",
+  "watch": "Its heavy small-cap weight makes it swing more than large-cap-led peers in both directions.",
+  "src": [
+   "iSIF factsheet, November 2026",
+   "iSIF Equity Long-Short Fund presentation"
+  ],
+  "net": {
+   "v": 88,
+   "asof": "2026-11-30"
+  }
+ },
+ "qsif-equity-long-short-fund": {
+  "style": "Quant / systematic",
+  "engine": "Flexi-cap long book plus tactical long and short trades through derivatives.",
+  "exposure": "Exposure is set by quant's in-house models and moves quickly. In April 2026 it averaged about 65% net, with a portfolio beta of 0.54.",
+  "shorts": "Opportunistic unhedged shorts of up to 25%, timed by price-action and liquidity signals.",
+  "selection": "quant's 'Systematic Active Investing': high-frequency analytics, regime and sentiment indicators, and the proprietary MARCOV framework.",
+  "edge": "The most model-driven book in the category. Net exposure can change sharply within a month.",
+  "watch": "Tends to lag in a straight-line rally when the model is cautious, and gains most when it times a turn well.",
+  "src": [
+   "qsif Equity Long-Short Fund presentation",
+   "qsif factsheet, April 2026"
+  ]
+ },
+ "sapphire-equity-long-short-fund": {
+  "style": "Quant / multi-factor",
+  "engine": "Long book built by a multi-factor model across large, mid and small caps.",
+  "exposure": "A proprietary timing model sets the long/short split using macro inputs (growth, inflation, bond yields, sentiment). Longs are 75–100% and shorts 0–25%.",
+  "shorts": "Model-driven shorts within the 25% limit.",
+  "selection": "Franklin Templeton's quant model scores 40+ parameters across quality, value and momentum.",
+  "edge": "One of only two fully quant equity long-short books (the other is qsif). It is factor-driven, not a manager's stock calls.",
+  "watch": "It behaves like its factor mix: it does well when quality, value and momentum are rewarded and lags when they are out of favour.",
+  "src": [
+   "Sapphire scheme summary (AMFI)",
+   "Franklin Templeton fund page"
+  ]
+ },
+ "titanium-equity-long-short-fund": {
+  "style": "Valuation-led exposure",
+  "engine": "Bottom-up long book plus REITs, with derivatives for pair trades, shorts and arbitrage.",
+  "exposure": "A valuation tool sets net equity: low in uncertain markets, set by valuation in stable ones, and higher in growth-friendly markets. The mandate allows net equity from -25% to 100%.",
+  "shorts": "Shorts stocks with stretched valuations, weak earnings quality or business-cycle headwinds. Also uses pair trades.",
+  "selection": "Longs are companies with reasonable valuations, superior earnings quality and positive cycle tailwinds.",
+  "edge": "Of all the funds, it has the widest stated net-equity band, which gives the manager room to cut risk sharply.",
+  "watch": "It will lag peers in a rally while the valuation tool keeps exposure low.",
+  "src": [
+   "Titanium Equity Long-Short Fund presentation",
+   "Titanium ISID"
+  ]
+ },
+ "apex-equity-long-short-fund": {
+  "style": "Multi-signal exposure",
+  "engine": "High-conviction long book, with shorts that hedge the risk of the longs. The two are run as one strategy.",
+  "exposure": "A multi-signal framework (valuation, quant momentum, options positioning) varies net equity between -25% and 100%.",
+  "shorts": "Hedging shorts against the long book, with options strategies on top.",
+  "selection": "Concentrated, high-conviction businesses held for long-term compounding.",
+  "edge": "Aims for lower volatility than the Nifty 500 across cycles, not maximum upside.",
+  "watch": "It should fall less than peers in corrections and give up some upside in rallies.",
+  "src": [
+   "Apex Equity Long-Short Fund leaflet",
+   "Apex Equity Long-Short one-pager"
+  ]
+ },
+ "summit-equity-long-short-fund": {
+  "style": "Fundamental + quant overlay",
+  "engine": "Flexi-cap long book picked bottom-up, sector-agnostic, of up to 100% of net equity.",
+  "exposure": "Dynamic net equity. The tactical short book is sized to market volatility and opportunities.",
+  "shorts": "Tactical short book of up to 25%. Shorts are screened for earnings downgrades, overvaluation, worsening balance sheets and poor capital allocation, with a quant overlay to read weak trends.",
+  "selection": "Bottom-up stock selection across market caps.",
+  "edge": "The short book is driven by a fundamental red-flag screen, not index hedges.",
+  "watch": "The shorts can hurt if a low-quality rally lifts the very stocks it is short.",
+  "src": [
+   "Summit Equity Long-Short Fund one-pager"
+  ]
+ },
+ "dyna-equity-long-short-fund": {
+  "style": "Fundamental, multi-horizon",
+  "engine": "Equity across structural (long-term), cyclical and tactical opportunities.",
+  "exposure": "Hedging and shorting are optional, and net exposure is varied with the market. One industry comparison put it around 92% net long.",
+  "shorts": "Stock and index derivatives for hedges and tactical shorts.",
+  "selection": "Concentrated growth names. The May 2026 top holdings included Netweb, Adani Ports, Amber, LG Electronics and Lenskart.",
+  "edge": "Run by Harsh Agarwal, who has about 20 years in long-short investing, including multi-asset AIFs at Tata AMC.",
+  "watch": "High net exposure and a growth tilt make it one of the more market-sensitive funds in the category.",
+  "src": [
+   "DynaSIF factsheet, May 2026",
+   "DynaSIF Equity Long-Short presentation"
+  ]
+ },
+ "diviniti-equity-long-short-fund": {
+  "style": "Fundamental + alpha pairs",
+  "engine": "Bottom-up stock selection, with a large hedged and arbitrage sleeve.",
+  "exposure": "Runs low net equity for its category. In May 2026 it was about 43% net, with about 31% in arbitrage.",
+  "shorts": "'Alpha strategy': buys a stock and sells the matching index (for example, a bank stock against a Bank Nifty future) to isolate stock alpha. Also takes outright shorts of up to 25%.",
+  "selection": "Companies with robust business models and lasting competitive advantages, with no market-cap or sector bias.",
+  "edge": "It is benchmarked to the Nifty 50 TRI, not a broad index, and its net equity has been among the lowest in the category.",
+  "watch": "It is the most defensive fund in the group. Expect it to trail in strong rallies and hold up better in falls.",
+  "src": [
+   "ITI Diviniti ISID",
+   "Diviniti factsheet, May 2026"
+  ]
+ },
+ "arthaya-equity-long-short-fund": {
+  "style": "Fundamental, flexible hedging",
+  "engine": "Diversified long book across market caps, aiming to compound through the investment cycle.",
+  "exposure": "The scheme document lists modes from unhedged long-only, through partly or fully hedged, to long-short with up to 25% unhedged shorts.",
+  "shorts": "Index or stock futures and options, used to hedge part or all of the book, plus stock shorts.",
+  "selection": "Diversified, across market caps.",
+  "edge": "It is benchmarked to the Nifty 200, which tilts it to larger companies than Nifty 500 peers.",
+  "watch": "A larger-cap tilt means smaller swings than small-cap-heavy peers.",
+  "src": [
+   "Arthaya ISID",
+   "Arthaya factsheet, October 2026"
+  ]
+ },
+ "altiva-equity-long-short-fund": {
+  "style": "Fundamental, large-cap anchored",
+  "engine": "Mainly large-cap long book with derivative overlays.",
+  "exposure": "Varies net exposure with derivatives within SEBI limits.",
+  "shorts": "Index and stock derivatives for hedging, plus limited unhedged shorts.",
+  "selection": "Benchmarked to the Nifty 100, so the core is in the top 100 companies.",
+  "edge": "One of only two equity long-short funds with a large-cap benchmark (the other is Diviniti, on the Nifty 50).",
+  "watch": "It should be steadier than peers benchmarked to the Nifty 500, and lag them when mid and small caps lead.",
+  "src": [
+   "Altiva scheme summary (AMFI)",
+   "Edelweiss Altiva fund page"
+  ]
+ },
+ "arudha-equity-long-short-fund": {
+  "style": "Fundamental",
+  "engine": "Long book across market caps, with derivatives for hedging and limited shorts.",
+  "exposure": "Net exposure is varied within the 80–100% equity mandate, including up to 25% unhedged shorts.",
+  "shorts": "Index and stock futures and options.",
+  "selection": "Bandhan's equity team. Benchmarked to the Nifty 500.",
+  "edge": "There is little public detail beyond the scheme document.",
+  "watch": "Expect it to track the broad market more closely than the low-net funds.",
+  "src": [
+   "Arudha scheme summary (AMFI)"
+  ]
+ },
+ "msif-equity-long-short-fund": {
+  "style": "Fundamental, high conviction",
+  "engine": "High-conviction long book.",
+  "exposure": "Net exposure is varied with the manager's view.",
+  "shorts": "Shorts companies whose fundamentals are weakening.",
+  "selection": "Bottom-up, conviction-weighted stock picking. Benchmarked to the Nifty 500.",
+  "edge": "Shorts are single stocks chosen on fundamentals, not index hedges.",
+  "watch": "Returns depend mostly on stock selection, on both the long and short side.",
+  "src": [
+   "Mahindra Manulife SIF launch material"
+  ]
+ },
+ "wsif-equity-long-short-fund": {
+  "style": "Fundamental",
+  "engine": "Long book across the whole market, with no market-cap limits.",
+  "exposure": "Has run close to fully invested: its March 2026 disclosure showed about 100% net long.",
+  "shorts": "Shorts of up to 25% are allowed but have been used sparingly.",
+  "selection": "Chinmay Sathe (CIO and Head of SIF) runs the book. Benchmarked to the Nifty 500.",
+  "edge": "Among the highest net-long funds in the category.",
+  "watch": "With high net exposure, it should beat hedged peers when the market rises and fall about as much as the market when it drops.",
+  "src": [
+   "WSIF scheme summary (AMFI)",
+   "WSIF March 2026 disclosure"
+  ]
+ },
+ "isif-equity-ex-top-100-long-short-fund": {
+  "style": "Valuation-scaled SMID",
+  "engine": "Mid- and small-cap long book whose size scales with valuations. Covered calls, arbitrage and debt fill the rest.",
+  "exposure": "The PACE framework (Price, Actions, Cycles, Emotions) and valuation, earnings-revision, trend and liquidity signals set exposure. At 30 Nov 2026 net equity was about 64%, the lowest disclosed in the category.",
+  "shorts": "Index hedges and call writing, plus unhedged shorts of up to 25%.",
+  "selection": "Market-share gainers with earnings visibility, strong balance sheets and moats, at reasonable valuations. Managed by S. Naren's team.",
+  "edge": "The most valuation-cautious fund in the category, with a large hedged and debt buffer.",
+  "watch": "Expect it to lag in a small-cap rally and hold up much better in a small-cap sell-off.",
+  "src": [
+   "iSIF factsheet, November 2026",
+   "iSIF Equity Ex-Top 100 presentation"
+  ],
+  "net": {
+   "v": 64,
+   "asof": "2026-11-30"
+  }
+ },
+ "qsif-equity-ex-top-100-long-short-fund": {
+  "style": "Quant / systematic",
+  "engine": "Strategic small-cap positions plus tactical long-short trades in mid caps.",
+  "exposure": "Model-driven. In April 2026 it averaged about 72% net, with a portfolio beta of 0.49.",
+  "shorts": "Unhedged shorts in mid and small caps of up to 25%, plus hedges.",
+  "selection": "quant's systematic models and proprietary indicators. Can hold up to 35% in large caps.",
+  "edge": "Pitched as the first SMID strategy that moves exposure between mid and small caps and can short them.",
+  "watch": "Results depend on how well the model times exposure, so it can sit well apart from peers in either direction.",
+  "src": [
+   "qsif Equity Ex-Top 100 presentation",
+   "qsif factsheet, April 2026"
+  ]
+ },
+ "apex-equity-ex-top-100-long-short-fund": {
+  "style": "Multi-signal + core/satellite",
+  "engine": "A core of quality mid- and small-cap leaders (about 50%), opportunistic catalyst-driven longs (about 40%) and special situations (about 10%).",
+  "exposure": "A multi-signal framework (valuation and fundamentals, quant momentum, options positioning) sets net equity. The fund cuts exposure and hedges in euphoric markets and adds in fearful ones.",
+  "shorts": "Core shorts (overvalued stocks with weak earnings), opportunistic shorts (negative surprises, downcycles), and pair trades and sector hedges.",
+  "selection": "Benchmark-quality leaders plus catalyst-driven names.",
+  "edge": "The most explicit counter-cyclical exposure process in the category.",
+  "watch": "It is designed to give up some upside at market peaks in exchange for smaller drawdowns.",
+  "src": [
+   "Apex Ex-Top 100 presentation",
+   "Apex Ex-Top 100 leaflet"
+  ]
+ },
+ "altiva-equity-ex-top-100-long-short-fund": {
+  "style": "Fundamental, flexi-SMID",
+  "engine": "A 'flexi-SMID' long book across mid and small caps.",
+  "exposure": "Runs near fully invested: an industry comparison put it at about 99% net equity, the highest in the category.",
+  "shorts": "Limited unhedged shorts of up to 25%, used sparingly.",
+  "selection": "Bottom-up stock picking across mid and small caps. Benchmarked to the Nifty 500.",
+  "edge": "Close to a long-only small and mid-cap fund, with the option to hedge.",
+  "watch": "Expect it to lead the category when small and mid caps rally and fall the most when they sell off.",
+  "src": [
+   "Altiva Ex-Top 100 scheme summary (AMFI)",
+   "Edelweiss Altiva fund page",
+   "Cafemutual net-equity comparison"
+  ]
+ },
+ "dyna-equity-ex-top-100-long-short-fund": {
+  "style": "Fundamental + quant factors",
+  "engine": "Mid- and small-cap long book (at least 65% outside the top 100), with no sector bias.",
+  "exposure": "Tactical hedges aim to cut drawdowns in weak phases. One industry comparison put it at about 92% net.",
+  "shorts": "Unhedged shorts of up to 25% and tactical hedges.",
+  "selection": "A blend of qualitative factors (macro, business quality) and quantitative factors.",
+  "edge": "High net exposure combined with an explicit drawdown-control objective.",
+  "watch": "It should move close to the small and mid-cap market, cushioned by tactical hedges.",
+  "src": [
+   "DynaSIF Ex-Top 100 ISID",
+   "Cafemutual net-equity comparison"
+  ]
+ },
+ "magnum-equity-ex-top-100-long-short-fund": {
+  "style": "Fundamental",
+  "engine": "Long book of companies outside the top 100 (65–100%), plus REITs.",
+  "exposure": "Net exposure is varied within the mandate. One industry comparison put it at about 90% net.",
+  "shorts": "Limited unhedged shorts of up to 25%.",
+  "selection": "SBI's equity team, led by Gaurav Mehta. Can invest up to 35% overseas and hold InvITs. Benchmarked to the BSE 500.",
+  "edge": "The overseas allowance and REIT or InvIT holdings give it diversifiers most peers lack.",
+  "watch": "Mostly tracks Indian small and mid caps. Any overseas holdings will add or subtract returns independently of that.",
+  "src": [
+   "SBI Magnum SIF factsheet, October 2026",
+   "Magnum Ex-Top 100 launch coverage"
+  ]
+ },
+ "select-equity-ex-top-100-long-short-fund": {
+  "style": "Fundamental, concentrated",
+  "engine": "A concentrated book of 25–40 mid- and small-cap stocks.",
+  "exposure": "Varies net exposure within the mandate. It is a new fund, so there is no track record yet.",
+  "shorts": "Shorts of up to 25%.",
+  "selection": "Sundaram's mid-cap team, led by Madanagopal Ramu.",
+  "edge": "The most concentrated book in the category, benchmarked to the Nifty MidSmallcap 400.",
+  "watch": "Concentration means stock-specific results will dominate.",
+  "src": [
+   "Sundaram Select SIF launch coverage"
+  ]
+ },
+ "wsif-equity-ex-top-100-long-short-fund": {
+  "style": "Fundamental",
+  "engine": "Long book of stocks outside the top 100.",
+  "exposure": "Runs high net exposure: one industry comparison put it at about 90–95%.",
+  "shorts": "Shorts of up to 25% are allowed.",
+  "selection": "Chinmay Sathe (CIO and Head of SIF). Benchmarked to the Nifty 500.",
+  "edge": "Close to a long-only small and mid-cap fund, with hedging flexibility.",
+  "watch": "With high net exposure, it should beat hedged peers when small and mid caps rise and fall with them when they drop.",
+  "src": [
+   "WSIF Ex-Top 100 scheme summary (AMFI)",
+   "Cafemutual net-equity comparison"
+  ]
+ },
+ "qsif-sector-rotation-long-short-fund": {
+  "style": "Quant / sector rotation",
+  "engine": "Rotates between sectors using quant signals.",
+  "exposure": "Model-driven exposure by sector and overall.",
+  "shorts": "Can short weak sectors (up to 25% unhedged).",
+  "selection": "quant's systematic sector-rotation models.",
+  "edge": "The only fund in this category so far.",
+  "watch": "Returns depend on whether the model picks the leading sectors.",
+  "src": [
+   "qsif scheme material"
+  ]
+ },
+ "isif-hybrid-long-short-fund": {
+  "style": "Valuation-driven equity",
+  "engine": "Long-short equity, derivatives and fixed income together.",
+  "exposure": "Adds equity when valuations are low and cuts it when they are high (price-to-book, earnings yield versus bond yield, RSI, FII positioning, flows). At 30 Nov 2026 it was about 61% net equity, the highest in its category.",
+  "shorts": "Index hedges, directional derivatives and stock and sector calls. Unhedged shorts of up to 25%.",
+  "selection": "Bottom-up stock selection. Also invests in IPOs, QIPs and buybacks.",
+  "edge": "The most equity-heavy hybrid fund. It behaves closer to a balanced-advantage fund than to an arbitrage-plus fund.",
+  "watch": "Expect it to lead the category in equity rallies and fall the most in sell-offs.",
+  "src": [
+   "iSIF factsheet, November 2026",
+   "iSIF Hybrid Long-Short presentation"
+  ],
+  "net": {
+   "v": 61,
+   "asof": "2026-11-30"
+  }
+ },
+ "titanium-hybrid-long-short-fund": {
+  "style": "Balanced equity + debt",
+  "engine": "Balanced equity and debt, with at least 25% in each, plus REITs.",
+  "exposure": "Dynamic net equity. The February 2026 factsheet showed about 57% net.",
+  "shorts": "Limited unhedged shorts for hedging and alpha.",
+  "selection": "Tata's equity and fixed-income teams.",
+  "edge": "Among the higher-equity hybrid funds. Benchmarked to the CRISIL Hybrid 50+50.",
+  "watch": "It will move with equities more than the arbitrage-led funds do.",
+  "src": [
+   "Titanium factsheet, February 2026",
+   "Titanium Hybrid ISID"
+  ]
+ },
+ "altiva-hybrid-long-short-fund": {
+  "style": "Arbitrage-plus, income first",
+  "engine": "Arbitrage, covered calls and debt accrual at the core, with a smaller satellite of derivative strategies and special situations.",
+  "exposure": "Low net equity. Its risk band has been cut to Level 1, the lowest.",
+  "shorts": "Covered calls and option strategies. Limited unhedged shorts.",
+  "selection": "Edelweiss's arbitrage and fixed-income desks.",
+  "edge": "The largest SIF by AUM. It is run for steady, low-volatility returns.",
+  "watch": "A steady performer, but it will trail equity-heavier hybrids when markets rally.",
+  "src": [
+   "Altiva Hybrid Long-Short presentation",
+   "Altiva scheme summary (AMFI)"
+  ]
+ },
+ "apex-hybrid-long-short-fund": {
+  "style": "Arbitrage-plus + valuation equity",
+  "engine": "Debt (35–65%) as the anchor, arbitrage and hedged equity (up to 65%), and directional equity (0–40%).",
+  "exposure": "Directional equity mostly comes through a passive Nifty 50 basket, sized by an in-house valuation framework.",
+  "shorts": "Covered calls and index or stock options to earn income and manage net equity.",
+  "selection": "Special situations: IPOs, buybacks and merger arbitrage.",
+  "edge": "Its directional equity is index-like (a Nifty 50 basket), not stock picking.",
+  "watch": "Its equity sleeve follows the Nifty 50, with arbitrage and debt cushioning moves.",
+  "src": [
+   "Apex Hybrid Long-Short leaflet",
+   "Apex SIF factsheet, June 2026"
+  ]
+ },
+ "magnum-hybrid-long-short-fund": {
+  "style": "Covered-equity income",
+  "engine": "A covered-equity core (covered calls, collars, cash-futures arbitrage) for income, plus debt accrual.",
+  "exposure": "A small unhedged equity sleeve for growth. Gross equity stays above 65%, so it is taxed as equity.",
+  "shorts": "Covered calls and collars cap upside in exchange for premium income.",
+  "selection": "SBI's team, led by Gaurav Mehta.",
+  "edge": "It earns most of its return from option premium, not market direction.",
+  "watch": "It does well in flat or gently rising markets and lags in sharp rallies, because the calls cap gains.",
+  "src": [
+   "SBI Magnum SIF factsheet, October 2026",
+   "Magnum Hybrid ISID"
+  ]
+ },
+ "prism-hybrid-long-short-fund": {
+  "style": "Collars + event-driven",
+  "engine": "Option-protected equity (collars), merger arbitrage, cash-futures arbitrage and debt.",
+  "exposure": "Low-volatility, income-oriented positioning. Its own scenario analysis showed a 7.3% fall in a 10% market decline.",
+  "shorts": "Collars (long stock, short call, long put), covered calls and limited shorts.",
+  "selection": "Stocks chosen using BlackRock's systematic signals. Special situations include IPO anchor books, open offers and buybacks.",
+  "edge": "The only fund that leans on merger arbitrage from share-swap deals.",
+  "watch": "Collars limit both the upside and the downside, so swings stay modest.",
+  "src": [
+   "Prism Hybrid ISID",
+   "Business Today coverage of the Prism launch"
+  ]
+ },
+ "platinum-hybrid-long-short-fund": {
+  "style": "Collar + arbitrage",
+  "engine": "Controlled equity through collars (5–70%), fully hedged arbitrage (5–70%) and high-quality accrual debt (25–35%).",
+  "exposure": "Equity is mostly protected: each collar buys an out-of-the-money put and sells an out-of-the-money call on the same stock.",
+  "shorts": "Collars and special situations (0–10%).",
+  "selection": "Mostly large caps with good governance, liquid stocks and clean corporate-action calendars.",
+  "edge": "Its backtest targets lower drawdowns over one to two years.",
+  "watch": "Collars do best in sideways-to-up markets. Gains are capped at the call strike in sharp rallies.",
+  "src": [
+   "Platinum Hybrid Long-Short presentation"
+  ]
+ },
+ "redhex-hybrid-long-short-fund": {
+  "style": "Accrual-led all-weather",
+  "engine": "Arbitrage and fixed income at the core for stability, plus REITs and InvITs.",
+  "exposure": "Accrual-led, with low net equity. Benchmarked to the Nifty 50 Hybrid Composite Debt 50:50.",
+  "shorts": "Derivatives and special situations as add-ons.",
+  "selection": "HSBC's multi-asset, credit and derivatives team.",
+  "edge": "Pitched as filling a gap in fixed-income portfolios, not as an equity product.",
+  "watch": "Expect returns close to debt or arbitrage levels, with small swings.",
+  "src": [
+   "RedHex NFO note",
+   "RedHex 'Five reasons' note",
+   "RedHex monthly portfolio, October 2026"
+  ]
+ },
+ "infinity-hybrid-long-short-fund": {
+  "style": "Arbitrage++",
+  "engine": "Arbitrage at the core, plus dynamically managed net equity, special situations and derivative positions.",
+  "exposure": "Combines market-neutral and directional strategies depending on conditions.",
+  "shorts": "Options strategies and limited shorts.",
+  "selection": "Kotak's arbitrage, equity and fixed-income managers.",
+  "edge": "Pitched as 'Arbitrage++': arbitrage with slightly more volatility. Its AUM grew past ₹4,000 Cr within months.",
+  "watch": "It should earn a little more than arbitrage when its directional calls work.",
+  "src": [
+   "Kotak Infinity ISID (AMFI)",
+   "Kotak Infinity launch coverage"
+  ]
+ },
+ "qsif-hybrid-long-short-fund": {
+  "style": "Arbitrage + quant equity",
+  "engine": "Equity arbitrage and quality debt accrual (25–65%), plus quant-driven unhedged long and short trades.",
+  "exposure": "Unhedged long derivatives of 0–40% and shorts of 0–25%, set by quant's models.",
+  "shorts": "Covered calls, pair trades and other low-risk derivative strategies.",
+  "selection": "Special situations, including IPOs. Also REITs and InvITs.",
+  "edge": "Adds a quant directional layer on top of an arbitrage base.",
+  "watch": "Results swing with how its directional calls play out.",
+  "src": [
+   "qsif Hybrid Long-Short presentation"
+  ]
+ },
+ "arudha-hybrid-long-short-fund": {
+  "style": "Market-neutral accrual",
+  "engine": "Fully hedged equity arbitrage plus short-to-medium-term debt.",
+  "exposure": "Close to zero net equity. Benchmarked to the CRISIL Hybrid 85+15 Conservative.",
+  "shorts": "Equity and debt arbitrage.",
+  "selection": "Bandhan's arbitrage and debt team.",
+  "edge": "The most conservative fund in the category, closest to an arbitrage-plus-debt fund.",
+  "watch": "Expect low, steady returns that barely respond to equity moves.",
+  "src": [
+   "Arudha factsheet, May 2026",
+   "Arudha scheme summary (AMFI)"
+  ]
+ },
+ "eminence-hybrid-long-short-fund": {
+  "style": "Quant market-neutral",
+  "engine": "A quant market-neutral long-short equity core, plus arbitrage and covered calls over fixed income.",
+  "exposure": "Low net market exposure by design.",
+  "shorts": "Systematic long-short pairs and options.",
+  "selection": "Built on AlphaGrep's quant and high-frequency trading heritage and its AIF track record.",
+  "edge": "The only hybrid fund run by a pure quant firm.",
+  "watch": "Returns depend on model alpha, not market direction.",
+  "src": [
+   "AlphaGrep management interview (Upstox)"
+  ]
+ },
+ "h-sif-hybrid-long-short-fund": {
+  "style": "Arbitrage-plus, two sleeves",
+  "engine": "A yield sleeve (debt, arbitrage, REITs and InvITs) and an alpha sleeve (long equity, special situations, derivatives).",
+  "exposure": "Net equity is kept modest. Benchmarked to the Nifty 50 Hybrid Composite Debt 50:50.",
+  "shorts": "Derivative strategies within the alpha sleeve.",
+  "selection": "HDFC's equity and fixed-income teams.",
+  "edge": "A new fund with a clear two-sleeve split between yield and alpha.",
+  "watch": "There is not enough track record yet to judge.",
+  "src": [
+   "H-SIF launch coverage (Cafemutual, 5paisa)"
+  ]
+ },
+ "isif-active-asset-allocator-long-short-fund": {
+  "style": "Model-driven multi-asset",
+  "engine": "A model allocates across equity, debt and commodities (gold and silver), aiming for low volatility.",
+  "exposure": "At 30 Nov 2026 net equity was about 12%: about 43% gross equity, with roughly 31% hedged away.",
+  "shorts": "Spread trades, covered calls and hedges.",
+  "selection": "ICICI's asset-allocation model.",
+  "edge": "Low net equity plus a commodity sleeve.",
+  "watch": "Gold and silver moves can matter as much as equity moves.",
+  "src": [
+   "iSIF factsheet, November 2026",
+   "iSIF Active Asset Allocator presentation"
+  ],
+  "net": {
+   "v": 12,
+   "asof": "2026-11-30"
+  }
+ },
+ "dyna-active-asset-allocator-long-short-fund": {
+  "style": "Multi-asset, hedged",
+  "engine": "Equity long-short (20–50%, including REITs), debt (20–65%), commodity derivatives (0–25%) and InvITs.",
+  "exposure": "Allocation is actively managed using asset outlook, macro, liquidity and volatility, with active duration calls on debt.",
+  "shorts": "Long-short and hedging trades. Covered calls and arbitrage on equity and commodities.",
+  "selection": "Diversified, to avoid single-instrument risk.",
+  "edge": "Its benchmark is a composite of Sensex, short-term debt and commodities.",
+  "watch": "Expect moderate swings, with commodities giving it a different return pattern from equity-only peers.",
+  "src": [
+   "DynaSIF Asset Allocator presentation"
+  ]
+ },
+ "summit-active-asset-allocator-long-short-fund": {
+  "style": "Multi-spread arbitrage",
+  "engine": "Several arbitrage engines: cash-futures, cash-synthetic futures, index, commodity and special-situations arbitrage, plus debt float.",
+  "exposure": "Low directional risk. Positioned between arbitrage funds and equity long-short funds.",
+  "shorts": "Hedged spread trades. Limited shorts.",
+  "selection": "Invesco's arbitrage and multi-asset team.",
+  "edge": "Despite its category name, it is essentially an enhanced-arbitrage product.",
+  "watch": "Expect returns a little above arbitrage funds, with low volatility.",
+  "src": [
+   "Summit Active Asset Allocator presentation"
+  ]
+ },
+ "qsif-active-asset-allocator-long-short-fund": {
+  "style": "Quant multi-asset",
+  "engine": "Fully flexible quant allocation: anywhere from 0 to 100% in equity or debt, plus commodity derivatives and InvITs.",
+  "exposure": "Set by quant's regime models. It can swing sharply between assets.",
+  "shorts": "Unhedged shorts of up to 25%.",
+  "selection": "quant's systematic multi-asset framework.",
+  "edge": "Of all the funds, it has the widest allocation freedom.",
+  "watch": "Results depend almost entirely on the model's allocation calls.",
+  "src": [
+   "qsif scheme material"
+  ]
+ },
+ "titanium-active-asset-allocator-long-short-fund": {
+  "style": "Arbitrage-led multi-asset",
+  "engine": "Cash-futures arbitrage as a key strategy, plus fixed-income and commodity derivatives.",
+  "exposure": "Net equity can range from 0 to 100%.",
+  "shorts": "Hedging and limited shorts.",
+  "selection": "Tata's multi-asset team.",
+  "edge": "An arbitrage base, with the option to add equity.",
+  "watch": "Mostly steady. Directional calls decide whether it beats arbitrage.",
+  "src": [
+   "Titanium Active Asset Allocator ISID"
+  ]
+ }
+}
