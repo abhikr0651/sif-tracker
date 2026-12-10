@@ -86,6 +86,10 @@ dd{margin:0;padding:1.5mm 0;border-top:.25mm solid #DDDEE6;font-size:7.9pt;color
 .expo{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm;margin-top:2mm}
 .expo div{background:#F3F3F8;padding:1.6mm 2.2mm}.expo b{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:13pt;font-weight:400;color:#2E3192}
 .expo small{font-size:6.3pt;color:#6B6D7C;line-height:1.3;display:block}
+.spb{display:flex;height:3.2mm;background:#ECECF4;margin:.5mm 0 1.2mm}.spb i{display:block;height:100%}
+.sl em{display:inline-block;width:2.2mm;height:2.2mm;margin-right:1.5mm;vertical-align:-.2mm}
+.spn{font-size:6.2pt;color:#7C7E8C;margin-top:1mm;line-height:1.35}
+.gh{font-size:6.6pt;font-weight:600;color:#2E3192;border-bottom:.35mm solid #B6BBDD;padding:.6mm 0;margin-bottom:.2mm}
 .hcols{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}
 .hr{display:flex;justify-content:space-between;gap:2mm;font-size:7.4pt;padding:.9mm 0;border-bottom:.25mm solid #ECECF2}
 .hr span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -219,9 +223,23 @@ def page_html(f, peers, tax, ctx):
         sec = "".join(f'<div class="sl"><span>{e(n)}</span><div class="trk"><i style="left:0;width:{abs(v) / mx * 100:.0f}%{";background:#B3261E" if v < 0 else ""}"></i></div><span class="rg">{v:.1f}%</span></div>' for n, v in secs)
         stats = " · ".join(x for x in [f"{h['n']} holdings" if h.get("n") else "", f"{h['shorts']} short" if h.get("shorts") else "",
                                         f"top 10 = {h['top10']:.1f}%" if h.get("top10") is not None else ""] if x)
+        spl = h.get("split")
+        if spl:
+            pos = [b for b in spl["buckets"] if b[2] > 0]
+            tot = max(100, sum(b[2] for b in pos))
+            bar = "".join(f'<i style="width:{b[2] / tot * 100:.2f}%;background:{b[3]}"></i>' for b in pos)
+            sec = (f'<div class="spb">{bar}</div>' + "".join(
+                f'<div class="sl"><span><em style="background:{b[3]}"></em>{e(b[1])}</span><span></span><span class="rg">{b[2]:.1f}%</span></div>'
+                for b in spl["buckets"]) + f'<div class="spn">{e(spl["basis"])}. {e(spl["note"])}</div>')
+            G = {"long": "Long equity (unhedged)", "equity": "Equity holdings", "hedged": "Hedged / arbitrage",
+                 "short": "Unhedged shorts", "fixed": "Fixed income"}
+            gs = [(k, spl["groups"][k]) for k in ("long", "equity", "hedged", "short", "fixed") if spl["groups"].get(k)][:2]
+            if gs:
+                hold = '<div class="hcols">' + "".join(
+                    f'<div><div class="gh">{G[k]}</div>{"".join(cell(r) for r in rs[:5])}</div>' for k, rs in gs) + "</div>"
         port = (f'<h3>Portfolio <span class="asof">as on {e(h["asof"])}{" · " + stats if stats else ""}</span></h3>'
-                f'<div class="cols"><div><div class="lbl">Top 10 holdings · % of net assets</div>{hold}</div>'
-                f'<div><div class="lbl">{"Largest sectors" if h.get("sectors") else "Asset mix"}</div>{sec or "<span class=na>–</span>"}</div></div>')
+                f'<div class="cols"><div><div class="lbl">{"Top holdings by strategy" if spl and gs else "Top 10 holdings"} · % of net assets</div>{hold}</div>'
+                f'<div><div class="lbl">{"Strategy-wise split" if spl else "Largest sectors" if h.get("sectors") else "Asset mix"}</div>{sec or "<span class=na>–</span>"}</div></div>')
 
     lead = e(p.get("engine") or f.get("objective"))
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>{e(f['name'])}</title><style>{CSS.replace('__FONTS__', fonts)}</style></head>

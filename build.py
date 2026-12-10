@@ -22,6 +22,7 @@ import fetch_data
 import fetch_exposure
 import metrics
 import onepager
+import strategy_split
 from excel_report import write_workbook
 from html_report import write_html
 
@@ -296,6 +297,19 @@ def build(offline=False):
         "generated": datetime.now().strftime("%d %b %Y %H:%M"), "errors": raw.get("errors", []),
         "why": profiles.get("_categories", {}),
     }
+
+    # strategy-wise split of each portfolio (long / hedged / fixed income / ...)
+    net_hist = load_json(os.path.join(DATA, "net_exposure.json"), {}).get("history", {})
+    for f in funds:
+        h = f.get("holdings")
+        if not h:
+            continue
+        try:
+            month = datetime.strptime(h["asof"].replace("Sept", "Sep"), "%d %b %Y").strftime("%Y-%m")
+        except ValueError:
+            month = ""
+        net = next((v for d, v in (net_hist.get(f["slug"]) or {}).items() if month and d.startswith(month)), None)
+        h["split"] = strategy_split.split(h, net)
 
     # taxation (data/taxation.json) and the one-page PDF per fund
     tax = load_json(os.path.join(DATA, "taxation.json"), {})
