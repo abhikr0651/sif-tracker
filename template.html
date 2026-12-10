@@ -172,6 +172,10 @@ td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transfor
 .scale div:nth-child(2){display:flex;justify-content:space-between}
 @media(max-width:560px){.sl{grid-template-columns:minmax(0,1fr) 64px}.sl .trk{grid-column:1/-1;grid-row:2}.scale{display:none}}
 .hstat{display:flex;gap:26px;margin:10px 0 4px}.hstat .l{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}.hstat .v{font:600 18px var(--f);color:var(--ink)}.hstat small{font-size:12px;color:var(--ink3);font-weight:500}
+.spbar{display:flex;height:16px;border-radius:3px;overflow:hidden;background:#F0F1F2;margin-top:6px}.spbar i{display:block;height:100%}.spbar.neg{height:8px;margin-top:3px;background:none}
+.splg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:12.5px;color:var(--ink2)}.splg em{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}.splg b{color:var(--ink);font-weight:600}
+.hgrp{margin-top:12px}.hgh{display:flex;justify-content:space-between;font:600 13px var(--f);color:var(--blue);border-bottom:2px solid var(--blue20);padding:4px 4px}
+.mini{min-width:180px}.mini .spbar{height:12px;margin-top:2px}
 .hb{margin:12px 0 4px}.hb .l{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);margin-bottom:4px}
 .hbr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:13px;padding:3px 0}.hbr .r{text-align:right;font-variant-numeric:tabular-nums}
 table.cmp td.small{white-space:normal;font-size:13px;line-height:1.55}@media(min-width:701px){table.hw td:last-child{min-width:320px}}
@@ -290,7 +294,7 @@ footer b{color:#fff;font-weight:600}
 
 <section id="holdings">
   <div class="sh"><h2>Portfolios and top holdings</h2><span class="dek">Latest monthly portfolio disclosed by each AMC</span></div>
-  <p class="intro">Search any stock to see which SIFs hold it and how much. Below are the stocks held by the most SIFs, then each fund's concentration, biggest sectors and top holdings. Tap a fund for its full portfolio. Negative weights are short positions.</p>
+  <p class="intro">Search any stock to see which SIFs hold it and how much. Below are the stocks held by the most SIFs, then each fund split by strategy: long (unhedged) equity, hedged equity and arbitrage, fixed income, cash, REITs and InvITs, and short positions. Tap a fund for its full portfolio. Negative weights are short positions.</p>
   <div class="toolbar"><div class="fld" style="flex:1;max-width:420px"><label for="hq">Find a stock</label><input id="hq" type="search" placeholder="e.g. HDFC Bank, Bharti Airtel, Coforge"></div></div>
   <div id="hres"></div>
   <h3 class="cat">Most widely held stocks <span>long positions in equity, latest portfolios</span></h3>
@@ -519,7 +523,12 @@ function drawD(f){
  monthBars(f)}
 function portSec(f){const h=f.holdings;if(!h)return`<div class="dsec"><b>Portfolio</b><div class="muted small" style="margin-top:6px">The AMC has not yet published a portfolio for this fund.</div></div>`;
  const bars=(xs,t)=>{if(!xs.length)return"";const mx=Math.max(...xs.map(x=>Math.abs(x[1])));return`<div class="hb"><div class="l">${t}</div>${xs.slice(0,8).map(([n,v])=>`<div class="hbr"><span>${esc(n)}</span><div class="trk"><i style="left:0;width:${Math.abs(v)/mx*100}%${v<0?";background:var(--dn)":""}"></i></div><span class="r">${v.toFixed(1)}%</span></div>`).join("")}</div>`};
- const rows=h.rows,top=rows.slice(0,10);
+ const rows=h.rows,top=rows.slice(0,10),sp=h.split;
+ if(sp)return`<div class="dsec"><b>Portfolio <span class="sty" style="margin-left:8px;vertical-align:2px">as on ${esc(h.asof)}</span></b>
+ <div class="hstat">${h.n?`<div><span class="l">Holdings</span><span class="v">${h.n}</span></div>`:""}${h.top10!=null?`<div><span class="l">Top 10</span><span class="v">${h.top10.toFixed(1)}%</span></div>`:""}</div>
+ <div class="hb"><div class="l">Strategy-wise split · % of net assets <span class="tag" style="margin-left:6px">${esc(sp.basis)}</span></div>${splitBar(sp,1)}<div class="muted small" style="margin-top:6px">${esc(sp.note)}</div></div>
+ <div class="hb"><div class="l">Holdings by strategy</div><div id="hgroups">${hGroups(f,6)}</div>${rows.length>12?`<button class="oplink" style="cursor:pointer;background:none" onclick="$('#hgroups').innerHTML=hGroups(F.find(x=>x.slug==='${f.slug}'),1e9);this.remove()">Show all ${rows.length} holdings</button>`:""}</div>
+ ${bars(h.sectors,"Sector allocation")}</div>`;
  return`<div class="dsec"><b>Portfolio <span class="sty" style="margin-left:8px;vertical-align:2px">as on ${esc(h.asof)}</span></b>
  <div class="hstat">${h.n?`<div><span class="l">Holdings</span><span class="v">${h.n}${h.shorts?` <small>(${h.shorts} short)</small>`:""}</span></div>`:""}${h.top5!=null?`<div><span class="l">Top 5</span><span class="v">${h.top5.toFixed(1)}%</span></div>`:""}${h.top10!=null?`<div><span class="l">Top 10</span><span class="v">${h.top10.toFixed(1)}%</span></div>`:""}</div>
  ${bars(h.sectors,"Sector allocation")}${bars(h.mix,"Asset mix")}
@@ -527,20 +536,30 @@ function portSec(f){const h=f.holdings;if(!h)return`<div class="dsec"><b>Portfol
  ${rows.length>10?`<button class="oplink" style="cursor:pointer;background:none" onclick="this.previousElementSibling.querySelector('tbody').innerHTML=hRows(F.find(x=>x.slug==='${f.slug}').holdings.rows);this.remove()">Show all ${rows.length} holdings</button>`:""}
  ${h.shorts?`<div class="hb"><div class="l">Largest short positions</div><table class="htab" style="margin-top:2px"><tbody>${hRows(rows.filter(r=>r[3]<0).sort((a,b)=>a[3]-b[3]).slice(0,5))}</tbody></table></div>`:""}
  ${h.n<=12&&h.top10!=null?`<div class="muted small" style="margin-top:6px">This AMC discloses only its top 10 holdings in the factsheet.</div>`:""}`:""}</div>`}
+const GL={long:"Long equity (unhedged)",hedged:"Hedged equity / arbitrage",equity:"Equity (hedge split not disclosed)",short:"Unhedged short positions",fixed:"Fixed income",cash:"Cash & equivalents",reit:"REITs & InvITs",deriv:"Options & futures"};
+function splitBar(sp,legend){const pos=sp.buckets.filter(b=>b[2]>0),tot=Math.max(100,pos.reduce((a,b)=>a+b[2],0)),neg=sp.buckets.filter(b=>b[2]<0);
+ return`<div class="spbar">${pos.map(b=>`<i style="width:${b[2]/tot*100}%;background:${b[3]}" title="${esc(b[1])} ${b[2].toFixed(1)}%"></i>`).join("")}</div>${neg.length?`<div class="spbar neg">${neg.map(b=>`<i style="width:${Math.min(-b[2],100)/tot*100}%;background:${b[3]}" title="${esc(b[1])} ${b[2].toFixed(1)}%"></i>`).join("")}</div>`:""}
+ ${legend?`<div class="splg">${sp.buckets.map(b=>`<span><em style="background:${b[3]}"></em>${esc(b[1])} <b>${b[2].toFixed(1)}%</b></span>`).join("")}</div>`:""}`}
+function hGroups(f,lim){const g=(f.holdings.split||{}).groups||{};return["long","hedged","equity","short","fixed","cash","reit","deriv"].filter(k=>(g[k]||[]).length).map(k=>{const rs=g[k],sum=rs.reduce((a,r)=>a+r[3],0);
+ return`<div class="hgrp"><div class="hgh"><span>${GL[k]}</span><span class="muted">${rs.length} · ${sum.toFixed(1)}%</span></div><table class="htab" style="margin-top:0"><tbody>${hRows(rs.slice(0,lim))}</tbody></table>${rs.length>lim?`<div class="muted small" style="padding:4px">+ ${rs.length-lim} more</div>`:""}</div>`}).join("")}
 const hRows=rs=>rs.map(r=>`<tr><td>${esc(r[0])}</td><td class="muted">${esc(r[1])}${r[2]?" · "+esc(r[2]):""}</td><td class="r ${r[3]<0?"neg":""}">${r[3].toFixed(2)}%${r[3]<0?" <small>short</small>":""}</td></tr>`).join("");
 
 /* ---------- portfolios tab ---------- */
 const hkey=n=>(n||"").toLowerCase().replace(/&/g," and ").replace(/\b(ltd|limited|the|co|corp|corporation|inc|plc)\b/g," ").replace(/[^a-z0-9]+/g," ").trim();
 const HOLD=(()=>{const m={};F.forEach(f=>((f.holdings||{}).rows||[]).forEach(r=>{if(r[1]!=="Equity"||r[3]<=0)return;const k=hkey(r[0]);if(!k)return;(m[k]=m[k]||{name:r[0],sector:r[2],funds:[]});if(!m[k].sector&&r[2])m[k].sector=r[2];if(!m[k].funds.some(x=>x.f===f))m[k].funds.push({f,w:r[3]})}));return Object.values(m)})();
 function hFundList(x){return x.funds.sort((a,b)=>b.w-a.w).map(o=>`<a href="javascript:void 0" onclick="openD('${o.f.slug}')">${esc(o.f.brand)} ${esc(short(o.f.category).replace(/ Long-Short$/,""))}</a> <span class="muted">${o.w.toFixed(2)}%</span>`).join(" · ")}
+const SPL=[["long","Long equity (unhedged)","#2E3192"],["hedged","Hedged equity / arbitrage","#727BB9"],["equity","Equity, hedge split not disclosed","#A9AED6"],["fixed","Fixed income","#CF9C51"],["cash","Cash & equivalents","#E8D3B0"],["reit","REITs & InvITs","#8A8C99"],["other","Other strategies","#5FA38A"],["short","Unhedged shorts","#B3261E"],["unsplit","Not broken down by AMC","#DDDEE6"]];
 function renderHold(){
  const top=HOLD.slice().sort((a,b)=>b.funds.length-a.funds.length||b.funds.reduce((s,o)=>s+o.w,0)-a.funds.reduce((s,o)=>s+o.w,0)).slice(0,25);
  $("#hwide").innerHTML=`<thead><tr><th>Stock</th><th>Sector</th><th class="r">SIFs holding</th><th class="r">Avg weight</th><th>Held by (weight)</th></tr></thead><tbody>${top.map(x=>`<tr><td class="full"><div class="fn">${esc(x.name)}</div></td><td data-l="Sector">${esc(x.sector||"–")}</td><td class="r" data-l="SIFs">${x.funds.length}</td><td class="r" data-l="Avg weight">${(x.funds.reduce((s,o)=>s+o.w,0)/x.funds.length).toFixed(2)}%</td><td class="full small">${hFundList(x)}</td></tr>`).join("")}</tbody>`;
  const g=byCat(F.filter(f=>!hCat||f.category===hCat).slice().sort((a,b)=>(b.aum_cr||0)-(a.aum_cr||0)));
- $("#hlist").innerHTML=g.map(([c,fs])=>`<h3 class="cat">${esc(short(c))} <span>${fs.length} fund${fs.length>1?"s":""}</span></h3><div class="cmpw"><table class="cmp"><thead><tr><th>Fund</th><th>As on</th><th class="r">Holdings</th><th class="r">Top 5</th><th class="r">Top 10</th><th>Largest sectors / asset mix</th><th>Top 5 holdings</th></tr></thead><tbody>
- ${fs.map(f=>{const h=f.holdings;if(!h)return`<tr class="rw" onclick="openD('${f.slug}')"><td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td><td class="full muted small" colspan="6">Portfolio not yet published</td></tr>`;
-  const sec=(h.sectors.length?h.sectors:h.mix).slice(0,3).map(([n,v])=>`${esc(n)} ${v.toFixed(1)}%`).join("<br>");
-  return`<tr class="rw" onclick="openD('${f.slug}')"><td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td><td data-l="As on" class="small">${esc(h.asof)}</td><td class="r" data-l="Holdings">${h.n||"–"}${h.shorts?`<div class="muted small">${h.shorts} short</div>`:""}</td><td class="r" data-l="Top 5">${h.top5!=null?h.top5.toFixed(1)+"%":"–"}</td><td class="r" data-l="Top 10">${h.top10!=null?h.top10.toFixed(1)+"%":"–"}</td><td class="small full" data-l="Largest sectors">${sec||"–"}</td><td class="small full" data-l="Top 5 holdings">${h.rows.slice(0,5).map(r=>`${esc(r[0])} <span class="${r[3]<0?"neg":"muted"}">${r[3].toFixed(1)}%</span>`).join("<br>")||"–"}</td></tr>`}).join("")}</tbody></table></div>`).join("");
+ $("#hlist").innerHTML=`<div class="splg" style="margin:6px 0 2px">${SPL.map(([k,l,c])=>`<span><em style="background:${c}"></em>${l}</span>`).join("")}</div>`+g.map(([c,fs])=>`<h3 class="cat">${esc(short(c))} <span>${fs.length} fund${fs.length>1?"s":""}</span></h3><div class="cmpw"><table class="cmp"><thead><tr><th>Fund</th><th>Strategy-wise split</th><th class="r">Long equity</th><th class="r">Hedged / arbitrage</th><th class="r">Equity, split n.d.</th><th class="r">Fixed income</th><th class="r">Cash</th><th class="r">REITs / InvITs</th><th class="r">Shorts</th><th>Top long holdings</th></tr></thead><tbody>
+ ${fs.map(f=>{const h=f.holdings,sp=h&&h.split;const v=k=>{const b=sp&&sp.buckets.find(x=>x[0]===k);return b?`${b[2].toFixed(1)}%`:'<span class="na">–</span>'};
+  const name=`<td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}${h?` · as on ${esc(h.asof)}`:""}</div></td>`;
+  if(!h)return`<tr class="rw" onclick="openD('${f.slug}')">${name}<td class="full muted small" colspan="9">Portfolio not yet published</td></tr>`;
+  if(!sp)return`<tr class="rw" onclick="openD('${f.slug}')">${name}<td class="full muted small" colspan="8">Only the top 10 holdings are disclosed, so no strategy split${h.top10!=null?` (top 10 = ${h.top10.toFixed(1)}% of the fund)`:""}</td><td class="small full" data-l="Top holdings">${h.rows.slice(0,3).map(r=>`${esc(r[0])} <span class="muted">${r[3].toFixed(1)}%</span>`).join("<br>")}</td></tr>`;
+  const lg=((sp.groups||{}).long||(sp.groups||{}).equity||(sp.groups||{}).hedged||[]).slice(0,3);
+  return`<tr class="rw" onclick="openD('${f.slug}')">${name}<td class="full mini" data-l="Strategy-wise split">${splitBar(sp,0)}<div class="muted small" style="margin-top:3px">${esc(sp.basis)}</div></td><td class="r" data-l="Long eq.">${v("long")}</td><td class="r" data-l="Hedged">${v("hedged")}</td><td class="r" data-l="Equity n.d.">${v("equity")}</td><td class="r" data-l="Fixed inc.">${v("fixed")}</td><td class="r" data-l="Cash">${v("cash")}</td><td class="r" data-l="REITs/InvITs">${v("reit")}</td><td class="r" data-l="Shorts">${v("short")}</td><td class="small full" data-l="Top long holdings">${lg.map(r=>`${esc(r[0])} <span class="muted">${r[3].toFixed(1)}%</span>`).join("<br>")||"–"}</td></tr>`}).join("")}</tbody></table></div>`).join("");
  const n=F.filter(f=>f.holdings).length,ds=F.map(f=>(f.holdings||{}).asof).filter(Boolean);
  $("#hnote").textContent=`Portfolios for ${n} of ${F.length} funds. Some AMCs publish only their top 10 holdings; the rest publish the full list. Portfolios are month-end disclosures, so they lag by a few weeks.`;
 }

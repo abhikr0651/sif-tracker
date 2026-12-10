@@ -369,20 +369,50 @@ def write_workbook(path, ctx):
         if not h:
             hrows.append({"name": f["name"], "category": f["category"], "asof": "", "hold": "Portfolio not yet published"})
             continue
+        bucket = {}
+        GL = {"long": "Long equity (unhedged)", "hedged": "Hedged equity / arbitrage", "equity": "Equity (hedge split not disclosed)",
+              "short": "Unhedged short", "fixed": "Fixed income", "cash": "Cash & equivalents", "reit": "REITs & InvITs", "deriv": "Options & futures"}
+        for k, rs in ((h.get("split") or {}).get("groups") or {}).items():
+            for r in rs:
+                bucket.setdefault(r[0], GL.get(k, k))
         for r in h["rows"]:
             hrows.append({"name": f["name"], "category": f["category"], "asof": h["asof"], "hold": r[0], "cls": r[1],
-                          "sec": r[2], "w": r[3] / 100, "pos": "Short" if r[3] < 0 else "Long"})
+                          "sec": r[2], "w": r[3] / 100, "pos": "Short" if r[3] < 0 else "Long", "bucket": bucket.get(r[0], "")})
         if not h["rows"]:
             for n, v in (h.get("mix") or h.get("sectors") or []):
                 hrows.append({"name": f["name"], "category": f["category"], "asof": h["asof"], "hold": f"{n} (asset mix; holdings not disclosed)", "w": v / 100})
     hcols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Portfolio as on", "asof", None),
              ("Holding", "hold", None), ("Asset class", "cls", None), ("Sector / rating", "sec", None),
-             ("Weight", "w", "0.00%"), ("Long / short", "pos", None)]
-    _table(hs, 4, hcols, hrows, [40, 26, 14, 44, 12, 34, 10, 11])
+             ("Weight", "w", "0.00%"), ("Long / short", "pos", None), ("Strategy bucket", "bucket", None)]
+    _table(hs, 4, hcols, hrows, [40, 26, 14, 44, 12, 34, 10, 11, 30])
     hs.freeze_panes = "B5"
 
+    # ------------------------------------------------------------- Strategy split
+    sp = wb.create_sheet("Strategy Split", 4)
+    _title(sp, "Strategy-wise portfolio split",
+           "% of net assets from the latest monthly portfolio. Basis: 'AMC strategy split' = as reported by the AMC; "
+           "'Gross and net equity' = gross equity less disclosed net equity; 'Worked out from holdings' = short futures matched to the stocks they hedge; "
+           "'Asset classes only' = the AMC does not disclose how much equity is hedged.")
+    keys = [("long", "Long equity (unhedged)"), ("hedged", "Hedged equity / arbitrage"), ("equity", "Equity, hedge split not disclosed"),
+            ("fixed", "Fixed income"), ("cash", "Cash & equivalents"), ("reit", "REITs & InvITs"), ("other", "Other strategies"),
+            ("short", "Unhedged shorts"), ("unsplit", "Not broken down by AMC")]
+    srows = []
+    for f in sorted(funds, key=lambda x: (corder.index(x["category"]) if x["category"] in corder else 99, x["brand"])):
+        h = f.get("holdings") or {}
+        s = h.get("split")
+        row = {"name": f["name"], "category": f["category"], "asof": h.get("asof", ""),
+               "basis": s["basis"] if s else ("Only top 10 holdings disclosed" if h else "Portfolio not yet published")}
+        for k, _ in keys:
+            b = next((x for x in (s or {}).get("buckets", []) if x[0] == k), None)
+            row[k] = b[2] / 100 if b else None
+        srows.append(row)
+    scols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Portfolio as on", "asof", None)] + \
+            [(l, k, "0.0%") for k, l in keys] + [("Basis", "basis", None)]
+    _table(sp, 4, scols, srows, [40, 26, 14] + [13] * len(keys) + [30])
+    sp.freeze_panes = "B5"
+
     for s in wb.worksheets:
-        s.sheet_properties.tabColor = NAVY if s.title in ("Summary", "Performance", "Allocation", "Strategy", "Holdings") else GOLD
+        s.sheet_properties.tabColor = NAVY if s.title in ("Summary", "Performance", "Allocation", "Strategy", "Strategy Split", "Holdings") else GOLD
         s.page_setup.orientation = "landscape"
         s.page_setup.fitToWidth = 1
         s.page_setup.fitToHeight = 0

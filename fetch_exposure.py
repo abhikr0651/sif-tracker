@@ -109,6 +109,7 @@ def refresh_disclosed(log=print, today=None):
             log(f"  iSIF factsheet {key}: not available ({str(e)[:60]})")
             continue
         for slug, v in nets.items():
+            store.setdefault("history", {}).setdefault(slug, {})[me.isoformat()] = v
             if funds.get(slug, {}).get("asof", "") < me.isoformat():
                 funds[slug] = {"v": v, "asof": me.isoformat(), "src": f"iSIF factsheet, {me.strftime('%B %Y')}"}
         log(f"  iSIF factsheet {key}: net equity for {len(nets)} funds")
