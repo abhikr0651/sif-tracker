@@ -160,33 +160,37 @@
   "h-sif-hybrid-long-short-fund": {
    "first_seen": "2026-12-09",
    "name": "H-SIF Hybrid Long-Short Fund"
+  },
+  "infinity-equity-long-short-fund": {
+   "first_seen": "2026-12-11",
+   "name": "Infinity Equity Long-Short Fund"
   }
  },
  "nfos": {
   "live:msifhybridlsfund": {
    "first_seen": "2026-12-07",
    "name": "MSIF Hybrid Long Short Fund",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "live:altivaactiveassetallocatorlsfund": {
    "first_seen": "2026-12-07",
    "name": "Altiva Active Asset Allocator Long Short Fund",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "live:numasifequitylsfund": {
    "first_seen": "2026-12-07",
    "name": "Numa SIF Equity Long-Short Fund",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "live:hsifequityextop100lsfund": {
    "first_seen": "2026-12-07",
    "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   "live:isifsectorrotationlsfund": {
    "first_seen": "2026-12-07",
    "name": "iSIF Sector Rotation Long-Short Fund",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   }
  },
  "filings": {
@@ -228,6 +232,11 @@
    "date": "2026-12-09",
    "type": "New SIF launched",
    "detail": "H-SIF Hybrid Long-Short Fund (HDFC Mutual Fund) added to tracker"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "New SIF launched",
+   "detail": "Infinity Equity Long-Short Fund (Kotak Mahindra Mutual Fund) added to tracker"
   }
  ]
 }
