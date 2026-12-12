@@ -170,27 +170,27 @@
   "live:msifhybridlsfund": {
    "first_seen": "2026-12-07",
    "name": "MSIF Hybrid Long Short Fund",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "live:altivaactiveassetallocatorlsfund": {
    "first_seen": "2026-12-07",
    "name": "Altiva Active Asset Allocator Long Short Fund",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "live:numasifequitylsfund": {
    "first_seen": "2026-12-07",
    "name": "Numa SIF Equity Long-Short Fund",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "live:hsifequityextop100lsfund": {
    "first_seen": "2026-12-07",
    "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   "live:isifsectorrotationlsfund": {
    "first_seen": "2026-12-07",
    "name": "iSIF Sector Rotation Long-Short Fund",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   }
  },
  "filings": {
@@ -225,6 +225,14 @@
    "filed_on": "2026-11-20",
    "key": "filing-2026-11-20-arthaya",
    "first_seen": "2026-12-07"
+  },
+  "filing-2026-10-27-classif": {
+   "name": "Classif Hybrid Long-Short Fund",
+   "category": "Hybrid Long-Short",
+   "amc": "UTI Mutual Fund",
+   "filed_on": "2026-10-27",
+   "key": "filing-2026-10-27-classif",
+   "first_seen": "2026-12-12"
   }
  },
  "events": [
@@ -237,6 +245,11 @@
    "date": "2026-12-11",
    "type": "New SIF launched",
    "detail": "Infinity Equity Long-Short Fund (Kotak Mahindra Mutual Fund) added to tracker"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "Filed with SEBI",
+   "detail": "Classif Hybrid Long-Short Fund (UTI Mutual Fund) filed 2026-10-27"
   }
  ]
 }

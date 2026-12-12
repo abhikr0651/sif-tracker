@@ -7065,6 +7065,216 @@
     "terYear": "2026-2027"
    }
   },
+  "h-sif-hybrid-long-short-fund": {
+   "aum_cr": null,
+   "aum_date": null,
+   "fetched": "2026-12-12",
+   "holdings": null,
+   "info": {
+    "AMC": "HDFC Mutual Fund",
+    "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+    "Category": "Hybrid Long-Short Fund",
+    "ExitLoad": "0.50% of applicable Net Asset Value - If the amount sought to be redeemed or switched out on or before 90 days from the date of allotment. NIL - If the amount sought to be redeemed or switched out after 90 days from the date of allotment. The Trustees shall have a right to prescribe or modify the exit load structure with prospective effect subject to the maximum prescribed under the Regulations.",
+    "FundManagers": "Mr. Anil Bamboli | Mr. Ihab Dalwai | Mr. Paul S Parampreet | Mr. Gopal Agrawal",
+    "MinInvestment": "$2e",
+    "Objective": "To generate income and capital appreciation by investing across fixed income instruments, equity and equity related instruments including limited short exposure in equity and debt through derivatives. There is no assurance that the investment objective of the Investment Strategy will be achieved.",
+    "Portfolio": "Equity and Equity related instruments including units of Equity Oriented Mutual Funds and Exchange Traded Funds, 25%-75% | Debt and Money Market Instruments including Units of Debt Oriented Mutual Fund schemes and Exchange Traded Funds, 25%-75% | Units of InvITs, 0%-20%",
+    "Redemption": "Twice a week i.e. Monday and Wednesday in every week. In case Monday or Wednesday is a non- business day, the AMC shall process the redemption on the next business day. The Trustees reserves the right to change the Redemption frequency in future, subject to SEBI Regulations and any other law, as applicable.",
+    "ReturnProfile": "Arbitrage +",
+    "RiskBand": "Level 2",
+    "SIFName": "H-SIF",
+    "Subscription": "Daily. The Investment Strategy will offer units for subscription on all Business Days.",
+    "Type": "An Interval investment strategy investing in equity and debt securities, including limited short exposure in equity and debt through derivatives.",
+    "compareSlug": "h-sif-hybrid-long-short-fund",
+    "factSheet": {
+     "driveDownloadUrl": "",
+     "fileName": ""
+    },
+    "fundScheme": "Hybrid",
+    "id": 41,
+    "image": "/liveNfo/h-sif-hybrid.jpeg",
+    "inceptionDate": "2026-12-01",
+    "investLink": "",
+    "sifId": "SIF-192"
+   },
+   "slug": "h-sif-hybrid-long-short-fund",
+   "snapshot": {
+    "Absolute return": "+0.08%",
+    "Allotment date": "1 Dec 2026",
+    "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+    "Category": "Hybrid Long-Short Fund",
+    "Correlation with Nifty 50": "N/A",
+    "Current drawdown": "-0.09%",
+    "Data as of": "11 Dec 2026",
+    "Exit Load": "0.50% of applicable Net Asset Value - If the amount sought to be redeemed or switched out on or before 90 days from the date of allotment. NIL - If the amount sought to be redeemed or switched out after 90 days from the date of allotment. The Trustees shall have a right to prescribe or modify the exit load structure with prospective effect subject to the maximum prescribed under the Regulations.",
+    "Fund house": "HDFC Mutual Fund",
+    "Fund managers": "Anil Bamboli, Ihab Dalwai, Paul S Parampreet, Gopal Agrawal",
+    "How figures are calculated": "See the methodology page for the formulas behind returns, volatility, drawdown and Sharpe ratio.",
+    "Last data update": "NAV as of 11 Dec 2026 . NAV and returns refresh daily.",
+    "Latest NAV": "₹10.0080",
+    "Latest NAV date": "11 Dec 2026, not a live price",
+    "Launched": "1 Dec 2026",
+    "Longest drawdown": "6 days",
+    "Market cap restriction": "None",
+    "Max drawdown": "-0.23%",
+    "Maximum unhedged short exposure": "Up to 25% of net assets (via derivatives in equity and debt)",
+    "Min. Investment": "During NFO Period and on continuous basis: Minimum of Rs. 10,00,000/- and in multiples of Re. 1/- thereafter. Minimum amount for accredited investor: Rs. 10,000 and in multiples of Re. 1/- thereafter. For SWP: The minimum balance after each withdrawal should be at least Rs. 10,00,000/-. For STP: The minimum balance after every systematic transfer out instalment should be at least Rs. 10,00,000/-. Systematic Investment Plan (SIP) can be registered by the existing investor subject to meeting Minimum threshold investment of Rs. 10 Lakhs. SIP minimum amount (minimum instalments): Daily - Rs 5,000 and multiples of Re. 1 thereafter (6); Weekly - Rs 10,000 and multiples of Re. 1 thereafter (6); Fortnightly - Rs 10,000 and multiples of Re. 1 thereafter (6); Monthly - Rs 10,000 and multiples of Re. 1 thereafter (6); Quarterly - Rs. 20,000 and in multiples of Re. 1 thereafter (4); Half-Yearly - Rs 50,000 and multiples of Re 1 thereafter (2); Yearly - Rs 1,00,000 and above in multiples of Re. 1 thereafter (1). Minimum Additional Application Amount (including Switch-In) to be Rs. 5,000/ and in multiples of Re.1 thereafter.",
+    "Minimum debt allocation": "25% of net assets",
+    "Minimum equity allocation": "25% of net assets",
+    "Minimum investment": "₹10 lakh per investor (across all SIF strategies of the AMC)",
+    "Minimum redemption frequency": "Daily (or lesser as per AMC)",
+    "NAV data": "AMFI daily NAV, 1 Dec 2026 to 11 Dec 2026 (9 NAVs)",
+    "NAV history": "10 days",
+    "Permitted asset classes": "Equity, debt, REITs, InvITs, commodity derivatives",
+    "Plan tracked": "Regular · Growth",
+    "Recovery time": "3 days",
+    "Redemption": "Twice a week i.e. Monday and Wednesday in every week. In case Monday or Wednesday is a non- business day, the AMC shall process the redemption on the next business day. The Trustees reserves the right to change the Redemption frequency in future, subject to SEBI Regulations and any other law, as applicable.",
+    "Regular TER": "1.53",
+    "Risk statistics": "Volatility annualised on 252 trading days. Sharpe uses a 5% risk-free rate (assumption)",
+    "Sharpe ratio": "N/A",
+    "Since-launch return": "+0.08%",
+    "Sources": "NAV from AMFI's daily NAV file (Regular Plan, Growth option); TER from AMFI's TER disclosures; AUM, holdings and sector data from the AMC's monthly factsheet; scheme terms from the ISID and KIM.",
+    "Spotted an error?": "Write to support@sif360.com ; our corrections policy is on the methodology page.",
+    "Spread": "0.94",
+    "Structure": "Open-ended or interval",
+    "Subscription": "Daily. The Investment Strategy will offer units for subscription on all Business Days.",
+    "TER effective date": "December 10, 2026",
+    "TER year": "FY 2026-2027",
+    "Type": "An Interval investment strategy investing in equity and debt securities, including limited short exposure in equity and debt through derivatives.",
+    "Volatility": "2.54%",
+    "When Nifty fell": "N/A",
+    "Windows": "Returns, volatility and Sharpe cover the full history. Drawdowns use the full history",
+    "Worst month": "0.06%",
+    "₹10 lakh at launch is now": "₹10.01 lakh"
+   },
+   "ter": {
+    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+    "direct": {
+     "ber": 0.5,
+     "brokerageCost": 0,
+     "statutoryLevies": 0.09,
+     "ter": 0.59,
+     "transactionCost": 0
+    },
+    "nsdlCode": "HSIF/I/H/HLSF/26/10/0001/HDFC",
+    "regular": {
+     "ber": 1.3,
+     "brokerageCost": 0,
+     "statutoryLevies": 0.23,
+     "ter": 1.53,
+     "transactionCost": 0
+    },
+    "schemeName": "H-SIF Hybrid Long-Short Fund",
+    "schemeType": "Interval Fund",
+    "spread": 0.94,
+    "terDate": "2026-12-10T00:00:00.000Z",
+    "terYear": "2026-2027"
+   }
+  },
+  "infinity-equity-long-short-fund": {
+   "aum_cr": null,
+   "aum_date": null,
+   "fetched": "2026-12-12",
+   "holdings": null,
+   "info": {
+    "AMC": "Kotak Mahindra Mutual Fund",
+    "Benchmark": "NIFTY 100 Total Return Index (TRI)",
+    "Category": "Equity Long-Short Fund",
+    "ExitLoad": "For redemption / switch out on or before completion of 30 days from the date of allotment of units: 0.5%. If units are redeemed or switched out after 30 days from the date of allotment -Nil. No exit load will be chargeable in case of switches made between different plans/options of the strategy.",
+    "FundManagers": "Mr. Kalpesh Jain | Mr. Rohit Tandon | Mr. Abhishek Bisen",
+    "MinInvestment": "During NFO: INR10,00,000/- and in multiples of Re. 1/- thereafter (across all investment strategies offered by the Infinity SIF at the PAN level). On continuous basis: INR10,00,000/- and in multiples of Re. 1/- thereafter (across all investment strategies offered by the Infinity SIF at the PAN level). Minimum amount for accredited investor during NFO and Continuous basis: INR 1,00,000/- and in multiples of Re. 1/- thereafter. SIP INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]. SWP INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]. STP INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]. Minimum Additional Purchase Amount: INR 10,000/- and in multiples of Re. 1 thereafter.",
+    "Objective": "To generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments that may employ limited short positions via derivatives to potentially improve return outcomes and manage portfolio risks more effectively. There is no assurance that the investment objective of the SIF Investment strategy will be achieved.",
+    "Portfolio": "Investment in equity and equity related instruments (including unhedged short exposure), 80%-100% | Investments in Debt & Money Market Instruments, 0%-20% | Investments in InvITs, 0%-20%",
+    "Redemption": "Daily (only Business Days). The AMC reserves the right to change the Redemption frequency in future, subject to SEBI Regulations and any other law, as applicable.",
+    "RiskBand": "Level 3",
+    "SIFName": "Infinity",
+    "Subscription": "Daily (only Business Days). The AMC reserves the right to change the Subscription frequency in future, subject to SEBI Regulations and any other law, as applicable.",
+    "Type": "An open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments.",
+    "compareSlug": "infinity-equity-long-short-fund",
+    "factSheet": {
+     "driveDownloadUrl": "",
+     "fileName": ""
+    },
+    "fundScheme": "Equity",
+    "id": 40,
+    "image": "/liveNfo/infinity-equity.jpeg",
+    "inceptionDate": "2026-12-10",
+    "investLink": "https://infinitysif.kotakmf.com/investor/login",
+    "sifId": "SIF-197"
+   },
+   "slug": "infinity-equity-long-short-fund",
+   "snapshot": {
+    "Absolute return": "+0.17%",
+    "Allotment date": "10 Dec 2026",
+    "Benchmark": "NIFTY 100 Total Return Index (TRI)",
+    "Category": "Equity Long-Short Fund",
+    "Correlation with Nifty 50": "N/A",
+    "Current drawdown": "0.00%",
+    "Data as of": "11 Dec 2026",
+    "Exit Load": "For redemption / switch out on or before completion of 30 days from the date of allotment of units: 0.5%. If units are redeemed or switched out after 30 days from the date of allotment -Nil. No exit load will be chargeable in case of switches made between different plans/options of the strategy.",
+    "Fund house": "Kotak Mahindra Mutual Fund",
+    "Fund managers": "Kalpesh Jain, Rohit Tandon, Abhishek Bisen",
+    "How figures are calculated": "See the methodology page for the formulas behind returns, volatility, drawdown and Sharpe ratio.",
+    "Last data update": "NAV as of 11 Dec 2026 . NAV and returns refresh daily.",
+    "Latest NAV": "₹10.0170",
+    "Latest NAV date": "11 Dec 2026, not a live price",
+    "Launched": "10 Dec 2026",
+    "Longest drawdown": "N/A",
+    "Market cap restriction": "None — any market capitalisation",
+    "Max drawdown": "0.00%",
+    "Maximum unhedged short exposure": "Up to 25% of net assets (via derivatives)",
+    "Min. Investment": "During NFO: INR10,00,000/- and in multiples of Re. 1/- thereafter (across all investment strategies offered by the Infinity SIF at the PAN level). On continuous basis: INR10,00,000/- and in multiples of Re. 1/- thereafter (across all investment strategies offered by the Infinity SIF at the PAN level). Minimum amount for accredited investor during NFO and Continuous basis: INR 1,00,000/- and in multiples of Re. 1/- thereafter. SIP INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]. SWP INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]. STP INR 10,000/- and in multiples of Re. 1 thereafter [Minimum 6 installments]. Minimum Additional Purchase Amount: INR 10,000/- and in multiples of Re. 1 thereafter.",
+    "Minimum equity allocation": "80% of net assets",
+    "Minimum investment": "₹10 lakh per investor (across all SIF strategies of the AMC)",
+    "Minimum redemption frequency": "Daily (or lesser as per AMC)",
+    "NAV data": "AMFI daily NAV, 10 Dec 2026 to 11 Dec 2026 (2 NAVs)",
+    "NAV history": "1 days",
+    "Plan tracked": "Regular · Growth",
+    "Recovery time": "N/A",
+    "Redemption": "Daily (only Business Days). The AMC reserves the right to change the Redemption frequency in future, subject to SEBI Regulations and any other law, as applicable.",
+    "Regular TER": "2.48",
+    "Risk statistics": "Volatility annualised on 252 trading days. Sharpe uses a 5% risk-free rate (assumption)",
+    "Sector restriction": "None",
+    "Sharpe ratio": "N/A",
+    "Since-launch return": "+0.17%",
+    "Sources": "NAV from AMFI's daily NAV file (Regular Plan, Growth option); TER from AMFI's TER disclosures; AUM, holdings and sector data from the AMC's monthly factsheet; scheme terms from the ISID and KIM.",
+    "Spotted an error?": "Write to support@sif360.com ; our corrections policy is on the methodology page.",
+    "Spread": "1.69",
+    "Structure": "Open-ended or interval",
+    "Subscription": "Daily (only Business Days). The AMC reserves the right to change the Subscription frequency in future, subject to SEBI Regulations and any other law, as applicable.",
+    "TER effective date": "December 10, 2026",
+    "TER year": "FY 2026-2027",
+    "Type": "An open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments.",
+    "Volatility": "0.00%",
+    "When Nifty fell": "N/A",
+    "Windows": "Returns, volatility and Sharpe cover the full history. Drawdowns use the full history",
+    "Worst month": "0.04%",
+    "₹10 lakh at launch is now": "₹10.02 lakh"
+   },
+   "ter": {
+    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+    "direct": {
+     "ber": 0.67,
+     "brokerageCost": 0,
+     "statutoryLevies": 0.12,
+     "ter": 0.79,
+     "transactionCost": 0
+    },
+    "nsdlCode": "INFI/O/E/ELSF/26/06/0002/KOTM",
+    "regular": {
+     "ber": 2.1,
+     "brokerageCost": 0,
+     "statutoryLevies": 0.38,
+     "ter": 2.48,
+     "transactionCost": 0
+    },
+    "schemeName": "Infinity Equity Long-Short Fund",
+    "schemeType": "Open Ended",
+    "spread": 1.69,
+    "terDate": "2026-12-10T00:00:00.000Z",
+    "terYear": "2026-2027"
+   }
+  },
   "infinity-hybrid-long-short-fund": {
    "aum_cr": 3841.0,
    "aum_date": "31 Oct 2026",
@@ -16009,12 +16219,12 @@
      "label": "BSE 500",
      "metrics": {
       "latestDate": "2026-12-11",
-      "latestNav": "37844.24",
-      "r1d": 0.21,
-      "r1m": 1.7,
-      "r1w": 0.42,
-      "r3m": 5.79,
-      "r6m": 7.08,
+      "latestNav": "37949.03",
+      "r1d": 0.49,
+      "r1m": 1.98,
+      "r1w": 0.7,
+      "r3m": 6.08,
+      "r6m": 7.38,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16024,12 +16234,12 @@
      "label": "NIFTY 50",
      "metrics": {
       "latestDate": "2026-12-11",
-      "latestNav": "25883.10",
-      "r1d": 0.64,
-      "r1m": 2.49,
-      "r1w": 0.72,
-      "r3m": 10.62,
-      "r6m": 9.57,
+      "latestNav": "25921.80",
+      "r1d": 0.79,
+      "r1m": 2.64,
+      "r1w": 0.87,
+      "r3m": 10.79,
+      "r6m": 9.73,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16038,11 +16248,11 @@
      "id": "niftymidsml",
      "label": "NIFTY MidSmallcap 400",
      "metrics": {
-      "latestDate": "2026-12-10",
-      "latestNav": "21104.20",
-      "r1d": -0.74,
-      "r1m": 2.2,
-      "r1w": 0.33,
+      "latestDate": "2026-12-11",
+      "latestNav": "21103.90",
+      "r1d": 0,
+      "r1m": 1.2,
+      "r1w": 0.47,
       "r3m": -0.58,
       "r6m": 3.65,
       "si": null
@@ -16050,7 +16260,7 @@
      "subtitle": "Mid & Small Cap Index"
     }
    ],
-   "fetched": "2026-12-11"
+   "fetched": "2026-12-12"
   },
   "filings": {
    "data": [
@@ -16081,16 +16291,23 @@
      "filed_on": "2026-11-20",
      "key": "filing-2026-11-20-arthaya",
      "name": "Arthaya Hybrid Long Short Fund"
+    },
+    {
+     "amc": "UTI Mutual Fund",
+     "category": "Hybrid Long-Short",
+     "filed_on": "2026-10-27",
+     "key": "filing-2026-10-27-classif",
+     "name": "Classif Hybrid Long-Short Fund"
     }
    ],
-   "fetched": "2026-12-11"
+   "fetched": "2026-12-12"
   },
   "live_nfos": {
    "data": [
     {
      "amc": "Mahindra Manulife Mutual Fund",
      "close_date": "December 11, 2026",
-     "days_left": "2d left",
+     "days_left": "",
      "name": "MSIF Hybrid Long Short Fund",
      "open_date": "November 27, 2026",
      "status": "Live"
@@ -16098,7 +16315,7 @@
     {
      "amc": "Edelweiss Mutual Fund",
      "close_date": "December 18, 2026",
-     "days_left": "9d left",
+     "days_left": "7d left",
      "name": "Altiva Active Asset Allocator Long Short Fund",
      "open_date": "December 4, 2026",
      "status": "Live"
@@ -16106,7 +16323,7 @@
     {
      "amc": "Nuvama Mutual Fund",
      "close_date": "December 18, 2026",
-     "days_left": "9d left",
+     "days_left": "7d left",
      "name": "Numa SIF Equity Long-Short Fund",
      "open_date": "December 4, 2026",
      "status": "Live"
@@ -16114,7 +16331,7 @@
     {
      "amc": "HDFC Mutual Fund",
      "close_date": "December 18, 2026",
-     "days_left": "9d left",
+     "days_left": "7d left",
      "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
      "open_date": "December 4, 2026",
      "status": "Live"
@@ -16122,13 +16339,13 @@
     {
      "amc": "ICICI Prudential Mutual Fund",
      "close_date": "December 21, 2026",
-     "days_left": "12d left",
+     "days_left": "10d left",
      "name": "iSIF Sector Rotation Long-Short Fund",
      "open_date": "December 7, 2026",
      "status": "Live"
     }
    ],
-   "fetched": "2026-12-11"
+   "fetched": "2026-12-12"
   },
   "ter": {
    "data": [
@@ -16152,7 +16369,7 @@
      "schemeName": "H-SIF Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.94,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16175,7 +16392,30 @@
      "schemeName": "Arudha Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.44,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
+     "terYear": "2026-2027"
+    },
+    {
+     "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+     "direct": {
+      "ber": 0.67,
+      "brokerageCost": 0,
+      "statutoryLevies": 0.12,
+      "ter": 0.79,
+      "transactionCost": 0
+     },
+     "nsdlCode": "INFI/O/E/ELSF/26/06/0002/KOTM",
+     "regular": {
+      "ber": 2.1,
+      "brokerageCost": 0,
+      "statutoryLevies": 0.38,
+      "ter": 2.48,
+      "transactionCost": 0
+     },
+     "schemeName": "Infinity Equity Long-Short Fund",
+     "schemeType": "Open Ended",
+     "spread": 1.69,
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16198,7 +16438,7 @@
      "schemeName": "Magnum Hybrid Long Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.61,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16221,7 +16461,7 @@
      "schemeName": "RedHex Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.64,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16235,16 +16475,16 @@
      },
      "nsdlCode": "TSIF/I/H/HLSF/25/09/0001/TATA",
      "regular": {
-      "ber": 2.06,
+      "ber": 2.07,
       "brokerageCost": 0.05,
       "statutoryLevies": 0.55,
-      "ter": 2.68,
+      "ter": 2.69,
       "transactionCost": 0.02
      },
      "schemeName": "TITANIUM HYBRID LONG-SHORT FUND",
      "schemeType": "Interval Fund",
-     "spread": 1.72,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "spread": 1.73,
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16267,7 +16507,7 @@
      "schemeName": "TITANIUM EQUITY LONG-SHORT FUND",
      "schemeType": "Open Ended",
      "spread": 1.84,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16290,7 +16530,7 @@
      "schemeName": "iSIF Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.23,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16313,7 +16553,7 @@
      "schemeName": "Altiva Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.79,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16336,7 +16576,7 @@
      "schemeName": "DynaSIF Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.36,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16359,30 +16599,53 @@
      "schemeName": "Sapphire Equity Long-Short SIF",
      "schemeType": "Open Ended",
      "spread": 1.68,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
      "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
      "direct": {
-      "ber": 0.65,
+      "ber": 0.66,
       "brokerageCost": 0.1,
       "statutoryLevies": 0.59,
-      "ter": 1.35,
+      "ter": 1.36,
       "transactionCost": 0.01
      },
      "nsdlCode": "ISIF/O/E/EELS/25/11/0002/ICIC",
      "regular": {
-      "ber": 1.67,
+      "ber": 1.68,
       "brokerageCost": 0.1,
       "statutoryLevies": 0.73,
-      "ter": 2.51,
+      "ter": 2.52,
       "transactionCost": 0.01
      },
      "schemeName": "iSIF Equity Ex-Top 100 Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.16,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
+     "terYear": "2026-2027"
+    },
+    {
+     "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+     "direct": {
+      "ber": 0.41,
+      "brokerageCost": 0.1337,
+      "statutoryLevies": 0.79,
+      "ter": 1.3818,
+      "transactionCost": 0.0481
+     },
+     "nsdlCode": "NFI/I/H/HLSF/26/04/0001/KOTM",
+     "regular": {
+      "ber": 1.38,
+      "brokerageCost": 0.1337,
+      "statutoryLevies": 0.9573,
+      "ter": 2.5191,
+      "transactionCost": 0.0481
+     },
+     "schemeName": "Infinity Hybrid Long-Short Fund",
+     "schemeType": "Interval Fund",
+     "spread": 1.14,
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16405,30 +16668,7 @@
      "schemeName": "iSIF Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.18,
-     "terDate": "2026-12-09T00:00:00.000Z",
-     "terYear": "2026-2027"
-    },
-    {
-     "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-     "direct": {
-      "ber": 0.42,
-      "brokerageCost": 0.1337,
-      "statutoryLevies": 0.79,
-      "ter": 1.3918,
-      "transactionCost": 0.0481
-     },
-     "nsdlCode": "NFI/I/H/HLSF/26/04/0001/KOTM",
-     "regular": {
-      "ber": 1.39,
-      "brokerageCost": 0.1337,
-      "statutoryLevies": 0.9573,
-      "ter": 2.5291,
-      "transactionCost": 0.0481
-     },
-     "schemeName": "Infinity Hybrid Long-Short Fund",
-     "schemeType": "Interval Fund",
-     "spread": 1.14,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16444,14 +16684,14 @@
      "regular": {
       "ber": 1.78,
       "brokerageCost": 0.23,
-      "statutoryLevies": 0.84,
-      "ter": 2.86,
+      "statutoryLevies": 0.83,
+      "ter": 2.85,
       "transactionCost": 0.01
      },
      "schemeName": "Altiva Equity Ex- Top 100 Long - Short Fund",
      "schemeType": "Open Ended",
-     "spread": 1.42,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "spread": 1.41,
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16474,7 +16714,7 @@
      "schemeName": "DynaSIF Equity Ex-Top 100 Long - Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.77,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16497,7 +16737,7 @@
      "schemeName": "Platinum Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.29,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16520,7 +16760,7 @@
      "schemeName": "Summit Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.65,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16543,7 +16783,7 @@
      "schemeName": "Prism Hybrid Long - Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.15,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16566,7 +16806,7 @@
      "schemeName": "Apex Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.18,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16589,7 +16829,7 @@
      "schemeName": "Arudha Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.51,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16612,7 +16852,7 @@
      "schemeName": "qsif Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.37,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16635,7 +16875,7 @@
      "schemeName": "qsif Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.27,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16658,7 +16898,7 @@
      "schemeName": "Magnum Equity Ex-Top 100 Long Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.05,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16681,7 +16921,7 @@
      "schemeName": "WSIF Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 2.02,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16704,7 +16944,7 @@
      "schemeName": "WSIF Equity Ex-Top 100 Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 2.02,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16727,7 +16967,7 @@
      "schemeName": "MSIF Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 2.12,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16750,7 +16990,7 @@
      "schemeName": "Eminence Hybrid Long Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.18,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16773,7 +17013,7 @@
      "schemeName": "iSIF Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.27,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16796,7 +17036,7 @@
      "schemeName": "TITANIUM ACTIVE ASSET ALLOCATOR LONG-SHORT FUND",
      "schemeType": "Interval Fund",
      "spread": 1.24,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16819,7 +17059,7 @@
      "schemeName": "Altiva Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.57,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16842,7 +17082,7 @@
      "schemeName": "DynaSIF Equity Long - Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.5,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16865,7 +17105,7 @@
      "schemeName": "qsif Equity Ex-Top 100 Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.4,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16888,7 +17128,7 @@
      "schemeName": "Summit Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.82,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16911,7 +17151,7 @@
      "schemeName": "Apex Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.77,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16934,7 +17174,7 @@
      "schemeName": "qsif Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.25,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16957,7 +17197,7 @@
      "schemeName": "Apex Equity Ex-Top 100 Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.77,
-     "terDate": "2026-12-09T00:00:00.000Z",
+     "terDate": "2026-12-10T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16980,7 +17220,7 @@
      "schemeName": "qsif Sector Rotation Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.59,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17003,7 +17243,7 @@
      "schemeName": "DIVINITI EQUITY LONG SHORT FUND",
      "schemeType": "Open Ended",
      "spread": 1.46,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17026,7 +17266,7 @@
      "schemeName": "Select Equity Ex-Top 100 Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.98,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17049,19 +17289,16 @@
      "schemeName": "Arthaya Equity Long Short Fund",
      "schemeType": "Open Ended",
      "spread": 0.97,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     }
    ],
-   "fetched": "2026-12-11"
+   "fetched": "2026-12-12"
   },
   "upcoming_nfos": {
    "data": [],
-   "fetched": "2026-12-11"
+   "fetched": "2026-12-12"
   }
  },
- "missing": {
-  "h-sif-hybrid-long-short-fund": "2026-12-11",
-  "infinity-equity-long-short-fund": "2026-12-11"
- }
+ "missing": {}
 }
