@@ -16260,7 +16260,7 @@
      "subtitle": "Mid & Small Cap Index"
     }
    ],
-   "fetched": "2026-12-12"
+   "fetched": "2026-12-13"
   },
   "filings": {
    "data": [
@@ -16300,22 +16300,14 @@
      "name": "Classif Hybrid Long-Short Fund"
     }
    ],
-   "fetched": "2026-12-12"
+   "fetched": "2026-12-13"
   },
   "live_nfos": {
    "data": [
     {
-     "amc": "Mahindra Manulife Mutual Fund",
-     "close_date": "December 11, 2026",
-     "days_left": "",
-     "name": "MSIF Hybrid Long Short Fund",
-     "open_date": "November 27, 2026",
-     "status": "Live"
-    },
-    {
      "amc": "Edelweiss Mutual Fund",
      "close_date": "December 18, 2026",
-     "days_left": "7d left",
+     "days_left": "6d left",
      "name": "Altiva Active Asset Allocator Long Short Fund",
      "open_date": "December 4, 2026",
      "status": "Live"
@@ -16323,7 +16315,7 @@
     {
      "amc": "Nuvama Mutual Fund",
      "close_date": "December 18, 2026",
-     "days_left": "7d left",
+     "days_left": "6d left",
      "name": "Numa SIF Equity Long-Short Fund",
      "open_date": "December 4, 2026",
      "status": "Live"
@@ -16331,7 +16323,7 @@
     {
      "amc": "HDFC Mutual Fund",
      "close_date": "December 18, 2026",
-     "days_left": "7d left",
+     "days_left": "6d left",
      "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
      "open_date": "December 4, 2026",
      "status": "Live"
@@ -16339,13 +16331,13 @@
     {
      "amc": "ICICI Prudential Mutual Fund",
      "close_date": "December 21, 2026",
-     "days_left": "10d left",
+     "days_left": "9d left",
      "name": "iSIF Sector Rotation Long-Short Fund",
      "open_date": "December 7, 2026",
      "status": "Live"
     }
    ],
-   "fetched": "2026-12-12"
+   "fetched": "2026-12-13"
   },
   "ter": {
    "data": [
@@ -16461,7 +16453,7 @@
      "schemeName": "RedHex Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.64,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16475,16 +16467,16 @@
      },
      "nsdlCode": "TSIF/I/H/HLSF/25/09/0001/TATA",
      "regular": {
-      "ber": 2.07,
+      "ber": 2.06,
       "brokerageCost": 0.05,
       "statutoryLevies": 0.55,
-      "ter": 2.69,
+      "ter": 2.68,
       "transactionCost": 0.02
      },
      "schemeName": "TITANIUM HYBRID LONG-SHORT FUND",
      "schemeType": "Interval Fund",
-     "spread": 1.73,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "spread": 1.72,
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16507,7 +16499,7 @@
      "schemeName": "TITANIUM EQUITY LONG-SHORT FUND",
      "schemeType": "Open Ended",
      "spread": 1.84,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16576,7 +16568,7 @@
      "schemeName": "DynaSIF Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.36,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16695,6 +16687,29 @@
      "terYear": "2026-2027"
     },
     {
+     "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+     "direct": {
+      "ber": 0.67,
+      "brokerageCost": 0.21,
+      "statutoryLevies": 0.57,
+      "ter": 1.46,
+      "transactionCost": 0.01
+     },
+     "nsdlCode": "SSIF/O/E/ELSF/26/01/0001/INVM",
+     "regular": {
+      "ber": 2.07,
+      "brokerageCost": 0.21,
+      "statutoryLevies": 0.82,
+      "ter": 3.11,
+      "transactionCost": 0.01
+     },
+     "schemeName": "Summit Equity Long-Short Fund",
+     "schemeType": "Open Ended",
+     "spread": 1.65,
+     "terDate": "2026-12-12T00:00:00.000Z",
+     "terYear": "2026-2027"
+    },
+    {
      "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
      "direct": {
       "ber": 0.6,
@@ -16714,7 +16729,7 @@
      "schemeName": "DynaSIF Equity Ex-Top 100 Long - Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.77,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16737,30 +16752,7 @@
      "schemeName": "Platinum Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.29,
-     "terDate": "2026-12-11T00:00:00.000Z",
-     "terYear": "2026-2027"
-    },
-    {
-     "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-     "direct": {
-      "ber": 0.68,
-      "brokerageCost": 0.21,
-      "statutoryLevies": 0.57,
-      "ter": 1.47,
-      "transactionCost": 0.01
-     },
-     "nsdlCode": "SSIF/O/E/ELSF/26/01/0001/INVM",
-     "regular": {
-      "ber": 2.08,
-      "brokerageCost": 0.21,
-      "statutoryLevies": 0.82,
-      "ter": 3.12,
-      "transactionCost": 0.01
-     },
-     "schemeName": "Summit Equity Long-Short Fund",
-     "schemeType": "Open Ended",
-     "spread": 1.65,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16852,7 +16844,7 @@
      "schemeName": "qsif Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.37,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16875,7 +16867,7 @@
      "schemeName": "qsif Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.27,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16921,7 +16913,7 @@
      "schemeName": "WSIF Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 2.02,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16944,7 +16936,7 @@
      "schemeName": "WSIF Equity Ex-Top 100 Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 2.02,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17036,7 +17028,7 @@
      "schemeName": "TITANIUM ACTIVE ASSET ALLOCATOR LONG-SHORT FUND",
      "schemeType": "Interval Fund",
      "spread": 1.24,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17082,7 +17074,7 @@
      "schemeName": "DynaSIF Equity Long - Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.5,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-11T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17105,7 +17097,7 @@
      "schemeName": "qsif Equity Ex-Top 100 Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.4,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17128,7 +17120,7 @@
      "schemeName": "Summit Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.82,
-     "terDate": "2026-12-10T00:00:00.000Z",
+     "terDate": "2026-12-12T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17174,7 +17166,7 @@
      "schemeName": "qsif Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.25,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17220,7 +17212,7 @@
      "schemeName": "qsif Sector Rotation Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.59,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17266,7 +17258,7 @@
      "schemeName": "Select Equity Ex-Top 100 Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.98,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17289,15 +17281,15 @@
      "schemeName": "Arthaya Equity Long Short Fund",
      "schemeType": "Open Ended",
      "spread": 0.97,
-     "terDate": "2026-12-11T00:00:00.000Z",
+     "terDate": "2026-12-13T00:00:00.000Z",
      "terYear": "2026-2027"
     }
    ],
-   "fetched": "2026-12-12"
+   "fetched": "2026-12-13"
   },
   "upcoming_nfos": {
    "data": [],
-   "fetched": "2026-12-12"
+   "fetched": "2026-12-13"
   }
  },
  "missing": {}
