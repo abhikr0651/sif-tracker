@@ -238,6 +238,30 @@
    "filed_on": "2026-10-27",
    "key": "filing-2026-10-27-classif",
    "first_seen": "2026-12-12"
+  },
+  "filing-2026-12-07-accelerate": {
+   "name": "Accelerate Equity Long Short Fund",
+   "category": "Equity Long-Short",
+   "amc": "Axis Mutual Fund",
+   "filed_on": "2026-12-07",
+   "key": "filing-2026-12-07-accelerate",
+   "first_seen": "2026-12-18"
+  },
+  "filing-2026-12-07-titanium": {
+   "name": "Titanium Equity Ex-Top 100 Long-Short Fund",
+   "category": "Equity Ex-Top 100 Long-Short",
+   "amc": "Tata Mutual Fund",
+   "filed_on": "2026-12-07",
+   "key": "filing-2026-12-07-titanium",
+   "first_seen": "2026-12-18"
+  },
+  "filing-2026-12-08-arudha": {
+   "name": "Arudha Equity Ex-Top 100 Long-Short Fund",
+   "category": "Equity Ex-Top 100 Long-Short",
+   "amc": "Bandhan Mutual Fund",
+   "filed_on": "2026-12-08",
+   "key": "filing-2026-12-08-arudha",
+   "first_seen": "2026-12-18"
   }
  },
  "events": [
@@ -260,6 +284,21 @@
    "date": "2026-12-15",
    "type": "NFO opened",
    "detail": "Infinity Active Asset Allocator Long-Short Fund (Kotak Mutual Fund) December 14, 2026 – December 22, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "Filed with SEBI",
+   "detail": "Accelerate Equity Long Short Fund (Axis Mutual Fund) filed 2026-12-07"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "Filed with SEBI",
+   "detail": "Titanium Equity Ex-Top 100 Long-Short Fund (Tata Mutual Fund) filed 2026-12-07"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "Filed with SEBI",
+   "detail": "Arudha Equity Ex-Top 100 Long-Short Fund (Bandhan Mutual Fund) filed 2026-12-08"
   }
  ]
 }
