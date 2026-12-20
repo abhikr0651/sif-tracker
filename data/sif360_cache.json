@@ -16262,7 +16262,7 @@
      "subtitle": "Mid & Small Cap Index"
     }
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   "filings": {
    "data": [
@@ -16323,11 +16323,11 @@
      "name": "Classif Hybrid Long-Short Fund"
     }
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   "live_nfos": {
    "data": [],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   "ter": {
    "data": [
@@ -17275,11 +17275,11 @@
      "terYear": "2026-2027"
     }
    ],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   },
   "upcoming_nfos": {
    "data": [],
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-20"
   }
  },
  "missing": {}
