@@ -16220,13 +16220,13 @@
      "id": "bse500",
      "label": "BSE 500",
      "metrics": {
-      "latestDate": "2026-12-21",
-      "latestNav": "37488.56",
-      "r1d": -0.76,
-      "r1m": -0.66,
-      "r1w": -1.16,
-      "r3m": 5.09,
-      "r6m": 3.7,
+      "latestDate": "2026-12-22",
+      "latestNav": "36917.88",
+      "r1d": -1.52,
+      "r1m": -2.17,
+      "r1w": -2.65,
+      "r3m": 2.92,
+      "r6m": 2.17,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16235,13 +16235,13 @@
      "id": "nifty50",
      "label": "NIFTY 50",
      "metrics": {
-      "latestDate": "2026-12-21",
-      "latestNav": "25562.55",
-      "r1d": -0.65,
-      "r1m": -0.92,
-      "r1w": -1.42,
-      "r3m": 9.57,
-      "r6m": 6.41,
+      "latestDate": "2026-12-22",
+      "latestNav": "25290.85",
+      "r1d": -1.06,
+      "r1m": -1.98,
+      "r1w": -2.35,
+      "r3m": 7.86,
+      "r6m": 5.13,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16558,7 +16558,7 @@
      "schemeName": "Altiva Hybrid Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 0.8,
-     "terDate": "2026-12-18T00:00:00.000Z",
+     "terDate": "2026-12-21T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16581,7 +16581,7 @@
      "schemeName": "DynaSIF Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.36,
-     "terDate": "2026-12-20T00:00:00.000Z",
+     "terDate": "2026-12-21T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16673,7 +16673,7 @@
      "schemeName": "Altiva Equity Ex- Top 100 Long - Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.4,
-     "terDate": "2026-12-18T00:00:00.000Z",
+     "terDate": "2026-12-21T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16742,7 +16742,7 @@
      "schemeName": "DynaSIF Equity Ex-Top 100 Long - Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.77,
-     "terDate": "2026-12-20T00:00:00.000Z",
+     "terDate": "2026-12-21T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -16880,7 +16880,7 @@
      "schemeName": "qsif Active Asset Allocator Long-Short Fund",
      "schemeType": "Interval Fund",
      "spread": 1.26,
-     "terDate": "2026-12-20T00:00:00.000Z",
+     "terDate": "2026-12-21T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17064,7 +17064,7 @@
      "schemeName": "Altiva Equity Long-Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.61,
-     "terDate": "2026-12-18T00:00:00.000Z",
+     "terDate": "2026-12-21T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17087,7 +17087,7 @@
      "schemeName": "DynaSIF Equity Long - Short Fund",
      "schemeType": "Open Ended",
      "spread": 1.5,
-     "terDate": "2026-12-20T00:00:00.000Z",
+     "terDate": "2026-12-21T00:00:00.000Z",
      "terYear": "2026-2027"
     },
     {
@@ -17294,7 +17294,7 @@
      "schemeName": "Arthaya Equity Long Short Fund",
      "schemeType": "Open Ended",
      "spread": 0.79,
-     "terDate": "2026-12-20T00:00:00.000Z",
+     "terDate": "2026-12-21T00:00:00.000Z",
      "terYear": "2026-2027"
     }
    ],
