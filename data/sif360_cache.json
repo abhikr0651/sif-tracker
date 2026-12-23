@@ -16222,13 +16222,13 @@
      "id": "bse500",
      "label": "BSE 500",
      "metrics": {
-      "latestDate": "2026-12-21",
-      "latestNav": "37488.56",
-      "r1d": -0.76,
-      "r1m": -0.66,
-      "r1w": -1.16,
-      "r3m": 5.09,
-      "r6m": 3.7,
+      "latestDate": "2026-12-23",
+      "latestNav": "37208.41",
+      "r1d": -0.75,
+      "r1m": -0.07,
+      "r1w": -1.02,
+      "r3m": 5.43,
+      "r6m": 2.98,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16237,13 +16237,13 @@
      "id": "nifty50",
      "label": "NIFTY 50",
      "metrics": {
-      "latestDate": "2026-12-21",
-      "latestNav": "25562.55",
-      "r1d": -0.65,
-      "r1m": -0.92,
-      "r1w": -1.42,
-      "r3m": 9.57,
-      "r6m": 6.41,
+      "latestDate": "2026-12-23",
+      "latestNav": "25336.25",
+      "r1d": -0.89,
+      "r1m": -0.05,
+      "r1w": -1.29,
+      "r3m": 9.86,
+      "r6m": 5.32,
       "si": null
      },
      "subtitle": "Broad Market Index"
