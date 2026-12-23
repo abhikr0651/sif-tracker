@@ -133,6 +133,8 @@ def _short_min(s):
 
 def _short_load(s):
     """Every exit-load tier in a few words: '0.50% (≤30 days), 0.25% (≤60 days), nil after'."""
+    if s and " within " in s and "nil after" in s:   # already in plain words (data/verified_facts.json)
+        return re.sub(r"\. Units bought before [^:]+: (.+)$", r" (older units: \1)", re.sub(r"\s*\((?!first)[^)]*\)", "", s))
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     if not s:
         return "–"

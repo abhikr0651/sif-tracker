@@ -13,7 +13,7 @@
    "kind": "start",
    "title": "How to choose a SIF",
    "line": "Four questions to ask before you pick a fund.",
-   "secs": 76
+   "secs": 73
   },
   {
    "id": "film-tax",
@@ -148,7 +148,7 @@
    "kind": "fund",
    "title": "iSIF Hybrid",
    "line": "Two-thirds shares, moved by a rule",
-   "secs": 39
+   "secs": 36
   },
   {
    "id": "magnum-hybrid-long-short-fund",
@@ -197,7 +197,7 @@
    "kind": "fund",
    "title": "Titanium Hybrid",
    "line": "Half shares, small shorts",
-   "secs": 43
+   "secs": 39
   },
   {
    "id": "dyna-active-asset-allocator-long-short-fund",
@@ -267,14 +267,14 @@
    "kind": "fund",
    "title": "H-SIF Ex-Top 100",
    "line": "Mid and small caps, with extra tools",
-   "secs": 38
+   "secs": 34
   },
   {
    "id": "isif-equity-ex-top-100-long-short-fund",
    "kind": "fund",
    "title": "iSIF Ex-Top 100",
    "line": "The careful small cap fund",
-   "secs": 43
+   "secs": 37
   },
   {
    "id": "magnum-equity-ex-top-100-long-short-fund",
@@ -323,7 +323,7 @@
    "kind": "fund",
    "title": "Arthaya Equity",
    "line": "Same shares, hedge on and off",
-   "secs": 38
+   "secs": 34
   },
   {
    "id": "arudha-equity-long-short-fund",
@@ -386,7 +386,7 @@
    "kind": "fund",
    "title": "Summit Equity",
    "line": "A plain equity fund, so far",
-   "secs": 36
+   "secs": 32
   },
   {
    "id": "titanium-equity-long-short-fund",

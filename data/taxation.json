@@ -131,8 +131,8 @@
   "basis": "Stated by AMC (Apex Hybrid fund page and presentation: slab rate up to 12 months, then 12.5%; units listed on the stock exchange)"
  },
  "isif-active-asset-allocator-long-short-fund": {
-  "regime": "equity",
-  "basis": "Stated by AMC (iSIF Active Asset Allocator presentation)"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (offer document, page 85, and November 2026 factsheet: slab rate up to 12 months, then 12.5%; the units are listed)"
  },
  "summit-active-asset-allocator-long-short-fund": {
   "regime": "equity",

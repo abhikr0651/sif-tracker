@@ -1,0 +1,284 @@
+{
+ "_readme": "Checked by hand against the fund houses' own documents. These values override the daily feed. Recheck when a fund house issues an addendum, and update 'checked'.",
+ "altiva-hybrid-long-short-fund": {
+  "ExitLoad": "0.5% within 30 days, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-3",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr. Bhavesh Jain | Mr. Bharat Lahoti | Mr. Dhawal Dalal | Mr. Kedar Karnik | Mr. Amit Vora"
+ },
+ "apex-hybrid-long-short-fund": {
+  "ExitLoad": "0.5% within 90 days, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-13",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr. Lovelish Solanki | Mr. Mohit Sharma | Rohit Karan"
+ },
+ "arudha-hybrid-long-short-fund": {
+  "ExitLoad": "Nil",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-10",
+  "checked": "2026-12-23",
+  "RiskBand": "Level 1"
+ },
+ "eminence-hybrid-long-short-fund": {
+  "ExitLoad": "0.5% within 30 days, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-38",
+  "checked": "2026-12-23"
+ },
+ "h-sif-hybrid-long-short-fund": {
+  "ExitLoad": "0.5% within 90 days, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-41",
+  "checked": "2026-12-23"
+ },
+ "infinity-hybrid-long-short-fund": {
+  "ExitLoad": "Nil",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-29",
+  "checked": "2026-12-23"
+ },
+ "isif-hybrid-long-short-fund": {
+  "ExitLoad": "1% within 1 month, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-9",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr Rajat Chandak | Mr Ayush Shah | Mr Manish Banthia | Mr Akhil Kakkar | Manali Thakur"
+ },
+ "magnum-hybrid-long-short-fund": {
+  "ExitLoad": "0.5% within 15 days, 0.25% within 1 month, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-4",
+  "checked": "2026-12-23"
+ },
+ "msif-hybrid-long-short-fund": {
+  "ExitLoad": "0.5% within 3 months, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-44",
+  "checked": "2026-12-23"
+ },
+ "platinum-hybrid-long-short-fund": {
+  "ExitLoad": "1% within 30 days, nil after (AMC factsheet, Nov 2026; the launch document said 90 days, so confirm with the AMC)",
+  "Redemption": "Monday and Thursday",
+  "src": "Offer document S-26; AMC factsheet, November 2026 issue, page 3",
+  "checked": "2026-12-23"
+ },
+ "prism-hybrid-long-short-fund": {
+  "ExitLoad": "Nil",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-27",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr. Arun Ramachandran | Ms. Tanvi Kacheria | Mr. Siddharth Deb | Mr. Virendra Kumar | Manish Kalani"
+ },
+ "qsif-hybrid-long-short-fund": {
+  "ExitLoad": "3% within 30 days, nil after",
+  "Redemption": "Tuesday and Wednesday",
+  "src": "Offer document S-2; November 2026 factsheet",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr. Sandeep Tandon | Mr. Ankit Pande | Mr. Sameer Kate | Mr. Sanjeev Sharma | Mr. Jignesh Shah"
+ },
+ "redhex-hybrid-long-short-fund": {
+  "ExitLoad": "2% within 1 year, nil after",
+  "Redemption": "Monday, with 10 working days' notice",
+  "src": "Offer document S-25",
+  "checked": "2026-12-23"
+ },
+ "titanium-hybrid-long-short-fund": {
+  "ExitLoad": "1% within 1 month, nil after",
+  "Redemption": "Wednesday",
+  "src": "Offer document S-7",
+  "checked": "2026-12-23"
+ },
+ "dyna-active-asset-allocator-long-short-fund": {
+  "ExitLoad": "0.5% within 3 months, nil after",
+  "Redemption": "Monday, with 7 working days' notice",
+  "src": "Offer document S-14; TER: November 2026 factsheet",
+  "checked": "2026-12-23",
+  "TERRegular": 1.92,
+  "TERDate": "2026-11-30"
+ },
+ "isif-active-asset-allocator-long-short-fund": {
+  "ExitLoad": "1% within 1 month, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-23",
+  "checked": "2026-12-23",
+  "FundManagers": "Ms. Sharmila D’silva | Ms. Masoomi Jhurmarvala | Mr. Manish Banthia | Mr. Akhil Kakkar | Mr. Gaurav Chikane | Swapnil Sharma"
+ },
+ "qsif-active-asset-allocator-long-short-fund": {
+  "ExitLoad": "3% within 30 days, nil after",
+  "Redemption": "Tuesday and Wednesday",
+  "src": "Offer document S-15",
+  "checked": "2026-12-23",
+  "RiskBand": "Level 3"
+ },
+ "summit-active-asset-allocator-long-short-fund": {
+  "ExitLoad": "0.5% within 30 days, 0.25% within 60 days, nil after",
+  "Redemption": "Monday and Wednesday",
+  "src": "Offer document S-37; November 2026 factsheet, page 5",
+  "checked": "2026-12-23",
+  "RiskBand": "Level 1"
+ },
+ "titanium-active-asset-allocator-long-short-fund": {
+  "ExitLoad": "1% within 1 month, nil after",
+  "Redemption": "Monday",
+  "src": "Offer document S-35",
+  "checked": "2026-12-23"
+ },
+ "qsif-sector-rotation-long-short-fund": {
+  "ExitLoad": "3% within 30 days, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-21",
+  "checked": "2026-12-23"
+ },
+ "altiva-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "0.5% within 90 days, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-22",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr. Nikhil Gada | Mr. Trideep Bhattacharya | Mr. Amit Vora | Ashish Sood (assistant)"
+ },
+ "apex-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "0.5% within 90 days, nil after. Units bought before 7 Oct 2026: 1% within 365 days",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-32; Addendum 17/2026 (from 7 Oct 2026)",
+  "checked": "2026-12-23"
+ },
+ "dyna-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "0.5% within 3 months, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-28; TER: November 2026 factsheet",
+  "checked": "2026-12-23",
+  "TERRegular": 2.47,
+  "TERDate": "2026-11-30"
+ },
+ "h-sif-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "0.5% within 6 months, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-47",
+  "checked": "2026-12-23"
+ },
+ "isif-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "1% within 1 month, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-8",
+  "checked": "2026-12-23"
+ },
+ "magnum-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "1% within 3 months, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-33; TER: November 2026 factsheet",
+  "checked": "2026-12-23",
+  "TERRegular": 3.08,
+  "TERDate": "2026-11-30",
+  "TERDirect": 2.03
+ },
+ "qsif-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "3% within 30 days, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-6; November 2026 factsheet",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr. Sandeep Tandon | Mr. Ankit Pande | Mr. Sameer Kate | Mr. Sanjeev Sharma | Mr. Jignesh Shah"
+ },
+ "select-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "1% within 1 year, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-40",
+  "checked": "2026-12-23"
+ },
+ "wsif-equity-ex-top-100-long-short-fund": {
+  "ExitLoad": "Nil",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-18",
+  "checked": "2026-12-23"
+ },
+ "altiva-equity-long-short-fund": {
+  "ExitLoad": "0.5% within 90 days, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-34",
+  "checked": "2026-12-23"
+ },
+ "apex-equity-long-short-fund": {
+  "ExitLoad": "0.5% within 90 days, nil after. Units bought before 7 Oct 2026: 1% within 365 days",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-31; Addendum 17/2026 (from 7 Oct 2026)",
+  "checked": "2026-12-23"
+ },
+ "arthaya-equity-long-short-fund": {
+  "ExitLoad": "1% within 1 year, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-20",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr. Rajesh Aynor | Mr. Hiten Bhadra | Abhishek Shetty"
+ },
+ "arudha-equity-long-short-fund": {
+  "ExitLoad": "0.5% within 30 days, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-12",
+  "checked": "2026-12-23"
+ },
+ "diviniti-equity-long-short-fund": {
+  "ExitLoad": "0.5% within 6 months (first 10% of units free), nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-5; November 2026 factsheet",
+  "checked": "2026-12-23",
+  "FundManagers": "Ms. Ritika Chhabra"
+ },
+ "dyna-equity-long-short-fund": {
+  "ExitLoad": "0.5% within 3 months, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-11; TER: November 2026 factsheet",
+  "checked": "2026-12-23",
+  "TERRegular": 2.47,
+  "TERDate": "2026-11-30"
+ },
+ "infinity-equity-long-short-fund": {
+  "ExitLoad": "0.5% within 30 days, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-43",
+  "checked": "2026-12-23"
+ },
+ "isif-equity-long-short-fund": {
+  "ExitLoad": "1% within 1 month, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-24",
+  "checked": "2026-12-23"
+ },
+ "msif-equity-long-short-fund": {
+  "ExitLoad": "0.5% within 3 months, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-36",
+  "checked": "2026-12-23"
+ },
+ "qsif-equity-long-short-fund": {
+  "ExitLoad": "3% within 30 days, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-1; November 2026 factsheet",
+  "checked": "2026-12-23",
+  "FundManagers": "Mr. Sandeep Tandon | Mr. Ankit Pande | Mr. Sameer Kate | Mr. Sanjeev Sharma | Mr. Jignesh Shah"
+ },
+ "sapphire-equity-long-short-fund": {
+  "ExitLoad": "1% within 1 year, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-16",
+  "checked": "2026-12-23"
+ },
+ "summit-equity-long-short-fund": {
+  "ExitLoad": "0.5% within 3 months, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-30",
+  "checked": "2026-12-23"
+ },
+ "titanium-equity-long-short-fund": {
+  "ExitLoad": "1% within 1 month, nil after",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-17",
+  "checked": "2026-12-23"
+ },
+ "wsif-equity-long-short-fund": {
+  "ExitLoad": "Nil",
+  "Redemption": "Daily, on business days",
+  "src": "Offer document S-19",
+  "checked": "2026-12-23"
+ }
+}

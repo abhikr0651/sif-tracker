@@ -4,7 +4,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Income from four places",
-  "approach": "Lends, hedges and sells options. Takes no view on the market. Every strategy has a stop loss at 5%.",
+  "approach": "Lends, hedges and sells options. Takes no view on the market.",
   "sleeves": [
    [
     "Debt",
@@ -70,7 +70,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Covered calls plus debt",
-  "approach": "Hedged shares and debt first. Open shares only when the market looks cheap. Aims for no loss in any six-month stretch.",
+  "approach": "Hedged shares and debt first. Open shares only when the market looks cheap. The fund house says it aims to keep losses small over any six months. That is an aim, not a promise.",
   "sleeves": [
    [
     "Debt + margin",
@@ -158,8 +158,8 @@
   },
   "net_equity": 0,
   "read": "Apr to Nov 2026",
-  "difference": "Every share it buys, it also sells in futures. So it does not matter where the price goes. It keeps the gap.",
-  "exit": "Monday, Thursday",
+  "difference": "Every share it buys, it also sells in futures. So its return comes from the gap between the two prices, not from the share price.",
+  "exit": "Monday, Wednesday",
   "exit_load": "Nil",
   "tax": "Slab, then 12.5% after 12 months",
   "tools": [
@@ -177,7 +177,7 @@
   "basis": "first",
   "asof": "30 Nov 2026",
   "runs_like": "Market neutral, run by a machine",
-  "approach": "Ranks 150 to 170 stocks. Buys the better half, shorts the other half. Buys and shorts are kept equal. Special situations never above 10%.",
+  "approach": "A model ranks shares, buys the better ones and shorts the weaker ones in equal amounts, so little is open to the market.",
   "sleeves": [
    [
     "T-bills",
@@ -219,11 +219,11 @@
    "Futures sold, on top": 15
   },
   "net_equity": 0.4,
-  "read": "First portfolio, 30 Nov 2026",
-  "difference": "The machine buys about 80 stocks, and sells about 80 others. If the first group beats the second, the fund earns.",
+  "read": "third-party trackers, 30 Nov 2026, as no portfolio was found on the fund house's site",
+  "difference": "The model buys one group of shares and shorts another. The fund earns if the first group does better than the second, and loses if it does worse.",
   "exit": "Monday, Wednesday",
   "exit_load": "0.5% in 30 days",
-  "tax": "Not published. Ask the fund house",
+  "tax": "Slab, then 12.5% after 12 months",
   "tools": [
    "Quant long-short equity",
    "Options strategies",
@@ -234,13 +234,14 @@
    "https://www.valueresearchonline.com/videos/watch/229921/alphagrep-sif-eminence-hybrid-long-short-fund-nfo/",
    "https://www.merasif.com/sif-hybrid-positioning.html",
    "https://groww.in/mutual-funds/eminence-hybrid-long-short-fund-direct-growth"
-  ]
+  ],
+  "open_note": "From third-party trackers. No portfolio was found on the fund house's own site."
  },
  "h-sif-hybrid-long-short-fund": {
   "basis": "plan",
   "asof": "NFO plan, Nov 2026",
   "runs_like": "Arbitrage plus",
-  "approach": "One part earns steady income. The other part looks for extra. The NFO document gives only wide limits, so there is no exact split yet.",
+  "approach": "One part aims for steady income. The other part looks for extra. The NFO document gives limits and a broad plan, not an exact split.",
   "sleeves": [
    [
     "Debt and money market",
@@ -343,7 +344,7 @@
   "difference": "They call it arbitrage plus plus. About 11% more goes into IPOs, block deals and relative value trades.",
   "exit": "Monday, Wednesday",
   "exit_load": "Nil",
-  "tax": "Not published. Ask the fund house",
+  "tax": "Slab, then 12.5% after 12 months",
   "tools": [
    "Cash-futures arbitrage",
    "Special situations",
@@ -415,9 +416,9 @@
   "approach": "Owns shares, sells the gains above, buys protection below. Total shares were 66 to 70% from March to November.",
   "sleeves": [
    [
-    "Shares in collars",
-    56,
-    62
+    "Shares, mostly in collars",
+    66,
+    70
    ],
    [
     "Debt",
@@ -425,33 +426,21 @@
     27
    ],
    [
-    "Open shares",
-    5,
-    6
-   ],
-   [
-    "Arbitrage",
-    1,
-    5
-   ],
-   [
     "REITs + InvITs",
     4,
     5
    ],
    [
-    "Margin",
+    "Cash + margin",
     1,
     4
    ]
   ],
   "now": {
-   "Shares in collars": 56,
-   "Debt": 27,
-   "Open shares": 6,
-   "Arbitrage": 5,
+   "Shares, mostly in collars": 68.1,
+   "Debt": 25.5,
    "REITs + InvITs": 4.5,
-   "Margin": 1
+   "Cash + margin": 1.8
   },
   "net_equity": 6.2,
   "read": "Mar to Nov 2026",
@@ -469,7 +458,8 @@
    "https://finminutes.com/sif/magnum-hybrid-long-short-fund/",
    "https://tequity.co.in/sif/sbi-magnum-hybrid-long-short-fund.html",
    "https://investingtfd.com/sif-tracker/magnum-hybrid-long-short-fund"
-  ]
+  ],
+  "open_note": "From third-party trackers. The fund house publishes total shares, not the open part."
  },
  "msif-hybrid-long-short-fund": {
   "basis": "plan",
@@ -537,7 +527,7 @@
   "read": "Sep to Nov 2026",
   "difference": "It shifts between collars and arbitrage. In October, collars were 34%. By November, they were 42%.",
   "exit": "Monday, Thursday",
-  "exit_load": "1% in 90 days",
+  "exit_load": "1% in 30 days",
   "tax": "Equity tax",
   "tools": [
    "Collars",
@@ -556,11 +546,11 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Collars plus merger gaps",
-  "approach": "Collars for steady return. Merger gaps for the extra. In October, when the market moved ₹100, it moved about ₹7.",
+  "approach": "Collars, which limit both gain and loss. Merger gaps for the extra. In October, when the market moved ₹100, it moved about ₹7.",
   "sleeves": [
    [
     "Bonds + T-bills",
-    44,
+    42.4,
     44
    ],
    [
@@ -585,15 +575,15 @@
    ]
   ],
   "now": {
-   "Bonds + T-bills": 44,
+   "Bonds + T-bills": 42.4,
    "Collars": 27,
    "Merger arbitrage": 12.5,
    "REITs + InvITs": 10.5,
-   "Cash + arbitrage": 7
+   "Cash + arbitrage": 7.7
   },
   "net_equity": 1,
   "read": "Oct and Nov 2026",
-  "difference": "It holds ACC and Orient Cement, and sells Ambuja. When they merge, it keeps the gap.",
+  "difference": "It holds ACC and Orient Cement, and sells Ambuja. If they merge as planned, it keeps the gap. If not, it can lose.",
   "exit": "Monday, Wednesday",
   "exit_load": "Nil",
   "tax": "Slab, then 12.5% after 12 months",
@@ -614,7 +604,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A fast equity fund with some debt",
-  "approach": "A model decides how much to buy and how much to short. It changes often. No fixed level. Open equity averaged 32% in September. It was 57% on 30 November.",
+  "approach": "A model decides how much to buy and how much to short. It changes often. No fixed level. Open equity averaged 32% in September and 60% in November.",
   "sleeves": [
    [
     "Shares + futures",
@@ -649,17 +639,17 @@
    "Covered calls": 3,
    "Sold short, on top": 4
   },
-  "net_equity": 57.2,
+  "net_equity": 60,
   "open_by_month": {
    "Jul": 33,
    "Sep": 32,
    "Oct": 56,
-   "Nov": 57.2
+   "Nov": 60
   },
   "read": "Oct and Nov 2026. Shorts: Jul to Nov",
   "difference": "A model drives it, and it moves quickly. In September, 32% was open to the market. By November, it was about 60%.",
   "exit": "Tuesday, Wednesday",
-  "exit_load": "1% in 15 days",
+  "exit_load": "3% in 30 days",
   "tax": "Slab, then 12.5% after 24 months",
   "tools": [
    "Cash-futures arbitrage",
@@ -674,7 +664,7 @@
    "https://investingtfd.com/sif-tracker/qsif-hybrid-long-short-fund",
    "https://qsif.com/Admin/Pdf/qsif_Deck.pdf"
   ],
-  "open_note": "Figures before November are month averages."
+  "open_note": "Monthly averages from the fund house. On 30 November alone it was about 57%."
  },
  "redhex-hybrid-long-short-fund": {
   "basis": "kept",
@@ -709,15 +699,15 @@
    ]
   ],
   "now": {
-   "Corporate bonds": 31,
-   "Arbitrage": 28,
-   "REITs + InvITs": 20,
-   "Retail loan pools": 8,
-   "Money market + G-Secs": 12
+   "Corporate bonds": 31.9,
+   "Arbitrage": 28.4,
+   "REITs + InvITs": 20.3,
+   "Retail loan pools": 8.2,
+   "Money market + G-Secs": 11.2
   },
   "net_equity": 0,
   "read": "Jul to Nov 2026",
-  "difference": "It goes where the yield is higher. In August, its safest bonds paid 7.6%. The others paid 10.8%.",
+  "difference": "It goes where the yield is higher. In November, its safest bonds yielded 8.3%, and the others 10.45%.",
   "exit": "Monday, 10 working days' notice",
   "exit_load": "2% in 1 year",
   "tax": "Slab, then 12.5% after 12 months",
@@ -745,12 +735,12 @@
    ],
    [
     "Debt + cash",
-    42,
+    41.6,
     45
    ],
    [
     "REITs",
-    2,
+    1.7,
     3
    ],
    [
@@ -765,15 +755,15 @@
    ]
   ],
   "now": {
-   "Shares": 57,
-   "Debt + cash": 42,
-   "REITs": 2,
+   "Shares": 56.7,
+   "Debt + cash": 41.6,
+   "REITs": 1.7,
    "Futures bought, on top": 5,
    "Sold short, on top": 6
   },
   "net_equity": 55,
   "read": "Mar to Nov 2026",
-  "difference": "What stands out is how steady it is. In July, 52% was in shares. In November, 57%. It never goes far from the middle.",
+  "difference": "Shares have stayed in a narrow band so far: 52% in July, 57% in November.",
   "exit": "Wednesday",
   "exit_load": "1% in 1 month",
   "tax": "Slab, then 12.5% after 12 months",
@@ -791,7 +781,7 @@
  "dyna-active-asset-allocator-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "A rent income fund",
+  "runs_like": "A rent and toll income fund",
   "approach": "Offices, malls and highways first. Then debt, shares and a little gold. About a third was in assets that pay rent in September and November.",
   "sleeves": [
    [
@@ -838,7 +828,7 @@
   "difference": "A lot of its income is rent, from offices, malls and highways. No other SIF holds this much of them.",
   "exit": "Monday, 7 working days' notice",
   "exit_load": "0.5% in 3 months",
-  "tax": "Not published. Ask the fund house",
+  "tax": "Slab, then 12.5% after 12 months",
   "tools": [
    "Equity long-short",
    "Commodity derivatives",
@@ -908,7 +898,7 @@
   "difference": "A model moves the money between shares, debt and metals. It even holds real gold, and sells gold futures against it.",
   "exit": "Monday, Wednesday",
   "exit_load": "1% in 1 month",
-  "tax": "Equity tax",
+  "tax": "Slab, then 12.5% after 12 months",
   "tools": [
    "Asset-allocation model",
    "Equity arbitrage",
@@ -927,7 +917,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A model that goes anywhere",
-  "approach": "The model moves money between shares, debt, silver and gold. No fixed level. Open equity averaged 27% in September. It was 49% on 30 November.",
+  "approach": "The model moves money between shares, debt, silver and gold. No fixed level. Open equity averaged 27% in September and 55% in November.",
   "sleeves": [
    [
     "Shares + futures",
@@ -962,16 +952,16 @@
    "Covered calls": 3,
    "Sold short, on top": 3
   },
-  "net_equity": 49.1,
+  "net_equity": 55,
   "open_by_month": {
    "Jul": 36,
    "Sep": 27,
-   "Nov": 49.1
+   "Nov": 55
   },
   "read": "Oct and Nov 2026. Shorts: Jul to Nov",
-  "difference": "The model has full freedom, and it uses it. In September, 27% was open to the market. By November, 49%.",
+  "difference": "The model has full freedom, and it uses it. In September, 27% was open to the market. By November, 55%.",
   "exit": "Tuesday, Wednesday",
-  "exit_load": "1% in 15 days",
+  "exit_load": "3% in 30 days",
   "tax": "Slab, then 12.5% after 24 months",
   "tools": [
    "Quant asset allocation",
@@ -985,7 +975,7 @@
    "https://investingtfd.com/sif-tracker/qsif-active-asset-allocator-long-short-fund",
    "https://qsif.com/Admin/Pdf/qsif_Deck.pdf"
   ],
-  "open_note": "Figures before November are month averages."
+  "open_note": "Monthly averages from the fund house. On 30 November alone it was about 49%."
  },
  "summit-active-asset-allocator-long-short-fund": {
   "basis": "first",
@@ -1022,7 +1012,7 @@
   },
   "net_equity": 0.4,
   "read": "First portfolio, 30 Nov 2026",
-  "difference": "It only takes gaps that it can lock. Shares or silver, the selling price is fixed on day one.",
+  "difference": "It takes gaps where the selling price can be fixed on day one, in shares or in silver and gold.",
   "exit": "Monday, Wednesday",
   "exit_load": "0.5% in 30 days, 0.25% in 60 days",
   "tax": "Equity tax",
@@ -1039,45 +1029,45 @@
  },
  "titanium-active-asset-allocator-long-short-fund": {
   "basis": "first",
-  "asof": "31 Oct 2026",
+  "asof": "30 Nov 2026",
   "runs_like": "Debt, covered calls and InvITs",
-  "approach": "Half in debt. The rest earns from calls, price gaps and toll income. Close to market neutral so far. About 1% was open in October.",
+  "approach": "A little over 40% in debt and cash. The rest earns from calls, price gaps and toll income. Close to market neutral so far. About 1% was open in November.",
   "sleeves": [
    [
     "Debt + cash",
-    52.5,
+    42.3,
     52.5
    ],
    [
     "Covered calls",
     25,
-    25
+    26.3
    ],
    [
-    "Arbitrage",
+    "Arbitrage, shares + metals",
     11.5,
-    11.5
+    22.1
    ],
    [
     "InvITs",
-    10,
+    8.5,
     10
    ],
    [
-    "Others",
-    1,
-    1
+    "Open shares",
+    0.9,
+    0.9
    ]
   ],
   "now": {
-   "Debt + cash": 52.5,
-   "Covered calls": 25,
-   "Arbitrage": 11.5,
-   "InvITs": 10,
-   "Others": 1
+   "Debt + cash": 42.3,
+   "Covered calls": 26.3,
+   "Arbitrage, shares + metals": 22.1,
+   "InvITs": 8.5,
+   "Open shares": 0.9
   },
-  "net_equity": 1.3,
-  "read": "First portfolio, 31 Oct 2026",
+  "net_equity": 0.9,
+  "read": "Oct and Nov 2026",
   "difference": "It locks gaps, like Summit. It also sells calls, for extra income.",
   "exit": "Monday",
   "exit_load": "1% in 1 month",
@@ -1090,7 +1080,8 @@
   "src": [
    "https://www.sif360.com/sifs/titanium-active-asset-allocator-long-short-fund",
    "https://www.sifindia.com/sifs/titanium-active-asset-allocator-long-short-fund"
-  ]
+  ],
+  "open_note": "Shares with calls sold against them are not counted. The fund house, which counts them, puts net equity at about 26%."
  },
  "qsif-sector-rotation-long-short-fund": {
   "basis": "kept",
@@ -1137,16 +1128,16 @@
    "Not in shares": 18,
    "Sold short, on top": 0
   },
-  "net_equity": 82.1,
+  "net_equity": 75,
   "open_by_month": {
    "Jul": 41,
    "Sep": 51,
-   "Nov": 82.1
+   "Nov": 75
   },
   "read": "Jul to Nov 2026",
   "difference": "It can also short a whole sector. But within one sector, every stock must be on the same side.",
   "exit": "Daily",
-  "exit_load": "1% in 15 days",
+  "exit_load": "3% in 30 days",
   "tax": "Equity tax",
   "tools": [],
   "src": [
@@ -1154,7 +1145,7 @@
    "https://www.qsif.com/Admin/Factsheet/qsif_-_Factsheet_-_October_2026.pdf",
    "https://investingtfd.com/sif-tracker/qsif-sector-rotation-long-short-fund"
   ],
-  "open_note": "Figures before November are month averages."
+  "open_note": "Monthly averages from the fund house. On 30 November alone it was about 82%."
  },
  "altiva-equity-ex-top-100-long-short-fund": {
   "basis": "kept",
@@ -1210,8 +1201,8 @@
  "apex-equity-ex-top-100-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "Turns fast",
-  "approach": "Half steady leaders, 40% quick ideas, 10% special situations. Shorts come and go. Shorts went from 37% in September to 2% in November.",
+  "runs_like": "A fund that turns fast",
+  "approach": "Buys small and mid companies, and uses a model to decide how much to hedge or short. The fund house raised net equity from 21% in October to 82% in November.",
   "sleeves": [
    [
     "Shares",
@@ -1246,15 +1237,15 @@
    "Futures bought, on top": 17,
    "Sold short, on top": 2
   },
-  "net_equity": 81.6,
+  "net_equity": 82,
   "open_by_month": {
-   "Sep": 4.9,
-   "Nov": 81.6
+   "Oct": 21,
+   "Nov": 82
   },
   "read": "Nov 2026 portfolio. Shorts: Sep to Nov",
   "difference": "It does not wait. In October, it had 33 shorts. By November, just two.",
   "exit": "Daily",
-  "exit_load": "1% in 1 year",
+  "exit_load": "0.5% in 90 days",
   "tax": "Equity tax",
   "tools": [],
   "src": [
@@ -1270,13 +1261,13 @@
   "approach": "Long themes, business cycles and quick trades, in about 50 companies. The short was just 2% in September and November. It can go up to 25%.",
   "sleeves": [
    [
-    "Mid + small companies",
+    "Shares, mostly mid + small",
     94,
-    96
+    96.4
    ],
    [
     "Cash",
-    4,
+    3.6,
     6
    ],
    [
@@ -1286,8 +1277,8 @@
    ]
   ],
   "now": {
-   "Mid + small companies": 96,
-   "Cash": 4,
+   "Shares, mostly mid + small": 96.4,
+   "Cash": 3.6,
    "Sold short, on top": 2
   },
   "net_equity": 94.5,
@@ -1355,8 +1346,8 @@
  "isif-equity-ex-top-100-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "The careful small cap fund",
-  "approach": "Cuts small caps when they look costly, adds when they look cheap. The least open in its group today.",
+  "runs_like": "Mid and small caps, with less open",
+  "approach": "Cuts small caps when they look costly, adds when they look cheap. It had the lowest open equity in its group on 30 November.",
   "sleeves": [
    [
     "Open shares",
@@ -1371,13 +1362,13 @@
    [
     "Protected shares",
     0,
-    10
+    10.4
    ]
   ],
   "now": {
-   "Open shares": 64,
-   "Debt + cash": 25,
-   "Protected shares": 10
+   "Open shares": 64.1,
+   "Debt + cash": 25.5,
+   "Protected shares": 10.4
   },
   "net_equity": 64.1,
   "open_by_month": {
@@ -1425,7 +1416,7 @@
     9
    ],
    [
-    "T-bills + cash",
+    "Cash, ETFs + others",
     16,
     16
    ],
@@ -1439,7 +1430,7 @@
    "Small caps": 65,
    "Mid caps": 10,
    "Large caps": 9,
-   "T-bills + cash": 16,
+   "Cash, ETFs + others": 16,
    "Futures bought, on top": 11
   },
   "net_equity": 94.6,
@@ -1463,7 +1454,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A model that changes pace",
-  "approach": "The model picks mid and small companies, and decides how much to short. No fixed level. Open equity averaged 58% in September. It was 84% on 30 November.",
+  "approach": "The model picks mid and small companies, and decides how much to short. No fixed level. Open equity averaged 58% in September and 96% in November.",
   "sleeves": [
    [
     "Shares",
@@ -1492,16 +1483,16 @@
    "Futures bought, on top": 17,
    "Sold short, on top": 6
   },
-  "net_equity": 84.2,
+  "net_equity": 96,
   "open_by_month": {
    "Jul": 60,
    "Sep": 58,
-   "Nov": 84.2
+   "Nov": 96
   },
   "read": "Mar to Nov 2026",
   "difference": "The model decides when to be brave. In September, 58% was open, with 16% short. In November, it averaged 96%.",
   "exit": "Daily",
-  "exit_load": "1% in 15 days",
+  "exit_load": "3% in 30 days",
   "tax": "Equity tax",
   "tools": [
    "Quant stock selection",
@@ -1513,7 +1504,7 @@
    "https://investingtfd.com/sif-tracker/qsif-equity-ex-top-100-long-short-fund",
    "https://qsif.com/Admin/Pdf/qsif_Deck.pdf"
   ],
-  "open_note": "Figures before November are month averages."
+  "open_note": "Monthly averages from the fund house. On 30 November alone it was about 84%."
  },
  "select-equity-ex-top-100-long-short-fund": {
   "basis": "first",
@@ -1559,7 +1550,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A steady core with quick trades",
-  "approach": "A 60% core that stays. Quick buys and quick shorts around it. Quick buys and quick shorts are capped at 20% each.",
+  "approach": "Mid and small companies held as a steady core, with shorter-term buys and shorts around it. Its limits allow shorts of up to 25%.",
   "sleeves": [
    [
     "Shares",
@@ -1595,7 +1586,7 @@
    "Nov": 77.3
   },
   "read": "Jul to Nov 2026",
-  "difference": "It works in three pockets. A 60% core that stays. Up to 20% in quick buys. And up to 20% in quick shorts.",
+  "difference": "A core of mid and small companies stays, with shorter-term buys and shorts around it.",
   "exit": "Daily",
   "exit_load": "Nil",
   "tax": "Equity tax",
@@ -1609,7 +1600,7 @@
  "altiva-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "A large cap fund that earns rent",
+  "runs_like": "A large cap fund that also sells calls",
   "approach": "Buys mostly large companies, and sells calls on some of them. Open equity was 87% in October and 90% in November.",
   "sleeves": [
    [
@@ -1645,7 +1636,7 @@
    "Nov": 90.5
   },
   "read": "Oct and Nov 2026",
-  "difference": "A large cap fund that also earns rent, by selling calls on some of its shares.",
+  "difference": "Mostly large companies, with extra income from selling calls on some of its shares.",
   "exit": "Daily",
   "exit_load": "0.5% in 90 days",
   "tax": "Equity tax",
@@ -1659,7 +1650,7 @@
  "apex-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "Three signals set the risk",
+  "runs_like": "A fund where three signals set the risk",
   "approach": "Price, trend and option traders decide how much to hedge. Shorts were 18% in September, and zero in November.",
   "sleeves": [
    [
@@ -1691,13 +1682,13 @@
   },
   "net_equity": 83.6,
   "open_by_month": {
-   "Sep": 44.7,
+   "Oct": 75,
    "Nov": 83.6
   },
   "read": "Nov 2026 portfolio. Shorts: Sep to Nov",
   "difference": "Three signals decide the risk. Is the market costly? Is the trend strong? What are option traders doing?",
   "exit": "Daily",
-  "exit_load": "1% in 1 year",
+  "exit_load": "0.5% in 90 days",
   "tax": "Equity tax",
   "tools": [],
   "src": [
@@ -1708,8 +1699,8 @@
  "arthaya-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "Same shares, hedge on and off",
-  "approach": "Holds about 30 large companies. Uses futures to switch the hedge on or off. Shares hardly change. Only the hedge does. It was 70% in September, and 4% in November.",
+  "runs_like": "The same shares, with the hedge on or off",
+  "approach": "Holds about 30 large companies. Uses futures to switch the hedge on or off. Shares hardly change. Only the hedge does. About half of its shares were hedged in October, and almost none in November.",
   "sleeves": [
    [
     "Shares",
@@ -1740,9 +1731,6 @@
   },
   "net_equity": 88.2,
   "open_by_month": {
-   "May": 0,
-   "Jul": 76,
-   "Sep": 5.7,
    "Oct": 38.1,
    "Nov": 88.2
   },
@@ -1762,7 +1750,7 @@
  "arudha-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "Shorts real companies",
+  "runs_like": "A fund that shorts single companies",
   "approach": "Buys about 48 companies. Shorts 8 to 12 that look costly or weak. Many small shorts, never one big one.",
   "sleeves": [
    [
@@ -1858,7 +1846,7 @@
    "Nov": 99.3
   },
   "read": "May to Nov 2026",
-  "difference": "It can hide, and it can run. In May, only 43% was open to the market. By November, it was 99%.",
+  "difference": "Its open equity moves a lot. In May, 43% was open to the market. By November, it was 99%.",
   "exit": "Daily",
   "exit_load": "0.5% in 6 months, first 10% of units free",
   "tax": "Equity tax",
@@ -1876,7 +1864,7 @@
  "dyna-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "Plays both sides, in small size",
+  "runs_like": "A fund on both sides, in small size",
   "approach": "About 60 companies, with a few futures bought and a few sold. Its short book was 4 to 9% from May to November. It can go up to 25%.",
   "sleeves": [
    [
@@ -1912,7 +1900,7 @@
    "Nov": 85.5
   },
   "read": "May to Nov 2026",
-  "difference": "It always keeps some shorts, 4 to 9%. In November, it had about 4% extra bought, and 4% sold short.",
+  "difference": "It has kept some shorts in every portfolio read, 4 to 9%. In November, it had about 4% extra bought, and 4% sold short.",
   "exit": "Daily",
   "exit_load": "0.5% in 3 months",
   "tax": "Equity tax",
@@ -1984,7 +1972,7 @@
    "Large companies": 36,
    "Small caps": 34,
    "Mid caps": 16,
-   "Debt + cash": 15
+   "Debt + cash": 14.7
   },
   "net_equity": 88.5,
   "open_by_month": {
@@ -1996,7 +1984,7 @@
   "read": "Jul to Nov 2026",
   "difference": "A third of the fund is in small caps. It hedges with index puts, and sells some calls for income.",
   "exit": "Daily",
-  "exit_load": "1% in 12 months",
+  "exit_load": "1% in 1 month",
   "tax": "Equity tax",
   "tools": [
    "Index puts / short futures",
@@ -2013,8 +2001,8 @@
  "msif-equity-long-short-fund": {
   "basis": "first",
   "asof": "30 Nov 2026",
-  "runs_like": "Hunts weak companies",
-  "approach": "Buys good companies. Shorts weak or costly ones, a little each. 11 small shorts, together just 3%.",
+  "runs_like": "A fund that hunts weak companies",
+  "approach": "Buys companies its managers favour. Shorts weak or costly ones, a little each. 11 small shorts, together just 3%.",
   "sleeves": [
    [
     "Shares",
@@ -2044,7 +2032,7 @@
    "Sold short, on top": 3
   },
   "net_equity": 76.1,
-  "read": "First portfolio, 30 Nov 2026",
+  "read": "third-party trackers, 30 Nov 2026, as no portfolio was found on the fund house's site",
   "difference": "It shorts companies, not the index. A weak business at a high price, that is the target.",
   "exit": "Daily",
   "exit_load": "0.5% in 3 months",
@@ -2053,13 +2041,14 @@
   "src": [
    "https://www.sif360.com/blogs/mahindra-manulife-msif-equity-long-short-fund-strategy",
    "https://groww.in/mutual-funds/msif-equity-long-short-fund-direct-growth"
-  ]
+  ],
+  "open_note": "From third-party trackers. No portfolio was found on the fund house's own site."
  },
  "qsif-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A model at the wheel",
-  "approach": "The model picks shares, adds futures, and changes the shorts often. No fixed level. Open equity averaged 62% in September. It was 87% on 30 November.",
+  "approach": "The model picks shares, adds futures, and changes the shorts often. No fixed level. Open equity averaged 62% in September and 85% in November.",
   "sleeves": [
    [
     "Shares",
@@ -2088,16 +2077,16 @@
    "Futures bought, on top": 25,
    "Sold short, on top": 6
   },
-  "net_equity": 86.8,
+  "net_equity": 85,
   "open_by_month": {
    "Jul": 60,
    "Sep": 62,
-   "Nov": 86.8
+   "Nov": 85
   },
   "read": "Mar to Nov 2026",
   "difference": "The model keeps changing the risk. In September, 62% was open, with 15% short. In November, it was about 85%.",
   "exit": "Daily",
-  "exit_load": "1% in 15 days",
+  "exit_load": "3% in 30 days",
   "tax": "Equity tax",
   "tools": [
    "Quant stock selection",
@@ -2109,13 +2098,13 @@
    "https://investingtfd.com/sif-tracker/qsif-equity-long-short-fund",
    "https://qsif.com/Admin/Pdf/qsif_Deck.pdf"
   ],
-  "open_note": "Figures before November are month averages."
+  "open_note": "Monthly averages from the fund house. On 30 November alone it was about 84%."
  },
  "sapphire-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A factor fund, fully invested",
-  "approach": "A model scores shares on quality, value and momentum, and buys the best. When the model turns careful, it shorts 10 to 15 weak shares. None in November.",
+  "approach": "A model scores shares on quality, innovation, value, sentiment and alternative data, and buys the best. When the model turns careful, it can short weak shares. None in November.",
   "sleeves": [
    [
     "Shares",
@@ -2134,7 +2123,7 @@
   },
   "net_equity": 99.2,
   "read": "May to Nov 2026",
-  "difference": "A model picks the stocks, on more than 40 signs of quality, value and momentum. When it turns careful, it can short 10 to 15 weak ones.",
+  "difference": "A model picks the shares, using about 40 signs under five headings: quality, innovation, value, sentiment and alternative data.",
   "exit": "Daily",
   "exit_load": "1% in 1 year",
   "tax": "Equity tax",
@@ -2186,18 +2175,18 @@
  "titanium-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "Steady so far. Its plan moves shorts with the market",
+  "runs_like": "A plan that moves shorts with the market",
   "approach": "Follows a published plan for good, flat and bad markets. Its plan for shorts: 5% in a good market, 22% in a flat one, 45% in a bad one.",
   "sleeves": [
    [
     "Shares",
-    83,
+    83.5,
     85
    ],
    [
     "T-bills + cash",
     15,
-    17
+    16.5
    ],
    [
     "Futures bought, on top",
@@ -2211,8 +2200,8 @@
    ]
   ],
   "now": {
-   "Shares": 83,
-   "T-bills + cash": 17,
+   "Shares": 83.5,
+   "T-bills + cash": 16.5,
    "Futures bought, on top": 6,
    "Sold short, on top": 6
   },
@@ -2243,17 +2232,17 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A steady core with quick trades",
-  "approach": "A 60% core of large companies that stays. Quick buys and quick shorts around it. Quick buys and quick shorts are capped at 20% each.",
+  "approach": "Mostly large companies held as a steady core, with shorter-term buys and shorts around it. Its limits allow shorts of up to 25%.",
   "sleeves": [
    [
     "Shares",
-    79,
+    79.9,
     87
    ],
    [
     "Cash",
     13,
-    21
+    20.1
    ],
    [
     "Futures bought, on top",
@@ -2267,8 +2256,8 @@
    ]
   ],
   "now": {
-   "Shares": 79,
-   "Cash": 21,
+   "Shares": 79.9,
+   "Cash": 20.1,
    "Futures bought, on top": 1,
    "Sold short, on top": 2
   },
@@ -2279,7 +2268,7 @@
    "Nov": 78.4
   },
   "read": "Jul to Nov 2026",
-  "difference": "It works on data and odds, not big views. A 60% core stays. Around it, there are quick buys and quick shorts.",
+  "difference": "It works on data and probabilities, not big market views. A core of holdings stays, with shorter-term buys and shorts around it.",
   "exit": "Daily",
   "exit_load": "Nil",
   "tax": "Equity tax",

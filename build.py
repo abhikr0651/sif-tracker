@@ -265,12 +265,15 @@ def build(offline=False):
             p["beta"] = {"v": round(b * 100), "days": n, "asof": last}
         return p
     facts = load_json(os.path.join(HERE, "data", "fund_facts.json"), {})
+    verified = load_json(os.path.join(HERE, "data", "verified_facts.json"), {})
     funds = []
     for fd in raw["funds"]:
         info = dict(fd["info"])
         for k, v in facts.get(fd["slug"], {}).items():   # offer-document facts fill blanks only
             if not info.get(k):
                 info[k] = v
+        ok = verified.get(fd["slug"], {})                 # checked against the fund house's own document: overrides the feed
+        info.update({k: ok[k] for k in ("ExitLoad", "Redemption", "RiskBand", "FundManagers") if ok.get(k)})
         name = f"{info.get('SIFName', '').strip()} {info.get('Category', '').strip()}".strip()
         ter = fd.get("ter") or ter_by_name.get(norm(name))
         snap = fd.get("snapshot", {})
@@ -299,8 +302,8 @@ def build(offline=False):
             "nav_date_dt": nav_d,
             **m,
             "aum_cr": aum, "aum_date": aum_date, "aum_src": aum_src,
-            "ter_reg": pct((ter or {}).get("regular", {}).get("ter")),
-            "ter_dir": pct((ter or {}).get("direct", {}).get("ter")),
+            "ter_reg": ok["TERRegular"] / 100 if ok.get("TERRegular") else pct((ter or {}).get("regular", {}).get("ter")),
+            "ter_dir": ok["TERDirect"] / 100 if ok.get("TERDirect") else pct((ter or {}).get("direct", {}).get("ter")),
             "min_inv": info.get("MinInvestment", ""), "exit_load": info.get("ExitLoad", ""),
             "subscription": info.get("Subscription", ""), "redemption": info.get("Redemption", ""),
             "risk_band": info.get("RiskBand", ""), "benchmark": neat(info.get("Benchmark", "") or snap.get("Benchmark", "")),
