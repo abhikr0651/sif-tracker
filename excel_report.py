@@ -7,7 +7,7 @@ from openpyxl.formatting.rule import ColorScaleRule, CellIsRule
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
-from allocation import BASIS_LABEL
+from allocation import BASIS_LABEL, limits_text, market_text
 
 FONT = "Arial"
 # Brand palette: Blue 2E3192, Gold CF9C51 (+ tints)
@@ -311,23 +311,30 @@ def write_workbook(path, ctx):
     # ------------------------------------------------------------- Allocation
     al = wb.create_sheet("Allocation", 2)
     _title(al, "Strategic asset allocation",
-           "% of the fund. Basis: Range it has kept = lowest and highest level in past month-end portfolios (see Read from), not a promise; "
-           "First portfolio = a new fund with one portfolio so far; NFO plan = a new fund, limits in its NFO papers. Now = latest portfolio. "
+           "% of the fund. AMC limit = what the offer document allows, counting derivatives. AMC plan = the split in the AMC's own NFO presentation or factsheet; it can change with the market. "
+           "Held = lowest and highest level in past month-end portfolios (see Read from): history, not a limit. Now = latest portfolio. "
            "Open to the market = net equity. Check the latest ISID before client use.")
     rows = []
     for f in funds:
         a = f.get("allocation") or {}
-        for i, (lab, lo, hi) in enumerate(a.get("sleeves", [])):
-            rows.append({"name": f["name"] if i == 0 else "", "category": f["category"] if i == 0 else "",
-                         "basis": BASIS_LABEL.get(a.get("basis"), "") if i == 0 else "",
-                         "sleeve": lab, "lo": lo / 100, "hi": hi / 100,
-                         "now": (a.get("now") or {}).get(lab, 0) / 100 if lab in (a.get("now") or {}) else None,
-                         "net": a["net_equity"] / 100 if i == 0 and a.get("net_equity") is not None else None,
-                         "read": a.get("read", "") if i == 0 else "",
-                         "approach": a.get("approach", "") if i == 0 else "",
+        amc, now = a.get("amc") or {}, a.get("now") or {}
+        lines = [("AMC limit", x, None, "Offer document (ISID)") for x in amc.get("limits", [])]
+        if amc.get("short"):
+            lines.append(("AMC limit", ["of which unhedged shorts", 0, amc["short"]], None, "Offer document (ISID)"))
+        lines += [("AMC plan", x, (amc.get("plan_now") or {}).get(x[0]), amc.get("plan_src", "")) for x in amc.get("plan", [])]
+        if not (amc and a.get("basis") == "plan"):
+            held = "Held, first portfolio" if a.get("basis") == "first" else "Held" if a.get("basis") == "kept" else BASIS_LABEL.get(a.get("basis"), "")
+            lines += [(held, x, now.get(x[0]), a.get("read", "")) for x in a.get("sleeves", [])]
+        srcs = [x for x in [amc.get("doc"), amc.get("plan_url")] if x] + [x for x in a.get("src", []) if "sif360" not in x.lower() and x != amc.get("plan_url")]
+        approach = " ".join(x for x in [a.get("approach", ""), amc.get("note", ""), f"Plan by market: {market_text(amc)}." if amc.get("market") else ""] if x)
+        for i, (basis, (lab, lo, hi), cur, read) in enumerate(lines):
+            rows.append({"name": f["name"], "category": f["category"], "basis": basis,
+                         "sleeve": lab, "lo": lo / 100, "hi": hi / 100, "now": cur / 100 if cur is not None else None,
+                         "net": a["net_equity"] / 100 if i == 0 and a.get("net_equity") is not None else None, "read": read,
+                         "approach": approach if i == 0 else "",
                          "tools": ", ".join(a.get("tools", [])) if i == 0 else "",
-                         "src": "\n".join(x for x in a.get("src", []) if "sif360" not in x.lower()) if i == 0 else "", "_first": i == 0})
-    cols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Basis", "basis", None),
+                         "src": "\n".join(srcs) if i == 0 else "", "_first": i == 0})
+    cols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("What this is", "basis", None),
             ("Sleeve / asset class", "sleeve", None), ("Min", "lo", "0.0%;-0.0%;0%"), ("Max", "hi", "0.0%"), ("Now", "now", "0.0%;-0.0%;0%"),
             ("Open to the market", "net", "0.0%;-0.0%;0%"), ("Read from", "read", None),
             ("Approach", "approach", None), ("Strategies used", "tools", None), ("Source", "src", None)]

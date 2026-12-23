@@ -121,7 +121,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Pure arbitrage plus debt",
-  "approach": "Buys shares, sells the same shares in futures, keeps the rest in bonds. Nothing is left open to the market.",
+  "approach": "Buys shares, sells the same shares in futures, keeps the rest in bonds. Nothing has been left open to the market so far.",
   "sleeves": [
    [
     "Shares, fully hedged",
@@ -291,7 +291,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Arbitrage plus plus",
-  "approach": "Arbitrage and covered calls, with IPOs, block deals and pair trades on top. Only the deal part, about 6%, is open to the market.",
+  "approach": "Arbitrage and covered calls, with IPOs, block deals and pair trades on top. In November, only the deal part, about 6%, was open to the market.",
   "sleeves": [
    [
     "Debt",
@@ -412,7 +412,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A collar fund",
-  "approach": "Owns shares, sells the gains above, buys protection below. Total shares have stayed at 66 to 70% since March.",
+  "approach": "Owns shares, sells the gains above, buys protection below. Total shares were 66 to 70% from March to November.",
   "sleeves": [
    [
     "Shares in collars",
@@ -510,7 +510,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Collars plus arbitrage",
-  "approach": "Shares with a floor and a ceiling, arbitrage, and a debt base. When one goes up, the other comes down. Debt stays near a third.",
+  "approach": "Shares with a floor and a ceiling, arbitrage, and a debt base. When one goes up, the other comes down. Debt is planned at 25 to 35% in every market.",
   "sleeves": [
    [
     "Shares, mostly in collars",
@@ -736,7 +736,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Half shares, small shorts",
-  "approach": "Keeps a little over half in open shares, the rest in debt, with small shorts on top. Shares have stayed at 52 to 57% since March.",
+  "approach": "So far, a little over half in open shares, the rest in debt, with small shorts on top. Shares were 52 to 57% from March to November.",
   "sleeves": [
    [
     "Shares",
@@ -792,7 +792,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A rent income fund",
-  "approach": "Offices, malls and highways first. Then debt, shares and a little gold. More than a third always sits in assets that pay rent.",
+  "approach": "Offices, malls and highways first. Then debt, shares and a little gold. About a third was in assets that pay rent in September and November.",
   "sleeves": [
    [
     "REITs + InvITs",
@@ -856,7 +856,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Covered calls plus debt",
-  "approach": "Sells calls on most of its shares. Keeps half in debt, a little in metals. Open equity has been kept at 12 to 25%.",
+  "approach": "Sells calls on most of its shares. About half in debt so far, a little in metals. Open equity was 12 to 25% from August to November.",
   "sleeves": [
    [
     "Debt",
@@ -991,7 +991,7 @@
   "basis": "first",
   "asof": "30 Nov 2026",
   "runs_like": "An arbitrage fund, done three ways",
-  "approach": "Buys, and fixes the selling price the same day. In shares and in metals. Commodity arbitrage never above 15%.",
+  "approach": "Buys, and fixes the selling price the same day. In shares and in metals. Commodity arbitrage is planned at up to 15%.",
   "sleeves": [
    [
     "Synthetic arbitrage",
@@ -1041,7 +1041,7 @@
   "basis": "first",
   "asof": "31 Oct 2026",
   "runs_like": "Debt, covered calls and InvITs",
-  "approach": "Half in debt. The rest earns from calls, price gaps and toll income. Runs close to market neutral. About 1% is open.",
+  "approach": "Half in debt. The rest earns from calls, price gaps and toll income. Close to market neutral so far. About 1% was open in October.",
   "sleeves": [
    [
     "Debt + cash",
@@ -1160,7 +1160,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A small cap fund",
-  "approach": "Buys about 45 small and mid companies. No hedge so far. Shares have stayed at 98 to 99% since July. No short so far.",
+  "approach": "Buys about 45 small and mid companies. No hedge so far. Shares were 98 to 99% from July to November. No short so far, but the rules allow up to 25%.",
   "sleeves": [
    [
     "Small caps",
@@ -1267,7 +1267,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "A mid and small cap fund, tiny hedge",
-  "approach": "Long themes, business cycles and quick trades, in about 50 companies. The short has stayed at just 2%.",
+  "approach": "Long themes, business cycles and quick trades, in about 50 companies. The short was just 2% in September and November. It can go up to 25%.",
   "sleeves": [
    [
     "Mid + small companies",
@@ -1877,7 +1877,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Plays both sides, in small size",
-  "approach": "About 60 companies, with a few futures bought and a few sold. It always keeps a small short book, 4 to 9%.",
+  "approach": "About 60 companies, with a few futures bought and a few sold. Its short book was 4 to 9% from May to November. It can go up to 25%.",
   "sleeves": [
    [
     "Shares",
@@ -1957,7 +1957,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "All sizes, light hedge",
-  "approach": "Large, mid and small companies, with index puts as cover. Total shares 82 to 87%. Open equity 80 to 89%.",
+  "approach": "Large, mid and small companies, with index puts as cover. From July to November, total shares were 82 to 87% and open equity 80 to 89%.",
   "sleeves": [
    [
     "Large companies",
@@ -2186,7 +2186,7 @@
  "titanium-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "Steady shares, steady shorts",
+  "runs_like": "Steady so far. Its plan moves shorts with the market",
   "approach": "Follows a published plan for good, flat and bad markets. Its plan for shorts: 5% in a good market, 22% in a flat one, 45% in a bad one.",
   "sleeves": [
    [

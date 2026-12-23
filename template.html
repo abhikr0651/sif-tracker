@@ -167,7 +167,10 @@ td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transfor
 .trk::before,.trk::after{content:"";position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--lgrey)}
 .trk::before{left:50%}.trk::after{display:none}
 .trk i{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--blue);min-width:4px}
-.trk.scheme i{background:var(--blue50)}.trk.category i{background:var(--grey)}.trk.plan i{background:repeating-linear-gradient(135deg,var(--blue50) 0 4px,var(--blue20) 4px 8px)}
+.rh{font:600 12px var(--f);letter-spacing:.05em;text-transform:uppercase;color:var(--blue);margin:16px 0 2px}.rh.held{color:var(--bronze);border-top:2px solid var(--gold);padding-top:12px}
+.rn{font-size:12.5px;color:var(--ink2);margin-top:7px;line-height:1.5}
+.mk{overflow-x:auto}.mk table{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:4px}.mk th,.mk td{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:right;font-weight:600}.mk th{font-weight:500;color:var(--ink2)}.mk th:first-child{text-align:left;padding-left:0}
+.trk.scheme i,.trk.amc i{background:var(--blue50)}.trk.category i{background:var(--grey)}.trk.plan i{background:repeating-linear-gradient(135deg,var(--blue50) 0 4px,var(--blue20) 4px 8px)}
 .trk em{position:absolute;top:-4px;bottom:-4px;width:4px;margin-left:-2px;background:var(--gold);border-radius:2px;box-shadow:0 0 0 1px #fff}
 .sl .rg small{display:block;font:500 11.5px/1.25 var(--f);color:var(--ink2)}
 .legend i.now{width:4px;height:14px;border-radius:2px;background:var(--gold);vertical-align:-2px;margin-right:8px}.legend i.plan{background:repeating-linear-gradient(135deg,var(--blue50) 0 4px,var(--blue20) 4px 8px)}
@@ -175,7 +178,7 @@ td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transfor
 .opn b{color:var(--blue);font-weight:600}.opn .k{font:600 11.5px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}.opn small{flex-basis:100%;font-size:12px}
 .scale{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 64px;gap:12px;font-size:11px;color:var(--ink3);margin-top:2px}
 .scale div:nth-child(2){display:flex;justify-content:space-between}
-@media(max-width:560px){.sl{grid-template-columns:minmax(0,1fr) 64px}.sl .trk{grid-column:1/-1;grid-row:2}.scale{display:none}}
+@media(max-width:560px){.sl{grid-template-columns:minmax(0,1fr) minmax(64px,auto)}.sl .trk{grid-column:1/-1;grid-row:2}.scale{display:none}}
 .hstat{display:flex;gap:26px;margin:10px 0 4px}.hstat .l{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}.hstat .v{font:600 18px var(--f);color:var(--ink)}.hstat small{font-size:12px;color:var(--ink3);font-weight:500}
 .spbar{display:flex;height:16px;border-radius:3px;overflow:hidden;background:#F0F1F2;margin-top:6px}.spbar i{display:block;height:100%}.spbar.neg{height:8px;margin-top:3px;background:none}
 .splg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:12.5px;color:var(--ink2)}.splg em{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}.splg b{color:var(--ink);font-weight:600}
@@ -322,13 +325,13 @@ footer b{color:#fff;font-weight:600}
   <div class="chips" id="vcats"></div>
   <div class="toolbar"><div class="fld" style="flex:1;max-width:420px"><label for="vq">Find a fund</label><input id="vq" type="search" placeholder="Fund or AMC"></div></div>
   <div id="vlist"></div>
-  <p class="muted small" style="margin-top:22px"><b>For internal training only. Not investment advice.</b> Fund figures are from portfolios dated 30 November 2026 (Titanium Asset Allocator: 31 October 2026). Funds that started in December 2026 have no portfolio yet, so their videos show the plan in their NFO papers. The voice is computer generated.</p>
+  <p class="muted small" style="margin-top:22px"><b>For internal training only. Not investment advice.</b> When a video says a fund "keeps" a range, that is what it held at past month-ends. It is not a limit, and it will change with the market. The fund house's own range is shown before it in each fund video, and on the Allocation tab. Fund figures are from portfolios dated 30 November 2026 (Titanium Asset Allocator: 31 October 2026). Funds that started in December 2026 have no portfolio yet, so their videos show the plan in their NFO papers. The voice is computer generated.</p>
 </section>
 
 <section id="allocation">
   <div class="sh"><h2>Strategic allocation</h2><span class="dek">% of the fund</span></div>
-  <p class="intro">What each fund really runs. The bar is the lowest and highest level in its past month-end portfolios, checked against the fund house's own plan where there is one. It is what the fund has kept, not a promise.</p>
-  <div class="legend" style="margin-top:10px"><span><i style="background:var(--blue)"></i>Range it has kept</span><span><i class="now"></i>Latest portfolio</span><span><i class="plan"></i>New fund, limits in its NFO papers</span></div>
+  <p class="intro">Two different things for every fund. First, the range its fund house allows, from the offer document, and how it plans to use it, from its NFO presentation or factsheet. Then, what the fund has actually held at past month-ends. The second is history, not a rule: as markets change, a fund can move anywhere inside the first.</p>
+  <div class="legend" style="margin-top:10px"><span><i style="background:var(--blue50)"></i>AMC's own range</span><span><i style="background:var(--blue)"></i>Held so far</span><span><i class="now"></i>Latest portfolio</span></div>
   <div class="chips" id="acats"></div>
   <div class="toolbar" id="asort"></div>
   <div id="alist"></div>
@@ -401,7 +404,7 @@ const F=D.funds;
 const short=c=>(c||"").replace(/ Long-Short Fund$/,"").replace(/ Fund$/,"");
 const CATS=D.categories.slice();
 const sq=s=>s.toLowerCase().replace(/[^a-z0-9]/g,""),fMatch=(f,q)=>{q=sq(q||"");return!q||sq(f.name+" "+f.amc).includes(q)||sq(f.brand.replace(/ ?SIF$/i,"")+"SIF").includes(q)||sq(f.brand+short(f.category)).includes(q)};
-const BASIS={kept:"Range it has kept",first:"First portfolio",plan:"NFO plan",strategy:"AMC strategy split",scheme:"Scheme limits",category:"SEBI category limits"};
+const BASIS={kept:"Held so far",first:"First portfolio",plan:"New: plan only",strategy:"AMC strategy split",scheme:"Scheme limits",category:"SEBI category limits"};
 const byCat=(rows,cats)=>{const order=cats||[...CATS,...new Set(rows.map(r=>r.category).filter(c=>!CATS.includes(c)))];return order.map(c=>[c,rows.filter(r=>r.category===c)]).filter(g=>g[1].length)};
 const aumOf=g=>g.reduce((s,f)=>s+(f.aum_cr||0),0);
 const AM=D.amfi,FR=D.fresh||{},catAum=(c,g)=>AM&&AM.categories[c]?{v:AM.categories[c].aum,d:fdt(AM.asof,false)}:{v:aumOf(g),d:""};
@@ -484,6 +487,17 @@ function sleeves(a){if(!a||!a.sleeves||!a.sleeves.length)return`<p class="muted"
  `<div class="scale"><div></div><div><span>0</span><span>50</span><span>100%</span></div><div></div></div>`+
  (o.length>1||a.net_equity!=null?`<div class="opn"><span class="k">Open to the market</span>${o.length>1?o.map(([m,v])=>`<span>${esc(m)} <b>${one(v)}</b></span>`).join(""):`<b>${one(a.net_equity)}</b>`}${a.open_note?`<small>${esc(a.open_note)}</small>`:""}</div>`:"")+
  (a.read?`<div class="srcs">${a.basis==="plan"?esc(a.read):"Read from: "+esc(a.read)}</div>`:"")}
+function amcRange(a){const m=a&&a.amc;if(!m)return"";const N=m.plan_now||{};
+ const bars=(rows,c)=>rows.map(([l,lo,hi])=>{const n=N[l],out=n!=null&&(n<lo||n>hi);return`<div class="sl"><div>${esc(l)}</div><div class="trk ${c}"><i style="left:${Math.min(lo,99)}%;width:${Math.max(hi-lo,0)}%"></i>${n==null?"":`<em style="left:${Math.min(Math.max(n,.5),99.5)}%"></em>`}</div><div class="rg">${fmtR(lo,hi)}${n==null?"":`<small>now ${n}%${out?" (outside)":""}</small>`}</div></div>`}).join("");
+ const k=m.market,link=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+ return`<div class="rh">What the fund house allows</div>${bars(m.limits,"amc")}<div class="rn">${m.short?`Up to ${m.short}% of this can be unhedged shorts. `:""}The limits count futures, options and hedged shares too, so they do not match the holdings line by line.</div>
+ ${m.plan?`<div class="rh">How it plans to split it</div>${bars(m.plan,"amc")}`:""}
+ ${k?`<div class="rh">How the plan moves with the market</div><div class="mk"><table><tr><th></th>${k.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>${k.rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join("")}</tr>`).join("")}</table></div>`:""}
+ ${m.note?`<div class="rn">${esc(m.note)}</div>`:""}${!m.plan&&!k&&a.basis!=="plan"?`<div class="rn">We found no finer split than this in the AMC's own documents.</div>`:""}
+ <div class="srcs">AMC documents: ${link(m.doc,"Offer document on AMFI")}${m.plan_src?" · "+link(m.plan_url,m.plan_src):""}</div>`}
+function allocBody(a){const m=a.amc;if(!m)return sleeves(a);
+ if(a.basis==="plan")return amcRange(a)+`<div class="rh held">What it has actually held</div><div class="rn">${esc((a.read||"").replace(/Fund house plan\. /,""))}</div>`;
+ return amcRange(a)+`<div class="rh held">${a.basis==="first"?"What its first portfolio held":"What it has actually held"}</div>${sleeves(a)}<div class="rn">History, not a limit. It will change as the market changes.</div>`}
 function srcs(a){return(a.src||[]).map(s=>/^https?:/.test(s)?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname.replace(/^www\./,""))}</a>`:esc(s)).join(" · ")}
 /* ---------- sorting (always within each category group) ---------- */
 const SORTS=[["","Default (3M return)",-1],["brand","Fund name",1],["amc","AMC",1],["r1d","1D return",-1],["r1w","1W return",-1],["r1m","1M return",-1],["r3m","3M return",-1],["r6m","6M return",-1],["r1y","1Y return",-1],["si_abs","Since-launch return",-1],["aum_cr","AUM",-1],["ter_reg","TER (Regular)",1],["vol","Volatility",1],["max_dd","Max drawdown",-1],["inception","Launch date",-1]];
@@ -504,9 +518,9 @@ let aCat="";const AS={k:"",d:-1};
 function renderAlloc(){
  $("#alist").innerHTML=byCat(sortRows(F.filter(f=>!aCat||f.category===aCat),AS)).map(([c,g])=>`<h3 class="cat">${esc(short(c))} <span>${g.length} fund${g.length>1?"s":""}</span></h3><div class="agrid">${g.map(f=>{const a=f.allocation||{};
   return`<div class="acard"><div class="t"><div><b onclick="openD('${f.slug}')">${esc(f.brand)}</b><div class="am">${esc(f.amc)}</div></div><span class="vtag">${vLink(f.slug)}<span class="tag ${a.basis}">${BASIS[a.basis]||""}</span></span></div>
-  ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:`<div style="height:8px"></div>`}${sleeves(a)}
+  ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:`<div style="height:8px"></div>`}${allocBody(a)}
   ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
-  ${srcs(a)?`<div class="srcs">Source: ${srcs(a)}</div>`:""}</div>`}).join("")}</div>`).join("")}
+  ${srcs(a)?`<div class="srcs">Holdings read from: ${srcs(a)}</div>`:""}</div>`}).join("")}</div>`).join("")}
 chips($("#acats"),"",v=>{aCat=v;renderAlloc()});sortBar($("#asort"),AS,SORTS,renderAlloc);renderAlloc();
 
 /* ---------- videos tab ---------- */
@@ -609,8 +623,8 @@ function drawD(f){
  ${vOf(f.slug)?`<div class="dsec v">${vCard({...vOf(f.slug),title:"Watch: "+vOf(f.slug).title,line:"Runs like: "+vOf(f.slug).line})}</div>`:""}
  ${f.strategy?`<div class="dsec"><b>Strategy <span class="sty" style="margin-left:8px;vertical-align:2px">${esc(f.strategy.style)}</span></b>${f.strategy.beta||f.strategy.net?`<div class="muted small" style="margin-top:6px">${f.strategy.beta?`Est. equity exposure (beta to Nifty 500, last 3 months): <b>${f.strategy.beta.v}%</b>`:""}${f.strategy.beta&&f.strategy.net?" · ":""}${f.strategy.net?`Disclosed net equity: <b>${f.strategy.net.v}%</b> (${fdt(f.strategy.net.asof)})`:""}</div>`:""}<dl class="sp">${[["Return engine","engine"],["Net exposure","exposure"],["Shorts & hedges","shorts"],["What sets it apart","edge"],["How it behaves","watch"]].map(([l,k])=>f.strategy[k]?`<dt>${l}</dt><dd>${esc(f.strategy[k])}</dd>`:"").join("")}</dl></div>`:""}
  <div class="dsec"><b>Strategic allocation <span class="tag ${a.basis}" style="margin-left:8px;vertical-align:2px">${BASIS[a.basis]||""}</span></b>
- ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${sleeves(a)}
- ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${srcs(a)?`<div class="srcs">Source: ${srcs(a)}</div>`:""}</div>
+ ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${allocBody(a)}
+ ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${srcs(a)?`<div class="srcs">Holdings read from: ${srcs(a)}</div>`:""}</div>
  ${portSec(f)}
  ${f.tax?`<div class="dsec"><b>Taxation <span class="sty" style="margin-left:8px;vertical-align:2px">${esc(f.tax.label)}</span></b><dl class="sp"><dt>Short-term</dt><dd>${esc(f.tax.stcg)}</dd><dt>Long-term</dt><dd>${esc(f.tax.ltcg)}</dd><dt>Note</dt><dd>${esc(f.tax.note)} ${esc(f.tax.common)}</dd><dt>Basis</dt><dd>${esc(f.tax.basis)}</dd></dl></div>`:""}
  <div class="dsec"><b>Monthly returns</b><div class="mbar" id="mbar"></div></div>

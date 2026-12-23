@@ -1,0 +1,1446 @@
+{
+ "_readme": "The range each AMC sets for its own fund. limits = asset allocation table in the offer document (ISID) on AMFI's site, % of total assets, including derivatives. plan = the strategy split in the AMC's own NFO presentation, FAQ or factsheet. market = how that plan changes with the market, as the AMC publishes it. net = net equity range the AMC states. Update only from the AMC's own documents. plan_now = the latest actual level of each plan line; shown only while plan_now_asof matches the fund's date in strategy_allocation.json.",
+ "checked": "2026-12-23",
+ "funds": {
+  "qsif-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-1.pdf"
+  },
+  "qsif-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     25,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     75
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-2.pdf"
+  },
+  "altiva-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     25,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     75
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-3.pdf",
+   "plan": [
+    [
+     "Arbitrage and covered calls",
+     20,
+     40
+    ],
+    [
+     "Fixed income",
+     40,
+     60
+    ],
+    [
+     "Special situations",
+     0,
+     20
+    ],
+    [
+     "Derivative strategies",
+     10,
+     20
+    ]
+   ],
+   "plan_src": "AMC presentation, page 10",
+   "plan_url": "https://www.edelweissmf.com/Files/altivaSIF/Altiva_Hybrid_Long_Short_Fund_Presentation.pdf",
+   "note": "The AMC calls these ranges indicative and says it may change them with the market. On 30 November 2026, derivative trades were 6%, below the 10 to 20% it plans.",
+   "plan_now": {
+    "Arbitrage and covered calls": 39,
+    "Fixed income": 43,
+    "Special situations": 4,
+    "Derivative strategies": 6
+   },
+   "plan_now_asof": "30 Nov 2026"
+  },
+  "magnum-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     65,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     10
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-4.pdf"
+  },
+  "diviniti-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-5.pdf"
+  },
+  "qsif-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-6.pdf"
+  },
+  "titanium-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     65,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     10
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-7.pdf"
+  },
+  "isif-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-8.pdf",
+   "plan_src": "NFO presentation, page 10",
+   "plan_url": "https://www.icicipruamc.com/blob/sif/isif-equity-ex-top-100-long-short-fund/iSIF%20Equity%20Ex%20Top%20100%20Long-Short%20Presentation%20Final.pdf",
+   "market": {
+    "cols": [
+     "Positive market",
+     "Negative market"
+    ],
+    "rows": [
+     [
+      "Mid and small companies",
+      "Up to 100%",
+      "65% or more"
+     ],
+     [
+      "Top 100 shares",
+      "Low to nil",
+      "Up to 35%"
+     ],
+     [
+      "Covered calls",
+      "Low",
+      "High"
+     ]
+    ]
+   },
+   "note": "Arbitrage and debt (up to 35%) are used to balance the portfolio in any market."
+  },
+  "isif-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     65,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     10
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-9.pdf",
+   "plan_src": "NFO presentation, page 13",
+   "plan_url": "https://www.icicipruamc.com/blob/sif/isif-hybrid-long-short-fund/iSIF%20Hybrid%20Long%20Short%20Final%20Presentation.pdf",
+   "market": {
+    "cols": [
+     "Nifty P/B below 3",
+     "P/B 3 to 3.7",
+     "P/B above 3.7"
+    ],
+    "rows": [
+     [
+      "Net equity",
+      "65–75%",
+      "25–65%",
+      "0–25%"
+     ],
+     [
+      "Derivatives",
+      "0–10%",
+      "0–40%",
+      "40–100%"
+     ]
+    ]
+   },
+   "note": "Open equity can move anywhere from 0 to 75% as the Nifty gets cheaper or costlier."
+  },
+  "arudha-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     35,
+     65
+    ],
+    [
+     "Debt and cash",
+     35,
+     65
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-10.pdf"
+  },
+  "dyna-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-11.pdf"
+  },
+  "arudha-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-12.pdf"
+  },
+  "apex-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     35,
+     65
+    ],
+    [
+     "Debt and cash",
+     35,
+     65
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-13.pdf",
+   "plan": [
+    [
+     "Debt and money market",
+     35,
+     65
+    ],
+    [
+     "Arbitrage and hedged shares",
+     0,
+     65
+    ],
+    [
+     "Open shares and special situations",
+     0,
+     40
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "plan_src": "NFO presentation, pages 6 to 9",
+   "plan_url": "https://apexsif.adityabirlacapital.com/uploads/Apex_SIF_Hybrid_Long_Short_Fund_Final_Release_V1_574e177728.pdf",
+   "net": [
+    0,
+    40
+   ],
+   "note": "Net equity is planned between 0 and 40%. A valuation model decides where in that range it sits.",
+   "plan_now": {
+    "Debt and money market": 52,
+    "Arbitrage and hedged shares": 40,
+    "Open shares and special situations": 7,
+    "InvITs": 1
+   },
+   "plan_now_asof": "30 Nov 2026"
+  },
+  "dyna-active-asset-allocator-long-short-fund": {
+   "limits": [
+    [
+     "Shares and REITs",
+     20,
+     50
+    ],
+    [
+     "Debt and cash",
+     20,
+     65
+    ],
+    [
+     "Commodities",
+     0,
+     25
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-14.pdf"
+  },
+  "qsif-active-asset-allocator-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     0,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     100
+    ],
+    [
+     "Commodities",
+     0,
+     30
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-15.pdf"
+  },
+  "sapphire-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-16.pdf",
+   "plan": [
+    [
+     "Shares bought",
+     75,
+     100
+    ],
+    [
+     "Shares sold short",
+     0,
+     25
+    ]
+   ],
+   "plan_src": "AMC fund page",
+   "plan_url": "https://www.franklintempletonindia.com/sapphiresif/fund-details/fund-overview/51097/sapphire-equity-long-short-sif",
+   "note": "A model decides how much to buy and how much to sell short.",
+   "plan_now": {
+    "Shares bought": 99,
+    "Shares sold short": 0
+   },
+   "plan_now_asof": "30 Nov 2026"
+  },
+  "titanium-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-17.pdf",
+   "plan_src": "NFO presentation, pages 20 and 21",
+   "plan_url": "https://www.tatamutualfund.com/system/files/2026-04/Titanium%20Equity%20Long-Short%20Fund_PPT_0.pdf",
+   "net": [
+    -25,
+    100
+   ],
+   "market": {
+    "cols": [
+     "Bull phase",
+     "Flat phase",
+     "Bear phase"
+    ],
+    "rows": [
+     [
+      "Shares",
+      "75%",
+      "75%",
+      "75%"
+     ],
+     [
+      "Futures bought",
+      "20%",
+      "12.5%",
+      "5%"
+     ],
+     [
+      "Total short, with hedges",
+      "5%",
+      "22%",
+      "45%"
+     ]
+    ]
+   },
+   "note": "Net equity can go from -25% to 100%."
+  },
+  "wsif-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-18.pdf"
+  },
+  "wsif-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-19.pdf"
+  },
+  "arthaya-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-20.pdf"
+  },
+  "qsif-sector-rotation-long-short-fund": {
+   "limits": [
+    [
+     "Shares of up to four sectors",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-21.pdf"
+  },
+  "altiva-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-22.pdf"
+  },
+  "isif-active-asset-allocator-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     35,
+     80
+    ],
+    [
+     "Debt and commodities",
+     10,
+     55
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-23.pdf"
+  },
+  "isif-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-24.pdf"
+  },
+  "redhex-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     25,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     75
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-25.pdf",
+   "plan": [
+    [
+     "Equity arbitrage",
+     25,
+     35
+    ],
+    [
+     "High-yield bonds",
+     25,
+     35
+    ],
+    [
+     "Liquid bonds",
+     10,
+     15
+    ],
+    [
+     "InvITs",
+     0,
+     15
+    ],
+    [
+     "Retail loan pools",
+     5,
+     15
+    ],
+    [
+     "REITs",
+     0,
+     10
+    ]
+   ],
+   "plan_src": "AMC factsheet, November 2026",
+   "plan_url": "https://www.assetmanagement.hsbc.co.in/assets/documents/redhex-sif/en/bab0000f-9573-49a6-a440-8a2d59db8051/redhex-sif-factsheet-as-on-november-2026.pdf",
+   "note": "The AMC prints these indicative ranges next to the actual portfolio in every factsheet.",
+   "plan_now": {
+    "Equity arbitrage": 28.3,
+    "High-yield bonds": 23.7,
+    "Liquid bonds": 8.2,
+    "InvITs": 12,
+    "Retail loan pools": 8.2,
+    "REITs": 8.2
+   },
+   "plan_now_asof": "30 Nov 2026"
+  },
+  "platinum-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     65,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-26.pdf",
+   "plan": [
+    [
+     "Collars",
+     5,
+     70
+    ],
+    [
+     "Arbitrage",
+     5,
+     70
+    ],
+    [
+     "Debt",
+     25,
+     35
+    ],
+    [
+     "Special situations",
+     0,
+     10
+    ]
+   ],
+   "plan_src": "NFO presentation, pages 16 and 24",
+   "plan_url": "https://miraeassetetf.co.in/wp-content/uploads/2026/05/Platinum-Hybrid-Long-Short-Fund-Presentation-2-1.pdf",
+   "market": {
+    "cols": [
+     "Rising market",
+     "Sideways",
+     "Falling market"
+    ],
+    "rows": [
+     [
+      "Collars",
+      "40–70%",
+      "20–55%",
+      "5–30%"
+     ],
+     [
+      "Arbitrage",
+      "5–30%",
+      "20–55%",
+      "40–70%"
+     ],
+     [
+      "Debt",
+      "25–35%",
+      "25–35%",
+      "25–35%"
+     ]
+    ]
+   },
+   "note": "The split between collars and arbitrage is meant to swing widely with the market.",
+   "plan_now": {
+    "Collars": 42,
+    "Arbitrage": 27,
+    "Debt": 31
+   },
+   "plan_now_asof": "30 Nov 2026"
+  },
+  "prism-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     35,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     65
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-27.pdf"
+  },
+  "dyna-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     25
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-28.pdf"
+  },
+  "infinity-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     35,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     65
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-29.pdf"
+  },
+  "summit-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-30.pdf"
+  },
+  "apex-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-31.pdf",
+   "plan": [
+    [
+     "Large companies",
+     50,
+     80
+    ],
+    [
+     "Mid companies",
+     15,
+     35
+    ],
+    [
+     "Small companies",
+     5,
+     20
+    ]
+   ],
+   "plan_src": "NFO presentation, pages 16 and 19",
+   "plan_url": "https://apexsif.adityabirlacapital.com/uploads/Apex_Equity_Long_Short_Fund_8e4afa3dd0.pdf",
+   "net": [
+    -25,
+    100
+   ],
+   "note": "The size split is for the shares it buys. Net equity can go from -25% to 100%."
+  },
+  "apex-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-32.pdf",
+   "plan": [
+    [
+     "Mid companies",
+     65,
+     80
+    ],
+    [
+     "Small companies",
+     10,
+     30
+    ],
+    [
+     "Large companies",
+     0,
+     20
+    ]
+   ],
+   "plan_src": "NFO presentation, page 21",
+   "plan_url": "https://apexsif.adityabirlacapital.com/uploads/Apex_Ex_Top_100_Equity_Long_Short_Fund_0a3c72a858.pdf",
+   "note": "The size split is for the shares it buys. Net equity is moved by a model, up or down."
+  },
+  "magnum-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ],
+    [
+     "Fund units, gold and silver ETFs",
+     0,
+     35
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-33.pdf"
+  },
+  "altiva-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-34.pdf",
+   "plan": [
+    [
+     "Shares",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ]
+   ],
+   "plan_src": "AMC fund note, November 2026",
+   "plan_url": "https://www.edelweissmf.com/Files/altivaSIF/Altiva-Equity-Long-Short-Fund-Presentation.pdf",
+   "note": "Over the long term it aims for about 80% in large companies and 20% in mid and small ones."
+  },
+  "titanium-active-asset-allocator-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     35,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     65
+    ],
+    [
+     "Commodities",
+     0,
+     30
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-35.pdf"
+  },
+  "msif-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     10
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-36.pdf",
+   "plan_src": "NFO presentation, page 23",
+   "plan_url": "https://www.mahindramanulife.com/documents/msif/MSIF-Equity-Long-Short-Fund-Presentation.pdf",
+   "market": {
+    "cols": [
+     "Bearish",
+     "Neutral to mildly bullish",
+     "Bullish"
+    ],
+    "rows": [
+     [
+      "Net equity",
+      "5–35%",
+      "35–75%",
+      "75–100%"
+     ]
+    ]
+   },
+   "note": "The AMC calls this an illustration."
+  },
+  "summit-active-asset-allocator-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     65,
+     90
+    ],
+    [
+     "Debt and cash",
+     10,
+     35
+    ],
+    [
+     "Commodities",
+     0,
+     25
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-37.pdf",
+   "plan": [
+    [
+     "Plain arbitrage",
+     20,
+     40
+    ],
+    [
+     "Synthetic arbitrage",
+     20,
+     40
+    ],
+    [
+     "Index arbitrage",
+     0,
+     10
+    ],
+    [
+     "Commodity arbitrage",
+     0,
+     15
+    ],
+    [
+     "OFS, QIP and mergers",
+     0,
+     5
+    ],
+    [
+     "Debt, with margin",
+     15,
+     15
+    ]
+   ],
+   "plan_src": "NFO presentation, page 11",
+   "plan_url": "https://summitsif.invescomutualfund.com/docs/siflibraries/literature---forms/presentation/presentation---summit-active-asset-allocator-long-short-fund.pdf",
+   "note": "The AMC calls this split an illustration. The first portfolio, on 30 November 2026, already sat outside it: 54% in synthetic and 14% in plain arbitrage.",
+   "plan_now": {
+    "Plain arbitrage": 14,
+    "Synthetic arbitrage": 54,
+    "Commodity arbitrage": 11,
+    "Debt, with margin": 21
+   },
+   "plan_now_asof": "30 Nov 2026"
+  },
+  "eminence-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     25,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     75
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-38.pdf"
+  },
+  "select-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     10
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-40.pdf",
+   "plan": [
+    [
+     "Small and mid companies",
+     85,
+     100
+    ],
+    [
+     "Others",
+     0,
+     15
+    ]
+   ],
+   "plan_src": "NFO presentation, page 30",
+   "plan_url": "https://www.sundarammutual.com/pdf2/SIF/2026/Select_Equity_Ex_Top_100_Long_Short_Fund_NFO_Presentation.pdf",
+   "note": "It plans to hold just 25 to 40 companies."
+  },
+  "h-sif-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     25,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     75
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-41.pdf",
+   "plan": [
+    [
+     "Fixed income",
+     30,
+     65
+    ],
+    [
+     "Arbitrage and covered calls",
+     25,
+     45
+    ],
+    [
+     "Special situations",
+     0,
+     15
+    ],
+    [
+     "Other futures and options",
+     0,
+     25
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "plan_src": "AMC FAQ, November 2026, question 4",
+   "plan_url": "https://hsif-files.hdfcfund.com/s3fs-public/2026-11/H-SIF_Hybrid_Long-Short_Fund_FAQs.pdf"
+  },
+  "infinity-equity-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     80,
+     100
+    ],
+    [
+     "Debt and cash",
+     0,
+     20
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-43.pdf"
+  },
+  "msif-hybrid-long-short-fund": {
+   "limits": [
+    [
+     "Shares and equity derivatives",
+     65,
+     75
+    ],
+    [
+     "Debt and cash",
+     25,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     10
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-44.pdf",
+   "plan_src": "NFO presentation, page 13",
+   "plan_url": "https://www.mahindramanulife.com/documents/msif/MSIF-Hybrid-Long-Short-Fund-Presentation.pdf",
+   "market": {
+    "cols": [
+     "Bearish",
+     "Neutral to mildly bullish",
+     "Bullish"
+    ],
+    "rows": [
+     [
+      "Shares",
+      "15–25%",
+      "30–40%",
+      "45–55%"
+     ],
+     [
+      "Arbitrage",
+      "About 40%",
+      "About 25%",
+      "About 10%"
+     ],
+     [
+      "Debt",
+      "35%",
+      "35%",
+      "35%"
+     ]
+    ]
+   },
+   "note": "The AMC calls this an illustration."
+  },
+  "h-sif-equity-ex-top-100-long-short-fund": {
+   "limits": [
+    [
+     "Outside the top 100",
+     65,
+     100
+    ],
+    [
+     "Top 100 shares",
+     0,
+     35
+    ],
+    [
+     "Debt and cash",
+     0,
+     35
+    ],
+    [
+     "InvITs",
+     0,
+     20
+    ]
+   ],
+   "short": 25,
+   "doc": "https://portal.amfiindia.com/spages/S-47.pdf"
+  }
+ }
+}

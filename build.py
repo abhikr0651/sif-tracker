@@ -164,6 +164,7 @@ def build(offline=False):
     # ---------------------------------------------------------------- funds
     ter_by_name = {norm(t["schemeName"]): t for t in raw.get("ter", [])}
     curated = allocation.load_curated()
+    amc_ranges = allocation.load_ranges()
     try:
         with open(os.path.join(HERE, "data", "strategy_profiles.json"), encoding="utf-8") as fh:
             profiles = json.load(fh)
@@ -304,14 +305,14 @@ def build(offline=False):
             "subscription": info.get("Subscription", ""), "redemption": info.get("Redemption", ""),
             "risk_band": info.get("RiskBand", ""), "benchmark": neat(info.get("Benchmark", "") or snap.get("Benchmark", "")),
             "managers": neat(info.get("FundManagers") or snap.get("Fund managers", "")).replace(" | ", ", "),
-            "objective": info.get("Objective", ""), "portfolio": (info.get("Portfolio") or "").replace(" | ", "\n"),
+            "objective": info.get("Objective", ""), "portfolio": allocation.limits_text(amc_ranges.get(slug)) or (info.get("Portfolio") or "").replace(" | ", "\n"),
             "return_profile": info.get("ReturnProfile", ""),
             "invest_link": info.get("investLink", ""),
             "factsheet": ((info.get("FactSheet") or {}).get("driveDownloadUrl", "")),
             "url": f"https://www.sif360.com/sifs/{slug}" if fd.get("on_sif360", True) else "",
             "amfi_code": fd.get("amfi_code", ""), "nav_source": fd.get("nav_source", "sif360.com"),
             "is_new": is_new, "status": "NEW" if is_new else "", "first_seen": first_seen,
-            "allocation": allocation.allocation_for(slug, info.get("Category", ""), info.get("Portfolio"), curated),
+            "allocation": allocation.with_amc_range(allocation.allocation_for(slug, info.get("Category", ""), info.get("Portfolio"), curated), amc_ranges.get(slug)),
             "strategy": strategy_for(slug, fd["navs"]),
             "holdings": holdings_for(slug),
             "monthly": metrics.monthly_returns(fd["navs"]),

@@ -9,6 +9,7 @@ import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CURATED = os.path.join(HERE, "data", "strategy_allocation.json")
+RANGES = os.path.join(HERE, "data", "amc_ranges.json")
 
 SEBI_LIMITS = {
     "Equity Long-Short Fund": [["Equity & related", 80, 100], ["Unhedged shorts", 0, 25],
@@ -95,6 +96,43 @@ def load_curated():
     return {k: v for k, v in d.items() if not k.startswith("_")}
 
 
+def load_ranges():
+    """The range each AMC sets for its own fund (offer document and NFO presentation), by slug."""
+    try:
+        with open(RANGES, encoding="utf-8") as f:
+            return json.load(f).get("funds", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def with_amc_range(a, amc):
+    """Attach the AMC's own range. The latest actual level is shown on it only while both are for the same date."""
+    if not amc:
+        return a
+    amc = dict(amc)
+    if amc.get("plan_now_asof") != a.get("asof"):
+        amc.pop("plan_now", None)
+    return {**a, "amc": amc}
+
+
+def limits_text(amc, sep="\n"):
+    """'Debt and cash 25–75%' lines for the Excel sheet and the one-pager."""
+    rows = [f"{n} {lo}–{hi}%" for n, lo, hi in (amc or {}).get("limits", [])]
+    if rows and amc.get("short"):
+        rows.append(f"of which unhedged shorts up to {amc['short']}%")
+    return sep.join(rows)
+
+
+def plan_text(amc, sep=", "):
+    return sep.join(f"{n} {lo}%" if lo == hi else f"{n} {lo}–{hi}%" for n, lo, hi in (amc or {}).get("plan", []))
+
+
+def market_text(amc):
+    """'Rising market: Collars 40–70%, Arbitrage 5–30%; Sideways: …'"""
+    m = (amc or {}).get("market")
+    return "; ".join(f"{c}: " + ", ".join(f"{r[0]} {r[i + 1]}" for r in m["rows"]) for i, c in enumerate(m["cols"])) if m else ""
+
+
 def allocation_for(slug, category, portfolio_text, curated):
     if slug in curated:
         a = dict(curated[slug])
@@ -111,7 +149,7 @@ def allocation_for(slug, category, portfolio_text, curated):
 
 
 # where a fund's ranges come from (see _readme in data/strategy_allocation.json)
-BASIS_LABEL = {"kept": "Range it has kept", "first": "First portfolio", "plan": "NFO plan", "strategy": "AMC strategy split",
+BASIS_LABEL = {"kept": "Held so far", "first": "First portfolio", "plan": "New: plan only", "strategy": "AMC strategy split",
                "scheme": "Scheme limits", "category": "SEBI category limits"}
 
 
