@@ -3,9 +3,9 @@
 Rules: the newest valid month wins, an older one never replaces it, and a file that fails the checks in
 portfolio_parsers.check() is ignored (the last good portfolio stays, with its date).
 
-Automatic (looked up once a day while the last month-end is missing): iSIF, qsif, Diviniti (address follows a pattern)
+Automatic (looked up once a day while the last month-end is missing): iSIF, Diviniti (address follows a pattern)
 and Dyna (link read from the AMC's download page).
-By hand, for AMCs whose monthly address cannot be predicted: download the factsheet or portfolio workbook and run
+By hand, for every other AMC: open its website, download the factsheet or portfolio workbook and run
     python fetch_portfolios.py import FILE [FILE ...] [--url https://where-it-came-from]
 """
 import os
@@ -18,7 +18,6 @@ import portfolio_parsers as pp
 from fetch_exposure import HERE, ISIF_URL, _get, _load, _month_ends, _save
 
 STORE = os.path.join(HERE, "data", "portfolios.json")
-QSIF_URL = "https://www.qsif.com/Admin/Factsheet/qsif_Factsheet-{month}_{year}.pdf"   # named after the month it is issued
 ITI_URL = "https://sif.itiamc.com/Files/ITI%20DIVINITI%20SIF%20Factsheet%20-%20{mon}%20{year}.pdf"
 DYNA_PAGE = "https://www.360.one/dyna-sif/download"
 KEEP = ("asof", "rows", "sectors", "mcap", "buckets", "basis", "note", "partial", "net", "eq_status", "optioned")
@@ -32,15 +31,10 @@ def _dyna(me):
     return urls[0]
 
 
-def _next(me):
-    return date(me.year + me.month // 12, me.month % 12 + 1, 1)
-
-
+# qsif is read by hand: its factsheets sit under /Admin/, which its robots.txt asks automated visitors to leave alone
 AUTO = [  # name, slugs it must supply, address for a month-end, parser, source label
     ("isif", ["isif-equity", "isif-equity-ex-top-100", "isif-hybrid", "isif-active-asset-allocator"],
      lambda me: ISIF_URL.format(month=me.strftime("%B"), year=me.year), pp.isif, "iSIF factsheet"),
-    ("qsif", ["qsif-equity", "qsif-equity-ex-top-100", "qsif-hybrid", "qsif-active-asset-allocator", "qsif-sector-rotation"],
-     lambda me: QSIF_URL.format(month=_next(me).strftime("%B"), year=_next(me).year), pp.qsif, "qsif factsheet"),
     ("diviniti", ["diviniti-equity"], lambda me: ITI_URL.format(mon=me.strftime("%b"), year=me.year), pp.diviniti, "Diviniti SIF factsheet"),
     ("dyna", ["dyna-equity", "dyna-equity-ex-top-100", "dyna-active-asset-allocator"], _dyna, pp.workbook, "DynaSIF monthly portfolio"),
 ]

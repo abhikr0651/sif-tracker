@@ -1,110 +1,107 @@
 # SIF Daily Tracker
 
-A personal project: a daily tracker of every live Specialised Investment Fund (SIF) in India.
-Fund list, NAVs and returns come straight from **AMFI** (official). sif360.com fills in what AMFI doesn't publish.
+A personal project: a daily tracker of every live Specialised Investment Fund (SIF) in India. For information and learning
+only. Not investment advice.
 
-**Live dashboard:** https://abhikr0651.github.io/sif-tracker/
+**Live site:** https://abhikr0651.github.io/sif-tracker/
 **Latest Excel:** https://abhikr0651.github.io/sif-tracker/SIF_Tracker_latest.xlsx
 
 ## Where the data comes from
 
 | Data | Source | How often |
 |---|---|---|
-| Fund list, category, open-ended/interval, full NAV history, all returns | **AMFI** (`portal.amfiindia.com/spages/SIF_NAVAll.txt` and AMFI's SIF NAV-history API) | daily |
-| AUM | sif360 month-end figure, or AMFI's quarterly average if that is more recent | weekly / quarterly |
-| Fund facts (objective, managers, exit load, min. investment, allocation limits) | sif360.com fund pages | weekly per fund |
-| TER, open/upcoming NFOs, SEBI filings, benchmark indices | sif360.com | daily |
-| Strategic allocation ranges | `data/strategy_allocation.json` (month-end portfolios, checked against AMC material) | edit by hand, once a month |
-| Videos | `videos/`, listed in `data/videos.json` | add or replace by hand |
+| Fund list, category, open-ended/interval, NAV history, all returns | AMFI's NAV file and NAV-history API (`fetch_amfi.py`) | daily |
+| Expense ratios, NFO dates, objective | AMFI's website API (`fetch_official.py`) | daily |
+| SEBI filings | SEBI's list of mutual fund filings (`fetch_official.py`) | daily |
+| Index levels | NSE's daily closing file (`fetch_exposure.py`): NIFTY 50, NIFTY 500, NIFTY MidSmallcap 400, price indices | daily |
+| Industry and category AUM | AMFI's monthly report (`fetch_aum.py`) | monthly |
+| Fund AUM and month-end portfolios | Fund houses' own files (`fetch_portfolios.py`, stored in `data/portfolios.json`) | monthly |
+| Exit load, exit days, managers, risk band | `data/verified_facts.json`, checked against the documents; `data/fund_facts.json` for the rest | when documents change |
+| What each fund allows and plans | `data/amc_ranges.json`, from offer documents and fund house presentations | by hand |
+| What each fund has held | `data/strategy_allocation.json` | by hand, once a month |
+| Tax notes | `data/taxation.json` | when reviewed |
+| Videos | `videos/`, listed in `data/videos.json` | by hand |
 
-Everything taken from sif360 is saved in `data/sif360_cache.json`. If sif360 is down or changes its layout, the build still
-runs: NAVs and returns stay current from AMFI, and the sif360 parts use the last saved copy (the Disclaimer sheet lists
-any warnings). A fund that appears on AMFI but not yet on sif360 still shows, with NAV-based figures only.
-If AMFI itself is unreachable, the build falls back to sif360 for NAVs.
+Some earlier months in `data/strategy_allocation.json`, and the first portfolio of MSIF Equity and Eminence Hybrid, were read
+from third-party trackers. The site, the PDFs and the workbook mark them as third-party. Replace them when the fund house's own document is found.
+
+If a source is down or changes its layout, the last good copy stays, the page says how old it is, and the build goes on. A
+feed that finds nothing never overwrites good data. If AMFI's NAV file itself cannot be read, the last saved NAVs are used.
 
 ## How it runs
 
-GitHub Actions runs `.github/workflows/daily.yml` every day at **08:30 IST** (03:00 UTC), with a backup run at 12:00 IST in case GitHub skips the morning slot. AMFI publishes NAVs late the previous evening, so each morning's build carries the previous business day's NAVs. Each run:
+GitHub Actions runs `.github/workflows/daily.yml` every day at **08:30 IST** (03:00 UTC), with a backup run at 12:00 IST. Each run:
 
-1. fetches fresh data from AMFI (and sif360.com for extras) and builds the dashboard and workbook (`python build.py`)
-2. commits `data/state.json`, the tracker's memory of known funds, NFOs and filings, back to the repository
-3. publishes the `output/` folder to GitHub Pages at the link above
+1. builds the site into `output/` (`python build.py`)
+2. checks it (`python prepublish.py`). If anything is wrong, nothing is published, the live site stays as it was, and an issue is opened
+3. saves the day's data back to the repository
+4. publishes `output/` to GitHub Pages
 
-No computer needs to be on. The run uses GitHub's servers.
+The check blocks, among other things: a sharp fall in the number of funds, AUM or expense ratios; a NAV of zero or below; index
+returns that do not match NSE; two views that disagree on exit terms or tax; broken links; a PDF longer than one page; anything loaded
+from another website. It only warns about facts checked more than 75 days ago or changed in AMFI's documents since.
+If a big fall is real (for example, several funds merged), run the workflow by hand and tick the box to accept it.
 
 ## What gets published
 
 | File | What it is |
 |---|---|
-| `index.html` (the dashboard link) | Self-contained dashboard. Works offline and as an email attachment, with a **Download Excel** button built in |
-| `videos/` | The videos and their pictures. The dashboard plays them from here |
-| `SIF_Tracker_latest.xlsx` | Formatted workbook, always the newest |
-| `SIF_Tracker_YYYY-MM-DD.xlsx` | The same workbook under that day's date, for circulation |
+| `index.html` | The dashboard |
+| `funds/<fund>.html` | One plain page per fund, which search engines can read |
+| `about.html`, `sources.html`, `glossary.html`, `disclaimer.html`, `terms.html`, `privacy.html`, `contact.html`, `copyright.html` | Information pages (text in `pages.py`) |
+| `onepagers/<fund>.pdf` | One-page PDF per fund |
+| `SIF_Tracker_latest.xlsx` | The workbook, always the newest. The same file is also there under the day's date |
+| `videos/` | The videos and their pictures |
+| `sitemap.xml`, `robots.txt`, `404.html`, `assets/`, `licences/` | For search engines, sharing and licence texts |
 
-**Workbook sheets:** Summary (KPIs, category averages as live formulas, benchmarks, what's new) ·
-Performance (1D/1W/1M/3M/6M/1Y/since launch, CAGR, volatility, max drawdown, AUM, TER) · Allocation ·
-Monthly Returns heatmap · Live NFOs · Upcoming NFOs · SEBI Filings pipeline · Fund Details · TER · Disclaimer.
-Every sheet and every dashboard page is grouped by SIF category.
+**Workbook sheets:** Summary, Performance, Allocation, Strategy, Strategy Split, Holdings, Monthly Returns, Live / Upcoming / Closed NFOs,
+SEBI Filings, Fund Details, TER, About.
 
-## Strategic allocation
+## Moving to your own domain
 
-`data/strategy_allocation.json` holds what each fund really runs (for example Altiva Hybrid: debt 39–43%, arbitrage and
-covered calls 38–43%, option trades 6–13%), with sources. Each fund is labelled by where its ranges come from (`basis`):
+1. In `site_config.json`, change `site_url` (keep the slash at the end). Every page, PDF, workbook, share link and the sitemap follow.
+2. In the repository's **Settings > Pages**, enter the domain and tick **Enforce HTTPS**. At the domain seller, add the DNS records GitHub shows.
+3. If you leave GitHub Pages, also change `host_name` and `host_privacy_url`, because the Privacy page names the host.
 
-- **Range it has kept** (`kept`): lowest and highest level in its past month-end portfolios, checked against the AMC's own plan where there is one. `read` says which months
-- **First portfolio** (`first`): a new fund with one portfolio so far
-- **NFO plan** (`plan`): a new fund with no portfolio yet, so these are the limits in its NFO papers
-- **AMC strategy split** (`strategy`): a split published by the AMC
-- **Scheme limits** and **SEBI category limits**: used automatically for a fund that is not in the file yet
+Other settings in the same file: `site_name`, `contact_url`, and `show_index_data`. Set `show_index_data` to `false` to remove index levels,
+index returns and "Est. equity exposure" everywhere. Do that before earning money from the site unless you have an index-data licence.
 
-`now` is the latest portfolio (the gold mark on the page). `open_by_month` is net equity by month. Names ending in "on top"
-are futures bought and shorts, which sit on top of the 100%.
+## Once a month, when fund houses publish
 
-To add or correct a fund, edit its entry in that file on GitHub (pencil icon, then **Commit changes**). The next daily run
-picks it up. Do this once a month, when the AMCs publish their portfolios.
+1. **Portfolios.** iSIF, Diviniti and Dyna are read automatically. For the others, download the factsheet or portfolio file from the fund house
+   and run `.venv/bin/python fetch_portfolios.py import FILE --url "LINK"`. qsif is read by hand too: its files sit under a folder that its robots.txt asks automated visitors to leave alone.
+2. **Allocation.** Update the fund's entry in `data/strategy_allocation.json`. `basis` says where the ranges come from: `kept` (lowest and highest level at past month-ends;
+   `read` says which months), `first` (first portfolio), `plan` (new fund, no portfolio yet), `strategy` (the fund house's own split). `now` is the latest portfolio and `open_by_month` is net equity by month.
+   The fund house's own range is always shown first; what a fund has held is history, not a limit.
+3. **Facts.** Check `data/verified_facts.json` when the build warns that an entry is old or that AMFI's document has changed, and update `checked`.
+4. **Corrections.** If you corrected something a reader could have relied on, add a line to `data/corrections.json`. It shows on the Contact and corrections page.
 
 ## Videos
 
-Short videos: one opening film, three guides, nine on strategies, and one for each fund. They show on the Overview page,
-on the **Videos** tab and in each fund's panel. Any video has its own link, for example
+One opening film, guides, nine on strategies, and one for each fund. Any video has its own link, for example
 https://abhikr0651.github.io/sif-tracker/#v=altiva-hybrid-long-short-fund (the **Copy link** button in the player gives it).
 
 - **Take one off the site:** in `data/videos.json`, add `"hide": true,` to its entry
 - **Replace one:** upload a new file with the same name into `videos/` (and its picture into `videos/posters/`)
 - **Add one for a new fund:** upload `videos/<fund slug>.mp4` and `videos/posters/<fund slug>.jpg`, then add an entry to `data/videos.json`
 
-Keep each file under 25 MB. GitHub Pages allows about 100 GB of downloads a month, which is roughly 25,000 video plays.
+Keep each file under 25 MB. GitHub Pages has a soft limit of 100 GB of downloads a month and limits on commercial use, so plan other hosting for the videos before earning money from the site.
 
-## How new funds get picked up automatically
+## New funds
 
-On each run the tracker:
-- reads the full **Launched SIFs** list, so any newly launched fund is added with its full NAV history
-- compares the list against `data/state.json` and logs **New SIF launched / NFO opened / NFO announced / Filed with SEBI** events
-- flags funds as **NEW** (yellow in Excel, badge in HTML) for 14 days after they appear, or 30 days after launch
-- keeps its own history of SEBI filings (the site only shows the latest month) and marks each one Awaiting NFO, NFO open or Launched
-
-Don't delete `data/state.json`: without it the tracker loses its history and treats the next run as a fresh start.
-
-## Day-to-day
-
-- **Check today's run:** open https://github.com/abhikr0651/sif-tracker/actions. A green tick means the site was updated.
-- **Refresh outside the schedule:** on that page, open **SIF Tracker daily build**, click **Run workflow**, then **Run workflow** again. The site updates in about two minutes.
-- **Change the time:** edit the `cron` line in `.github/workflows/daily.yml`. Times are in UTC, so 03:00 UTC is 08:30 IST.
-- **If a run fails:** GitHub emails the account owner, and the website keeps the previous day's data until the next successful run. The run's log on the Actions page shows the error. A failure usually means AMFI changed its NAV file format (`fetch_amfi.py`); sif360 problems no longer stop the build.
+A fund is added by itself on the day AMFI publishes its first NAV, with facts from AMFI. It is marked **New** for 30 days. Add its entries to the
+files in `data/` for the strategy, allocation, tax and checked facts. `data/state.json` is the tracker's memory of known funds, NFOs and filings: do not delete it.
 
 ## Running it on a computer (optional)
 
-Not needed for the hosted setup, but useful for testing changes:
-
 ```bash
-./run_daily.sh                        # fetch + build into output/ (about 1 minute)
+./run_daily.sh                        # fetch, build into output/ and check (3 to 5 minutes)
 .venv/bin/python build.py --offline   # rebuild from the last fetch, no network
+.venv/bin/python build.py --offline --no-pdf   # the same without the PDFs, a few seconds
+.venv/bin/python prepublish.py        # the check on its own
 ```
 
-`install_schedule.sh` can set up a daily run on a Mac instead of GitHub (`./install_schedule.sh`, remove with `./install_schedule.sh --remove`). Don't use both at once: each keeps its own `data/state.json`, so their "what's new" logs would drift apart.
+`install_schedule.sh` can set up a daily run on a Mac instead of GitHub (remove with `./install_schedule.sh --remove`). Don't use both at once: each keeps its own `data/state.json`.
 
-## Notes
-- Figures are for the Regular plan, Growth option. Returns under 1 year are absolute; since-launch is measured from the issue price (₹10, or ₹1,000).
-- If sif360.com changes its page layout, the build stops with an error rather than publishing incomplete data. Warnings from partly failed fetches appear at the bottom of the workbook's Notes sheet.
-- The dashboard link is public: anyone with the URL can open it.
-- A personal project, for information and learning only. Not investment advice.
+- **Check today's run:** https://github.com/abhikr0651/sif-tracker/actions. A green tick means the site was updated.
+- **Refresh outside the schedule:** on that page, open **SIF Tracker daily build**, then **Run workflow**.

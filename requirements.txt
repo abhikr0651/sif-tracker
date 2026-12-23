@@ -1,2 +1,4 @@
-openpyxl>=3.1
-pypdf>=4.0
+# exact versions, so the daily job never changes by itself; update them on purpose and run a build before committing
+openpyxl==3.1.5
+et_xmlfile==2.0.0
+pypdf==6.21.4

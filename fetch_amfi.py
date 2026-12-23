@@ -16,24 +16,32 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta
 
+from config import USER_AGENT as UA
+
 NAV_FILE = "https://portal.amfiindia.com/spages/SIF_NAVAll.txt"
 API = "https://www.amfiindia.com/api"
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 HISTORY_FROM = "2025-01-01"   # SIFs launched from Oct 2025; AMFI allows up to 5 years per call
-DELAY = 1.0
+API_GAP = 6.5         # seconds between calls to AMFI's API, which answers "too many requests" above about 10 a minute
+DELAY = 0.8           # pause after any other page
+MAX_MOVE = 0.15       # a one-day NAV move above this is held back until later NAVs confirm it
 STORE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "nav_history.json")
 GAP_DAYS = 4          # refetch a fund's history if its saved NAVs are this far behind AMFI's file
 FULL_REFRESH_DAYS = 7  # each fund's full history is re-read once a week (picks up AMFI corrections)
 
-# AMFI brand spelling -> tracker slug spelling (the tracker's slugs started from sif360's)
+# AMFI brand spelling -> tracker slug spelling
 SLUG_ALIASES = {"dynasif-": "dyna-"}
+
+
+_last_api = [0.0]
 
 
 def _get(url, retries=3):
     last = None
     for attempt in range(retries):
         try:
+            if url.startswith(API):
+                time.sleep(max(0, _last_api[0] + (API_GAP if DELAY else 0) - time.time()))
+                _last_api[0] = time.time()
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 body = r.read().decode("utf-8", "replace")
@@ -41,16 +49,20 @@ def _get(url, retries=3):
             return body
         except urllib.error.HTTPError as e:
             last = e
+            if e.code in (401, 403, 404):  # refused or not there: asking again would not help
+                break
             wait = 30 * (attempt + 1) if e.code == 429 else 3 * (attempt + 1)
             try:
                 wait = max(wait, int(e.headers.get("Retry-After", 0)))
             except (TypeError, ValueError):
                 pass
-            time.sleep(min(wait, 120))
+            if attempt + 1 < retries:
+                time.sleep(min(wait, 120))
         except Exception as e:
             last = e
-            time.sleep(3 * (attempt + 1))
-    raise RuntimeError(f"AMFI fetch failed {url}: {last}")
+            if attempt + 1 < retries:
+                time.sleep(3 * (attempt + 1))
+    raise RuntimeError(f"fetch failed {url}: {last}")
 
 
 def _api(path, **params):
@@ -107,6 +119,29 @@ def _is_regular_growth(text):
     return "direct" not in t and "idcw" not in t and "dividend" not in t
 
 
+def clean_navs(navs):
+    """(good, held). Drops NAVs that are not above zero and holds back a jump of more than MAX_MOVE from the last good NAV
+    until three NAVs in a row agree with it, so one mis-keyed figure never reaches the returns."""
+    good, held = [], []
+    pts = [n for n in navs if n["nav"] and n["nav"] > 0]
+    for i, n in enumerate(pts):
+        if good and abs(n["nav"] / good[-1]["nav"] - 1) > MAX_MOVE:
+            after = pts[i + 1:i + 3]
+            if len(after) < 2 or any(abs(a["nav"] / n["nav"] - 1) > MAX_MOVE for a in after):
+                held.append(n)
+                continue
+        good.append(n)
+    return good, held
+
+
+def _num(x):
+    try:
+        v = float(str(x).replace(",", ""))
+    except ValueError:
+        return None
+    return v if v > 0 else None
+
+
 def history(sd_id):
     d = _api("sif-nav-history", query_type="historical_period", from_date=HISTORY_FROM,
              to_date=date.today().isoformat(), sd_id=sd_id).get("data") or {}
@@ -114,7 +149,7 @@ def history(sd_id):
     if not groups:
         return "", []
     g = groups[0]
-    navs = sorted({r["date"][:10]: float(r["nav"]) for r in g.get("historical_records", []) if r.get("nav")}.items())
+    navs = sorted({r["date"][:10]: _num(r["nav"]) for r in g.get("historical_records", []) if r.get("date") and _num(r.get("nav"))}.items())
     return g.get("nav_name", ""), [{"date": k, "nav": v} for k, v in navs]
 
 
@@ -164,12 +199,32 @@ def _save_store(store):
 
 
 def _iso(d):
-    return datetime.strptime(d, "%d-%b-%Y").date().isoformat()
+    """'22-Dec-2026' -> '2026-12-22'; None for a blank or unreadable date."""
+    try:
+        return datetime.strptime(str(d).strip(), "%d-%b-%Y").date().isoformat()
+    except ValueError:
+        return None
 
 
 def _refresh_day(slug):
     """Spread weekly full refreshes evenly: each fund gets its own weekday."""
     return int(hashlib.md5(slug.encode()).hexdigest(), 16) % FULL_REFRESH_DAYS == date.today().toordinal() % FULL_REFRESH_DAYS
+
+
+def _record(slug, s, rec, aum, aum_period):
+    lakh = sum(aum.get(v["sd_id"], 0) for v in s["variants"])
+    good, held = clean_navs([{"date": d, "nav": v} for d, v in rec["navs"]])
+    return {"slug": slug, "amfi_name": s["name"], "brand_line": s["brand"], "category": s["category"], "structure": s["structure"], "sd_id": rec["sd_id"],
+            "nav_name": rec.get("nav_name", ""), "navs": good, "held": held,
+            "amfi_aum_cr": round(lakh / 100, 2) if lakh else None, "amfi_aum_period": aum_period if lakh else ""}
+
+
+def saved_funds():
+    """The funds as last saved, for a day when AMFI cannot be read. NAV dates stay as they are, so the page says how old they are."""
+    recs = {k: v for k, v in _load_store().items() if v.get("navs") and v.get("scheme")}
+    newest = max((v["navs"][-1][0] for v in recs.values()), default="")
+    return [_record(k, {**v["scheme"], "variants": []}, v, {}, "") for k, v in recs.items()
+            if (date.fromisoformat(newest) - date.fromisoformat(v["navs"][-1][0])).days <= 45]
 
 
 def fetch_all(log=print):
@@ -187,38 +242,45 @@ def fetch_all(log=print):
     funds, errors, calls = [], [], 0
     for s in schemes.values():
         slug = slugify(s["name"])
-        rec = store.get(slug) or {}
-        latest = {v["sd_id"]: v for v in s["variants"]}.get(rec.get("sd_id"))
-        file_date = _iso(latest["date"]) if latest else None
-        last_saved = rec["navs"][-1][0] if rec.get("navs") else None
-        behind = (not last_saved or not file_date or
-                  (date.fromisoformat(file_date) - date.fromisoformat(last_saved)).days > GAP_DAYS)
-        if not rec or not latest or behind or _refresh_day(slug):
-            try:
-                sd_id, nav_name, navs = regular_growth_history(s)
-                calls += 1
-                if navs:
-                    rec = {"sd_id": sd_id, "nav_name": nav_name, "navs": [[n["date"], n["nav"]] for n in navs]}
-                    store[slug] = rec
-                    latest = {v["sd_id"]: v for v in s["variants"]}.get(sd_id)
-                    log(f"  history read: {slug} ({len(navs)} NAVs)")
-            except Exception as e:
-                errors.append(f"AMFI history for {s['name']} not refreshed ({e}); using saved NAVs")
-                log(f"  history FAILED for {slug}: {e}")
-        if not rec.get("navs"):
-            errors.append(f"AMFI: no NAV history yet for {s['name']}")
-            continue
-        # add today's NAV from the file if the saved history doesn't have it yet
-        if latest:
-            d, nav = _iso(latest["date"]), float(latest["nav"])
-            if d > rec["navs"][-1][0]:
-                rec["navs"].append([d, nav])
-        lakh = sum(aum.get(v["sd_id"], 0) for v in s["variants"])
-        funds.append({"slug": slug, "amfi_name": s["name"], "brand_line": s["brand"], "category": s["category"],
-                      "structure": s["structure"], "sd_id": rec["sd_id"], "nav_name": rec.get("nav_name", ""),
-                      "navs": [{"date": d, "nav": v} for d, v in rec["navs"]],
-                      "amfi_aum_cr": round(lakh / 100, 2) if lakh else None,
-                      "amfi_aum_period": aum_period if lakh else ""})
+        try:
+            rec = store.get(slug) or {}
+            latest = {v["sd_id"]: v for v in s["variants"]}.get(rec.get("sd_id"))
+            file_date = _iso(latest["date"]) if latest else None
+            last_saved = rec["navs"][-1][0] if rec.get("navs") else None
+            behind = not last_saved or (file_date and (date.fromisoformat(file_date) - date.fromisoformat(last_saved)).days > GAP_DAYS)
+            if not rec or not latest or behind or _refresh_day(slug):
+                try:
+                    sd_id, nav_name, navs = regular_growth_history(s)
+                    calls += 1
+                    if navs:
+                        rec = {**rec, "sd_id": sd_id, "nav_name": nav_name, "navs": [[n["date"], n["nav"]] for n in navs]}
+                        latest = {v["sd_id"]: v for v in s["variants"]}.get(sd_id)
+                        log(f"  history read: {slug} ({len(navs)} NAVs)")
+                except Exception as e:
+                    errors.append(f"AMFI history for {s['name']} not refreshed ({str(e)[:80]}); using saved NAVs")
+                    log(f"  history FAILED for {slug}: {e}")
+            if not rec.get("navs"):
+                errors.append(f"AMFI: no NAV history yet for {s['name']}")
+                continue
+            # add today's NAV from the file if the saved history doesn't have it yet
+            if latest:
+                d, nav = _iso(latest["date"]), _num(latest["nav"])
+                if not d or nav is None:
+                    errors.append(f"AMFI's file has no usable NAV for {s['name']} today (NAV '{latest['nav']}', date '{latest['date']}'); showing {rec['navs'][-1][0]}")
+                elif d > rec["navs"][-1][0]:
+                    rec["navs"].append([d, nav])
+            rec["scheme"] = {k: s[k] for k in ("name", "brand", "structure", "category")}
+            store[slug] = rec
+            f = _record(slug, s, rec, aum, aum_period)
+            if not f["navs"]:
+                errors.append(f"AMFI: no usable NAV for {s['name']}")
+                continue
+            for h in f["held"][-1:]:
+                errors.append(f"{s['name']}: NAV {h['nav']} on {h['date']} held back, more than {MAX_MOVE:.0%} from the NAV before it. Check it on AMFI")
+            funds.append(f)
+        except Exception as e:  # one fund's bad row never stops the others
+            errors.append(f"AMFI: {s['name']} skipped ({type(e).__name__}: {str(e)[:80]})")
+            log(f"  {slug} skipped: {e}")
     # funds AMFI dropped from today's file (e.g. merged/wound up) are simply not shown; their history stays saved
     _save_store(store)
     log(f"  AMFI: {len(funds)} funds, {calls} history calls today")

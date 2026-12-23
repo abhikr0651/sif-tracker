@@ -1,0 +1,8 @@
+{
+ "_readme": "Corrections shown on the Contact and corrections page, newest first. Add one line for each correction that a reader could have relied on.",
+ "log": [
+  {"date": "2026-12-24", "page": "Overview", "what": "Index returns now come from NSE's own daily closing file and cover the same dates as the fund returns. Earlier figures used other start and end dates."},
+  {"date": "2026-12-24", "page": "NFOs & pipeline", "what": "The NFO list had wrongly shown nothing open or announced since mid-December. It is now read from AMFI."},
+  {"date": "2026-12-23", "page": "All fund views", "what": "Exit loads, exit days, tax treatment, risk bands and fund managers were checked against the fund houses' own documents and corrected where they differed."}
+ ]
+}

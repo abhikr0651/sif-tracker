@@ -1,38 +1,96 @@
-# Runs the tracker every morning and publishes output/ to GitHub Pages.
+# Runs the tracker every morning, checks the result and publishes output/ to GitHub Pages.
+# If the build or the check fails, nothing is published, the live site stays as it was, and an issue is opened.
 name: SIF Tracker daily build
 on:
   schedule:
     - cron: "0 3 * * *"    # 03:00 UTC = 08:30 IST (main daily run)
     - cron: "30 6 * * *"   # 06:30 UTC = 12:00 IST (backup, in case GitHub skips the morning slot)
   workflow_dispatch:
+    inputs:
+      accept_drop:
+        description: "Publish even if the number of funds or the AUM fell sharply, or NAVs are old (only after checking that it is real)"
+        type: boolean
+        default: false
   push:                    # rebuild when files are uploaded or edited (the job's own daily commit does not trigger this)
     branches: [main]
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}            # each job below asks only for what it needs
 concurrency: { group: daily-build, cancel-in-progress: false }
+env: { TZ: Asia/Kolkata }  # dates and "Updated" time in IST
+
+# Actions are pinned to a commit, with the version beside it. To update one, change both.
 jobs:
   build:
     runs-on: ubuntu-latest
-    env: { TZ: Asia/Kolkata }   # dates and "Updated" time in IST
+    timeout-minutes: 45
+    permissions: { contents: read }
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262        # v4.4.0
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065    # v5.6.0
         with: { python-version: "3.11" }
-      - run: pip install -r requirements.txt && python build.py
-      - name: Save tracker state (new-fund / filings history)
+      - run: pip install -r requirements.txt
+      - run: python build.py
+      - name: Check the site before it is published
+        env: { ACCEPT: "${{ inputs.accept_drop && '--accept' || '' }}" }
+        run: python prepublish.py $ACCEPT
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa   # v3.0.1
+        with: { path: output }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02         # v4.6.2
+        with:
+          name: tracker-data
+          retention-days: 7
+          path: |
+            data/state.json
+            data/last_good.json
+            data/official.json
+            data/nav_history.json
+            data/net_exposure.json
+            data/index_history.json
+            data/amfi_monthly.json
+            data/aum_store.json
+            data/portfolios.json
+
+  save:                    # keeps the history the next run compares with
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262        # v4.4.0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093       # v4.3.0
+        with: { name: tracker-data, path: data }
+      - name: Save the day's data
         run: |
           git config user.name "sif-tracker-bot"; git config user.email "actions@users.noreply.github.com"
           date -u +"%Y-%m-%d %H:%M UTC" > data/last_run.txt   # a commit every run keeps the schedule active
-          git add data/state.json data/last_run.txt data/sif360_cache.json data/nav_history.json data/net_exposure.json data/index_history.json data/amfi_monthly.json data/aum_store.json data/portfolios.json
-          git commit -m "Daily state $(date +%F)" || echo "nothing to commit"
-          git pull --rebase && git push || echo "push skipped"
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: output }
+          git add data
+          git commit -m "Daily state $(date +%F)"
+          git pull --rebase
+          git push          # a failed push fails the job, so it is noticed
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { pages: write, id-token: write }
     environment: { name: github-pages }
     steps:
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e            # v4.0.5
+
+  alert:                   # one open issue at a time, so a long outage does not flood the list
+    needs: [build, save, deploy]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { issues: write }
+    steps:
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Daily build failed"
+          if [ -z "$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')" ]; then
+            gh issue create --title "$title" --body "The daily run did not finish, so the live site still shows its last good version. Run: $RUN. The reasons are at the top of that page, fix the cause, then run the workflow again and close this issue."
+          fi

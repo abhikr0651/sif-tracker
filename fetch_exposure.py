@@ -9,21 +9,28 @@ Two measures, both refreshed automatically:
 
 2. Estimated equity exposure (daily) for every fund: the beta of the fund's daily NAV returns to the
    Nifty 500 over the last ~3 months (63 trading days). A fund that moves 0.6% for every 1% move in
-   the index behaves like ~60% net equity. Nifty 500 closes come from Yahoo Finance and are cached in
-   data/index_history.json so an outage does not break the build.
+   the index behaves like ~60% net equity.
+
+Index closes come only from NSE's own daily closing file (one small CSV per trading day) and are kept in
+data/index_history.json, so an outage does not break the build. site_config.json's show_index_data switches them off.
 """
 import io
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+import metrics
+from config import HERE, USER_AGENT as UA
+
 STORE = os.path.join(HERE, "data", "net_exposure.json")
 INDEX_STORE = os.path.join(HERE, "data", "index_history.json")
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 BETA_DAYS = 63
+NSE_URL = "https://archives.nseindia.com/content/indices/ind_close_all_{d:%d%m%Y}.csv"
+INDICES = {"NIFTY 50": "nifty 50", "NIFTY 500": "nifty 500", "NIFTY MidSmallcap 400": "nifty midsmallcap 400"}   # shown name: name in NSE's file
 
 ISIF_URL = "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20{month}%20{year}.pdf"
 ISIF_FUNDS = [  # (header text in the factsheet, slug) in factsheet order
@@ -120,62 +127,64 @@ def refresh_disclosed(log=print, today=None):
 
 
 # ------------------------------------------------------------------ estimated (beta from NAVs)
-def _yahoo(symbol):
-    """Yahoo chart API, trying both hosts with backoff (it rate-limits shared CI addresses)."""
-    import time
-    err = None
-    for attempt, host in enumerate(["query1", "query2"]):
-        if attempt:
-            time.sleep(10 * attempt)
-        try:
-            return json.loads(_get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{symbol}?range=1y&interval=1d", 30))
-        except Exception as e:
-            err = e
-    raise err
+def parse_nse(text, day):
+    """{shown name: close} from NSE's daily index file. The file must be the one for `day` and hold every index shown."""
+    out = {}
+    for line in text.splitlines()[1:]:
+        p = [x.strip() for x in line.split(",")]
+        if len(p) < 6:
+            continue
+        name = next((k for k, v in INDICES.items() if v == p[0].lower()), None)
+        if name:
+            if p[1] != f"{day:%d-%m-%Y}":
+                raise ValueError(f"file is dated {p[1]}")
+            out[name] = round(float(p[5]), 2)
+    if len(out) != len(INDICES) or min(out.values()) <= 0:
+        raise ValueError("index rows missing")
+    return out
 
 
-def refresh_index(log=print):
-    """Nifty 500 daily closes {YYYY-MM-DD: close}, merged into the cached copy."""
+def refresh_index(log=print, today=None, days=20):
+    """{index name: {date: close}} from NSE, topping up any of the last `days` days that is missing. "closed" lists market holidays."""
+    today = today or date.today()
     hist = _load(INDEX_STORE, {})
-    try:
-        raw = _yahoo("%5ECRSLDX")
-        res = raw["chart"]["result"][0]
-        ts, closes = res["timestamp"], res["indicators"]["quote"][0]["close"]
-        added = 0
-        for t, c in zip(ts, closes):
-            if c is None:
-                continue
-            d = (datetime.utcfromtimestamp(t) + timedelta(hours=5, minutes=30)).date().isoformat()
-            if hist.get(d) != round(c, 2):
-                hist[d] = round(c, 2)
-                added += 1
-        _save(INDEX_STORE, dict(sorted(hist.items())))
-        log(f"  Nifty 500 history: {len(hist)} days ({added} new/updated)")
-    except Exception as e:
-        log(f"  Nifty 500 history: Yahoo failed ({str(e)[:40]}), trying NSE daily files")
-    # NSE's daily index-close file fills any recent gap (Yahoo rate-limits CI servers).
-    filled = 0
-    today = date.today()
-    for back in range(0, 15):
+    if "NIFTY 500" not in hist:   # an old file in another layout
+        hist = {}
+    closed, added, failed = set(hist.get("closed", [])), 0, ""
+    for back in range(days, -1, -1):
         d = today - timedelta(days=back)
-        if d.weekday() >= 5 or d.isoformat() in hist:
+        k = d.isoformat()
+        if d.weekday() >= 5 or k in closed or k in hist.get("NIFTY 500", {}):
             continue
         try:
-            txt = _get(f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{d.strftime('%d%m%Y')}.csv", 20).decode("utf-8", "ignore")
-        except Exception:
-            continue  # holiday, not published yet, or blocked
-        for line in txt.splitlines():
-            parts = line.split(",")
-            if parts and parts[0].strip().lower() == "nifty 500" and len(parts) > 5:
-                try:
-                    hist[d.isoformat()] = round(float(parts[5]), 2)
-                    filled += 1
-                except ValueError:
-                    pass
-    if filled:
-        _save(INDEX_STORE, dict(sorted(hist.items())))
-    log(f"  Nifty 500 history: {len(hist)} days, latest {max(hist) if hist else '-'} ({filled} from NSE)")
+            got = parse_nse(_get(NSE_URL.format(d=d), 20).decode("utf-8", "ignore"), d)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and back > 2:
+                closed.add(k)   # no file two days later: the market was shut
+            continue
+        except Exception as e:  # not published yet, or NSE cannot be reached: the saved closes stay
+            failed = str(e)[:60]
+            continue
+        for n, v in got.items():
+            hist.setdefault(n, {})[k] = v
+        added += 1
+        time.sleep(0.8)
+    hist = {**{n: dict(sorted(hist.get(n, {}).items())) for n in INDICES}, "closed": sorted(closed)}
+    if hist["NIFTY 500"]:
+        _save(INDEX_STORE, hist)
+    log(f"  NSE index closes: {added} new day(s), latest {max(hist['NIFTY 500'], default='-')}" + (f"; last problem: {failed}" if failed else ""))
     return hist
+
+
+def index_returns(hist, asof):
+    """Index rows for the page, by the same rules as the funds and ending on the funds' NAV date (price indices, no dividends)."""
+    out = []
+    for n in INDICES:
+        s = [{"date": d, "nav": v} for d, v in sorted((hist.get(n) or {}).items()) if d <= asof]
+        if s:
+            m = metrics.compute(s, None)
+            out.append({"label": n, "level": m["nav"], "date": m["nav_date"], **{k: m[k] for k in ("r1d", "r1w", "r1m", "r3m", "r6m", "r1y")}})
+    return out
 
 
 def beta(navs, index, days=BETA_DAYS):

@@ -1,41 +1,52 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en-IN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#2E3192">
-<title>SIF Daily Tracker · __ASOF__</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>__TITLE__</title>
+<meta name="description" content="__DESC__"><link rel="canonical" href="__SITE_URL__">
+__SHARE__
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-180.png"><meta name="theme-color" content="#17494D">
+<link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Jost;src:url(assets/fonts/jost.woff2) format("woff2");font-weight:400 700;font-display:swap}
 :root{
-  --blue:#2E3192;--blue70:#4D59A5;--blue50:#727BB9;--blue20:#99A5D2;--blue08:#EEF0F8;--blue04:#F6F7FC;
-  --gold:#CF9C51;--gold70:#E0B87E;--gold50:#EACCA1;--gold20:#F3E0C5;--bronze:#846240;
-  --grey:#939598;--lgrey:#D1D3D4;
-  --ink:#1B1C2E;--ink2:#55576A;--ink3:#939598;--rule:#E6E7E8;--rule2:#D1D3D4;--bg:#fff;
-  --up:#13804A;--dn:#C0392B;
-  --hp1:#E3E5F2;--hp2:#B9BFE0;--hp3:#8C95CB;--hn1:#F8E1DE;--hn2:#EEB8B1;--hn3:#DB7D72;--h0:#F2F2F3;
+  --pri:#17494D;--pri70:#2F6A6E;--pri50:#4F8A8B;--pri20:#A9C4C3;--pri08:#E6EFEE;--pri04:#F4F8F7;
+  --acc:#A8551F;--accl:#F0C29B;--acc50:#E3BF9F;--acc20:#F8E9DC;--acc2:#8A4316;
+  --ink:#23282B;--ink2:#4F575A;--ink3:#646B6E;--rule:#E6E2DA;--rule2:#CFC9BE;--mute:#8E8A82;--trk:#EEEBE4;--onp:#D5E3E2;
+  --up:#1B7444;--dn:#B5352A;
+  --hp1:#DCEAE8;--hp2:#A6CBC7;--hp3:#2F6A6E;--hn1:#FAE6DA;--hn2:#EFBE9F;--hn3:#A8481F;--h0:#F1EFEA;
   --f:Jost,"Segoe UI",-apple-system,Roboto,Arial,sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--f);font-feature-settings:"tnum" 1;-webkit-font-smoothing:antialiased}
-a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 var(--f);font-feature-settings:"tnum" 1;-webkit-font-smoothing:antialiased}
+a{color:var(--pri);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
 .wrap{max-width:1320px;margin:0 auto;padding:0 32px}
+@media(min-width:1640px){.wrap{max-width:1600px}}
 @media(max-width:700px){.wrap{padding:0 16px}}
 button{font-family:inherit}
 
+/* shared */
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:2px}
+.mast :focus-visible,footer :focus-visible,.dh :focus-visible,#vp :focus-visible{outline-color:var(--accl)}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--pri);padding:10px 16px;z-index:30}.skip:focus{left:8px;top:8px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+abbr[title]{text-decoration:underline dotted var(--mute);text-underline-offset:3px;cursor:help}
+.fl{color:inherit;font-weight:600}.fl:hover{color:var(--pri)}
+.banner{background:var(--acc20);border-bottom:1px solid var(--acc50);font-size:14px;padding:9px 0}.banner b{color:var(--acc2)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
 /* header */
-.mast{background:var(--blue);color:#fff}
-.mast .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding-top:26px;padding-bottom:22px}
-.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--gold)}
-h1{font:600 36px/1.1 var(--f);margin:6px 0 8px;letter-spacing:-.01em}
-.dateline{font-size:13.5px;color:#D6D9EE}.dateline b{color:#fff;font-weight:600}
+.mast{background:var(--pri);color:#fff;border-bottom:4px solid var(--accl)}
+.mast .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding-top:24px;padding-bottom:20px}
+h1{font:600 36px/1.1 var(--f);margin:0 0 6px;letter-spacing:-.01em}
+.tagl{font-size:15px;color:var(--onp);margin:0 0 8px}
+.dateline{font-size:14px;color:var(--onp)}.dateline b{color:#fff;font-weight:600}
 .actions{display:flex;gap:10px;align-items:center}
-.btn{font:600 14px var(--f);background:var(--gold);color:var(--blue);border:0;padding:11px 18px;border-radius:3px;cursor:pointer}
-.btn:hover{background:var(--gold70)}
-.btn2{font:500 14px var(--f);background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);padding:10px 16px;border-radius:3px;cursor:pointer}
-.btn2:hover{border-color:#fff}
-.goldrule{height:4px;background:var(--gold)}
-@media(max-width:700px){h1{font-size:28px}.mast .wrap{padding-top:20px;padding-bottom:18px}.actions{width:100%}.actions button{flex:1}}
+.btn,.btn2{display:inline-block;font:600 14px var(--f);padding:10px 16px;border-radius:3px;cursor:pointer;white-space:nowrap;text-align:center;text-decoration:none!important}
+.btn{background:var(--acc);color:#fff;border:1px solid var(--acc)}.btn:hover{background:var(--acc2)}
+.mast .btn{background:var(--accl);border-color:var(--accl);color:var(--ink)}.mast .btn:hover{background:#fff}
+.btn2{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}.btn2:hover{border-color:#fff}
+@media(max-width:700px){h1{font-size:27px}.mast .wrap{padding-top:16px;padding-bottom:14px;gap:12px}.actions{width:100%}.actions>*{flex:1}}
 
 /* ticker */
 .ticker{border-bottom:1px solid var(--rule)}
@@ -43,33 +54,34 @@ h1{font:600 36px/1.1 var(--f);margin:6px 0 8px;letter-spacing:-.01em}
 .ticker .wrap::-webkit-scrollbar{display:none}
 .tk{padding:11px 20px 11px 0;margin-right:20px;border-right:1px solid var(--rule);white-space:nowrap;font-size:13.5px}
 .tk:last-child{border-right:0}
-.tk .n{color:var(--blue);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;margin-right:8px}
-.tk .m{color:var(--ink3);font-size:11.5px;margin:0 8px 0 3px}
+.tk .n{color:var(--pri);font-weight:600;margin-right:8px}
+.tk .m{color:var(--ink3);font-size:12px;margin:0 8px 0 3px}
+.ticker .wrap{align-items:stretch}.tk{display:flex;align-items:center}.tk.nt{color:var(--ink2);font-size:12px;line-height:1.3;padding-top:7px;padding-bottom:7px}
 
 /* tabs */
 .tabs{border-bottom:1px solid var(--rule2);position:sticky;top:0;background:#fff;z-index:6}
 .tabs .wrap{display:flex;gap:30px;overflow-x:auto;scrollbar-width:none}
 .tabs .wrap::-webkit-scrollbar{display:none}
-.tabs button{font:500 14.5px var(--f);color:var(--ink2);background:none;border:0;padding:15px 0 12px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
-.tabs button:hover{color:var(--blue)}.tabs button.on{color:var(--blue);border-color:var(--gold);font-weight:600}
-@media(max-width:700px){.tabs .wrap{gap:22px}.tabs button{font-size:14px}}
+.tabs a{font:500 14.5px var(--f);color:var(--ink2);background:none;border:0;padding:15px 0 12px;border-bottom:3px solid transparent;white-space:nowrap;text-decoration:none!important}
+.tabs a:hover{color:var(--pri)}.tabs a[aria-current]{color:var(--pri);border-color:var(--acc);font-weight:600}
+@media(max-width:700px){.tabs .wrap{gap:22px}.tabs a{font-size:14px}}
 
-main{padding:28px 0 10px}section{display:none;scroll-margin-top:72px}section.on{display:block}
+main.wrap{padding-top:28px;padding-bottom:10px}section{display:none;scroll-margin-top:72px}section.on{display:block}
 .sec{margin:0 0 40px}
-.sh{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;border-bottom:2px solid var(--blue);padding-bottom:8px;margin-bottom:6px;flex-wrap:wrap}
-h2{font:600 21px/1.2 var(--f);margin:0;color:var(--blue)}
-h3.cat{font:600 13px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin:26px 0 10px;display:flex;align-items:center;gap:10px}
-h3.cat::after{content:"";flex:1;height:1px;background:var(--gold50)}
-h3.cat span{font-weight:500;color:var(--ink3);letter-spacing:.02em;text-transform:none;font-size:13px}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;border-bottom:2px solid var(--pri);padding-bottom:8px;margin-bottom:6px;flex-wrap:wrap}
+h2{font:600 21px/1.2 var(--f);margin:0;color:var(--pri)}
+h3.cat{font:600 16px var(--f);color:var(--acc2);margin:26px 0 10px;display:flex;align-items:center;gap:10px}
+h3.cat::after{content:"";flex:1;height:1px;background:var(--acc50)}
+h3.cat span{font-weight:500;color:var(--ink3);font-size:13px}
 .dek{color:var(--ink2);font-size:13px}
-.muted{color:var(--ink2)}.small{font-size:12.5px}
+.muted{color:var(--ink2)}.small{font-size:13px}
 
 /* key figures */
-.figs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--rule);border-top:3px solid var(--blue);margin-bottom:40px}
+.figs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--rule);border-top:3px solid var(--pri);margin-bottom:40px}
 .fig{padding:16px 18px;border-left:1px solid var(--rule)}
 .fig:first-child{border-left:0}
-.fig .l{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);font-weight:500}
-.fig .v{font:600 30px/1.15 var(--f);margin-top:6px;white-space:nowrap;color:var(--blue)}.fig .v small{font:500 14px var(--f);color:var(--ink2);margin-left:4px}
+.fig .l{font-size:13px;color:var(--ink2);font-weight:500}
+.fig .v{font:600 clamp(22px,2.05vw,30px)/1.2 var(--f);margin-top:6px;white-space:nowrap;color:var(--pri)}.fig .v small{font:500 14px var(--f);color:var(--ink2);margin-left:4px}
 .fig .s{font-size:12.5px;color:var(--ink3);margin-top:2px}
 @media(max-width:1000px){.figs{grid-template-columns:repeat(3,minmax(0,1fr))}.fig:nth-child(4){border-left:0}.fig:nth-child(n+4){border-top:1px solid var(--rule)}}
 @media(max-width:560px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{border-left:0!important;padding:13px 14px}.fig:nth-child(even){border-left:1px solid var(--rule)!important}.fig:nth-child(n+3){border-top:1px solid var(--rule)}.fig .v{font-size:25px}}
@@ -78,76 +90,80 @@ h3.cat span{font-weight:500;color:var(--ink3);letter-spacing:.02em;text-transfor
 @media(max-width:1000px){.cols{grid-template-columns:minmax(0,1fr);gap:0}}
 
 /* category cards (overview) */
-.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:20px;margin:16px 0 40px}
+.cgrid h3{font-weight:600}.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:20px;margin:16px 0 40px}
 @media(max-width:560px){.cgrid{grid-template-columns:minmax(0,1fr)}}
-.ccard{border:1px solid var(--rule);border-top:3px solid var(--gold);display:flex;flex-direction:column;min-width:0}
+.ccard{border:1px solid var(--rule);border-top:3px solid var(--acc);display:flex;flex-direction:column;min-width:0}
 .ccard .hd{padding:14px 16px 10px}
-.ccard .hd b{font:600 17px var(--f);color:var(--blue)}
+.ccard .hd h3{margin:0;font:600 17px var(--f);color:var(--pri)}
 .ccard .hd .muted{font-size:13px;margin-top:2px}
-.avgs{display:grid;grid-template-columns:repeat(3,1fr);background:var(--blue04);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.avgs>div{padding:9px 16px}.avgs .l{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}.avgs .v{font-weight:600;font-size:16px}
-.ccard table td{padding:8px 10px 8px 0}.ccard table td:first-child{padding-left:16px}.ccard table td:last-child{padding-right:16px}
+.avgs{display:grid;grid-template-columns:repeat(3,1fr);background:var(--pri04);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.avgs>div{padding:9px 16px}.avgs .l{font-size:12.5px;color:var(--ink2)}.avgs .v{font-weight:600;font-size:16px}.avgs .s{font-size:12px;color:var(--ink2)}
+.ccard table td{padding:8px 10px 8px 0}.ccard table tbody th{padding:8px 10px 8px 16px}.ccard table td:first-child{padding-left:16px}.ccard table td:last-child{padding-right:16px}
 .ccard table th{padding:8px 10px 6px 0}.ccard table th:first-child{padding-left:16px}.ccard table th:last-child{padding-right:16px}
 
 /* tables */
 .tw{overflow:auto}
 table{border-collapse:collapse;width:100%}
 th,td{padding:10px 12px 10px 0;text-align:left;white-space:nowrap;vertical-align:middle}
-th{font:600 11.5px var(--f);letter-spacing:.07em;text-transform:uppercase;color:var(--ink2);border-bottom:1px solid var(--rule2)}
+th{font:600 12.5px var(--f);color:var(--ink2);border-bottom:1px solid var(--rule2)}
 td{border-bottom:1px solid var(--rule);font-size:14px}
 th.r,td.r{text-align:right}th:last-child,td:last-child{padding-right:0}
-tbody tr:last-child td{border-bottom:0}
-.up{color:var(--up)}.dn{color:var(--dn)}.na{color:var(--lgrey)}
+tbody th{font-size:14px;font-weight:400;color:var(--ink);border-bottom:1px solid var(--rule)}tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+.up{color:var(--up)}.dn{color:var(--dn)}.na{color:var(--ink3)}
 .fn{font-weight:600;color:var(--ink)}.am{color:var(--ink2);font-size:12.5px;margin-top:1px}
 .wrapc{white-space:normal}
-.new{display:inline-block;font:600 10px var(--f);letter-spacing:.1em;color:var(--blue);background:var(--gold20);border:1px solid var(--gold50);padding:1px 6px;margin-left:8px;vertical-align:2px;border-radius:2px}
-tr.rw{cursor:pointer}tr.rw:hover td{background:var(--blue04)}
-td.grp{background:var(--blue08);font:600 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--blue);padding-top:10px;padding-bottom:9px}
-td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transform:none;margin-left:8px}
+.new{display:inline-block;font:600 12px var(--f);color:var(--pri);background:var(--acc20);border:1px solid var(--acc50);padding:1px 6px;margin-left:8px;vertical-align:2px;border-radius:2px}
+tr.rw{cursor:pointer}tr.rw:hover td,tr.rw:hover th{background:var(--pri04)}
+.grp{background:var(--pri08);font:600 12.5px var(--f);color:var(--pri);padding-top:10px;padding-bottom:9px}
+.grp span{font-weight:500;color:var(--ink2);margin-left:8px}
 
 /* stacked tables on phones */
 @media(max-width:700px){
   .stk thead{display:none}
   .stk,.stk tbody{display:block}
   .stk tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px;padding:13px 14px;border-bottom:1px solid var(--rule)}
-  .stk td{border:0!important;padding:0!important;white-space:normal;text-align:left!important;position:static!important;background:none!important;font-size:14px}
-  .stk td[data-l]::before{content:attr(data-l);display:block;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);font-weight:500;margin-bottom:1px}
-  .stk td.full{grid-column:1/-1}
+  .stk td,.stk th{border:0!important;padding:0!important;white-space:normal;text-align:left!important;position:static!important;background:none!important;font-size:14px}
+  .stk td[data-l]::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--ink3);font-weight:500;margin-bottom:1px}
+  .stk td.full,.stk th.full{grid-column:1/-1}
   .stk td.dx{display:none}
   .stk tr.g{display:block;padding:0;border:0}
-  .stk tr.g td.grp{display:block;padding:10px 14px!important;background:var(--blue08)!important}
+  .stk tr.g .grp{display:block;padding:10px 14px!important;background:var(--pri08)!important}
   .stk tr.rw:hover td{background:none}
 }
 
 /* toolbar */
+.nr{font-size:12.5px;color:var(--ink2);padding-bottom:9px;max-width:15em;line-height:1.3}
+.lnk{font:inherit;color:var(--pri);background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .toolbar{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;padding:6px 0 14px}
 .fld{display:flex;flex-direction:column;gap:4px}
-.fld label{font:500 11.5px var(--f);letter-spacing:.07em;text-transform:uppercase;color:var(--ink2)}
-.fld input,.fld select{font:500 14.5px var(--f);color:var(--ink);background:#fff;border:1px solid var(--rule2);padding:8px 28px 8px 10px;border-radius:3px;outline:none;min-width:160px}
-.fld input{min-width:240px;padding-right:10px}.fld input:focus,.fld select:focus{border-color:var(--blue)}
-.fld select{appearance:none;background:#fff linear-gradient(45deg,transparent 50%,var(--ink2) 50%) right 14px top 55%/5px 5px no-repeat,linear-gradient(-45deg,transparent 50%,var(--ink2) 50%) right 9px top 55%/5px 5px no-repeat}
+.fld label{font:500 12.5px var(--f);color:var(--ink2)}
+.fld input,.fld select{font:500 15px var(--f);color:var(--ink);background-color:#fff;border:1px solid var(--rule2);padding:8px 28px 8px 10px;border-radius:3px;min-width:160px}
+.fld input{min-width:240px;padding-right:10px}.fld input:focus,.fld select:focus{border-color:var(--pri)}
+.fld select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink2) 50%),linear-gradient(-45deg,transparent 50%,var(--ink2) 50%);background-position:right 14px top 55%,right 9px top 55%;background-size:5px 5px;background-repeat:no-repeat}
 .chk{display:flex;gap:7px;align-items:center;font-size:14px;color:var(--ink2);padding-bottom:9px;cursor:pointer}
 .dirb{font:500 14px var(--f);background:#fff;border:1px solid var(--rule2);color:var(--ink);padding:8px 12px;border-radius:3px;cursor:pointer;white-space:nowrap}
-.dirb:hover{border-color:var(--blue);color:var(--blue)}
+.dirb:hover{border-color:var(--pri);color:var(--pri)}
 .sortg{display:flex;gap:8px;align-items:flex-end}
 .count{margin-left:auto;font-size:13px;color:var(--ink2);padding-bottom:9px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0 4px}
 .chip{font:500 13.5px var(--f);border:1px solid var(--rule2);background:#fff;color:var(--ink2);padding:6px 13px;border-radius:20px;cursor:pointer;white-space:nowrap}
-.chip:hover{border-color:var(--blue);color:var(--blue)}.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip:hover{border-color:var(--pri);color:var(--pri)}.chip[aria-pressed="true"]{background:var(--pri);border-color:var(--pri);color:#fff}
 @media(max-width:700px){
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding-left:16px;padding-right:16px}.chips::-webkit-scrollbar{display:none}
-  .fld,.fld input,.fld select{min-width:0;width:100%}.toolbar>.fld{flex:1 1 140px}.toolbar>.fld:first-child{flex-basis:100%}.sortg{flex:1 1 100%}.sortg .fld{flex:1}.count{margin-left:0}
+  .fld,.fld input,.fld select{min-width:0;width:100%}.toolbar>.fld{flex:1 1 140px}.toolbar>.fld:first-child{flex-basis:100%}.sortg{flex:1 1 100%}.sortg{flex-wrap:wrap}.sortg .fld{flex:1}.nr{flex-basis:100%;padding:0;max-width:none}.count{margin-left:0}
 }
 
 /* performance */
-#perfwrap{max-height:78vh;overflow:auto;border:1px solid var(--rule)}
-#perf th{position:sticky;top:0;background:#fff;z-index:2;cursor:pointer;user-select:none;padding-top:12px}
-#perf th:hover,#perf th.s{color:var(--blue)}
-#perf td,#perf th{padding-left:14px}#perf td:first-child,#perf th:first-child{padding-left:16px;position:sticky;left:0;background:#fff;z-index:1}
-#perf th:first-child{z-index:3}#perf td.grp{position:sticky;left:0;background:var(--blue08)}
-#perf tr.rw:hover td{background:var(--blue04)}
-.ar{font-size:9px;margin-left:3px;color:var(--gold)}
-@media(max-width:700px){#perfwrap{max-height:none;overflow:visible;border:0;border-top:1px solid var(--rule)}}
+.pwrap{border:1px solid var(--rule);max-height:78vh;overflow:auto}
+#perf thead th{position:sticky;top:0;background:#fff;z-index:2;padding-top:0;padding-bottom:0}
+#perf th button{all:unset;box-sizing:border-box;min-width:28px;cursor:pointer;padding:12px 0 9px;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;white-space:nowrap}
+#perf th button:hover,#perf th[aria-sort] button{color:var(--pri)}#perf th button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#perf td,#perf th{padding-left:14px}#perf tbody th{padding:10px 12px 10px 16px}#perf td:first-child,#perf th:first-child{padding-left:16px;position:sticky;left:0;background:#fff;z-index:1}
+#perf thead th:first-child{z-index:3}#perf .grp{position:sticky;left:0;background:var(--pri08)}
+#perf tr.rw:hover td,#perf tr.rw:hover th{background:var(--pri04)}#perf td.muted{white-space:normal}
+.ar{font-size:9px;margin-left:3px;color:var(--acc)}
+.flag{display:inline-block;font-size:12.5px;font-weight:500;color:var(--acc2);background:var(--acc20);padding:0 6px;border-radius:2px}
+@media(max-width:700px){.pwrap{max-height:none;overflow:visible;border:0;border-top:1px solid var(--rule)}}
 
 /* allocation */
 .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--ink2);align-items:center}
@@ -156,141 +172,139 @@ td.grp span{font-weight:500;color:var(--ink2);letter-spacing:.02em;text-transfor
 @media(max-width:560px){.agrid{grid-template-columns:minmax(0,1fr)}}
 .acard{border:1px solid var(--rule);padding:16px 18px 14px;min-width:0}
 .acard .t{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
-.acard .t b{font:600 16.5px var(--f);color:var(--blue);cursor:pointer}.acard .t b:hover{text-decoration:underline;text-underline-offset:3px}
-.tag{font:600 10.5px var(--f);letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:2px;white-space:nowrap}
-.tag.strategy,.tag.kept,.tag.first{background:var(--gold20);color:var(--bronze)}.tag.plan{background:var(--blue08);color:var(--blue)}.tag.scheme{background:var(--blue08);color:var(--blue)}.tag.category{background:#F1F1F2;color:var(--ink2)}
+.acard .t .fl,.scard .t .fl{font:600 17px var(--f);color:var(--pri)}
+.tag{font:600 12.5px var(--f);padding:3px 7px;border-radius:2px;white-space:nowrap}
+.tag.strategy,.tag.kept,.tag.first,.tag.third{background:var(--acc20);color:var(--acc2)}.tag.plan{background:var(--pri08);color:var(--pri)}.tag.scheme{background:var(--pri08);color:var(--pri)}.tag.category{background:var(--trk);color:var(--ink2)}
 .appr{font-size:14px;color:var(--ink2);margin:8px 0 6px;line-height:1.5}
-.sl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 64px;gap:4px 12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--rule);font-size:13.5px}
+.sl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 78px;gap:4px 12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--rule);font-size:13.5px}
 .sl:last-of-type{border-bottom:0}
-.sl .rg{text-align:right;font-weight:600;white-space:nowrap}
-.trk{position:relative;height:10px;background:#F0F1F2;border-radius:5px}
-.trk::before,.trk::after{content:"";position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--lgrey)}
+.sl .rg{text-align:right;font-weight:600}
+.trk{position:relative;height:10px;background:var(--trk);border-radius:5px}
+.trk::before,.trk::after{content:"";position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--rule2)}
 .trk::before{left:50%}.trk::after{display:none}
-.trk i{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--blue);min-width:4px}
-.rh{font:600 12px var(--f);letter-spacing:.05em;text-transform:uppercase;color:var(--blue);margin:16px 0 2px}.rh.held{color:var(--bronze);border-top:2px solid var(--gold);padding-top:12px}
+.trk i{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--pri);min-width:4px}
+.rh{font:600 12.5px var(--f);color:var(--pri);margin:16px 0 2px}.rh.held{color:var(--acc2);border-top:2px solid var(--acc);padding-top:12px}
 .rn{font-size:12.5px;color:var(--ink2);margin-top:7px;line-height:1.5}
-.mk{overflow-x:auto}.mk table{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:4px}.mk th,.mk td{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:right;font-weight:600}.mk th{font-weight:500;color:var(--ink2)}.mk th:first-child{text-align:left;padding-left:0}
-.trk.scheme i,.trk.amc i{background:var(--blue50)}.trk.category i{background:var(--grey)}.trk.plan i{background:repeating-linear-gradient(135deg,var(--blue50) 0 4px,var(--blue20) 4px 8px)}
-.trk em{position:absolute;top:-4px;bottom:-4px;width:4px;margin-left:-2px;background:var(--gold);border-radius:2px;box-shadow:0 0 0 1px #fff}
+.sm{display:none}@media(max-width:700px){.sm{display:block}}.mk{overflow-x:auto}.mk table{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:4px}.mk th,.mk td{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:right;font-weight:600}.mk th{font-weight:500;color:var(--ink2)}.mk th:first-child{text-align:left;padding-left:0}
+.trk.scheme i,.trk.amc i{background:var(--pri50)}.trk.pl{height:8px}.trk.pl::before{display:none}.trk.category i{background:var(--mute)}.trk.third i{background:var(--mute)}.trk.plan i{background:repeating-linear-gradient(135deg,var(--pri50) 0 4px,var(--pri20) 4px 8px)}
+.trk em{position:absolute;top:-4px;bottom:-4px;width:4px;margin-left:-2px;background:var(--acc);border-radius:2px;box-shadow:0 0 0 1px #fff}
 .sl .rg small{display:block;font:500 11.5px/1.25 var(--f);color:var(--ink2)}
-.legend i.now{width:4px;height:14px;border-radius:2px;background:var(--gold);vertical-align:-2px;margin-right:8px}.legend i.plan{background:repeating-linear-gradient(135deg,var(--blue50) 0 4px,var(--blue20) 4px 8px)}
-.opn{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;background:var(--blue04);border-left:3px solid var(--gold);padding:8px 12px;margin-top:12px;font-size:13.5px;color:var(--ink2)}
-.opn b{color:var(--blue);font-weight:600}.opn .k{font:600 11.5px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}.opn small{flex-basis:100%;font-size:12px}
-.scale{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 64px;gap:12px;font-size:11px;color:var(--ink3);margin-top:2px}
+.legend i.now{width:4px;height:14px;border-radius:2px;background:var(--acc);vertical-align:-2px;margin-right:8px}.legend i.plan{background:repeating-linear-gradient(135deg,var(--pri50) 0 4px,var(--pri20) 4px 8px)}
+.opn{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;background:var(--pri04);padding:8px 12px;margin-top:12px;font-size:13.5px;color:var(--ink2)}
+.opn b{color:var(--pri);font-weight:600}.opn .k{font:600 12.5px var(--f);color:var(--ink2)}.opn small{flex-basis:100%;font-size:12px}
+.scale{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 78px;gap:12px;font-size:11px;color:var(--ink3);margin-top:2px}
 .scale div:nth-child(2){display:flex;justify-content:space-between}
 @media(max-width:560px){.sl{grid-template-columns:minmax(0,1fr) minmax(64px,auto)}.sl .trk{grid-column:1/-1;grid-row:2}.scale{display:none}}
-.hstat{display:flex;gap:26px;margin:10px 0 4px}.hstat .l{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}.hstat .v{font:600 18px var(--f);color:var(--ink)}.hstat small{font-size:12px;color:var(--ink3);font-weight:500}
-.spbar{display:flex;height:16px;border-radius:3px;overflow:hidden;background:#F0F1F2;margin-top:6px}.spbar i{display:block;height:100%}.spbar.neg{height:8px;margin-top:3px;background:none}
+.hstat{display:flex;gap:26px;margin:10px 0 4px}.hstat .l{display:block;font-size:12.5px;color:var(--ink3)}.hstat .v{font:600 18px var(--f);color:var(--ink)}.hstat small{font-size:12px;color:var(--ink3);font-weight:500}
+.spbar{display:flex;gap:1px;height:16px;border-radius:3px;overflow:hidden;background:var(--trk);margin-top:6px}.spbar i{display:block;height:100%}.spbar.neg{height:8px;margin-top:3px;background:none}
 .splg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:12.5px;color:var(--ink2)}.splg em{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}.splg b{color:var(--ink);font-weight:600}
-.hgrp{margin-top:12px}.hgh{display:flex;justify-content:space-between;font:600 13px var(--f);color:var(--blue);border-bottom:2px solid var(--blue20);padding:4px 4px}
+.hgrp{margin-top:12px}.hgh{display:flex;gap:12px;justify-content:space-between;font:600 13px var(--f);color:var(--pri);border-bottom:2px solid var(--pri20);padding:4px 4px}
 .mini{min-width:180px}.mini .spbar{height:12px;margin-top:2px}
-.hb{margin:12px 0 4px}.hb .l{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);margin-bottom:4px}
+.hb{margin:12px 0 4px}.hb .l{font-size:12.5px;color:var(--ink3);margin-bottom:4px}
 .hbr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:13px;padding:3px 0}.hbr .r{text-align:right;font-variant-numeric:tabular-nums}
-table.cmp td.small{white-space:normal;font-size:13px;line-height:1.55}@media(min-width:701px){table.hw td:last-child{min-width:320px}}
-table.htab{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}table.htab th{font:600 11px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:6px 4px;border-bottom:1px solid var(--rule2)}
+table.cmp td.small{white-space:normal;font-size:13px;line-height:1.55}@media(min-width:701px){table.hw td:last-child{min-width:320px}}.hb2 .fl{font-weight:500;color:var(--pri)}.hw th.nm{font-weight:600}
+table.htab{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}table.htab th{font:600 12.5px var(--f);color:var(--ink2);text-align:left;padding:6px 4px;border-bottom:1px solid var(--rule2)}
 table.htab td{padding:6px 4px;border-bottom:1px solid var(--rule);vertical-align:top}table.htab .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}table.htab td.muted{font-size:12px}
 .neg{color:var(--dn)}table.htab small{font-size:11px}table.htab td:first-child{overflow-wrap:anywhere}
-.old{color:var(--bronze)}small.old{display:block;font-size:11px;font-weight:500}
-.cmpw.more{background:linear-gradient(to left,rgba(46,49,146,.16),transparent 28px) right/28px 100% no-repeat}.cue{display:none;font-size:12.5px;color:var(--ink2);margin:0 0 4px}.cue.on{display:block}
+.old{color:var(--acc2)}small.old{display:block;font-size:11px;font-weight:500}
+.cue{display:none;font-size:12.5px;color:var(--ink2);margin:0 0 4px}.cue.on{display:block}
 @media(max-width:700px){table.htab{white-space:normal}table.htab td,table.htab th{white-space:normal}table.htab td.r{white-space:nowrap;padding-left:8px}table.htab td.muted{max-width:34vw}}
-.opbtn{display:inline-block;margin-top:12px;background:var(--gold);color:#fff;font:600 13.5px var(--f);padding:8px 14px;border-radius:2px;text-decoration:none}.opbtn:hover{background:var(--bronze)}
-.oplink{display:inline-block;margin-top:10px;font:600 13px var(--f);color:var(--blue);text-decoration:none;border:1px solid var(--blue20);padding:5px 10px;border-radius:2px}.oplink:hover{background:var(--blue08)}
+.opbtn{display:inline-block;margin-top:12px;background:var(--accl);color:var(--ink);font:600 13.5px var(--f);padding:8px 14px;border-radius:2px;text-decoration:none}.opbtn:hover{background:#fff}
+.oplink{display:inline-block;margin-top:10px;font:600 13px var(--f);color:var(--pri);text-decoration:none;border:1px solid var(--pri20);padding:5px 10px;border-radius:2px}.oplink:hover{background:var(--pri08)}
 .intro{font-size:14.5px;color:var(--ink2);max-width:860px;line-height:1.55;margin:6px 0 4px}
-.why{background:var(--blue04);border-left:3px solid var(--gold);padding:12px 16px 10px;margin:0 0 14px}
-.why b{font:600 12px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.why{background:var(--pri04);padding:12px 16px 10px;margin:0 0 14px}
+.why b{font:600 15px var(--f);color:var(--pri)}
 .why ul{margin:6px 0 0;padding-left:18px}.why li{font-size:14px;color:var(--ink2);line-height:1.5;margin:3px 0}
 .cmpw{overflow-x:auto;margin:0 0 16px}table.cmp{width:100%;border-collapse:collapse;font-size:14px;min-width:820px}
-table.cmp th{font:600 11.5px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule2);white-space:nowrap}
-table.cmp td{padding:8px;border-bottom:1px solid var(--rule);vertical-align:top}#hlist table.cmp th{white-space:normal;letter-spacing:.02em}table.cmp .r{text-align:right;white-space:nowrap}
-table.cmp tr.rw{cursor:pointer}table.cmp tr.rw:hover td{background:var(--blue04)}
-.sty{display:inline-block;font:600 11px var(--f);letter-spacing:.04em;background:var(--gold20);color:var(--bronze);padding:2px 7px;border-radius:2px;white-space:nowrap}
+table.cmp thead th{font:600 12.5px var(--f);color:var(--ink2);text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule2);white-space:nowrap}
+table.cmp td,table.cmp tbody th{padding:8px;border-bottom:1px solid var(--rule);vertical-align:top}#hlist table.cmp th{white-space:normal;letter-spacing:.02em}table.cmp .r{text-align:right;white-space:nowrap}
+table.cmp tr.rw{cursor:pointer}table.cmp thead th[title]{text-decoration:underline dotted var(--mute);text-underline-offset:3px}
+.sty{display:inline-block;font:600 12.5px var(--f);background:var(--acc20);color:var(--acc2);padding:2px 7px;border-radius:2px;white-space:nowrap}
 .netv b{font-weight:600}.netv small{display:block;color:var(--ink3);font-size:11.5px}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:20px;margin-bottom:8px}
 @media(max-width:560px){.sgrid{grid-template-columns:minmax(0,1fr)}}
 .scard{border:1px solid var(--rule);padding:16px 18px 14px;min-width:0}
 .scard .t{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:flex-start}
-.scard .t b{font:600 16.5px var(--f);color:var(--blue);cursor:pointer}.scard .t b:hover{text-decoration:underline;text-underline-offset:3px}
 .scard .mini{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 4px;font-size:13px;color:var(--ink3)}.scard .mini span b{color:var(--ink);font-weight:600;margin-left:4px}
 dl.sp{margin:8px 0 0;display:grid;grid-template-columns:128px minmax(0,1fr);gap:0}
-dl.sp dt{font:600 12px var(--f);color:var(--ink3);padding:7px 10px 7px 0;border-top:1px solid var(--rule)}
+dl.sp dt{font:600 13px var(--f);color:var(--ink2);padding:7px 10px 7px 0;border-top:1px solid var(--rule)}
 dl.sp dd{margin:0;font-size:14px;color:var(--ink2);line-height:1.5;padding:7px 0;border-top:1px solid var(--rule)}
 dl.sp dd.hl{color:var(--ink)}
 @media(max-width:560px){dl.sp{grid-template-columns:minmax(0,1fr)}dl.sp dt{padding-bottom:0}dl.sp dd{border-top:0;padding-top:2px}}
 @media(max-width:700px){table.cmp{min-width:0}
  table.cmp thead{display:none}table.cmp tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--rule);padding:8px 0}
- table.cmp td{border:0;padding:3px 6px;min-width:0;overflow-wrap:anywhere}table.cmp td.full{grid-column:1/-1}table.cmp td[data-l]::before{content:attr(data-l);display:block;font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em}table.cmp .r{text-align:left}}
+ table.cmp td,table.cmp tbody th{border:0;padding:3px 6px;min-width:0;overflow-wrap:anywhere}table.cmp td.full,table.cmp th.full{grid-column:1/-1}table.cmp td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--ink2)}table.cmp .r{text-align:left}table.cmp td[data-l]{white-space:normal}.nm .fl{display:inline-block;min-height:24px}}
+details.more>summary{cursor:pointer;font:600 13.5px var(--f);color:var(--pri);padding:8px 0;list-style-position:inside}details.more[open]>summary{border-bottom:1px solid var(--rule);margin-bottom:4px}
+@media(min-width:701px){details.more>summary{display:none}}
 .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .tools span{font-size:12.5px;border:1px solid var(--rule2);border-radius:12px;padding:2px 9px;color:var(--ink2)}
-.srcs{font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6}.srcs a{color:var(--ink2);text-decoration:underline;text-decoration-color:var(--lgrey)}
+.srcs{font-size:12.5px;color:var(--ink3);margin-top:10px;line-height:1.6}.srcs a{color:var(--ink2);text-decoration:underline;text-decoration-color:var(--rule2);display:inline-block;min-height:24px}
 
 /* videos */
-.shot{position:relative;display:block;aspect-ratio:9/16;border:1px solid var(--rule2);border-radius:4px;overflow:hidden;background:#EFE8DA;flex:none}
+.shot{position:relative;display:block;aspect-ratio:9/16;border:1px solid var(--rule2);border-radius:4px;overflow:hidden;background:var(--trk);flex:none}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
-.shot::after{content:"";position:absolute;right:8px;bottom:8px;width:36px;height:36px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23fff'/%3E%3C/svg%3E") center/22px no-repeat}
+.shot::after{content:"";position:absolute;right:8px;bottom:8px;width:36px;height:36px;border-radius:50%;background:var(--pri) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23fff'/%3E%3C/svg%3E") center/22px no-repeat}
 .shot.s{aspect-ratio:auto;width:84px;height:108px}.shot.s img{object-position:50% 30%}.shot.s::after{width:26px;height:26px;right:5px;bottom:5px;background-size:17px}
 button.vc{display:flex;gap:14px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:1px solid var(--rule);padding:10px;cursor:pointer;color:var(--ink);min-width:0}
-button.vc:hover{border-color:var(--blue50);background:var(--blue04)}
-.vc .x1{min-width:0;flex:1}.vc b{display:block;font:600 15.5px/1.25 var(--f);color:var(--blue)}.vc .x1 span{display:block;font-size:13.5px;line-height:1.4;color:var(--ink2);margin-top:3px}.vc .x1 .tm{font-size:12.5px;color:var(--ink2)}
+button.vc:hover{border-color:var(--pri50);background:var(--pri04)}
+.vc .x1{min-width:0;flex:1}.vc b{display:block;font:600 15.5px/1.25 var(--f);color:var(--pri)}.vc .x1 span{display:block;font-size:13.5px;line-height:1.4;color:var(--ink2);margin-top:3px}.vc .x1 .tm{font-size:12.5px;color:var(--ink2)}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
 #vstart{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
 .vhome{display:grid;grid-template-columns:236px minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 32px;margin-top:16px;align-items:start}
-.vhome>button{grid-row:1/span 2;display:block;width:100%;background:none;border:0;padding:0;cursor:pointer}.vhome>button .shot::after{width:56px;height:56px;right:12px;bottom:12px;background-size:34px;background-color:var(--gold)}
-.vhome h3{font:600 26px/1.15 var(--f);color:var(--blue);margin:0 0 6px}.vhome p{margin:0 0 14px;font-size:15px;color:var(--ink2);max-width:62ch}
+.vhome>button{grid-row:1/span 2;display:block;width:100%;background:none;border:0;padding:0;cursor:pointer}.vhome>button .shot::after{width:56px;height:56px;right:12px;bottom:12px;background-size:34px;background-color:var(--acc)}
+.vhome h3{font:600 26px/1.15 var(--f);color:var(--pri);margin:0 0 6px}.vhome p{margin:0 0 14px;font-size:15px;color:var(--ink2);max-width:62ch}
 .vhome .vgrid{grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 18px}
-.vlab{font:600 12px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:8px}
-.vchips{display:flex;flex-wrap:wrap;gap:8px}.vchips button,.vlink{font:500 13.5px var(--f);color:var(--blue);background:#fff;border:1px solid var(--blue20);border-radius:2px;padding:7px 11px;cursor:pointer;white-space:nowrap}.vchips button:hover,.vlink:hover{background:var(--blue08)}
-.vchips button::before,.vlink::before{content:"▶";font-size:9px;margin-right:7px;vertical-align:1.5px;color:var(--gold)}
+.vlab{font:600 12.5px var(--f);color:var(--ink2);margin-bottom:8px}
+.vchips{display:flex;flex-wrap:wrap;gap:8px}.vchips button,.vlink{font:500 13.5px var(--f);color:var(--pri);background:#fff;border:1px solid var(--pri20);border-radius:2px;padding:7px 11px;cursor:pointer;white-space:nowrap}.vchips button:hover,.vlink:hover{background:var(--pri08)}
+.vchips button::before,.vlink::before{content:"▶";font-size:9px;margin-right:7px;vertical-align:1.5px;color:var(--acc)}
 .vlink{padding:3px 9px;font-size:12.5px}.vtag{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .dsec.v{margin-top:20px}
 #vp{border:0;padding:0;background:var(--ink);color:#fff;margin:auto;max-width:100vw;max-height:100dvh;width:min(100vw,calc((100dvh - 118px)*9/16));border-radius:6px;overflow:hidden}
-#vp::backdrop{background:rgba(15,16,38,.78)}
+#vp::backdrop{background:rgba(12,26,28,.78)}
 #vp video{display:block;width:100%;aspect-ratio:9/16;background:var(--ink)}
-.vpb{padding:12px 14px 14px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.vpb>div{min-width:0}.vpb b{display:block;font:600 16px/1.2 var(--f)}.vpb .l{font-size:13px;color:#C9CBE6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.vpa{display:flex;gap:8px;min-width:0}.vpa button{flex:none;font:600 13px var(--f);min-height:36px;border-radius:3px;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;padding:0 11px;cursor:pointer;white-space:nowrap}.vpa button:hover{border-color:#fff}
-.vpa .nx{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;background:var(--gold);border-color:var(--gold);color:var(--ink)}
-#vp .cl{position:absolute;right:10px;top:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(27,28,46,.78);color:#fff;font:300 26px/1 var(--f);cursor:pointer;z-index:2}
+.vpb{padding:12px 14px 14px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.vpb>div{min-width:0}.vpb b{display:block;font:600 16px/1.2 var(--f)}.vpb .l{font-size:13px;color:var(--onp);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vpa{display:flex;gap:8px;min-width:0}.vpa button,.vpa a{display:inline-flex;align-items:center;flex:none;font:600 13px var(--f);min-height:36px;border-radius:3px;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;padding:0 11px;cursor:pointer;white-space:nowrap}.vpa a:hover{text-decoration:none}.vpa a.nx{color:var(--ink)}.vpa button:hover,.vpa a:hover{border-color:#fff}
+.vpa .nx{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;background:var(--accl);border-color:var(--accl);color:var(--ink)}
+#vp .er{display:none;padding:26px 64px 26px 18px;font-size:15px}#vp.bad video{display:none}#vp.bad .er{display:block}
+#vp .cl{position:absolute;right:10px;top:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(20,34,36,.78);color:#fff;font:300 26px/1 var(--f);cursor:pointer;z-index:2}
 @media(max-width:900px){.vhome .vgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.vhome{grid-template-columns:128px minmax(0,1fr);gap:16px}.vhome>button{grid-row:1}.vhome .rest{grid-column:1/-1}.vhome h3{font-size:21px}.vhome p{font-size:14px}.vhome>button .shot::after{width:42px;height:42px;background-size:26px}
  .vchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}.vchips::-webkit-scrollbar{display:none}.vhome .vgrid{margin-top:4px}}
 
 /* NFO */
-.days{font:600 22px/1 var(--f);color:var(--blue)}.days small{font:500 12px var(--f);color:var(--ink2);margin-left:4px}
+.days{font:600 22px/1 var(--f);color:var(--pri)}.days small{font:500 12px var(--f);color:var(--ink2);margin-left:4px}
 .st{font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:2px;white-space:nowrap}
-.st.l{background:var(--blue08);color:var(--blue)}.st.o{background:var(--gold20);color:var(--bronze)}.st.a{background:#F1F1F2;color:var(--ink2)}
+.st.l{background:var(--pri08);color:var(--pri)}.st.o{background:var(--acc20);color:var(--acc2)}.st.a{background:var(--trk);color:var(--ink2)}
 
 /* events */
 .ev{display:grid;grid-template-columns:72px 1fr;gap:0 14px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:14px}
-.ev:last-child{border-bottom:0}.ev .d{color:var(--ink2);font-size:13px}.ev .t{font:600 11px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--bronze);display:block;margin-bottom:2px}
+.ev:last-child{border-bottom:0}.ev .d{color:var(--ink2);font-size:13px}.ev .t{font:600 12.5px var(--f);color:var(--acc2);display:block;margin-bottom:2px}
 
 /* heatmap */
 #mtab td.h{text-align:center;font-size:13px;padding:8px 4px;min-width:62px;border-left:2px solid #fff;border-bottom:2px solid #fff}
 #mtab th.h{text-align:center;padding:12px 4px 8px}
-#mtab td:first-child,#mtab th:first-child{padding-left:16px;position:sticky;left:0;background:#fff;z-index:1}
-#mtab td.grp{position:sticky;left:0;background:var(--blue08)}
+#mtab tbody th{padding:8px 12px 8px 16px}#mtab td:first-child,#mtab th:first-child{padding-left:16px;position:sticky;left:0;background:#fff;z-index:1}
+#mtab .grp{position:sticky;left:0;background:var(--pri08)}
 .p1{background:var(--hp1)}.p2{background:var(--hp2)}.p3{background:var(--hp3);color:#fff}.n1{background:var(--hn1)}.n2{background:var(--hn2)}.n3{background:var(--hn3);color:#fff}.z{background:var(--h0)}
 .key{display:flex;align-items:center;gap:2px;font-size:12px;color:var(--ink2)}.key i{width:20px;height:10px;display:inline-block}
 .key span{margin:0 6px}
-@media(max-width:700px){#mtab td:first-child{min-width:150px;max-width:170px;white-space:normal;padding-left:10px}#mtab th:first-child{padding-left:10px}.key{display:none}}
+@media(max-width:700px){#mtab tbody th.nm{min-width:138px;max-width:150px;white-space:normal;padding-left:10px;padding-right:6px}#mtab th:first-child{padding-left:10px}.key{display:none}}
 
-/* drawer */
-.shade{position:fixed;inset:0;background:rgba(27,28,46,.4);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
-.shade.on{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(760px,100%);background:#fff;transform:translateX(100%);transition:transform .25s ease;z-index:21;overflow:auto;-webkit-overflow-scrolling:touch}
-.drawer.on{transform:none}
-.dh{padding:24px 32px 20px;background:var(--blue);color:#fff;position:relative;border-bottom:4px solid var(--gold)}
-.dh .eyebrow{color:var(--gold)}
-.dh h3{font:600 26px/1.2 var(--f);margin:6px 0 6px;padding-right:40px}
-.dh .muted{color:#D6D9EE}
-.x{position:absolute;right:22px;top:18px;background:none;border:0;font:300 32px/1 var(--f);color:#fff;cursor:pointer;padding:4px 8px}
+/* fund window */
+#fund{position:fixed;inset:0 0 0 auto;margin:0;width:min(780px,100%);max-width:none;height:100%;max-height:none;border:0;padding:0;background:#fff;color:var(--ink);overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+#fund::backdrop{background:rgba(12,26,28,.5)}
+.dh{padding:16px 32px 14px;background:var(--pri);color:#fff;position:sticky;top:0;z-index:3;border-bottom:4px solid var(--accl)}
+.dh h2{font:600 24px/1.2 var(--f);margin:0;padding-right:52px;color:#fff}.dh .muted{color:var(--onp);font-size:14px;margin-top:3px;padding-right:52px}
+.dact{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 4px}.dact a,.dact button{font:600 13.5px var(--f);color:var(--pri);background:#fff;border:1px solid var(--pri20);border-radius:3px;padding:8px 12px;cursor:pointer;text-decoration:none}.dact a:hover,.dact button:hover{background:var(--pri08)}.dact .p{background:var(--acc);border-color:var(--acc);color:#fff}.dact .p:hover{background:var(--acc2)}
+.x{position:absolute;right:18px;top:10px;width:44px;height:44px;background:none;border:0;font:300 32px/1 var(--f);color:#fff;cursor:pointer}
 .db{padding:0 32px 32px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--rule)}
 .stats>div{padding:14px 0 14px 14px;border-left:1px solid var(--rule)}.stats>div:first-child{border-left:0;padding-left:0}
-.stats .l{font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink2);font-weight:500}
-.stats .v{font:600 21px/1.2 var(--f);margin-top:4px;color:var(--blue)}
-.ret{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-bottom:1px solid var(--rule)}
-.ret>div{padding:11px 0}.ret .l{font-size:11.5px;letter-spacing:.06em;color:var(--ink2);font-weight:500}.ret .v{font-weight:600;font-size:15px}
-@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div:nth-child(3){border-left:0;padding-left:0}.stats>div:nth-child(n+3){border-top:1px solid var(--rule)}.ret{grid-template-columns:repeat(4,minmax(0,1fr))}.dh,.db{padding-left:18px;padding-right:18px}.dh h3{font-size:22px}}
-.dsec{margin-top:24px}.dsec>b{display:block;font:600 16px var(--f);color:var(--blue);border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:6px}
+.stats .l{font-size:12.5px;color:var(--ink2);font-weight:500}
+.stats .v{font:600 19px/1.25 var(--f);margin-top:4px;color:var(--pri)}
+table.rt{margin-top:14px}table.rt caption{text-align:left;font-size:12.5px;color:var(--ink2);padding-bottom:2px}table.rt th,table.rt td{padding:7px 6px 7px 0;font-size:14px}table.rt thead th{font-size:12.5px}table.rt tbody th{font-weight:500}table.rt .ct *{color:var(--ink2);font-size:12.5px;padding-top:4px;padding-bottom:4px}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div:nth-child(3){border-left:0;padding-left:0}.stats>div:nth-child(n+3){border-top:1px solid var(--rule)}.dh,.db{padding-left:18px;padding-right:18px}.dh{padding-top:12px;padding-bottom:10px}.dh h2{font-size:20px}.x{right:8px;top:6px}}
+.dsec{margin-top:24px}.dsec>h3 .sty,.dsec>h3 .tag{margin-left:8px;vertical-align:2px;white-space:normal}.dsec>h3{font:600 17px var(--f);margin-top:0;color:var(--pri);border-bottom:2px solid var(--pri);padding-bottom:6px;margin-bottom:6px}
 .mbar svg{width:100%;height:170px;display:block}
 dl.facts{display:grid;grid-template-columns:170px minmax(0,1fr);margin:0}
 dl.facts dt,dl.facts dd{padding:10px 0;border-bottom:1px solid var(--rule);margin:0;font-size:14px}
@@ -299,412 +313,399 @@ dl.facts dd{white-space:pre-line}
 @media(max-width:560px){dl.facts{grid-template-columns:minmax(0,1fr)}dl.facts dt{border-bottom:0;padding-bottom:0}}
 .dlinks{margin-top:20px;display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
 
-footer{background:var(--blue);color:#D6D9EE;margin-top:30px;padding:22px 0 calc(34px + env(safe-area-inset-bottom));font-size:13px;border-top:4px solid var(--gold)}
-footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}@media(max-width:800px){footer .wrap{grid-template-columns:1fr;gap:10px}}
-footer b{color:#fff;font-weight:600}
-@media print{.tabs,.actions,.toolbar,.chips{display:none}section{display:block!important}#perfwrap{max-height:none}}
-</style></head><body>
-
+.box{background:var(--acc20);border-radius:3px;padding:10px 14px;font-size:13.5px;margin:10px 0}.box.i{background:var(--pri04)}
+details.fold{font-size:13.5px;color:var(--ink2);margin:6px 0}details.fold summary{cursor:pointer;color:var(--pri);font-weight:500;padding:3px 0}
+footer{background:var(--pri);color:var(--onp);margin-top:34px;padding:24px 0 calc(34px + env(safe-area-inset-bottom));font-size:14px;border-top:4px solid var(--accl)}
+footer p{margin:0 0 12px;max-width:104ch}footer a{color:#fff}footer nav{display:flex;flex-wrap:wrap;gap:2px 22px}footer nav a{line-height:28px;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35)}
+@media print{.tabs,.actions,.toolbar,.chips,.ticker,footer nav,.skip,.dact,.x{display:none!important}section:not(.on){display:none!important}.pwrap{max-height:none;overflow:visible}.dh{position:static}#fund{position:static;width:100%;height:auto;overflow:visible}body:has(#fund[open])>*:not(#fund){display:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+#perf tr.g .grp,#mtab tr.g .grp{background:var(--pri08);font-weight:600;color:var(--pri)}#perf td.muted{white-space:nowrap}.cgrid{align-items:start}
+@media(max-width:700px){#asort>.fld:first-child,#ssort>.fld:first-child,#msort>.fld:first-child{flex:1 1 180px}#slist table.cmp tr{grid-template-columns:repeat(4,minmax(0,1fr))}.scard .mini{display:none}.mast .btn,.mast .btn2{padding:11px 10px}.srcs a,.dlinks a{min-height:28px}.chip{padding:8px 13px}}
+</style>
+<script type="application/ld+json">__LD__</script></head><body>
+<a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Skip to content</a>
 <header class="mast"><div class="wrap">
-  <div><div class="eyebrow">Specialised Investment Funds · India</div>
-  <h1>SIF Daily Tracker</h1>
-  <div class="dateline" id="dateline"></div></div>
-  <div class="actions"><button class="btn2" onclick="dlCsv()">Export CSV</button><button class="btn" onclick="dlXlsx()">Download Excel</button></div>
+  <div><h1>__SITE_NAME__</h1><p class="tagl">__TAGLINE__</p>
+  <div class="dateline" id="dateline">NAVs to <b>__ASOF__</b> · __COUNT__ strategies</div></div>
+  <div class="actions"><button class="btn2 js" type="button" id="csvall">Download CSV</button><a class="btn" id="xl" href="SIF_Tracker_latest.xlsx">Download Excel</a></div>
 </div></header>
-<div class="ticker"><div class="wrap" id="ticker"></div></div>
-<nav class="tabs"><div class="wrap" id="tabs"></div></nav>
+<div id="old" class="banner" role="status" hidden></div>
+<noscript><div class="banner"><div class="wrap"><b>This dashboard needs JavaScript.</b> Without it you can still read <a href="funds/">a page for every fund</a>, or download the <a href="SIF_Tracker_latest.xlsx">Excel workbook</a>.</div></div></noscript>
+<div class="ticker" id="tickbar" hidden><div class="wrap" id="ticker"></div></div>
+<nav class="tabs" aria-label="Sections"><div class="wrap" id="tabs"></div></nav>
 
-<main class="wrap">
-<section id="overview"></section>
+<main class="wrap" id="main" tabindex="-1">
+<section id="t-overview"></section>
 
-<section id="videos">
+<section id="t-videos">
   <div class="sh"><h2>Videos</h2><span class="dek">Each one is under 90 seconds. Tap to play.</span></div>
   <h3 class="cat">Start here</h3><div class="vgrid" id="vstart"></div>
-  <h3 class="cat" id="vth">How each strategy works</h3><div class="vgrid" id="vtools"></div>
+  <h3 class="cat">How each strategy works</h3><div class="vgrid" id="vtools"></div>
   <div class="sh" style="margin-top:38px"><h2>Fund by fund</h2><span class="dek">How each SIF runs, how it compares with its peers, and what to watch</span></div>
-  <div class="chips" id="vcats"></div>
+  <div class="chips" id="vcats" role="group" aria-label="Category"></div>
   <div class="toolbar"><div class="fld" style="flex:1;max-width:420px"><label for="vq">Find a fund</label><input id="vq" type="search" placeholder="Fund or AMC"></div></div>
   <div id="vlist"></div>
-  <p class="muted small" style="margin-top:22px"><b>For learning only. Not investment advice.</b> When a video says a fund "keeps" a range, that is what it held at past month-ends. It is not a limit, and it will change with the market. The fund house's own range is shown before it in each fund video, and on the Allocation tab. Fund figures are from portfolios dated 30 November 2026 (Titanium Asset Allocator: 31 October 2026). Funds that started in December 2026 have no portfolio yet, so their videos show the plan in their NFO papers. The voice is computer generated.</p>
+  <p class="muted small" style="margin-top:22px"><b>For learning only. Not investment advice.</b> The videos were made in December 2026 from portfolios dated 30 November 2026 (Titanium Asset Allocator: 31 October 2026) and are not updated daily. Funds that started in December 2026 had no portfolio then, so their videos show the plan in their offer papers. When a video says a fund “keeps” a range, that is what it held at past month-ends. It is not a limit, and it will change with the market. The voice is computer generated.</p>
 </section>
 
-<section id="allocation">
+<section id="t-allocation">
   <div class="sh"><h2>Strategic allocation</h2><span class="dek">% of the fund</span></div>
-  <p class="intro">Two different things for every fund. First, the range its fund house allows, from the offer document, and how it plans to use it, from its NFO presentation or factsheet. Then, what the fund has actually held at past month-ends. The second is history, not a rule: as markets change, a fund can move anywhere inside the first.</p>
-  <div class="legend" style="margin-top:10px"><span><i style="background:var(--blue50)"></i>AMC's own range</span><span><i style="background:var(--blue)"></i>Held so far</span><span><i class="now"></i>Latest portfolio</span></div>
-  <div class="chips" id="acats"></div>
+  <p class="intro">Each fund shows two different things. First, the range its fund house allows, from the offer document, and how it plans to use it. Then, what the fund has actually held at past month-ends. The second is history, not a rule: a fund can move anywhere inside the first.</p>
+  <div class="legend" style="margin-top:10px"><span><i style="background:var(--pri50)"></i>Fund house's own range</span><span><i style="background:var(--pri)"></i>Held so far</span><span><i class="now"></i>Latest portfolio</span></div>
+  <div class="chips" id="acats" role="group" aria-label="Category"></div>
   <div class="toolbar" id="asort"></div>
   <div id="alist"></div>
 </section>
 
-<section id="strategy">
-  <div class="sh"><h2>Strategy and what sets each fund apart</h2><span class="dek">From AMC presentations, factsheets and scheme documents</span></div>
-  <p class="intro">Funds in the same SEBI category can post very different returns because they take very different amounts of market risk and earn returns in different ways. Each category opens with the main reasons, then a side-by-side comparison, then a profile of every fund.</p>
-  <div class="chips" id="scats"></div>
+<section id="t-strategy">
+  <div class="sh"><h2>Strategy and what sets each fund apart</h2><span class="dek">Summaries of fund house presentations, factsheets and scheme documents</span></div>
+  <p class="intro">Funds in the same SEBI category can post very different returns, because they take different amounts of market risk and earn returns in different ways. Each category opens with the main reasons, then a side-by-side comparison, then a profile of every fund.</p>
+  <div class="chips" id="scats" role="group" aria-label="Category"></div>
   <div class="toolbar" id="ssort"></div>
   <div id="slist"></div>
 </section>
 
-<section id="holdings">
-  <div class="sh"><h2>Portfolios and top holdings</h2><span class="dek" id="hdek">Latest monthly portfolio disclosed by each AMC</span></div>
-  <p class="intro">Search any stock to see which SIFs hold it and how much. Below are the stocks held by the most SIFs, then each fund split by strategy: long (unhedged) equity, hedged equity and arbitrage, equity with options against it (covered calls or synthetic arbitrage), fixed income, cash, REITs and InvITs, and short positions. Tap a fund for its full portfolio. Negative weights are short positions.</p>
+<section id="t-holdings">
+  <div class="sh"><h2>Portfolios and top holdings</h2><span class="dek" id="hdek">Latest month-end portfolio from each fund house</span></div>
+  <p class="intro">Search any stock to see which SIFs hold it and how much. Below are the stocks held by the most SIFs, then each fund split by strategy. Open a fund for its full portfolio. Negative weights are short positions.</p>
   <div class="toolbar"><div class="fld" style="flex:1;max-width:420px"><label for="hq">Find a stock</label><input id="hq" type="search" placeholder="e.g. HDFC Bank, Bharti Airtel, Coforge"></div></div>
-  <div id="hres"></div>
+  <div id="hres" aria-live="polite"></div>
   <h3 class="cat">Most widely held stocks <span>long positions in equity, latest portfolios</span></h3>
   <div class="cmpw"><table class="cmp hw" id="hwide"></table></div>
-  <div class="chips" id="hcats" style="margin-top:22px"></div>
+  <div class="chips" id="hcats" style="margin-top:22px" role="group" aria-label="Category"></div>
   <div id="hlist"></div>
-  <p class="muted small" id="hnote"></p>
+  <div class="muted small" id="hnote"></div>
 </section>
 
-<section id="performance">
-  <div class="sh"><h2>Fund performance</h2><span class="dek">Regular plan, growth option. Returns under one year are absolute. Tap a fund for its factsheet.</span></div>
-  <div class="chips" id="pcats"></div>
+<section id="t-performance">
+  <div class="sh"><h2>Fund performance</h2><span class="dek">Regular plan, Growth option. Returns are not annualised, except CAGR.</span></div>
+  <div class="chips" id="pcats" role="group" aria-label="Category"></div>
   <div class="toolbar">
     <div class="fld"><label for="q">Search</label><input id="q" type="search" placeholder="Fund or AMC"></div>
-    <div class="fld"><label for="famc">AMC</label><select id="famc"><option value="">All AMCs</option></select></div>
-    <div class="sortg" id="psort"></div>
+    <div class="fld"><label for="famc">Fund house</label><select id="famc"><option value="">All</option></select></div>
     <div class="fld"><label for="fstr">Structure</label><select id="fstr"><option value="">All</option><option>Open-ended</option><option>Interval</option></select></div>
+    <div class="sortg" id="psort"></div>
     <label class="chk"><input type="checkbox" id="fnew"> New funds only</label>
-    <span class="count" id="cnt"></span>
+    <span class="count" id="cnt" aria-live="polite"></span>
   </div>
-  <div id="perfwrap"><table id="perf" class="stk"></table></div>
+  <div class="pwrap" tabindex="0" role="region" aria-label="Fund performance table"><table id="perf" class="stk"></table></div>
+  <p class="muted small" style="margin-top:10px">Past performance does not show future results. Volatility and maximum drawdown use daily NAVs since the first one. <button class="lnk" type="button" id="csvview">Download this list as CSV</button></p>
 </section>
 
-<section id="monthly">
+<section id="t-monthly">
   <div class="sh"><h2>Calendar-month returns</h2>
-  <div class="key"><span>Below −3%</span><i class="n3"></i><i class="n2"></i><i class="n1"></i><i class="z"></i><i class="p1"></i><i class="p2"></i><i class="p3"></i><span>Above +3%</span></div></div>
-  <p class="dek" style="margin:8px 0 14px">Month-end to month-end. The launch month is measured from the issue price; the current month is month-to-date. Scroll sideways for earlier months.</p>
+  <div class="key" aria-hidden="true"><span>Below −3%</span><i class="n3"></i><i class="n2"></i><i class="n1"></i><i class="z"></i><i class="p1"></i><i class="p2"></i><i class="p3"></i><span>Above +3%</span></div></div>
+  <p class="dek" style="margin:8px 0 14px">Month-end to month-end, newest first. The first month is measured from the issue price; the current month is month to date.</p>
   <div class="toolbar" id="msort" style="padding-top:0"></div>
-  <div class="tw" style="border:1px solid var(--rule)"><table id="mtab"></table></div>
+  <div class="tw" style="border:1px solid var(--rule)" tabindex="0" role="region" aria-label="Monthly returns table"><table id="mtab"></table></div>
 </section>
 
-<section id="nfo"></section>
+<section id="t-nfo"></section>
 </main>
 
-<footer><div class="wrap">
-  <div><b>Data.</b> NAVs and returns from AMFI. Allocation ranges are read from month-end portfolios and checked against AMC material. Regular plan, Growth option. Refreshed every morning at 08:30 IST.</div>
-</div></footer>
+<footer><div class="wrap"><p>__FOOT__</p><nav aria-label="About this site">__FOOTNAV__</nav></div></footer>
 
-<dialog id="vp" aria-label="Video player"><button class="cl" type="button" aria-label="Close video">×</button><video controls playsinline preload="metadata"></video><div class="vpb"><div><b></b><div class="l"></div></div><div class="vpa"></div></div></dialog>
-<div class="shade" id="shade" onclick="closeD()"></div>
-<aside class="drawer" id="drawer" aria-label="Fund factsheet"></aside>
+<dialog id="fund" aria-labelledby="fname"></dialog>
+<dialog id="vp" aria-label="Video player"><button class="cl" type="button" aria-label="Close video">×</button><video controls playsinline preload="metadata"></video><div class="er" role="alert"></div><div class="vpb"><div><b></b><div class="l"></div></div><div class="vpa"></div></div></dialog>
 
 <script>
-const D=__DATA__;const XLSX_B64="__XLSX__";const XNAME="__XLSXNAME__";
-const $=s=>document.querySelector(s);
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const sgn=v=>v>0?"up":v<0?"dn":"";
-const pc=(v,d=2)=>v==null?'<span class="na">–</span>':`<span class="${sgn(v)}">${v>0?"+":v<0?"−":""}${Math.abs(v*100).toFixed(d)}%</span>`;
-const pcT=(v,d=2)=>v==null?"–":(v>0?"+":v<0?"−":"")+Math.abs(v*100).toFixed(d)+"%";
+const D=__DATA__;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const href=u=>/^https?:\/\//i.test(u||"")?esc(u):"";            /* only web links */
+const ext=(u,t)=>href(u)?`<a href="${href(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const txt=(v,d)=>{const s=Math.abs(v*100).toFixed(d);return{z:+s===0,s}};
+const pcT=(v,d=2)=>{if(v==null)return"–";const t=txt(v,d);return(t.z?"":v>0?"+":"−")+t.s+"%"};
+const pc=(v,d=2)=>v==null?'<span class="na">–</span>':`<span class="${txt(v,d).z?"":v>0?"up":"dn"}">${pcT(v,d)}</span>`;
 const pp=(v,d=2)=>v==null?'<span class="na">–</span>':(v*100).toFixed(d)+"%";
 const num=(v,d=0)=>v==null?'<span class="na">–</span>':Number(v).toLocaleString("en-IN",{minimumFractionDigits:d,maximumFractionDigits:d});
-const fdt=(s,y=true)=>{if(!s)return"–";const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleDateString("en-GB",y?{day:"2-digit",month:"short",year:"numeric"}:{day:"2-digit",month:"short"})};
-const F=D.funds;
+/* dates are plain calendar dates: never shifted by the reader's time zone */
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fdt=(s,y=true)=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||"");return m?`${+m[3]} ${MON[m[2]-1]}${y?" "+m[1]:""}`:esc(s||"–")};
+const isoD=s=>{if(/^\d{4}-/.test(s||""))return s.slice(0,10);const m=/^(\d{1,2}) ([A-Z][a-z]{2})[a-z]* (\d{4})$/.exec(s||"");return m?`${m[3]}-${String(MON.indexOf(m[2])+1).padStart(2,"0")}-${m[1].padStart(2,"0")}`:""};
+const TODAY=new Date(Date.now()+198e5).toISOString().slice(0,10);  /* India time */
+const daysTo=s=>Math.round((Date.parse(s)-Date.parse(TODAY))/864e5);
+const F=D.funds,IDX=D.show_index&&D.benchmarks.length>0;
 const short=c=>(c||"").replace(/ Long-Short Fund$/,"").replace(/ Fund$/,"");
-const CATS=D.categories.slice();
-const sq=s=>s.toLowerCase().replace(/[^a-z0-9]/g,""),fMatch=(f,q)=>{q=sq(q||"");return!q||sq(f.name+" "+f.amc).includes(q)||sq(f.brand.replace(/ ?SIF$/i,"")+"SIF").includes(q)||sq(f.brand+short(f.category)).includes(q)};
-const BASIS={kept:"Held so far",first:"First portfolio",plan:"New: plan only",strategy:"AMC strategy split",scheme:"Scheme limits",category:"SEBI category limits"};
-const byCat=(rows,cats)=>{const order=cats||[...CATS,...new Set(rows.map(r=>r.category).filter(c=>!CATS.includes(c)))];return order.map(c=>[c,rows.filter(r=>r.category===c)]).filter(g=>g[1].length)};
+const CATS=D.categories.slice(),n_=(n,w)=>`${n} ${w}${n===1?"":"s"}`;
+/* a search word has to start where a word starts, so "isif" does not find "Diviniti SIF" */
+const words=s=>s.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+const fMatch=(f,q)=>{const w=words(f.brand+" sif "+f.name+" "+f.amc),j=w.map((_,i)=>w.slice(i).join(""));return q.toLowerCase().split(/\s+/).map(t=>t.replace(/[^a-z0-9]/g,"")).filter(Boolean).every(t=>j.some(x=>x.startsWith(t)))};
+const byCat=rows=>[...CATS,...new Set(rows.map(r=>r.category).filter(c=>!CATS.includes(c)))].map(c=>[c,rows.filter(r=>r.category===c)]).filter(g=>g[1].length);
+const catH=(c,g,w="fund")=>`<h3 class="cat">${esc(short(c))} <span>${n_(g.length,w)}</span></h3>`;
 const aumOf=g=>g.reduce((s,f)=>s+(f.aum_cr||0),0);
 const AM=D.amfi,FR=D.fresh||{},catAum=(c,g)=>AM&&AM.categories[c]?{v:AM.categories[c].aum,d:fdt(AM.asof,false)}:{v:aumOf(g),d:""};
-const isoD=s=>{const d=new Date(s);return isNaN(d)?"":new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)},late=s=>!!s&&isoD(s)<FR.month_end;
-const aumCell=f=>f.aum_cr==null?`<span class="na" title="No month-end AUM published yet">–</span>`:num(f.aum_cr)+(late(f.aum_date)?`<small class="old">${esc(f.aum_date.replace(/ 20\d\d$/,""))}</small>`:"");
+const late=s=>!!s&&isoD(s)<FR.month_end;
+const aumCell=f=>f.aum_cr==null?'<span class="na" title="No month-end AUM published yet">–</span>':num(f.aum_cr)+(late(f.aum_date)?`<small class="old">${esc(f.aum_date.replace(/ 20\d\d$/,""))}</small>`:"");
+const FL=(f,t)=>`<a class="fl" href="#fund=${f.slug}">${esc(t||f.brand)}</a>`;
+const flags=f=>(f.is_new?'<span class="new">New</span>':"")+(f.stale?` <span class="flag">NAV of ${fdt(f.nav_date)}</span>`:"");
+const nameCell=(f,cls="",t)=>`<th scope="row" class="nm ${cls}"><div class="fn">${FL(f,t)}${flags(f)}</div><div class="am">${esc(f.amc)}</div></th>`;
+const ths=a=>`<thead><tr>${a.map(([l,r,t])=>`<th scope="col"${r?' class="r"':""}${t?` title="${esc(t)}"`:""}>${l}</th>`).join("")}</tr></thead>`;
+const TIP={beta:"Estimate: how much the fund's NAV has moved for each 1% move in the NIFTY 500 over the last 3 months",net:"Shares held, less hedges and shorts, from a month-end portfolio",dd:"Largest fall in NAV from an earlier high",vol:"How much the NAV swings from day to day, as a yearly figure",ter:"Total expense ratio: the yearly cost, already taken out of the NAV",aum:"Assets under management, in ₹ crore",risk:"SEBI's scale: Level 1 is the lowest risk, Level 5 the highest"};
+const tip=(k,t)=>`<abbr title="${TIP[k]}">${t}</abbr>`;
+const PH=matchMedia("(max-width:700px)"),fold=(l,h)=>`<details class="more"${PH.matches?"":" open"}><summary>${l}</summary>${h}</details>`;
+PH.addEventListener("change",()=>$$("details.more").forEach(d=>d.open=!PH.matches));
 
-$("#dateline").innerHTML=`Data as of <b>${esc(D.asof)}</b> &nbsp;·&nbsp; Updated ${esc(D.generated)} IST &nbsp;·&nbsp; ${F.length} strategies from ${new Set(F.map(f=>f.amc)).size} AMCs`;
-$("#ticker").innerHTML=D.benchmarks.map(b=>`<div class="tk"><span class="n" title="to ${fdt(b.date)}">${esc(b.label)} <span class="m">${fdt(b.date,false)}</span></span>${pc(b.r1d)}<span class="m">1D</span>${pc(b.r1m)}<span class="m">1M</span>${pc(b.r3m)}<span class="m">3M</span></div>`).join("")+
- `<div class="tk"><span class="n">Open NFOs</span><b>${D.live.length}</b></div>`;
+$("#dateline").innerHTML=`NAVs to <b>${esc(D.asof)}</b> · Updated ${esc(D.generated)} IST · ${F.length} strategies from ${new Set(F.map(f=>f.amc)).size} fund houses`;
+if(IDX){$("#tickbar").hidden=false;$("#ticker").innerHTML=`<div class="tk nt">Price indices, ${fdt(D.benchmarks[0].date)}<br>Dividends not included</div>`+D.benchmarks.map(b=>`<div class="tk"><span class="n">${esc(b.label)}</span>${pc(b.r1d)}<span class="m">1D</span>${pc(b.r1m)}<span class="m">1M</span>${pc(b.r3m)}<span class="m">3M</span></div>`).join("")}
+(()=>{let n=0;for(let t=Date.parse(D.asof_iso)+864e5;t<=Date.parse(TODAY);t+=864e5){const d=new Date(t).getUTCDay();if(d&&d<6)n++}
+ if(n>3){$("#old").hidden=false;$("#old").innerHTML=`<div class="wrap"><b>This data is old.</b> The latest NAVs here are from ${esc(D.asof)}. The daily update may have stopped, so check AMFI or the fund house for current figures.</div>`}})();
 
-const TABS=[["overview","Overview"],["videos","Videos"],["allocation","Allocation"],["strategy","Strategy"],["holdings","Portfolios"],["performance","Performance"],["monthly","Monthly returns"],["nfo","NFOs & pipeline"]];
-$("#tabs").innerHTML=TABS.map(([id,l],i)=>`<button data-t="${id}" class="${i?"":"on"}">${l}</button>`).join("");
-let tab="";function show(id,first){tab=id;document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===id));document.querySelectorAll("main section").forEach(s=>s.classList.toggle("on",s.id===id));if(history.replaceState&&!first)history.replaceState(null,"","#"+id);const top=$(".ticker").offsetTop+$(".ticker").offsetHeight;if(window.scrollY>top)window.scrollTo({top})}
-document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>show(b.dataset.t));
-const tabOf=h=>TABS.some(t=>"#"+t[0]===h)?h.slice(1):/^#v=/.test(h)?"videos":"";
-show(tabOf(location.hash)||"overview",1);
+/* ---------- tabs, Back button and links: #allocation, #fund=<slug>, #v=<video> ---------- */
+const TABS=[["overview","Overview"],["videos","Videos"],["allocation","Allocation"],["strategy","Strategy"],["holdings","Portfolios"],["performance","Performance"],["monthly","Monthly returns"],["nfo","NFOs & pipeline"]].filter(t=>t[0]!=="videos"||(D.videos||[]).length);
+$("#tabs").innerHTML=TABS.map(([id,l])=>`<a href="#${id}">${l}</a>`).join("");
+const TITLE=document.title,NAME=$("h1").textContent,R={},done={},fd=$("#fund"),vp=$("#vp"),vid=vp.querySelector("video");
+let tab="";
+function show(id){const was=tab;tab=id;if(!done[id]){done[id]=1;R[id]()}
+ $$("#tabs a").forEach(a=>{const on=a.hash==="#"+id;on?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current");if(on){const w=$("#tabs");w.scrollLeft=a.offsetLeft-w.offsetLeft-(w.clientWidth-a.offsetWidth)/2}});
+ $$("main>section").forEach(s=>s.classList.toggle("on",s.id==="t-"+id));
+ if(was&&was!==id){const top=$(".tabs").offsetTop,y=$("main").offsetTop-$(".tabs").offsetHeight;if(scrollY>y)scrollTo(0,Math.max(y,0))}
+ cues()}
+function go(hash,swap){const d=(history.state||{}).d||0;history[swap?"replaceState":"pushState"]({d:swap?d:d+1},"",hash);route()}
+function route(){let h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+ const [k,v]=h.split("="),f=k==="fund"&&F.find(x=>x.slug===v),isV=k==="v"&&v;
+ if(!isV&&vp.open)vp.close();
+ if(!f&&!isV&&fd.open)fd.close();
+ if(f){if(!tab)show("overview");openFund(f);document.title=f.name+" · "+NAME}
+ else if(isV){if(!tab)show(TABS.some(t=>t[0]==="videos")?"videos":"overview");playV(v)}
+ else{show(TABS.some(t=>t[0]===k)?k:"overview");document.title=tab==="overview"?TITLE:TABS.find(t=>t[0]===tab)[1]+" · "+NAME}
+ document.body.style.overflow=fd.open||vp.open?"hidden":""}
+/* closing a window goes back one step, or to the tab behind it when the page was opened on that link */
+const leave=k=>{if(!location.hash.startsWith("#"+k+"="))return;if((history.state||{}).d>0)history.back();else{history.replaceState(null,"","#"+(k==="v"&&fd.open?"fund="+fd.dataset.f:tab));route()}};
+fd.addEventListener("close",()=>leave("fund"));
+vp.addEventListener("close",()=>{vid.pause();vid.removeAttribute("src");vid.load();leave("v")});
+[fd,vp].forEach(d=>d.addEventListener("click",e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}));
+addEventListener("popstate",route);
+document.addEventListener("click",e=>{
+ const a=e.target.closest("a[href^='#']");
+ if(a){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button||a.classList.contains("skip"))return;e.preventDefault();if(a.hash!==location.hash)go(a.hash);return}
+ const c=e.target.closest("[data-copy]");if(c){navigator.clipboard.writeText(c.dataset.copy).then(()=>{c.textContent="Link copied"},()=>{prompt("Copy this link",c.dataset.copy)});return}
+ const v=e.target.closest("[data-v]");if(v){go("#v="+v.dataset.v,vp.open);return}
+ const r=e.target.closest("tr[data-f]");if(r&&!e.target.closest("a,button,abbr")&&!String(getSelection()))go("#fund="+r.dataset.f)});
 
 /* ---------- videos ---------- */
 /* a copy opened from an email or a phone has no videos beside it, so it plays them from the site */
-const SITE="https://abhikr0651.github.io/sif-tracker/",VB=/^https?:$/.test(location.protocol)?"videos/":SITE+"videos/";
+const VB=/^https?:$/.test(location.protocol)?"videos/":D.site+"videos/";
 const V=D.videos||[],vOf=id=>V.find(v=>v.id===id),vT=s=>s<60?s+" sec":Math.floor(s/60)+" min"+(s%60?" "+s%60+" sec":"");
 const vShot=(id,c)=>`<span class="shot ${c||""}"><img loading="lazy" alt="" src="${VB}posters/${id}.jpg"></span>`;
 const vCard=(v,sub)=>`<button class="vc" type="button" data-v="${v.id}">${vShot(v.id,"s")}<span class="x1"><b>${esc(v.title)}</b>${sub?`<span>${esc(sub)}</span>`:""}<span>${esc(v.line)}</span>${v.used_by?`<span>Used by ${esc(v.used_by==="Every SIF"?"every SIF":v.used_by)}</span>`:""}<span class="tm">${vT(v.secs)}</span></span></button>`;
-const vLink=slug=>vOf(slug)?`<button class="vlink" type="button" data-v="${slug}">Video</button>`:"";
-const vNext=id=>{const v=vOf(id),f=F.find(x=>x.slug===id),L=v.kind==="fund"?F.filter(x=>f&&x.category===f.category&&vOf(x.slug)).map(x=>vOf(x.slug)):V.filter(x=>x.kind!=="fund");return L[L.indexOf(v)+1]};
-const vp=$("#vp"),vid=vp.querySelector("video");
-function playV(id){const v=vOf(id);if(!v)return;const f=F.find(x=>x.slug===id),n=vNext(id);
+const vLink=f=>vOf(f.slug)?`<button class="vlink" type="button" data-v="${f.slug}" aria-label="Play the ${esc(f.name)} video">Video</button>`:"";
+const vNext=v=>{const f=F.find(x=>x.slug===v.id),L=v.kind==="fund"?F.filter(x=>f&&x.category===f.category&&vOf(x.slug)).map(x=>vOf(x.slug)):V.filter(x=>x.kind!=="fund");return L[L.indexOf(v)+1]};
+vid.addEventListener("error",()=>{if(vid.getAttribute("src")){vp.querySelector(".er").textContent="This video could not be loaded. Check your connection and try again.";vp.classList.add("bad")}});
+function playV(id){const v=vOf(id),f=F.find(x=>x.slug===id);vp.classList.toggle("bad",!v);
+ vp.querySelector("b").textContent=v?v.title:"Video not found";vp.querySelector(".l").textContent=v?v.line:"";
+ if(!v){vp.querySelector(".er").textContent="This link does not match any video on the site. It may have been replaced.";vp.querySelector(".vpa").innerHTML=`<a class="nx" href="#videos">See all videos</a>`;if(!vp.open)vp.showModal();return}
+ const n=vNext(v);document.title=v.title+" · "+NAME;
  vid.poster=VB+"posters/"+id+".jpg";vid.src=VB+id+".mp4";vid.setAttribute("aria-label",v.title);
- vp.querySelector("b").textContent=v.title;vp.querySelector(".l").textContent=v.line;
- vp.querySelector(".vpa").innerHTML=(n?`<button type="button" class="nx" data-v="${n.id}">Next: ${esc(n.title)}</button>`:"")+(f&&!$("#drawer").classList.contains("on")?`<button type="button" data-d="${id}">Fund details</button>`:"")+(navigator.clipboard?`<button type="button" data-c="${id}">Copy link</button>`:"");
- if(!vp.open)vp.showModal();document.body.style.overflow="hidden";if(history.replaceState)history.replaceState(null,"","#v="+id);
- const p=vid.play();if(p)p.catch(()=>{})}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-v],[data-d],[data-c]");if(!b||b.closest(".chips"))return;
- if(b.dataset.d){vp.close();openD(b.dataset.d)}else if(b.dataset.c)navigator.clipboard.writeText(SITE+"#v="+b.dataset.c).then(()=>{b.textContent="Link copied"},()=>{});else playV(b.dataset.v)});
-vp.querySelector(".cl").onclick=()=>vp.close();vp.addEventListener("click",e=>{if(e.target===vp)vp.close()});
-vp.addEventListener("close",()=>{vid.pause();vid.removeAttribute("src");vid.load();if(!$("#drawer").classList.contains("on"))document.body.style.overflow="";if(history.replaceState&&/^#v=/.test(location.hash))history.replaceState(null,"","#"+tab)});
-addEventListener("hashchange",()=>{const h=location.hash,t=tabOf(h);if(/^#v=/.test(h)){if(tab!=="videos")show("videos",1);playV(h.slice(3))}else{if(vp.open)vp.close();if(t&&t!==tab)show(t)}});
-addEventListener("load",()=>{if(/^#v=/.test(location.hash))playV(location.hash.slice(3))});
-const chips=(el,cur,on)=>{const draw=()=>{el.innerHTML=[["","All categories"],...CATS.map(c=>[c,short(c)])].map(([v,l])=>`<button class="chip ${v===cur?"on":""}" data-v="${esc(v)}">${esc(l)}</button>`).join("");
- el.querySelectorAll("button").forEach(b=>b.onclick=()=>{cur=b.dataset.v;draw();on(cur)})};draw()};
+ vp.querySelector(".vpa").innerHTML=(n?`<button type="button" class="nx" data-v="${n.id}">Next: ${esc(n.title)}</button>`:"")+(f&&!fd.open?`<a href="#fund=${id}">Fund details</a>`:"")+(navigator.clipboard?`<button type="button" data-copy="${esc(D.site+"#v="+id)}">Copy link</button>`:"");
+ if(!vp.open)vp.showModal();const p=vid.play();if(p)p.catch(()=>{})}
+vp.querySelector(".cl").onclick=()=>vp.close();
+const chips=(el,on)=>{let cur="";el.innerHTML=[["","All categories"],...CATS.map(c=>[c,short(c)])].map(([v,l])=>`<button class="chip" type="button" aria-pressed="${v===""}" data-c="${esc(v)}">${esc(l)}</button>`).join("");
+ el.onclick=e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;el.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));on(cur)}};
+R.videos=()=>{let cat="";const draw=()=>{$("#vlist").innerHTML=byCat(F.filter(f=>vOf(f.slug)&&(!cat||f.category===cat)&&fMatch(f,$("#vq").value))).map(([c,g])=>catH(c,g,"video")+`<div class="vgrid">${g.map(f=>vCard(vOf(f.slug),f.amc)).join("")}</div>`).join("")||'<p class="muted">No fund matches.</p>'};
+ $("#vstart").innerHTML=V.filter(v=>v.kind==="start").map(v=>vCard(v)).join("");$("#vtools").innerHTML=V.filter(v=>v.kind==="tool").map(v=>vCard(v)).join("");
+ chips($("#vcats"),v=>{cat=v;draw()});$("#vq").oninput=draw;draw()};
 
 /* ---------- overview ---------- */
-function freshNote(){if(!FR.month_end)return"";const d=fdt(FR.month_end);
- return`Month-end data: AUM for ${FR.aum} of ${FR.due} funds and portfolios for ${FR.ports} of ${FR.due} are at ${d}.${(FR.late||[]).length?` Not yet available for ${d}: ${FR.late.map(n=>esc(short(n))).join(", ")}.`:""}${AM?" Industry and category AUM are AMFI's month-end totals, so they include funds whose own figure is not out yet.":""}`}
-(function(){
- const nw=F.filter(f=>f.is_new);
- const soon=D.live.slice().sort((a,b)=>parseInt(a.days_left)-parseInt(b.days_left))[0];
+function freshNote(){if(!FR.month_end)return"";const d=fdt(FR.month_end),l=FR.late||[];
+ return`<p class="muted small">Month-end data: AUM for ${FR.aum} of ${FR.due} funds and portfolios for ${FR.ports} of ${FR.due} are at ${d}.${AM?" Industry and category AUM are AMFI's month-end totals, so they include funds whose own figure is not out yet.":""}</p>${l.length?`<details class="fold"><summary>${n_(l.length,"fund")} with an older or missing figure</summary>${l.map(n=>esc(short(n))).join(", ")}.</details>`:""}`}
+R.overview=()=>{const nw=F.filter(f=>f.is_new),N=nfos(),soon=N.live.slice().sort((a,b)=>a.close_date<b.close_date?-1:1)[0],next=N.upcoming[0],wait=D.filings.filter(x=>x.status==="Awaiting NFO").length;
  const figs=[["Live strategies",F.length,`${CATS.length} SEBI categories`],
-  ["AMCs",new Set(F.map(f=>f.amc)).size,"with a live SIF"],
+  ["Fund houses",new Set(F.map(f=>f.amc)).size,"with a live SIF"],
   ["Industry AUM","₹"+num(AM?AM.total:aumOf(F))+"<small>Cr</small>",AM?`AMFI, ${fdt(AM.asof)} · ${AM.n} strategies`:"sum of latest disclosures"],
-  ["Open NFOs",D.live.length,soon?`next close ${esc(soon.close_date.replace(/, \d{4}$/,""))}`:"none open"],
-  ["Filed with SEBI",D.filings.filter(x=>x.status==="Awaiting NFO").length,`awaiting NFO${(D.closed||[]).length?` · ${D.closed.length} more closed, not yet launched`:""}`],
-  ["New funds",nw.length,"launched in last 30 days"]];
- let h=`<div class="figs">${figs.map(([l,v,s])=>`<div class="fig"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("")}</div>`;
-
+  ["Open NFOs",N.live.length,soon?`next closes ${fdt(soon.close_date,false)}`:next?`next opens ${fdt(next.open_date,false)}`:"none announced"],
+  ["Filed with SEBI",wait,"awaiting NFO dates"],
+  ["New funds",nw.length,"first NAV in the last 30 days"]];
+ let h=`<h2 class="vh">Overview</h2><div class="figs">${figs.map(([l,v,s])=>`<div class="fig"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("")}</div>`;
  const v0=vOf("home"),vs=V.filter(v=>v.kind==="start"&&v!==v0),vt=V.filter(v=>v.kind==="tool");
- if(v0)h+=`<div class="sec"><div class="sh"><h2>New to SIFs? Watch this first</h2><a href="#videos" onclick="show('videos');return false" class="dek">All ${V.length} videos</a></div>
+ if(v0)h+=`<div class="sec"><div class="sh"><h2>New to SIFs? Watch this first</h2><a href="#videos" class="dek">All ${V.length} videos</a></div>
  <div class="vhome"><button type="button" data-v="home" aria-label="Play: ${esc(v0.title)}">${vShot("home")}</button><div><h3>${esc(v0.title)}</h3><p>${esc(v0.line)}</p><button class="btn" type="button" data-v="home">Play · ${vT(v0.secs)}</button></div>
  <div class="rest"><div class="vgrid">${vs.map(v=>vCard(v)).join("")}</div>${vt.length?`<div class="vlab">How each strategy works</div><div class="vchips">${vt.map(v=>`<button type="button" data-v="${v.id}">${esc(v.title)}</button>`).join("")}</div>`:""}</div></div></div>`;
-
- const avg=(g,k)=>{const x=g.filter(f=>f[k]!=null);return x.length?x.reduce((s,f)=>s+f[k],0)/x.length:null};
- h+=`<div class="sh"><h2>By category</h2><span class="dek">Category averages use funds with data for each period</span></div><div class="cgrid">`+byCat(F).map(([c,g])=>`<div class="ccard"><div class="hd"><b>${esc(short(c))}</b><div class="muted">${g.length} fund${g.length>1?"s":""} · ₹${num(catAum(c,g).v)} Cr AUM${catAum(c,g).d?` (AMFI, ${catAum(c,g).d})`:""}</div></div>
-  <div class="avgs">${[["Avg 1M","r1m"],["Avg 3M","r3m"],["Avg 6M","r6m"]].map(([l,k])=>`<div><div class="l">${l}</div><div class="v">${pc(avg(g,k))}</div></div>`).join("")}</div>
-  <table><thead><tr><th>Fund</th><th class="r">1M</th><th class="r">3M</th><th class="r">AUM ₹ Cr</th></tr></thead><tbody>${g.map(f=>`<tr class="rw" onclick="openD('${f.slug}')"><td class="wrapc"><div class="fn">${esc(f.brand)}${f.is_new?'<span class="new">NEW</span>':""}</div><div class="am">${esc(f.amc)}</div></td><td class="r">${pc(f.r1m)}</td><td class="r">${pc(f.r3m)}</td><td class="r">${aumCell(f)}</td></tr>`).join("")}</tbody></table></div>`).join("")+`</div><p class="muted small">${freshNote()}</p>`;
-
- const nfo=D.live.length?`<table class="stk"><tbody>${byCat(D.live).map(([c,g])=>`<tr class="g"><td class="grp" colspan="2">${esc(short(c))}</td></tr>`+g.map(n=>`<tr><td class="wrapc full"><div class="fn">${esc(n.name)}</div><div class="am">${esc(n.amc)} · closes ${esc(n.close_date)}</div></td><td class="r" data-l="Remaining"><span class="days">${parseInt(n.days_left)||"–"}<small>days</small></span></td></tr>`).join("")).join("")}</tbody></table>`:`<p class="muted">No NFO is open today.</p>`;
- const ev=D.events.length?D.events.map(e=>`<div class="ev"><div class="d">${fdt(e.date,false)}</div><div><span class="t">${esc(e.type)}</span>${esc(e.detail.replace(/\b(20\d\d-\d\d-\d\d)\b/g,x=>fdt(x)))}</div></div>`).join(""):`<p class="muted">New launches, NFOs and SEBI filings are logged here as they appear.</p>`;
- const bm=`<table class="stk"><thead><tr><th>Index</th><th class="r">1D</th><th class="r">1W</th><th class="r">1M</th><th class="r">3M</th><th class="r">6M</th></tr></thead><tbody>${D.benchmarks.map(b=>`<tr><td class="full"><div class="fn">${esc(b.label)}</div><div class="am">to ${fdt(b.date)}</div></td>${[["1D","r1d"],["1W","r1w"],["1M","r1m"],["3M","r3m"],["6M","r6m"]].map(([l,k])=>`<td class="r ${k==="r1d"||k==="r1w"?"dx":""}" data-l="${l}">${pc(b[k])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
- h+=`<div class="cols"><div><div class="sec"><div class="sh"><h2>Open for subscription</h2><a href="#nfo" onclick="show('nfo');return false" class="dek">Full pipeline</a></div>${nfo}</div>
- <div class="sec"><div class="sh"><h2>Benchmarks</h2><span class="dek">For context against SIF returns</span></div>${bm}</div></div>
+ h+=`<div class="sh"><h2>By category</h2><span class="dek">Funds are in name order. Averages use the funds that have a return for that period.</span></div><div class="cgrid">`+byCat(F).map(([c,g])=>{const A=D.averages[c]||{},w=catAum(c,g);return`<div class="ccard"><div class="hd"><h3>${esc(short(c))}</h3><div class="muted">${n_(g.length,"fund")} · ₹${num(w.v)} Cr${w.d?` (AMFI, ${w.d})`:""}</div></div>
+  <div class="avgs">${[["Average 1M","r1m"],["Average 3M","r3m"],["Average 6M","r6m"]].map(([l,k])=>`<div><div class="l">${l}</div><div class="v">${pc((A[k]||[])[0])}</div><div class="s">${(A[k]||[])[1]?n_(A[k][1],"fund"):"no fund yet"}</div></div>`).join("")}</div>
+  <table><caption class="vh">${esc(short(c))} funds</caption>${ths([["Fund"],["1M",1],["3M",1],["AUM ₹ Cr",1,TIP.aum]])}<tbody>${g.map(f=>`<tr class="rw" data-f="${f.slug}">${nameCell(f,"wrapc")}<td class="r">${pc(f.r1m)}</td><td class="r">${pc(f.r3m)}</td><td class="r">${aumCell(f)}</td></tr>`).join("")}</tbody></table></div>`}).join("")+`</div>${freshNote()}`;
+ const ev=D.events.length?D.events.map(e=>`<div class="ev"><div class="d">${fdt(e.date,false)}</div><div><span class="t">${esc(e.type)}</span>${esc(e.detail).replace(/\b(20\d\d-\d\d-\d\d)\b/g,x=>fdt(x))}</div></div>`).join(""):'<p class="muted">New launches, NFOs and SEBI filings are logged here as they appear.</p>';
+ const P=[["1D","r1d"],["1W","r1w"],["1M","r1m"],["3M","r3m"],["6M","r6m"]];
+ h+=`<div class="cols" style="margin-top:34px"><div><div class="sec"><div class="sh"><h2>${N.live.length||!N.upcoming.length?"Open for subscription":"Next NFOs"}</h2><a href="#nfo" class="dek">Full pipeline</a></div>${nfoTable(N.live.length?N.live:N.upcoming,"No NFO is open or announced on AMFI today.")}</div>
+ ${IDX?`<div class="sec"><div class="sh"><h2>Market indices</h2><span class="dek">Price indices, dividends not included. To ${fdt(D.benchmarks[0].date)}</span></div><table class="stk"><caption class="vh">Index returns</caption>${ths([["Index"],...P.map(p=>[p[0],1])])}<tbody>${D.benchmarks.map(b=>`<tr><th scope="row" class="full fn">${esc(b.label)}</th>${P.map(([l,k])=>`<td class="r ${k==="r1d"||k==="r1w"?"dx":""}" data-l="${l}">${pc(b[k])}</td>`).join("")}</tr>`).join("")}</tbody></table><p class="muted small">Source: NSE daily closing file. Fund benchmarks are usually total return indices, which include dividends and read higher.</p></div>`:""}</div>
  <div class="sec"><div class="sh"><h2>What's new</h2><span class="dek">Last 30 days</span></div>${ev}</div></div>`;
- $("#overview").innerHTML=h;
-})();
+ if((D.notes||[]).length)h+=`<details class="fold"><summary>Notes from the last data update (${D.notes.length})</summary><ul>${D.notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul></details>`;
+ $("#t-overview").innerHTML=h};
 
 /* ---------- allocation ---------- */
 const fmtR=(lo,hi)=>lo===hi?`${lo}%`:`${lo}–${hi}%`;
-function sleeves(a){if(!a||!a.sleeves||!a.sleeves.length)return`<p class="muted">No allocation data.</p>`;
+const bar=(l,lo,hi,c,n,extra="")=>`<div class="sl"><div>${esc(l)}</div><div class="trk ${c}" aria-hidden="true"><i style="left:${Math.min(lo,99)}%;width:${Math.max(hi-lo,0)}%"></i>${n==null?"":`<em style="left:${Math.min(Math.max(n,.5),99.5)}%"></em>`}</div><div class="rg">${fmtR(lo,hi)}${n==null||lo===hi?"":`<small>now ${n}%${extra}</small>`}</div></div>`;
+function sleeves(a){if(!a.sleeves||!a.sleeves.length)return'<p class="muted">No allocation data.</p>';
  const N=a.now||{},one=v=>`${Math.round(v*10)/10}%`,o=Object.entries(a.open_by_month||{});
- return a.sleeves.map(([l,lo,hi])=>{const n=N[l];return`<div class="sl"><div>${esc(l)}</div><div class="trk ${a.basis}"><i style="left:${Math.min(lo,99)}%;width:${Math.max(hi-lo,0)}%"></i>${n==null?"":`<em style="left:${Math.min(Math.max(n,.5),99.5)}%"></em>`}</div><div class="rg">${fmtR(lo,hi)}${n==null||lo===hi?"":`<small>now ${n}%</small>`}</div></div>`}).join("")+
- `<div class="scale"><div></div><div><span>0</span><span>50</span><span>100%</span></div><div></div></div>`+
- (o.length>1||a.net_equity!=null?`<div class="opn"><span class="k">Open to the market</span>${o.length>1?o.map(([m,v])=>`<span>${esc(m)} <b>${one(v)}</b></span>`).join(""):`<b>${one(a.net_equity)}</b>`}${a.open_note?`<small>${esc(a.open_note)}</small>`:""}</div>`:"")+
+ return a.sleeves.map(([l,lo,hi])=>bar(l,lo,hi,a.third?"third":a.basis,N[l])).join("")+
+ '<div class="scale" aria-hidden="true"><div></div><div><span>0</span><span>50</span><span>100%</span></div><div></div></div>'+
+ (o.length>1||a.net_equity!=null?`<div class="opn"><span class="k">Open to the market</span>${o.length>1?o.map(([m,v])=>`<span>${esc(m)} <b>${one(v)}</b></span>`).join(""):`<span><b>${one(a.net_equity)}</b>${a.asof?` on ${esc(a.asof)}`:""}</span>`}${a.open_note?`<small>${esc(a.open_note)}</small>`:""}</div>`:"")+
  (a.read?`<div class="srcs">${a.basis==="plan"?esc(a.read):"Read from: "+esc(a.read)}</div>`:"")}
-function amcRange(a){const m=a&&a.amc;if(!m)return"";const N=m.plan_now||{};
- const bars=(rows,c)=>rows.map(([l,lo,hi])=>{const n=N[l],out=n!=null&&(n<lo||n>hi);return`<div class="sl"><div>${esc(l)}</div><div class="trk ${c}"><i style="left:${Math.min(lo,99)}%;width:${Math.max(hi-lo,0)}%"></i>${n==null?"":`<em style="left:${Math.min(Math.max(n,.5),99.5)}%"></em>`}</div><div class="rg">${fmtR(lo,hi)}${n==null?"":`<small>now ${n}%${out?" (outside)":""}</small>`}</div></div>`}).join("");
- const k=m.market,link=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
- return`<div class="rh">What the fund house allows</div>${bars(m.limits,"amc")}<div class="rn">${m.short?`Up to ${m.short}% of this can be unhedged shorts. `:""}The limits count futures, options and hedged shares too, so they do not match the holdings line by line.</div>
- ${m.plan?`<div class="rh">How it plans to split it</div>${bars(m.plan,"amc")}`:""}
- ${k?`<div class="rh">How the plan moves with the market</div><div class="mk"><table><tr><th></th>${k.cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>${k.rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join("")}</tr>`).join("")}</table></div>`:""}
- ${m.note?`<div class="rn">${esc(m.note)}</div>`:""}${!m.plan&&!k&&a.basis!=="plan"?`<div class="rn">We found no finer split than this in the AMC's own documents.</div>`:""}
- <div class="srcs">AMC documents: ${link(m.doc,"Offer document on AMFI")}${m.plan_src?" · "+link(m.plan_url,m.plan_src):""}</div>`}
-function allocBody(a){const m=a.amc;if(!m)return sleeves(a);
- if(a.basis==="plan")return amcRange(a)+`<div class="rh held">What it has actually held</div><div class="rn">${esc((a.read||"").replace(/Fund house plan\. /,""))}</div>`;
- return amcRange(a)+`<div class="rh held">${a.basis==="first"?"What its first portfolio held":"What it has actually held"}</div>${sleeves(a)}<div class="rn">History, not a limit. It will change as the market changes.</div>`}
-function srcs(a){return(a.src||[]).map(s=>/^https?:/.test(s)?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(new URL(s).hostname.replace(/^www\./,""))}</a>`:esc(s)).join(" · ")}
-/* ---------- sorting (always within each category group) ---------- */
-const SORTS=[["","Default (3M return)",-1],["brand","Fund name",1],["amc","AMC",1],["r1d","1D return",-1],["r1w","1W return",-1],["r1m","1M return",-1],["r3m","3M return",-1],["r6m","6M return",-1],["r1y","1Y return",-1],["si_abs","Since-launch return",-1],["aum_cr","AUM",-1],["ter_reg","TER (Regular)",1],["vol","Volatility",1],["max_dd","Max drawdown",-1],["inception","Launch date",-1]];
-const val=(f,k)=>k.startsWith("m:")?f.monthly[k.slice(2)]:f[k];
-function sortRows(rows,st){if(!st.k)return rows;const r=rows.slice();
- r.sort((x,y)=>{const A=val(x,st.k),B=val(y,st.k);if(A==null&&B==null)return 0;if(A==null)return 1;if(B==null)return-1;
-  return(typeof A==="string"?A.localeCompare(B):(A>B?1:A<B?-1:0))*st.d});return r}
-function sortBar(el,st,opts,on){const id=el.id+"s";
- const isText=k=>["brand","amc"].includes(k),dirLbl=()=>isText(st.k)?(st.d>0?"A → Z":"Z → A"):st.k==="inception"?(st.d>0?"Oldest first":"Newest first"):(st.d>0?"Low → high":"High → low");
- el.insertAdjacentHTML("beforeend",`<div class="fld"><label for="${id}">Sort by</label><select id="${id}">${opts.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select></div><button class="dirb" type="button">${dirLbl()}</button>`);
- const sel=el.querySelector("select"),btn=el.querySelector(".dirb");
- const sync=()=>{sel.value=st.k;btn.textContent=dirLbl();btn.style.visibility=st.k?"visible":"hidden"};
- sel.onchange=()=>{st.k=sel.value;st.d=(opts.find(o=>o[0]===st.k)||[,,-1])[2];sync();on()};
- btn.onclick=()=>{st.d=-st.d;sync();on()};sync();return sync}
-const mSorts=D.months.slice(-3).reverse().map(m=>["m:"+m.key,m.label+" return",-1]);
+function amcRange(a){const m=a.amc,N=m.plan_now||{},k=m.market;
+ const bars=rows=>rows.map(([l,lo,hi])=>{const n=N[l];return bar(l,lo,hi,"amc",n,n!=null&&(n<lo||n>hi)?" (outside)":"")}).join("");
+ return`<div class="rh">What the fund house allows</div>${bars(m.limits)}<div class="rn">${m.short?`Up to ${m.short}% of this can be unhedged shorts. `:""}The limits count futures, options and hedged shares too, so they do not match the holdings line by line.</div>
+ ${m.plan?`<div class="rh">How it plans to split it</div>${bars(m.plan)}`:""}
+ ${k?`<div class="rh">How the plan moves with the market</div><div class="mk" tabindex="0"><table><tr><th></th>${k.cols.map(c=>`<th scope="col">${esc(c)}</th>`).join("")}</tr>${k.rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<th scope="row">${esc(c)}</th>`).join("")}</tr>`).join("")}</table></div>`:""}
+ ${m.note?`<div class="rn">${esc(m.note)}</div>`:""}${!m.plan&&!k&&a.basis!=="plan"?'<div class="rn">No finer split than this was found in the fund house\'s own documents.</div>':""}
+ <div class="srcs">Fund house documents: ${ext(m.doc,"Offer document on AMFI")}${m.plan_src?" · "+ext(m.plan_url,m.plan_src):""}</div>`}
+function allocBody(a){const m=a.amc;if(!m)return sleeves(a)+srcHtml(a);
+ if(a.basis==="plan")return amcRange(a)+`<div class="rh held">What it has actually held</div><div class="rn">${esc((a.read||"").replace(/Fund house plan\. /,""))}</div>`+srcHtml(a);
+ return amcRange(a)+`<div class="rh held">${a.third?"What third-party trackers show":a.basis==="first"?"What its first portfolio held":"What it has actually held"}</div>${a.third?'<div class="rn">No portfolio was found on the fund house\'s own site, so this could not be checked.</div>':""}${sleeves(a)}<div class="rn">History, not a limit. It will change as the market changes.</div>`+srcHtml(a)}
+/* the fund house's own documents and other sites are never mixed */
+function srcHtml(a){const s=a.sources||{},own=(s.own||[]).map(([l,u])=>ext(u,l)).concat((s.text||[]).map(esc)),th=(s.third||[]).map((u,i)=>ext(u,"link "+(i+1)));
+ return(own.length?`<div class="srcs">Fund house, AMFI and SEBI documents: ${own.join(" · ")}</div>`:"")+(th.length?`<div class="srcs">Third-party ${th.length>1?"trackers":"tracker"}${a.third?"":", earlier months"}: ${th.join(" · ")}</div>`:"")}
+const aTag=a=>`<span class="tag ${a.third?"third":a.basis}">${esc(a.label)}</span>`;
 
-let aCat="";const AS={k:"",d:-1};
-function renderAlloc(){
- $("#alist").innerHTML=byCat(sortRows(F.filter(f=>!aCat||f.category===aCat),AS)).map(([c,g])=>`<h3 class="cat">${esc(short(c))} <span>${g.length} fund${g.length>1?"s":""}</span></h3><div class="agrid">${g.map(f=>{const a=f.allocation||{};
-  return`<div class="acard"><div class="t"><div><b onclick="openD('${f.slug}')">${esc(f.brand)}</b><div class="am">${esc(f.amc)}</div></div><span class="vtag">${vLink(f.slug)}<span class="tag ${a.basis}">${BASIS[a.basis]||""}</span></span></div>
-  ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:`<div style="height:8px"></div>`}${allocBody(a)}
-  ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
-  ${srcs(a)?`<div class="srcs">Holdings read from: ${srcs(a)}</div>`:""}</div>`}).join("")}</div>`).join("")}
-chips($("#acats"),"",v=>{aCat=v;renderAlloc()});sortBar($("#asort"),AS,SORTS,renderAlloc);renderAlloc();
-
-/* ---------- videos tab ---------- */
-let vCat="";const vFund=f=>vCard(vOf(f.slug),f.amc);
-function renderVid(){const q=$("#vq").value.toLowerCase().trim();
- $("#vlist").innerHTML=byCat(F.filter(f=>vOf(f.slug)&&(!vCat||f.category===vCat)&&fMatch(f,q)).sort((a,b)=>a.brand.localeCompare(b.brand,"en",{sensitivity:"base"}))).map(([c,g])=>`<h3 class="cat">${esc(short(c))} <span>${g.length} video${g.length>1?"s":""}</span></h3><div class="vgrid">${g.map(vFund).join("")}</div>`).join("")||`<p class="muted">No fund matches.</p>`}
-$("#vstart").innerHTML=V.filter(v=>v.kind==="start").map(v=>vCard(v)).join("");$("#vtools").innerHTML=V.filter(v=>v.kind==="tool").map(v=>vCard(v)).join("");
-chips($("#vcats"),"",v=>{vCat=v;renderVid()});$("#vq").oninput=renderVid;renderVid();
-if(!V.length)document.querySelector('#tabs [data-t="videos"]').remove();
+/* ---------- sorting (inside each category; blanks and old NAVs always last) ---------- */
+const SORTS=[["brand","Fund name",1],["amc","Fund house",1],["aum_cr","AUM",-1],["inception","First NAV date",-1],["ter_reg","TER (Regular)",1],["r1d","1D return",-1],["r1w","1W return",-1],["r1m","1M return",-1],["r3m","3M return",-1],["r6m","6M return",-1],["r1y","1Y return",-1],["si_abs","Return since launch",-1],["vol","Volatility",1],["max_dd","Max drawdown",-1]];
+const val=(f,k)=>k.startsWith("m:")?f.monthly[k.slice(2)]:f.stale&&/^(r\d|si_|cur)/.test(k)?null:f[k];
+const sortRows=(rows,st)=>rows.slice().sort((x,y)=>{const A=val(x,st.k),B=val(y,st.k);if(A==null||A===""||B==null||B==="")return(A==null||A==="")-(B==null||B==="");
+ return(typeof A==="string"?A.localeCompare(B,"en",{sensitivity:"base"}):A-B)*st.d});
+function sortBar(el,st,opts,on){const id=el.id+"s",t=k=>["brand","amc","structure"].includes(k),lbl=()=>t(st.k)?(st.d>0?"A to Z":"Z to A"):st.k==="inception"?(st.d>0?"Oldest first":"Newest first"):(st.d>0?"Low to high":"High to low");
+ el.insertAdjacentHTML("beforeend",`<div class="fld"><label for="${id}">Sort by</label><select id="${id}">${opts.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select></div><button class="dirb" type="button" aria-label="Change direction"></button><span class="nr">Sorting is not a rating of the funds.</span>`);
+ const sel=el.querySelector("select"),btn=el.querySelector(".dirb"),sync=()=>{sel.value=st.k;btn.textContent=lbl();btn.setAttribute("aria-label","Order: "+lbl()+". Press to reverse")};
+ sel.onchange=()=>{st.k=sel.value;st.d=opts.find(o=>o[0]===st.k)[2];sync();on()};btn.onclick=()=>{st.d=-st.d;sync();on()};sync();return sync}
+R.allocation=()=>{let cat="";const st={k:"brand",d:1},draw=()=>{
+ $("#alist").innerHTML=byCat(sortRows(F.filter(f=>!cat||f.category===cat),st)).map(([c,g])=>catH(c,g)+`<div class="agrid">${g.map(f=>{const a=f.allocation;
+  return`<div class="acard"><div class="t"><div>${FL(f)}${flags(f)}<div class="am">${esc(f.amc)}</div></div><span class="vtag">${vLink(f)}${aTag(a)}</span></div>
+  ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${a.amc?`<div class="sm rn">Fund house range: ${a.amc.limits.map(([l,lo,hi])=>`${esc(l)} ${fmtR(lo,hi)}`).join(", ")}.</div>`:""}
+  ${fold("Show details",allocBody(a)+((a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""))}</div>`}).join("")}</div>`).join("");cues()};
+ chips($("#acats"),v=>{cat=v;draw()});sortBar($("#asort"),st,SORTS,draw);draw()};
 
 /* ---------- strategy ---------- */
-let sCat="";const SS={k:"",d:-1};
 const betaCell=f=>{const b=(f.strategy||{}).beta;return b?`<b>${b.v}%</b>`:'<span class="na">–</span>'};
-const netCell=f=>{const n=(f.strategy||{}).net;return n?`<span class="netv"><b>${n.v}%</b><small>${fdt(n.asof)}</small></span>`:'<span class="na">–</span>'};
-function renderStrat(){
- $("#slist").innerHTML=byCat(sortRows(F.filter(f=>!sCat||f.category===sCat),SS)).map(([c,g])=>{const why=(D.why||{})[c]||[];
-  return`<h3 class="cat">${esc(short(c))} <span>${g.length} fund${g.length>1?"s":""}</span></h3>
-  ${why.length?`<div class="why"><b>Why returns differ in this category</b><ul>${why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:""}
-  <div class="cmpw"><table class="cmp"><thead><tr><th>Fund</th><th>Style</th><th class="r">Disclosed net equity*</th><th class="r">Est. equity exposure†</th><th class="r">1M</th><th class="r">3M</th><th class="r">6M</th><th class="r">Volatility</th><th class="r">Max DD</th></tr></thead><tbody>
-  ${g.map(f=>{const p=f.strategy||{};return`<tr class="rw" onclick="openD('${f.slug}')"><td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td><td class="full"><span class="sty">${esc(p.style||"–")}</span></td><td class="r" data-l="Net equity">${netCell(f)}</td><td class="r" data-l="Est. exposure">${betaCell(f)}</td><td class="r" data-l="1M">${pc(f.r1m)}</td><td class="r" data-l="3M">${pc(f.r3m)}</td><td class="r" data-l="6M">${pc(f.r6m)}</td><td class="r" data-l="Volatility">${pp(f.vol,1)}</td><td class="r" data-l="Max DD">${pc(f.max_dd,1)}</td></tr>`}).join("")}</tbody></table></div>
-  <div class="sgrid">${g.map(f=>{const p=f.strategy;if(!p)return"";
-   const row=(l,v,h)=>v?`<dt>${l}</dt><dd${h?' class="hl"':""}>${esc(v)}</dd>`:"";
-   return`<div class="scard"><div class="t"><div><b onclick="openD('${f.slug}')">${esc(f.brand)}</b><div class="am">${esc(f.amc)} · ${esc(f.benchmark||"")}</div></div><span class="vtag">${vLink(f.slug)}<span class="sty">${esc(p.style)}</span></span></div>
-   <div class="mini"><span>3M<b>${pc(f.r3m)}</b></span><span>6M<b>${pc(f.r6m)}</b></span><span>Volatility<b>${pp(f.vol,1)}</b></span>${p.beta?`<span>Est. equity exposure<b>${p.beta.v}%</b></span>`:""}${p.net?`<span>Disclosed net equity<b>${p.net.v}%</b> (${fdt(p.net.asof)})</span>`:""}</div>
-   <dl class="sp">${row("Return engine",p.engine)}${row("Net exposure",p.exposure)}${row("Shorts & hedges",p.shorts)}${row("Stock selection",p.selection)}${row("What sets it apart",p.edge,1)}${row("How it behaves",p.watch,1)}${f.tax?`<dt>Taxation</dt><dd><b style="font-weight:600;color:var(--ink)">${esc(f.tax.label)}.</b> Short-term: ${esc(f.tax.stcg)}. Long-term: ${esc(f.tax.ltcg)}.</dd>`:""}</dl>
-   ${f.onepager?`<a class="oplink" href="${esc(f.onepager)}" target="_blank" rel="noopener" download>⤓ One-pager (PDF)</a>`:""}
-   ${(p.src||[]).length?`<div class="srcs">Source: ${p.src.map(esc).join(" · ")}</div>`:""}</div>`}).join("")}</div>`}).join("")+
- `<p class="muted small" style="margin-top:14px">*Disclosed net equity: equity after derivative hedges, from the latest AMC factsheet, with its date. iSIF figures are read automatically each month. Others are updated when a new factsheet is found; – means no recent figure. †Estimated equity exposure: how much the fund's daily NAV has moved for each 1% move in the Nifty 500 over the last 3 months (beta). Around 90% means it behaves like a nearly fully invested equity fund; near 0% means it barely reacts to the market. It is recalculated every morning (latest estimate uses data to ${fdt(F.map(f=>(f.strategy||{}).beta).filter(Boolean).map(b=>b.asof).sort().pop())}) and needs at least 30 trading days of NAVs. A small-cap fund can read higher or lower than its true net equity because small caps do not move one-for-one with the Nifty 500. Volatility and max drawdown are from daily NAVs since launch.</p>`}
-chips($("#scats"),"",v=>{sCat=v;renderStrat()});sortBar($("#ssort"),SS,SORTS,renderStrat);renderStrat();
+const netCell=f=>{const n=(f.strategy||{}).net;return n?`<span class="netv"><b>${n.v}%</b><small>${fdt(n.asof)}${n.tag?"<br>"+n.tag:""}</small></span>`:'<span class="na">–</span>'};
+const taxDd=f=>f.tax?`<dt>Tax</dt><dd><b style="font-weight:600;color:var(--ink)">${esc(f.tax.label)}.</b> Short-term: ${esc(f.tax.stcg)}. Long-term: ${esc(f.tax.ltcg)}.</dd>`:"";
+R.strategy=()=>{let cat="";const st={k:"brand",d:1},draw=()=>{
+ $("#slist").innerHTML=byCat(sortRows(F.filter(f=>!cat||f.category===cat),st)).map(([c,g])=>{const why=(D.why||{})[c]||[];
+  return catH(c,g)+(why.length?`<div class="why"><b>Why returns differ in this category</b><ul>${why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:"")+
+  `<div class="cmpw" tabindex="0" role="region" aria-label="${esc(short(c))} comparison"><table class="cmp">${ths([["Fund"],["Style"],["Net equity*",1,TIP.net],...(IDX?[["Est. equity exposure†",1,TIP.beta]]:[]),["1M",1],["3M",1],["6M",1],["Volatility",1,TIP.vol],["Max DD",1,TIP.dd]])}<tbody>
+  ${g.map(f=>`<tr class="rw" data-f="${f.slug}">${nameCell(f,"full")}<td class="full"><span class="sty">${esc((f.strategy||{}).style||"–")}</span></td><td class="r" data-l="Net equity">${netCell(f)}</td>${IDX?`<td class="r" data-l="Est. exposure">${betaCell(f)}</td>`:""}<td class="r" data-l="1M">${pc(f.r1m)}</td><td class="r" data-l="3M">${pc(f.r3m)}</td><td class="r" data-l="6M">${pc(f.r6m)}</td><td class="r" data-l="Volatility">${pp(f.vol,1)}</td><td class="r" data-l="Max DD">${pc(f.max_dd,1)}</td></tr>`).join("")}</tbody></table></div>
+  <div class="sgrid">${g.map(f=>{const p=f.strategy;if(!p)return"";const row=(l,v,h)=>v?`<dt>${l}</dt><dd${h?' class="hl"':""}>${esc(v)}</dd>`:"";
+   return`<div class="scard"><div class="t"><div>${FL(f)}${flags(f)}<div class="am">${esc(f.amc)}${f.benchmark?" · "+esc(f.benchmark):""}</div></div><span class="vtag">${vLink(f)}<span class="sty">${esc(p.style)}</span></span></div>
+   <div class="mini"><span>3M<b>${pc(f.r3m)}</b></span><span>6M<b>${pc(f.r6m)}</b></span><span>Volatility<b>${pp(f.vol,1)}</b></span>${IDX&&p.beta?`<span>Est. equity exposure<b>${p.beta.v}%</b></span>`:""}${p.net?`<span>Net equity<b>${p.net.v}%</b> (${fdt(p.net.asof)}${p.net.tag?", "+p.net.tag:""})</span>`:""}</div>
+   ${fold("Show details",`<dl class="sp">${row("Where returns come from",p.engine)}${row("Net exposure",p.exposure)}${row("Shorts and hedges",p.shorts)}${row("Stock selection",p.selection)}${row("What sets it apart",p.edge,1)}${row("How it behaves",p.watch,1)}${taxDd(f)}</dl>
+   ${f.onepager?`<a class="oplink" href="${esc(f.onepager)}" target="_blank" rel="noopener">One-page PDF</a>`:""}${(p.src||[]).length?`<div class="srcs">Based on: ${p.src.map(esc).join(" · ")}</div>`:""}`)}</div>`}).join("")}</div>`}).join("")+
+ `<p class="muted small" style="margin-top:14px">* Net equity: shares after hedges and shorts, from the latest month-end portfolio or factsheet, with its date. Where the fund house does not state it, it is worked out from the holdings. A dash means no portfolio has been published yet.${IDX?` † Est. equity exposure: how much the fund's daily NAV has moved for each 1% move in the NIFTY 500 over the last 3 months (beta), calculated here to ${fdt(F.map(f=>(f.strategy||{}).beta).filter(Boolean).map(b=>b.asof).sort().pop())}. It needs at least 30 trading days. It is an estimate, and it can be well off for new and small-cap funds.`:""} Volatility and maximum drawdown use daily NAVs since the first one.</p>`;cues()};
+ chips($("#scats"),v=>{cat=v;draw()});sortBar($("#ssort"),st,SORTS,draw);draw()};
 
 /* ---------- performance ---------- */
-// [key,label,type(0 text,2 return,3 plain %,1 number),mobile:false hides on phones]
-const COLS=[["name","Fund",0],["inception","Launched",0,false],["r1d","1D",2,false],["r1w","1W",2],["r1m","1M",2],["r3m","3M",2],["r6m","6M",2],["r1y","1Y",2],["si_abs","Since launch",2],["si_cagr","SI CAGR",2,false],["vol","Volatility",3,false],["max_dd","Max DD",2],["aum_cr","AUM ₹ Cr",1],["ter_reg","TER Reg",3],["ter_dir","TER Dir",3,false],["structure","Structure",0,false]];
-let view=[],pCat="",syncP=()=>{};const PS={k:"",d:-1};
-[...new Set(F.map(f=>f.amc))].sort().forEach(c=>$("#famc").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
-function renderPerf(){
- const q=$("#q").value.toLowerCase().trim(),a=$("#famc").value,s=$("#fstr").value,n=$("#fnew").checked;
- view=F.filter(f=>fMatch(f,q)&&(!pCat||f.category===pCat)&&(!a||f.amc===a)&&(!s||f.structure===s)&&(!n||f.is_new));
- view=sortRows(view,PS);syncP();
- $("#cnt").textContent=`${view.length} of ${F.length} funds`;
+/* key, label, type (0 text, 1 number, 2 return, 3 plain %), false hides it on phones, tooltip */
+const COLS=[["brand","Fund",0],["inception","First NAV",0,false],["r1d","1D",2,false],["r1w","1W",2],["r1m","1M",2],["r3m","3M",2],["r6m","6M",2],["r1y","1Y",2],["si_abs","Since launch",2],["si_cagr","CAGR",2,false,"Yearly growth rate since launch, only for funds over a year old"],["vol","Volatility",3,false,TIP.vol],["max_dd","Max DD",2,true,TIP.dd],["aum_cr","AUM ₹ Cr",1,true,TIP.aum],["ter_reg","TER Regular",3,true,TIP.ter],["ter_dir","TER Direct",3,false,TIP.ter],["structure","Structure",0,false]];
+let view=F.slice();
+R.performance=()=>{let cat="";const st={k:"brand",d:1},opts=[...SORTS,["ter_dir","TER (Direct)",1],["si_cagr","CAGR",-1],["structure","Structure",1]];
+ $("#famc").insertAdjacentHTML("beforeend",[...new Set(F.map(f=>f.amc))].sort().map(c=>`<option>${esc(c)}</option>`).join(""));
  const cell=(f,[k,l,t,m])=>{const v=f[k],cls=m===false?" dx":"";
-  if(k==="name")return`<td class="full"><div class="fn">${esc(f.brand)} ${esc(short(f.category))}${f.is_new?'<span class="new">NEW</span>':""}</div><div class="am">${esc(f.amc)}</div></td>`;
+  if(k==="brand")return nameCell(f,"full",f.brand+" "+short(f.category));
   if(k==="inception")return`<td class="muted${cls}" data-l="${l}">${fdt(v)}</td>`;
-  if(t===0)return`<td class="muted${cls}" data-l="${l}">${esc(v)}</td>`;
-  if(t===2)return`<td class="r${cls}" data-l="${l}">${pc(v)}</td>`;
-  if(t===3)return`<td class="r${cls}" data-l="${l}">${pp(v)}</td>`;
-  return`<td class="r${cls}" data-l="${l}">${k==="aum_cr"?aumCell(f):num(v)}</td>`};
- const body=byCat(view).map(([c,g])=>`<tr class="g"><td class="grp" colspan="${COLS.length}">${esc(short(c))}<span>${g.length} fund${g.length>1?"s":""}</span></td></tr>`+g.map(f=>`<tr class="rw" onclick="openD('${f.slug}')">${COLS.map(c=>cell(f,c)).join("")}</tr>`).join("")).join("");
- $("#perf").innerHTML=`<thead><tr>${COLS.map(([k,l,t])=>`<th class="${t?"r":""} ${PS.k===sk(k)?"s":""}" data-k="${k}">${l}${PS.k===sk(k)?`<span class="ar">${PS.d>0?"▲":"▼"}</span>`:""}</th>`).join("")}</tr></thead><tbody>${body||`<tr><td class="muted full" colspan="${COLS.length}">No fund matches these filters.</td></tr>`}</tbody>`;
- document.querySelectorAll("#perf th").forEach(th=>th.onclick=()=>{const k=sk(th.dataset.k),txt=["brand","amc","structure"].includes(k),def=k==="ter_reg"||k==="ter_dir"||k==="vol"?1:txt?1:-1;
-  if(PS.k===k){if(PS.d===def)PS.d=-def;else PS.k=""}else{PS.k=k;PS.d=def}renderPerf()});
-}
-const sk=k=>k==="name"?"brand":k;
-chips($("#pcats"),"",v=>{pCat=v;renderPerf()});
-syncP=sortBar($("#psort"),PS,[...SORTS,["ter_dir","TER (Direct)",1],["si_cagr","Since-launch CAGR",-1],["structure","Structure",1]],renderPerf);
-["#q","#famc","#fstr","#fnew"].forEach(s=>$(s).addEventListener("input",renderPerf));renderPerf();
+  return t===0?`<td class="muted${cls}" data-l="${l}">${esc(v)}</td>`:`<td class="r${cls}" data-l="${l}">${t===2?pc(v):t===3?pp(v):aumCell(f)}</td>`};
+ const draw=()=>{const a=$("#famc").value,s=$("#fstr").value,n=$("#fnew").checked;
+  view=sortRows(F.filter(f=>fMatch(f,$("#q").value)&&(!cat||f.category===cat)&&(!a||f.amc===a)&&(!s||f.structure===s)&&(!n||f.is_new)),st);sync();
+  $("#cnt").textContent=`${view.length} of ${F.length} funds`;$("#csvview").textContent=`Download this list (${n_(view.length,"fund")}) as CSV`;$("#csvview").hidden=!view.length;
+  $("#perf").innerHTML=`<caption class="vh">Fund returns, cost and size</caption><thead><tr>${COLS.map(([k,l,t,,tp])=>`<th scope="col" class="${t?"r":""}"${st.k===k?` aria-sort="${st.d>0?"ascending":"descending"}"`:""}><button type="button" data-k="${k}"${tp?` title="${esc(tp)}"`:""}>${l}${st.k===k?`<span class="ar" aria-hidden="true">${st.d>0?"▲":"▼"}</span>`:""}</button></th>`).join("")}</tr></thead><tbody>${byCat(view).map(([c,g])=>`<tr class="g"><th scope="rowgroup" class="grp" colspan="${COLS.length}">${esc(short(c))}<span>${n_(g.length,"fund")}</span></th></tr>`+g.map(f=>`<tr class="rw" data-f="${f.slug}">${COLS.map(c=>cell(f,c)).join("")}</tr>`).join("")).join("")||`<tr><td class="muted full" colspan="${COLS.length}">No fund matches these filters.</td></tr>`}</tbody>`;cues()};
+ $("#perf").addEventListener("click",e=>{const b=e.target.closest("thead button");if(!b)return;const k=b.dataset.k;if(st.k===k)st.d=-st.d;else{st.k=k;st.d=(opts.find(o=>o[0]===k)||[,,-1])[2]}draw();$(`#perf button[data-k="${k}"]`).focus()});
+ chips($("#pcats"),v=>{cat=v;draw()});const sync=sortBar($("#psort"),st,opts,draw);
+ ["#q","#famc","#fstr","#fnew"].forEach(s=>$(s).addEventListener("input",draw));$("#csvview").onclick=()=>csv(byCat(view).flatMap(g=>g[1]),"list");draw()};
 
-/* ---------- monthly heatmap ---------- */
-const shade=v=>{if(v==null)return"";if(Math.abs(v)<.0005)return"z";const t=Math.abs(v)/.03;const k=t>=1?3:t>=.4?2:1;return(v>0?"p":"n")+k};
-const MS={k:"",d:-1};
-function renderMonthly(){
- const M=D.months.slice().reverse();
- let h=`<thead><tr><th>Fund</th>${M.map(m=>`<th class="h">${m.label}</th>`).join("")}</tr></thead><tbody>`;
- byCat(sortRows(F,MS)).forEach(([c,g])=>{h+=`<tr><td class="grp" colspan="${M.length+1}">${esc(short(c))}</td></tr>`;
-  g.forEach(f=>h+=`<tr class="rw" onclick="openD('${f.slug}')"><td><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}</div></td>${M.map(m=>{const v=f.monthly[m.key];return`<td class="h ${shade(v)}" title="${esc(f.name)}, ${m.label}: ${pcT(v)}">${v==null?"":pcT(v,1)}</td>`}).join("")}</tr>`)});
- $("#mtab").innerHTML=h+"</tbody>";
-}
-sortBar($("#msort"),MS,[SORTS[0],SORTS[1],SORTS[2],...mSorts,...SORTS.slice(3)],renderMonthly);renderMonthly();
+/* ---------- monthly returns ---------- */
+const shade=v=>{if(v==null)return"";if(Math.abs(v)<.0005)return"z";const t=Math.abs(v)/.03;return(v>0?"p":"n")+(t>=1?3:t>=.4?2:1)};
+R.monthly=()=>{const st={k:"brand",d:1},M=D.months.slice().reverse(),draw=()=>{
+ $("#mtab").innerHTML=`<caption class="vh">Returns by calendar month</caption><thead><tr><th scope="col">Fund</th>${M.map(m=>`<th scope="col" class="h">${m.label}</th>`).join("")}</tr></thead><tbody>`+byCat(sortRows(F,st)).map(([c,g])=>`<tr class="g"><th scope="rowgroup" class="grp" colspan="${M.length+1}">${esc(short(c))}</th></tr>`+
+  g.map(f=>`<tr class="rw" data-f="${f.slug}">${nameCell(f)}${M.map(m=>{const v=f.monthly[m.key];return`<td class="h ${shade(v)}">${v==null?"":pcT(v,1)}</td>`}).join("")}</tr>`).join("")).join("")+"</tbody>";cues()};
+ sortBar($("#msort"),st,[SORTS[0],SORTS[1],SORTS[2],...M.slice(0,3).map(m=>["m:"+m.key,m.label+" return",-1]),...SORTS.slice(3)],draw);draw()};
 
-/* ---------- NFOs & pipeline ---------- */
-(function(){
- const ST={"Launched":"l","NFO open":"o","NFO closed":"o","Awaiting NFO":"a"};
- const tbl=(rows,cols,empty)=>rows.length?`<table class="stk"><thead><tr>${cols.map(c=>`<th>${c[1]}</th>`).join("")}</tr></thead><tbody>${byCat(rows).map(([c,g])=>`<tr class="g"><td class="grp" colspan="${cols.length}">${esc(short(c))}<span>${g.length}</span></td></tr>`+g.map(r=>`<tr>${cols.map(([k,l])=>
-   k==="name"?`<td class="full wrapc"><span class="fn">${esc(r.name)}</span></td>`:
-   k==="filed_on"?`<td data-l="${l}">${fdt(r.filed_on)}</td>`:
-   k==="close"?`<td data-l="${l}">${r.close_date?fdt(isoD(r.close_date)):`<span class="muted">not recorded; last seen open ${fdt(r.last_seen)}</span>`}</td>`:
-   k==="status"?`<td data-l="${l}"><span class="st ${ST[r.status]||"a"}">${esc(r.status)}</span></td>`:
-   k==="amc"?`<td class="muted wrapc full" data-l="${l}">${esc(r.amc)}</td>`:
-   `<td data-l="${l}">${esc(r[k])}</td>`).join("")}</tr>`).join("")).join("")}</tbody></table>`:`<p class="muted">${empty}</p>`;
- const nc=[["name","Fund"],["amc","AMC"],["open_date","Opens"],["close_date","Closes"],["days_left","Remaining"]];
- $("#nfo").innerHTML=`<div class="sec"><div class="sh"><h2>Open for subscription</h2><span class="dek">${D.live.length} NFOs</span></div>${tbl(D.live,nc,"No NFO is open today.")}</div>
- ${(D.closed||[]).length?`<div class="sec"><div class="sh"><h2>NFO closed, not yet launched</h2><span class="dek">Seen open by this tracker; no NAV on AMFI so far</span></div>${tbl(D.closed,[["name","Fund"],["amc","AMC"],["close","NFO closed"]],"")}</div>`:""}
- <div class="sec"><div class="sh"><h2>Announced</h2><span class="dek">NFO dates published, not yet open</span></div>${tbl(D.upcoming,nc,"No upcoming NFO has been announced. The SEBI filings below show what is likely to follow.")}</div>
- <div class="sec"><div class="sh"><h2>Filed with SEBI</h2><span class="dek">A filing comes before the NFO. History is kept from the tracker's first run.</span></div>${tbl(D.filings,[["name","Strategy"],["amc","AMC"],["filed_on","Filed"],["status","Status"]],"No filings recorded.")}</div>`;
-})();
+/* ---------- NFOs and pipeline ---------- */
+/* sorted by date when the page is read, so a list built yesterday is still right today */
+const nfos=()=>{const o={live:[],upcoming:[],closed:[]};[...D.live,...D.upcoming,...D.closed].forEach(n=>o[n.close_date&&n.close_date<TODAY?"closed":n.open_date&&n.open_date<=TODAY?"live":"upcoming"].push(n));o.upcoming.sort((a,b)=>a.open_date<b.open_date?-1:1);return o};
+const left=n=>{const c=daysTo(n.close_date),o=daysTo(n.open_date);return o>0?`opens in ${n_(o,"day")}`:c===0?"closes today":c>0?`${n_(c,"day")} left`:"closed"};
+const nfoTable=(rows,empty)=>rows.length?`<table class="stk"><caption class="vh">New fund offers</caption>${ths([["Fund"],["Opens"],["Closes"],[""]])}<tbody>${byCat(rows).map(([,g])=>g.map(n=>`<tr><th scope="row" class="nm full wrapc"><div class="fn">${esc(n.name)}</div><div class="am">${esc(n.amc)}${n.doc?" · "+ext(n.doc,"Offer document"):""}</div></th><td data-l="Opens">${fdt(n.open_date)}</td><td data-l="Closes">${fdt(n.close_date)}</td><td data-l="Status">${left(n)}</td></tr>`).join("")).join("")}</tbody></table>`:`<p class="muted">${empty}</p>`;
+R.nfo=()=>{const N=nfos(),ST={"Launched":"l","NFO open":"o","NFO announced":"o"},old=D.filings.some(x=>!x.url),ck=D.checked||{};
+ $("#t-nfo").innerHTML=`<div class="sec"><div class="sh"><h2>Open for subscription</h2><span class="dek">AMFI list, last checked ${fdt(ck.nfo)}</span></div>${nfoTable(N.live,N.upcoming.length?`No NFO is open today. The next one opens on ${fdt(N.upcoming[0].open_date)}.`:"No NFO is open today.")}</div>
+ <div class="sec"><div class="sh"><h2>Announced</h2><span class="dek">Dates published on AMFI, not yet open</span></div>${nfoTable(N.upcoming,"No other NFO dates have been published on AMFI.")}</div>
+ ${N.closed.length?`<div class="sec"><div class="sh"><h2>Closed, no NAV yet</h2><span class="dek">The first NAV usually appears within two weeks</span></div>${nfoTable(N.closed,"")}</div>`:""}
+ <div class="sec"><div class="sh"><h2>Filed with SEBI</h2><span class="dek">SEBI's list, last checked ${fdt(ck.filings)}</span></div>
+ <p class="muted small">A draft offer document is filed before an NFO. A filing does not mean the fund will launch.${old?" Filings without a link were noted from a third-party tracker before 21 December 2026.":""}</p>
+ ${D.filings.length?`<table class="stk"><caption class="vh">SEBI filings</caption>${ths([["Strategy"],["Filed"],["Status"],["Document"]])}<tbody>${byCat(D.filings).map(([c,g])=>`<tr class="g"><th scope="rowgroup" class="grp" colspan="4">${esc(short(c))}<span>${n_(g.length,"filing")}</span></th></tr>`+g.map(r=>`<tr><th scope="row" class="nm full wrapc"><div class="fn">${esc(r.name)}</div><div class="am">${esc(r.amc)}</div></th><td data-l="Filed">${fdt(r.filed_on)}</td><td data-l="Status"><span class="st ${ST[r.status]||"a"}">${esc(r.status)}</span></td><td data-l="Document">${r.url?ext(r.url,"SEBI page"):'<span class="na">Third-party note</span>'}</td></tr>`).join("")).join("")}</tbody></table>`:'<p class="muted">No filings recorded.</p>'}</div>`};
 
-/* ---------- fund factsheet drawer ---------- */
-function openD(slug){const f=F.find(x=>x.slug===slug);if(!f)return;drawD(f);$("#drawer").classList.add("on");$("#shade").classList.add("on");$("#drawer").scrollTop=0;document.body.style.overflow="hidden"}
-function closeD(){$("#drawer").classList.remove("on");$("#shade").classList.remove("on");document.body.style.overflow=""}
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!vp.open)closeD()});
-function drawD(f){
- const fact=(l,v)=>v?`<dt>${l}</dt><dd>${v}</dd>`:"",a=f.allocation||{};
- $("#drawer").innerHTML=`<div class="dh"><div class="eyebrow">${esc(f.category)}</div><h3>${esc(f.name)}${f.is_new?'<span class="new">NEW</span>':""}</h3><div class="muted">${esc(f.amc)} · ${esc(f.structure)} · launched ${fdt(f.inception)}</div>${f.onepager?`<a class="opbtn" href="${esc(f.onepager)}" download="${esc(f.brand)}_${esc(short(f.category)).replace(/\s+/g,'_')}_one-pager.pdf" target="_blank" rel="noopener">⤓ Download one-pager (PDF)</a>`:""}<button class="x" onclick="closeD()" aria-label="Close">×</button></div>
+/* ---------- fund window ---------- */
+function openFund(f){if(!(fd.open&&fd.dataset.f===f.slug)){fd.dataset.f=f.slug;drawD(f);if(!fd.open)fd.showModal();fd.scrollTop=0;monthBars(f)}}
+function drawD(f){const fact=(l,v)=>v?`<dt>${l}</dt><dd>${v}</dd>`:"",a=f.allocation,p=f.strategy,v=vOf(f.slug),A=(D.averages[f.category]||{});
+ const links=[...(f.amfi_doc?[["Offer document on AMFI",f.amfi_doc]]:[]),...((f.amc_docs||{}).links||[])];
+ fd.innerHTML=`<div class="dh"><h2 id="fname" tabindex="-1">${esc(f.name)}</h2><div class="muted">${esc(f.amc)} · ${esc(f.structure)}</div><button class="x" type="button" aria-label="Close" onclick="fd.close()">×</button></div>
  <div class="db">
- <div class="stats"><div><div class="l">AUM</div><div class="v">${f.aum_cr!=null?"₹"+num(f.aum_cr)+" Cr":"–"}</div><div class="muted small">${f.aum_cr==null?(f.inception>FR.month_end?"launched after the last month-end":"no month-end figure yet"):esc(f.aum_date)}</div></div>
- <div><div class="l">TER Reg / Dir</div><div class="v">${f.ter_reg!=null?(f.ter_reg*100).toFixed(2):"–"} / ${f.ter_dir!=null?(f.ter_dir*100).toFixed(2):"–"}</div><div class="muted small">per cent</div></div>
- <div><div class="l">Volatility</div><div class="v">${pp(f.vol,1)}</div><div class="muted small">annualised</div></div>
- <div><div class="l">Max drawdown</div><div class="v">${pcT(f.max_dd,1)}</div><div class="muted small">since launch</div></div></div>
- <div class="ret">${[["1D","r1d"],["1W","r1w"],["1M","r1m"],["3M","r3m"],["6M","r6m"],["1Y","r1y"],["Launch","si_abs"]].map(([l,k])=>`<div><div class="l">${l}</div><div class="v">${pc(f[k])}</div></div>`).join("")}</div>
- ${vOf(f.slug)?`<div class="dsec v">${vCard({...vOf(f.slug),title:"Watch: "+vOf(f.slug).title,line:"Runs like: "+vOf(f.slug).line})}</div>`:""}
- ${f.strategy?`<div class="dsec"><b>Strategy <span class="sty" style="margin-left:8px;vertical-align:2px">${esc(f.strategy.style)}</span></b>${f.strategy.beta||f.strategy.net?`<div class="muted small" style="margin-top:6px">${f.strategy.beta?`Est. equity exposure (beta to Nifty 500, last 3 months): <b>${f.strategy.beta.v}%</b>`:""}${f.strategy.beta&&f.strategy.net?" · ":""}${f.strategy.net?`Disclosed net equity: <b>${f.strategy.net.v}%</b> (${fdt(f.strategy.net.asof)})`:""}</div>`:""}<dl class="sp">${[["Return engine","engine"],["Net exposure","exposure"],["Shorts & hedges","shorts"],["What sets it apart","edge"],["How it behaves","watch"]].map(([l,k])=>f.strategy[k]?`<dt>${l}</dt><dd>${esc(f.strategy[k])}</dd>`:"").join("")}</dl></div>`:""}
- <div class="dsec"><b>Strategic allocation <span class="tag ${a.basis}" style="margin-left:8px;vertical-align:2px">${BASIS[a.basis]||""}</span></b>
- ${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${allocBody(a)}
- ${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}${srcs(a)?`<div class="srcs">Holdings read from: ${srcs(a)}</div>`:""}</div>
+ <div class="dact">${f.onepager?`<a class="p" href="${esc(f.onepager)}" target="_blank" rel="noopener">One-page PDF</a>`:""}${v?`<button type="button" data-v="${f.slug}">Watch the video (${vT(v.secs)})</button>`:""}<a href="${esc(f.page)}">Full page</a><button type="button" data-copy="${esc(D.site+f.page)}">Copy link</button></div>
+ ${f.stale?`<div class="box"><b>Old NAV.</b> The latest NAV on AMFI is from ${fdt(f.nav_date)}. The returns below run to that date, and the fund is left out of category averages.</div>`:""}
+ <div class="stats"><div><div class="l">NAV</div><div class="v">₹${num(f.nav,4)}</div><div class="muted small">${fdt(f.nav_date)}</div></div>
+ <div><div class="l">${tip("aum","AUM")}</div><div class="v">${f.aum_cr!=null?"₹"+num(f.aum_cr)+" Cr":"–"}</div><div class="muted small">${f.aum_cr==null?(f.inception>FR.month_end?"no month-end figure yet":"not found"):esc(f.aum_date)}</div></div>
+ <div><div class="l">${tip("ter","TER")} Regular / Direct</div><div class="v">${f.ter_reg!=null?(f.ter_reg*100).toFixed(2):"–"} / ${f.ter_dir!=null?(f.ter_dir*100).toFixed(2):"–"}%</div><div class="muted small">${f.ter_date?fdt(f.ter_date):f.ter_reg!=null?"date not given":""}</div></div>
+ <div><div class="l">${tip("vol","Volatility")} / ${tip("dd","Max DD")}</div><div class="v">${pp(f.vol,1)} / ${pcT(f.max_dd,1)}</div><div class="muted small">since the first NAV</div></div></div>
+ <div class="tw" tabindex="0" role="region" aria-label="Returns"><table class="rt"><caption>Returns to ${fdt(f.nav_date)}, not annualised</caption>${ths([["<span class='vh'>Row</span>"],...[["1D"],["1W"],["1M"],["3M"],["6M"],["1Y"],["Since launch"]].map(x=>[x[0],1])])}<tbody><tr><th scope="row">This fund</th>${["r1d","r1w","r1m","r3m","r6m","r1y","si_abs"].map(k=>`<td class="r">${pc(f[k])}</td>`).join("")}</tr><tr><th scope="row">Category average</th>${["r1d","r1w","r1m","r3m","r6m","r1y","si_abs"].map(k=>`<td class="r">${pc((A[k]||[])[0])}</td>`).join("")}</tr><tr class="ct"><th scope="row">Funds in it</th>${["r1d","r1w","r1m","r3m","r6m","r1y","si_abs"].map(k=>`<td class="r">${(A[k]||[])[1]||"–"}</td>`).join("")}</tr></tbody></table></div>
+ ${p?`<div class="dsec"><h3>Strategy <span class="sty">${esc(p.style)}</span></h3>${(IDX&&p.beta)||p.net?`<div class="muted small" style="margin-top:6px">${[IDX&&p.beta?`Est. equity exposure (moves with the NIFTY 500, last 3 months): <b>${p.beta.v}%</b>`:"",p.net?`Net equity: <b>${p.net.v}%</b> (${fdt(p.net.asof)}${p.net.tag?", "+p.net.tag:""})`:""].filter(Boolean).join(" · ")}</div>`:""}<dl class="sp">${[["Where returns come from","engine"],["Net exposure","exposure"],["Shorts and hedges","shorts"],["What sets it apart","edge"],["How it behaves","watch"]].map(([l,k])=>p[k]?`<dt>${l}</dt><dd>${esc(p[k])}</dd>`:"").join("")}</dl></div>`:""}
+ <div class="dsec"><h3>Strategic allocation ${aTag(a)}</h3>${a.approach?`<div class="appr">${esc(a.approach)}</div>`:""}${allocBody(a)}${(a.tools||[]).length?`<div class="tools">${a.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`:""}</div>
  ${portSec(f)}
- ${f.tax?`<div class="dsec"><b>Taxation <span class="sty" style="margin-left:8px;vertical-align:2px">${esc(f.tax.label)}</span></b><dl class="sp"><dt>Short-term</dt><dd>${esc(f.tax.stcg)}</dd><dt>Long-term</dt><dd>${esc(f.tax.ltcg)}</dd><dt>Note</dt><dd>${esc(f.tax.note)} ${esc(f.tax.common)}</dd><dt>Basis</dt><dd>${esc(f.tax.basis)}</dd></dl></div>`:""}
- <div class="dsec"><b>Monthly returns</b><div class="mbar" id="mbar"></div></div>
- <div class="dsec"><b>Fund facts</b><dl class="facts">${fact("Objective",esc(f.objective))}${fact("Benchmark",esc(f.benchmark))}${fact("Fund managers",esc(f.managers))}
- ${fact("Minimum investment",esc(f.min_inv))}${fact("Exit load",esc(f.exit_load))}${fact("Subscription",esc(f.subscription))}${fact("Redemption",esc(f.redemption))}
- ${fact("Risk band",esc(f.risk_band))}</dl></div>
- <div class="dlinks"><a href="https://www.amfiindia.com/sif/latest-nav/nav-history" target="_blank" rel="noopener">NAV history on AMFI${f.amfi_code?" ("+esc(f.amfi_code)+")":""}</a></div>
- ${(f.amc_docs&&f.amc_docs.links.length)?`<div class="dsec" id="amcdocs"><b>${f.amc_docs.links.some(l=>/^factsheet/i.test(l[0]))?"AMC factsheet":"AMC documents"}</b>
- <div class="muted small" style="margin-top:6px">Original documents on ${esc(f.amc)}'s own website.${f.amc_docs.note?" "+esc(f.amc_docs.note):""}</div>
- <div class="dlinks" style="margin-top:8px">${f.amc_docs.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div></div>`:""}
- </div>`;
- monthBars(f)}
-function portSec(f){const h=f.holdings;if(!h)return`<div class="dsec"><b>Portfolio</b><div class="muted small" style="margin-top:6px">${f.inception>FR.month_end?"This fund launched after the last month-end, so it has no portfolio yet.":"No month-end portfolio found for this fund yet."}</div></div>`;
- const bars=(xs,t)=>{xs=(xs||[]).filter(x=>Math.abs(x[1])>=.05);if(!xs.length)return"";const mx=Math.max(...xs.map(x=>Math.abs(x[1])));return`<div class="hb"><div class="l">${t}</div>${xs.slice(0,8).map(([n,v])=>`<div class="hbr"><span>${esc(n)}</span><div class="trk"><i style="left:0;width:${Math.abs(v)/mx*100}%${v<0?";background:var(--dn)":""}"></i></div><span class="r">${v.toFixed(1)}%</span></div>`).join("")}</div>`};
- const rows=h.rows,top=rows.slice(0,10),sp=h.split,hdr=`<b>Portfolio <span class="sty" style="margin-left:8px;vertical-align:2px">as on ${esc(h.asof)}</span></b>${late(h.asof)?`<div class="muted small" style="margin-top:6px">Older than the last month-end (${fdt(FR.month_end)}): no newer portfolio from this AMC was found.</div>`:""}${h.partial?`<div class="muted small" style="margin-top:6px">The AMC's monthly document lists only its ${esc(h.partial)}.</div>`:""}`;
- if(sp)return`<div class="dsec">${hdr}
- <div class="hstat">${h.n?`<div><span class="l">${h.partial?"Listed":"Holdings"}</span><span class="v">${h.n}</span></div>`:""}${h.top10!=null?`<div><span class="l">Top 10</span><span class="v">${h.top10.toFixed(1)}%</span></div>`:""}</div>
- <div class="hb"><div class="l">Strategy-wise split · % of net assets <span class="tag" style="margin-left:6px">${esc(sp.basis)}</span></div>${splitBar(sp,1)}<div class="muted small" style="margin-top:6px">${esc(sp.note)}</div></div>
- <div class="hb"><div class="l">Holdings by strategy</div><div id="hgroups">${hGroups(f,6)}</div>${rows.length>12?`<button class="oplink" style="cursor:pointer;background:none" onclick="$('#hgroups').innerHTML=hGroups(F.find(x=>x.slug==='${f.slug}'),1e9);this.remove()">Show all ${rows.length} holdings</button>`:""}</div>
- ${bars(h.sectors,"Sector allocation")}${bars(h.mcap,"Market-cap split")}</div>`;
- return`<div class="dsec">${hdr}
- <div class="hstat">${h.n?`<div><span class="l">Holdings</span><span class="v">${h.n}${h.shorts?` <small>(${h.shorts} short)</small>`:""}</span></div>`:""}${h.top5!=null?`<div><span class="l">Top 5</span><span class="v">${h.top5.toFixed(1)}%</span></div>`:""}${h.top10!=null?`<div><span class="l">Top 10</span><span class="v">${h.top10.toFixed(1)}%</span></div>`:""}</div>
- ${bars(h.sectors,"Sector allocation")}${bars(h.mix,"Asset mix")}
- ${rows.length?`<table class="htab"><thead><tr><th>Holding</th><th>Type / sector</th><th class="r">Weight</th></tr></thead><tbody id="hrows">${hRows(top)}</tbody></table>
- ${rows.length>10?`<button class="oplink" style="cursor:pointer;background:none" onclick="this.previousElementSibling.querySelector('tbody').innerHTML=hRows(F.find(x=>x.slug==='${f.slug}').holdings.rows);this.remove()">Show all ${rows.length} holdings</button>`:""}
- ${h.shorts?`<div class="hb"><div class="l">Largest short positions</div><table class="htab" style="margin-top:2px"><tbody>${hRows(rows.filter(r=>r[3]<0).sort((a,b)=>a[3]-b[3]).slice(0,5))}</tbody></table></div>`:""}
-`:""}</div>`}
-const GL={long:"Long equity (unhedged)",hedged:"Hedged equity / arbitrage",opt:"Equity with options against it",equity:"Equity (AMC does not say which shares are hedged)",short:"Unhedged short positions",other:"Gold and silver",fixed:"Fixed income",cash:"Cash & equivalents",reit:"REITs & InvITs",deriv:"Options & futures"};
-function splitBar(sp,legend){const pos=sp.buckets.filter(b=>b[2]>0),tot=Math.max(100,pos.reduce((a,b)=>a+b[2],0)),neg=sp.buckets.filter(b=>b[2]<0);
- return`<div class="spbar">${pos.map(b=>`<i style="width:${b[2]/tot*100}%;background:${b[3]}" title="${esc(b[1])} ${b[2].toFixed(1)}%"></i>`).join("")}</div>${neg.length?`<div class="spbar neg">${neg.map(b=>`<i style="width:${Math.min(-b[2],100)/tot*100}%;background:${b[3]}" title="${esc(b[1])} ${b[2].toFixed(1)}%"></i>`).join("")}</div>`:""}
+ ${f.tax?`<div class="dsec"><h3>Tax <span class="sty">${esc(f.tax.label)}</span></h3><dl class="sp"><dt>Short-term</dt><dd>${esc(f.tax.stcg)}</dd><dt>Long-term</dt><dd>${esc(f.tax.ltcg)}</dd><dt>Note</dt><dd>${esc(f.tax.note)} ${esc(f.tax.common)}</dd><dt>Basis</dt><dd>${esc(f.tax.basis)}</dd></dl></div>`:""}
+ <div class="dsec"><h3>Monthly returns</h3><div class="mbar" id="mbar"></div></div>
+ <div class="dsec"><h3>Fund facts</h3><dl class="facts">${fact("Objective",esc(f.objective))}${fact("First NAV",fdt(f.inception))}${fact("Benchmark",esc(f.benchmark))}${fact("Fund managers",esc(f.managers))}${fact("Minimum investment",esc(f.min_inv))}${fact("Exit load",esc(f.exit_load)+(f.load_note?`<div class="muted small">${esc(f.load_note)}</div>`:""))}${fact("Subscription",esc(f.subscription))}${fact("Redemption",esc(f.redemption))}${fact(tip("risk","Risk band"),esc(f.risk_band))}</dl>
+ ${f.facts_src?`<div class="srcs">Facts from: ${esc(f.facts_src)}${f.facts_checked?`, checked ${fdt(f.facts_checked)}`:""}.</div>`:""}</div>
+ <div class="dsec"><h3>Documents</h3>${(f.amc_docs||{}).note?`<div class="muted small">${esc(f.amc_docs.note)}</div>`:""}<div class="dlinks">${links.map(([t,u])=>ext(u,t)).join("")}<a href="https://www.amfiindia.com/sif/latest-nav/nav-history" target="_blank" rel="noopener">NAV history on AMFI${f.amfi_code?" ("+esc(f.amfi_code)+")":""}</a></div></div>
+ </div>`}
+const bars=(xs,t)=>{xs=(xs||[]).filter(x=>Math.abs(x[1])>=.05);if(!xs.length)return"";const mx=Math.max(...xs.map(x=>Math.abs(x[1])));return`<div class="hb"><div class="l">${t}</div>${xs.slice(0,8).map(([n,v])=>`<div class="hbr"><span>${esc(n)}</span><div class="trk pl" aria-hidden="true"><i style="left:0;width:${Math.abs(v)/mx*100}%${v<0?";background:var(--dn)":""}"></i></div><span class="r">${v.toFixed(1)}%</span></div>`).join("")}</div>`};
+function portSec(f){const h=f.holdings;if(!h)return`<div class="dsec"><h3>Portfolio <span class="tag ${f.port.k==="third"?"third":"category"}">${esc(f.port.label)}</span></h3><div class="muted small" style="margin-top:6px">${esc(f.port.text)}</div></div>`;
+ const rows=h.rows,sp=h.split,more=n=>rows.length>n?`<button class="oplink" type="button" data-all="${f.slug}">Show all ${rows.length} holdings</button>`:"";
+ return`<div class="dsec"><h3>Portfolio <span class="sty">on ${esc(h.asof)}</span></h3>${late(h.asof)?`<div class="muted small" style="margin-top:6px">Older than the last month-end (${fdt(FR.month_end)}). No newer portfolio from this fund house was found.</div>`:""}${h.partial?`<div class="muted small" style="margin-top:6px">The fund house's monthly document lists only its ${esc(h.partial)}.</div>`:""}
+ <div class="hstat">${h.n?`<div><span class="l">${h.partial?"Listed":"Holdings"}</span><span class="v">${h.n}${h.shorts?` <small>(${h.shorts} short)</small>`:""}</span></div>`:""}${h.top10!=null?`<div><span class="l">Top 10</span><span class="v">${h.top10.toFixed(1)}%</span></div>`:""}</div>
+ ${sp?`<div class="hb"><div class="l">Split by strategy, % of net assets <span class="tag">${esc(sp.basis)}</span></div>${splitBar(sp,1)}<div class="muted small" style="margin-top:6px">${esc(sp.note)}</div></div>
+ <div class="hb"><div class="l">Holdings by strategy</div><div class="hrows">${hGroups(f,6)}</div>${more(12)}</div>`:rows.length?`<table class="htab">${ths([["Holding"],["Type / sector"],["Weight",1]])}<tbody class="hrows">${hRows(rows.slice(0,10))}</tbody></table>${more(10)}`:""}
+ ${bars(h.sectors,"Sectors")}${bars(h.mcap,"Market-cap split")}
+ <div class="srcs">Source: ${ext(h.url,h.src||"Fund house portfolio")}</div></div>`}
+fd.addEventListener("click",e=>{const b=e.target.closest("[data-all]");if(!b)return;const f=F.find(x=>x.slug===b.dataset.all);fd.querySelector(".hrows").innerHTML=f.holdings.split?hGroups(f,1e9):hRows(f.holdings.rows);b.remove()});
+const SPL=D.buckets,GL={long:"Long equity (unhedged)",hedged:"Hedged equity and arbitrage",opt:"Equity with options against it",equity:"Equity (the fund house does not say which shares are hedged)",short:"Unhedged short positions",other:"Gold and silver",fixed:"Fixed income",cash:"Cash and equivalents",reit:"REITs and InvITs",deriv:"Options and futures"};
+function splitBar(sp,legend){const pos=sp.buckets.filter(b=>b[2]>0),tot=Math.max(100,pos.reduce((a,b)=>a+b[2],0)),neg=sp.buckets.filter(b=>b[2]<0),t=sp.buckets.map(b=>`${b[1]} ${b[2].toFixed(1)}%`).join(", ");
+ return`<div role="img" aria-label="${esc(t)}" title="${esc(t)}"><div class="spbar">${pos.map(b=>`<i style="width:${b[2]/tot*100}%;background:${b[3]}"></i>`).join("")}</div>${neg.length?`<div class="spbar neg">${neg.map(b=>`<i style="width:${Math.min(-b[2],100)/tot*100}%;background:${b[3]}"></i>`).join("")}</div>`:""}</div>
  ${legend?`<div class="splg">${sp.buckets.map(b=>`<span><em style="background:${b[3]}"></em>${esc(b[1])} <b>${b[2].toFixed(1)}%</b></span>`).join("")}</div>`:""}`}
 function hGroups(f,lim){const g=(f.holdings.split||{}).groups||{};return["long","hedged","opt","equity","short","fixed","reit","other","cash","deriv"].filter(k=>(g[k]||[]).length).map(k=>{const rs=g[k],sum=rs.reduce((a,r)=>a+r[3],0);
- return`<div class="hgrp"><div class="hgh"><span>${GL[k]}</span><span class="muted">${rs.length} · ${sum.toFixed(1)}%</span></div><table class="htab" style="margin-top:0"><tbody>${hRows(rs.slice(0,lim))}</tbody></table>${rs.length>lim?`<div class="muted small" style="padding:4px">+ ${rs.length-lim} more</div>`:""}</div>`}).join("")}
+ return`<div class="hgrp"><div class="hgh"><span>${GL[k]}</span><span class="muted">${rs.length} · ${sum.toFixed(1)}%</span></div><table class="htab" style="margin-top:0"><caption class="vh">${GL[k]}</caption><tbody>${hRows(rs.slice(0,lim))}</tbody></table>${rs.length>lim?`<div class="muted small" style="padding:4px">and ${rs.length-lim} more</div>`:""}</div>`}).join("")}
 const hRows=rs=>rs.map(r=>`<tr><td>${esc(r[0])}</td><td class="muted">${esc(r[1])}${r[2]?" · "+esc(r[2]):""}</td><td class="r ${r[3]<0?"neg":""}">${r[3].toFixed(2)}%${r[3]<0&&r[1]!=="Cash"?` <small>${/option\)$/.test(r[0])?"sold":"short"}</small>`:""}</td></tr>`).join("");
-
-/* ---------- portfolios tab ---------- */
-if(FR.month_end)$("#hdek").textContent=`${FR.ports} of ${FR.due} portfolios are at ${fdt(FR.month_end)}`;
-const hkey=n=>(n||"").toLowerCase().replace(/&/g," and ").replace(/\b(ltd|limited|the|co|corp|corporation|inc|plc)\b/g," ").replace(/[^a-z0-9]+/g," ").trim();
-const HOLD=(()=>{const m={};F.forEach(f=>((f.holdings||{}).rows||[]).forEach(r=>{if(r[1]!=="Equity"||r[3]<=0)return;const k=hkey(r[0]);if(!k)return;(m[k]=m[k]||{name:r[0],sector:r[2],funds:[]});if(!m[k].sector&&r[2])m[k].sector=r[2];if(!m[k].funds.some(x=>x.f===f))m[k].funds.push({f,w:r[3]})}));return Object.values(m)})();
-function hFundList(x){return x.funds.sort((a,b)=>b.w-a.w).map(o=>`<a href="javascript:void 0" onclick="openD('${o.f.slug}')">${esc(o.f.brand)} ${esc(short(o.f.category).replace(/ Long-Short$/,""))}</a> <span class="muted">${o.w.toFixed(2)}%</span>`).join(" · ")}
-const SPL=[["long","Long equity (unhedged)","#2E3192"],["hedged","Hedged equity / arbitrage","#727BB9"],["opt","Equity with options against it","#4F86B8"],["equity","Equity, hedge split not disclosed","#A9AED6"],["fixed","Fixed income","#CF9C51"],["cash","Cash & equivalents","#E8D3B0"],["reit","REITs & InvITs","#8A8C99"],["other","Other strategies","#5FA38A"],["short","Unhedged shorts","#B3261E"],["unsplit","Not broken down by AMC","#DDDEE6"]];
-function renderHold(){
- const top=HOLD.slice().sort((a,b)=>b.funds.length-a.funds.length||b.funds.reduce((s,o)=>s+o.w,0)-a.funds.reduce((s,o)=>s+o.w,0)).slice(0,25);
- $("#hwide").innerHTML=`<thead><tr><th>Stock</th><th>Sector</th><th class="r">SIFs holding</th><th class="r">Avg weight</th><th>Held by (weight)</th></tr></thead><tbody>${top.map(x=>`<tr><td class="full"><div class="fn">${esc(x.name)}</div></td><td data-l="Sector">${esc(x.sector||"–")}</td><td class="r" data-l="SIFs">${x.funds.length}</td><td class="r" data-l="Avg weight">${(x.funds.reduce((s,o)=>s+o.w,0)/x.funds.length).toFixed(2)}%</td><td class="full small">${hFundList(x)}</td></tr>`).join("")}</tbody>`;
- const g=byCat(F.filter(f=>!hCat||f.category===hCat).slice().sort((a,b)=>(b.aum_cr||0)-(a.aum_cr||0)));
- $("#hlist").innerHTML=`<div class="splg" style="margin:6px 0 2px">${SPL.map(([k,l,c])=>`<span><em style="background:${c}"></em>${l}</span>`).join("")}</div>`+g.map(([c,fs])=>`<h3 class="cat">${esc(short(c))} <span>${fs.length} fund${fs.length>1?"s":""}</span></h3><div class="cmpw"><table class="cmp"><thead><tr><th>Fund</th><th>Strategy-wise split</th><th class="r">Long equity</th><th class="r">Hedged / arbitrage</th><th class="r">Equity with options</th><th class="r">Equity, split n.d.</th><th class="r">Fixed income</th><th class="r">Cash</th><th class="r">REITs / InvITs</th><th class="r">Shorts</th><th>Largest shares held</th></tr></thead><tbody>
- ${fs.map(f=>{const h=f.holdings,sp=h&&h.split;const v=k=>{const b=sp&&sp.buckets.find(x=>x[0]===k);return b?`${b[2].toFixed(1)}%`:'<span class="na">–</span>'};
-  const name=`<td class="full"><div class="fn">${esc(f.brand)}</div><div class="am">${esc(f.amc)}${h?` · <span class="${late(h.asof)?"old":""}">as on ${esc(h.asof)}</span>`:""}</div></td>`;
-  if(!h)return`<tr class="rw" onclick="openD('${f.slug}')">${name}<td class="full muted small" colspan="10">${f.inception>FR.month_end?"Launched after the last month-end; no portfolio yet":"No month-end portfolio found yet"}</td></tr>`;
-  if(!sp)return`<tr class="rw" onclick="openD('${f.slug}')">${name}<td class="full muted small" colspan="9">The AMC lists only its ${esc(h.partial||"main holdings")}, so there is no strategy split${h.top10!=null?` (they add to ${h.top10.toFixed(1)}% of the fund)`:""}</td><td class="small full" data-l="Top holdings">${h.rows.slice(0,3).map(r=>`${esc(r[0])} <span class="muted">${r[3].toFixed(1)}%</span>`).join("<br>")}</td></tr>`;
-  const lg=h.rows.filter(r=>r[1]==="Equity"&&r[3]>0).sort((a,b)=>b[3]-a[3]).slice(0,3);
-  return`<tr class="rw" onclick="openD('${f.slug}')">${name}<td class="full mini" data-l="Strategy-wise split">${splitBar(sp,0)}<div class="muted small" style="margin-top:3px">${esc(sp.basis)}</div></td><td class="r" data-l="Long eq.">${v("long")}</td><td class="r" data-l="Hedged">${v("hedged")}</td><td class="r" data-l="Eq. + options">${v("opt")}</td><td class="r" data-l="Equity n.d.">${v("equity")}</td><td class="r" data-l="Fixed inc.">${v("fixed")}</td><td class="r" data-l="Cash">${v("cash")}</td><td class="r" data-l="REITs/InvITs">${v("reit")}</td><td class="r" data-l="Shorts">${v("short")}</td><td class="small full" data-l="Largest shares held">${lg.map(r=>`${esc(r[0])} <span class="muted">${r[3].toFixed(1)}%</span>`).join("<br>")||"–"}</td></tr>`}).join("")}</tbody></table></div>`).join("");
- const n=F.filter(f=>f.holdings).length,k=F.filter(f=>f.holdings&&f.holdings.partial).length;
- $("#hnote").innerHTML=`${freshNote()} ${k} of the ${n} portfolios shown list only the AMC's main holdings (usually the top 10); the rest are full lists. A split may not add to exactly 100%, because AMCs report futures on top of the portfolio.`;
-}
-/* tables wider than the page say so */
-function cues(){document.querySelectorAll(".cmpw").forEach(w=>{const on=w.offsetParent&&w.scrollWidth>w.clientWidth+4;let c=w.previousElementSibling;if(!c||!c.classList.contains("cue")){c=document.createElement("div");c.className="cue";c.textContent="Scroll the table sideways for more columns →";w.before(c)}c.classList.toggle("on",!!on)})}
-addEventListener("resize",cues);document.addEventListener("click",()=>setTimeout(cues,0));addEventListener("load",cues);
-function hSearch(){const q=hkey($("#hq").value);if(q.length<2){$("#hres").innerHTML="";return}
- const hits=HOLD.filter(x=>hkey(x.name).includes(q)).sort((a,b)=>b.funds.length-a.funds.length).slice(0,12);
- $("#hres").innerHTML=hits.length?`<div class="why" style="margin-top:12px">${hits.map(x=>`<div style="margin:6px 0"><b style="font-weight:600;color:var(--ink);text-transform:none;letter-spacing:0;font-size:15px">${esc(x.name)}</b> <span class="muted small">· ${esc(x.sector||"")} · held by ${x.funds.length} SIF${x.funds.length>1?"s":""}</span><div class="small" style="margin-top:2px">${hFundList(x)}</div></div>`).join("")}</div>`:`<div class="muted small" style="margin-top:12px">No SIF lists this stock in its latest disclosed portfolio.</div>`}
-let hCat="";chips($("#hcats"),"",v=>{hCat=v;renderHold()});$("#hq").oninput=hSearch;renderHold();
-
-function monthBars(f){const box=$("#mbar"),all=D.months.filter(m=>f.monthly[m.key]!=null),M=all.slice(-Math.max(6,Math.floor((box.clientWidth||690)/46)));
- if(!M.length){box.innerHTML=`<p class="muted">Not enough history yet.</p>`;return}
- const W=box.clientWidth||690,H=170,T=18,B=24,vals=M.map(m=>f.monthly[m.key]),mx=Math.max(...vals.map(Math.abs),.005);
- const bw=Math.min(46,(W/M.length)*.62),step=W/M.length,Y0=T+(H-T-B)/2,sc=(H-T-B)/2/mx;
- let g=`<line x1="0" x2="${W}" y1="${Y0}" y2="${Y0}" stroke="#D1D3D4"/>`;
+function monthBars(f){const box=$("#mbar"),W=box.clientWidth||690,M=D.months.filter(m=>f.monthly[m.key]!=null).slice(-Math.max(6,Math.floor(W/46)));
+ if(!M.length){box.innerHTML='<p class="muted">Not enough history yet.</p>';return}
+ const H=170,T=18,B=24,vals=M.map(m=>f.monthly[m.key]),mx=Math.max(...vals.map(Math.abs),.005),bw=Math.min(46,(W/M.length)*.62),step=W/M.length,Y0=T+(H-T-B)/2,sc=(H-T-B)/2/mx;
+ let g=`<line x1="0" x2="${W}" y1="${Y0}" y2="${Y0}" stroke="#CFC9BE"/>`;
  M.forEach((m,i)=>{const v=vals[i],x=i*step+(step-bw)/2,h=Math.max(Math.abs(v)*sc,1),y=v>=0?Y0-h:Y0;
-  g+=`<rect x="${x}" y="${y}" width="${bw}" height="${h}" fill="${v>=0?"#2E3192":"#C0392B"}" rx="1"><title>${m.label}: ${pcT(v)}</title></rect>`+
-   `<text x="${x+bw/2}" y="${v>=0?y-4:y+h+11}" text-anchor="middle" font-size="10.5" fill="#55576A" font-family="Jost,sans-serif">${pcT(v,1)}</text>`+
-   `<text x="${x+bw/2}" y="${H-4}" text-anchor="middle" font-size="10.5" fill="#939598" font-family="Jost,sans-serif">${m.label}</text>`});
- box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Monthly returns">${g}</svg>`}
+  g+=`<rect x="${x}" y="${y}" width="${bw}" height="${h}" fill="${v>=0?"#17494D":"#A8551F"}" rx="1"/><text x="${x+bw/2}" y="${v>=0?y-4:y+h+11}" text-anchor="middle" font-size="11" fill="#4F575A" font-family="Jost,sans-serif">${pcT(v,1)}</text><text x="${x+bw/2}" y="${H-4}" text-anchor="middle" font-size="11" fill="#646B6E" font-family="Jost,sans-serif">${m.label}</text>`});
+ box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(M.map((m,i)=>m.label+" "+pcT(vals[i],1)).join(", "))}">${g}</svg>`}
+
+/* ---------- portfolios ---------- */
+const hkey=n=>(n||"").toLowerCase().replace(/&/g," and ").replace(/\b(ltd|limited|the|co|corp|corporation|inc|plc)\b/g," ").replace(/[^a-z0-9]+/g," ").trim();
+R.holdings=()=>{let cat="";
+ const m={};F.forEach(f=>((f.holdings||{}).rows||[]).forEach(r=>{if(r[1]!=="Equity"||r[3]<=0)return;const k=hkey(r[0]);if(!k)return;const x=m[k]=m[k]||{name:r[0],sector:r[2],funds:[]};if(!x.sector)x.sector=r[2];const o=x.funds.find(y=>y.f===f);if(o)o.w+=r[3];else x.funds.push({f,w:r[3]})}));
+ const HOLD=Object.values(m),sum=x=>x.funds.reduce((s,o)=>s+o.w,0),list=x=>x.funds.sort((a,b)=>b.w-a.w).map(o=>`${FL(o.f,o.f.brand+" "+short(o.f.category))} <span class="muted">${o.w.toFixed(2)}%</span>`).join(" · ");
+ if(FR.month_end)$("#hdek").textContent=`${FR.ports} of ${FR.due} portfolios are at ${fdt(FR.month_end)}`;
+ $("#hwide").innerHTML=`<caption class="vh">Stocks held by the most SIFs</caption>`+ths([["Stock"],["Sector"],["SIFs",1,"Number of SIFs that hold it"],["Average weight",1,"Average among the SIFs that hold it"],["Held by (weight)"]])+`<tbody>${HOLD.sort((a,b)=>b.funds.length-a.funds.length||sum(b)-sum(a)).slice(0,25).map(x=>`<tr><th scope="row" class="nm full fn">${esc(x.name)}</th><td data-l="Sector" class="wrapc">${esc(x.sector||"–")}</td><td class="r" data-l="SIFs">${x.funds.length}</td><td class="r" data-l="Average weight">${(sum(x)/x.funds.length).toFixed(2)}%</td><td class="full small hb2">${fold(`Show the ${x.funds.length} funds`,list(x))}</td></tr>`).join("")}</tbody>`;
+ const B=[["long","Long equity"],["hedged","Hedged, arbitrage"],["opt","Equity with options"],["equity","Equity, split not disclosed"],["fixed","Fixed income"],["cash","Cash"],["reit","REITs, InvITs"],["short","Shorts"]];
+ const draw=()=>{$("#hlist").innerHTML=`<div class="splg" style="margin:6px 0 2px">${SPL.map(([k,l,c])=>`<span><em style="background:${c}"></em>${esc(l)}</span>`).join("")}</div>`+byCat(F.filter(f=>!cat||f.category===cat)).map(([c,fs])=>catH(c,fs)+`<div class="cmpw" tabindex="0" role="region" aria-label="${esc(short(c))} portfolios"><table class="cmp">${ths([["Fund"],["Split by strategy"],...B.map(b=>[b[1],1]),["Largest shares held"]])}<tbody>
+ ${fs.map(f=>{const h=f.holdings,sp=h&&h.split,name=`<th scope="row" class="nm full"><div class="fn">${FL(f)}</div><div class="am">${esc(f.amc)}${h?` · <span class="${late(h.asof)?"old":""}">${esc(h.asof)}</span>`:""}</div></th>`,open=`<tr class="rw" data-f="${f.slug}">${name}`;
+  if(!h)return open+`<td class="full wrapc small" colspan="10"><b>${esc(f.port.label)}.</b> <span class="muted">${esc(f.port.text)}</span></td></tr>`;
+  const lg=h.rows.filter(r=>r[1]==="Equity"&&r[3]>0).sort((a,b)=>b[3]-a[3]).slice(0,3),top=`<td class="small full" data-l="Largest shares held">${lg.map(r=>`${esc(r[0])} <span class="muted">${r[3].toFixed(1)}%</span>`).join("<br>")||"–"}</td></tr>`;
+  if(!sp)return open+`<td class="full muted small wrapc" colspan="9">The fund house lists only its ${esc(h.partial||"main holdings")}, so there is no strategy split${h.top10!=null?` (they add to ${h.top10.toFixed(1)}% of the fund)`:""}.</td>`+top;
+  return open+`<td class="full mini" data-l="Split by strategy">${splitBar(sp,0)}<div class="muted small" style="margin-top:3px">${esc(sp.basis)}</div></td>${B.map(([k,l])=>{const b=sp.buckets.find(x=>x[0]===k);return`<td class="r" data-l="${l}">${b?b[2].toFixed(1)+"%":'<span class="na">–</span>'}</td>`}).join("")}`+top}).join("")}</tbody></table></div>`).join("");cues()};
+ const n=F.filter(f=>f.holdings).length,k=F.filter(f=>f.holdings&&f.holdings.partial).length;
+ $("#hnote").innerHTML=`${freshNote()}<p>${k} of the ${n} portfolios shown list only the main holdings (usually the top 10); the rest are full lists. A split may not add to exactly 100%, because fund houses report futures on top of the portfolio.</p>`;
+ $("#hq").oninput=()=>{const q=hkey($("#hq").value);if(q.length<2){$("#hres").innerHTML="";return}
+  const hits=HOLD.filter(x=>(" "+hkey(x.name)).includes(" "+q)).slice(0,12);
+  $("#hres").innerHTML=hits.length?`<div class="why" style="margin-top:12px">${hits.map(x=>`<div style="margin:6px 0"><b>${esc(x.name)}</b> <span class="muted small">· ${x.sector?esc(x.sector)+" · ":""}held by ${n_(x.funds.length,"SIF")}</span><div class="small" style="margin-top:2px">${list(x)}</div></div>`).join("")}</div>`:'<div class="muted small" style="margin-top:12px">No SIF lists this stock in its latest portfolio.</div>'};
+ chips($("#hcats"),v=>{cat=v;draw()});draw()};
+
+/* tables wider than the page say so */
+function cues(){$$("section.on .cmpw,section.on .pwrap,section.on .tw").forEach(w=>{const on=w.scrollWidth>w.clientWidth+4;let c=w.previousElementSibling;if(!c||!c.classList.contains("cue")){c=document.createElement("div");c.className="cue";c.textContent="Scroll the table sideways for more columns →";w.before(c)}c.classList.toggle("on",on)})}
+addEventListener("resize",cues);
 
 /* ---------- downloads ---------- */
-function dlXlsx(){const b=atob(XLSX_B64),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
- const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([u],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}));a.download=XNAME;a.click()}
-function dlCsv(){const ks=["name","amc","category","structure","inception","r1d","r1w","r1m","r3m","r6m","r1y","si_abs","si_cagr","vol","max_dd","aum_cr","ter_reg","ter_dir"];
- const q=v=>v==null?"":typeof v==="number"?v:`"${String(v).replace(/"/g,'""')}"`;
- const rows=byCat(view.length?view:F).flatMap(g=>g[1]);
- const csv=[ks.join(",")].concat(rows.map(f=>ks.map(k=>q(f[k])).join(","))).join("\n");
- const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+csv],{type:"text/csv"}));a.download=XNAME.replace(".xlsx",".csv");a.click()}
+$("#xl").download=D.xlsx;
+function csv(rows,what){const pct=k=>f=>f[k]==null?"":(f[k]*100).toFixed(2),C=[["Fund",f=>f.name],["Fund house",f=>f.amc],["Category",f=>short(f.category)],["Structure",f=>f.structure],["First NAV",f=>f.inception],["NAV (Rs)",f=>f.nav],["NAV date",f=>f.nav_date],
+ ...[["1D","r1d"],["1W","r1w"],["1M","r1m"],["3M","r3m"],["6M","r6m"],["1Y","r1y"],["Since launch","si_abs"],["CAGR","si_cagr"],["Volatility","vol"],["Max drawdown","max_dd"]].map(([l,k])=>[l+" %",pct(k)]),
+ ["AUM (Rs crore)",f=>f.aum_cr],["AUM date",f=>f.aum_date],["TER Regular %",pct("ter_reg")],["TER Direct %",pct("ter_dir")],["TER date",f=>f.ter_date],["Exit load",f=>f.exit_load],["Redemption",f=>f.redemption],["Risk band",f=>f.risk_band],["Fund page",f=>D.site+f.page]];
+ const q=v=>{v=String(v??"");return/[",\n]/.test(v)?`"${v.replace(/"/g,'""')}"`:v};
+ const out=[C.map(c=>q(c[0])).join(",")].concat(rows.map(f=>C.map(c=>q(c[1](f))).join(",")),"",q(`NAVs to ${D.asof}. Source: AMFI NAVs and fund house documents; returns calculated by ${NAME}. For information only. Not investment advice. ${D.site}disclaimer.html`)).join("\r\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+out],{type:"text/csv"}));a.download=`SIF_${what}_${D.asof_iso}.csv`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}
+$("#csvall").onclick=()=>csv(F,"all_funds");
+route();
 </script></body></html>

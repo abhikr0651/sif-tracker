@@ -1,4 +1,5 @@
 {
+ "_checked": "2026-12-23",
  "_regimes": {
   "equity": {
    "label": "Equity taxation",
@@ -22,10 +23,10 @@
    "label": "Depends on equity share",
    "stcg": "20% if the fund is equity-oriented (65%+ equity); otherwise your slab rate",
    "ltcg": "12.5% after 12 months if equity-oriented; otherwise 12.5% after 12 months (listed units) or 24 months",
-   "note": "The AMC has not published a fixed tax status; it depends on the fund's average equity share in the year. Confirm with the AMC before advising."
+   "note": "The AMC has not published a fixed tax status; it depends on the fund's average equity share in the year. Confirm with the AMC before relying on this."
   }
  },
- "_common": "Rates exclude surcharge and 4% cess. IDCW payouts are taxed at your slab rate. No tax at fund level (Section 10(23D)). Kindly consult your tax advisor.",
+ "_common": "Rates exclude surcharge and 4% cess. IDCW payouts are taxed at your slab rate. No tax at fund level (Section 10(23D)). Check with a tax adviser.",
  "altiva-equity-long-short-fund": {
   "regime": "equity",
   "basis": "SEBI category requires at least 65–80% in equity"

@@ -1,0 +1,1559 @@
+{
+ "checked": {
+  "facts": "2026-12-24",
+  "filings": "2026-12-24",
+  "nfo": "2026-12-24",
+  "ter": "2026-12-24"
+ },
+ "facts": {
+  "altiva-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "Nifty MidSmallcap 400 TRI",
+   "ExitLoad": "If the units are redeemed / switched out on or before 90 days from the date of allotment - 0.50% of applicable NAV. If the units are redeemed / switched out after 90 days from the date of allotment – Nil. AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated.",
+   "FundManagers": "Nikhil Gada | Trideep Bhattacharya | Ashish Sood | Amit Vora (Overseas portion)",
+   "Objective": "To generate capital appreciation in the long term by predominantly investing in equity and equity related securities of Ex – top 100 companies. The Investment Strategy may also invest in various derivative instruments, including short exposure through unhedged derivative positions in equity and equity related instruments of Ex – top 100 stocks upto 25%. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-22.xml"
+  },
+  "altiva-equity-long-short-fund": {
+   "Benchmark": "Nifty 100 TRI",
+   "ExitLoad": "If the units are redeemed / switched out on or before 90 days from the date of allotment - 0.50% of applicable NAV. If the units are redeemed / switched out after 90 days from the date of allotment – Nil. AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated.",
+   "FundManagers": "Bharat Lahoti | Bhavesh Jain | Amit Vora",
+   "Objective": "To generate long-term capital appreciation by predominantly investing in listed equity and equity-related instruments. The Investment Strategy may also invest in various derivative instruments, including limited short exposure through unhedged derivative positions in equity up to 25%. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 3",
+   "fetched": "2026-12-24",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-34.xml"
+  },
+  "altiva-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+   "ExitLoad": "If the units are redeemed / switched out on or before 30 days from the date of allotment - 0.50% of applicable NAV. If the units are redeemed / switched out after 30 days from the date of allotment – Nil.",
+   "FundManagers": "Bhavesh Jain | Bharat Lahoti | Dhawal Dalal | Kedar Karnik | Amit Vora",
+   "Objective": "The primary objective of the investment strategy is to generate capital appreciation through equity and equity related instruments and income through arbitrage, derivatives strategies, special situations and fixed income investments. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 1",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-3.xml"
+  },
+  "apex-equity-ex-top-100-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "apex-equity-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "apex-hybrid-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "arthaya-equity-long-short-fund": {
+   "Benchmark": "NIFTY 200 Total Return Index (TRI)",
+   "ExitLoad": "1% if redeemed or switched out on or before completion of 1 year from the date of allotment of units. Nil if redeemed or switched out after completion of 1 year from the date of allotment of units.",
+   "FundManagers": "Rajesh Aynor | Hiten Bhadra(for Arbitrage portion) | Abhishek Shetty",
+   "Objective": "The investment objective of the Investment Strategy is to generate long term capital appreciation over the investment cycle by deploying capital in equity and equity related instruments including limited short exposure through derivatives across the market capitalisation. There is no assurance that the investment objective of the Investment Strategy will be achieved.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-20.xml"
+  },
+  "arudha-equity-long-short-fund": {
+   "Benchmark": "NIFTY 500 TRI",
+   "ExitLoad": "Entry Load: Nil; Exit Load: If redeemed/switched out on or within 30 days from the date of allotment: 0.50% of the applicable NAV; If redeemed/switched out after 30 days from date of allotment - Nil.",
+   "Objective": "The Investment strategy seeks to generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments, including limited short exposure through derivatives. There is no assurance that the investment objective of the Investment strategy will be realized.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-12.xml"
+  },
+  "arudha-hybrid-long-short-fund": {
+   "Benchmark": "CRISIL Hybrid 85+15 Conservative Index",
+   "ExitLoad": "Entry Load: Nil; Exit Load: Nil",
+   "FundManagers": "Brijesh Shah | Nilesh Saha",
+   "Objective": "The investment objective of the strategy is to generate optimal returns by investing predominantly in equity and debt securities, including limited short exposure in equity and debt through derivatives. Disclaimer: However, there can be no assurance that the investment objective of the investment strategy will be realized.",
+   "RiskBand": "Level 1",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-10.xml"
+  },
+  "diviniti-equity-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "dyna-active-asset-allocator-long-short-fund": {
+   "Benchmark": "25% BSE SENSEX TRI + 60% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
+   "ExitLoad": "0.5% if redeemed within 3 months from date of allotment of units . No exit load is payable for redemption after 3 months from the date of allotment of units",
+   "FundManagers": "Harsh Agarwal | Milan Mody | Rahul Khetawat | Pranav Mise",
+   "Objective": "To generate capital appreciation and income generation with dynamic allocation to different asset classes like equities, InVITs, commodities and fixed income layered with derivatives long-short trading strategies. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 3",
+   "fetched": "2026-12-24",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-14.xml"
+  },
+  "dyna-equity-ex-top-100-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "dyna-equity-long-short-fund": {
+   "Benchmark": "BSE 500 TRI",
+   "ExitLoad": "0.5% if redeemed within 3 months from date of allotment of units . No exit load is payable for redemption after 3 months from the date of allotment of units",
+   "FundManagers": "Harsh Aggarwal | Pranav Mise",
+   "Objective": "To generate long term capital appreciation using structural, cyclical, and tactical investing opportunities in equities with optionality of hedging and shorting. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-24",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-11.xml"
+  },
+  "eminence-hybrid-long-short-fund": {
+   "Benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
+   "ExitLoad": "If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV. If the units are redeemed/switched out after 30 days from the date of allotment – Nil",
+   "FundManagers": "Dwaipayan Ray | Ravneet Singh | Ashish Jain | Ramesh S",
+   "Objective": "The primary objective of the investment strategy is to generate capital appreciation through equity and equity related instruments and income through arbitrage, derivatives strategies, special situations and fixed income investments.There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 2",
+   "fetched": "2026-12-24",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-39.xml"
+  },
+  "h-sif-equity-ex-top-100-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "h-sif-hybrid-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "infinity-equity-long-short-fund": {
+   "Benchmark": "NIFTY 100 Total Return Index",
+   "ExitLoad": "For redemption / switch out on or before completion of 30 days from the date of allotment of units: 0.5% For redemption / switch out after completion of 30 days from the date of allotment of units: Nil",
+   "FundManagers": "Kalpesh Jain | Rohit Tandon | Abhishek Bisen",
+   "Objective": "To generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments that may employ limited short positions via derivatives to potentially improve return outcomes and manage portfolio risks more effectively. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 3",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-43.xml"
+  },
+  "infinity-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 Hybrid Composite debt 50:50 Index",
+   "ExitLoad": "Nil",
+   "FundManagers": "Hiten Shah | Kalpesh Jain | Abhishek Bisen",
+   "Objective": "The investment objective of the strategy is to achieve a blend of capital appreciation and income generation by investing in equity and equity related instruments as well as debt and money market instruments, including limited short exposure in equity and debt through derivatives. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 1",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-29.xml"
+  },
+  "isif-active-asset-allocator-long-short-fund": {
+   "Benchmark": "50% Nifty 500 TRI + 40% Nifty Composite Debt Index + 7% Domestic Price of Gold + 3% Domestic Price of Silver.",
+   "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed after 1 month.",
+   "fetched": "2026-12-24",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-23.xml"
+  },
+  "isif-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "Nifty 500 TRI",
+   "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed after 1 month.",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-8.xml"
+  },
+  "isif-equity-long-short-fund": {
+   "Benchmark": "Nifty 500 TRI",
+   "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed or switched out more than 1 month",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-24.xml"
+  },
+  "isif-hybrid-long-short-fund": {
+   "Benchmark": "CRISIL Hybrid 50+50 Moderate Index",
+   "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed or switched out more than 1 month",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-9.xml"
+  },
+  "magnum-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "BSE 500 TRI",
+   "Objective": "The investment objective of the strategy is to generate long-term capital appreciation by investing primarily in equity and equity-related instruments of stocks outside the top 100 by market capitalization, while utilizing limited short exposure through derivatives to enhance returns and/or manage risk.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-33.xml"
+  },
+  "magnum-hybrid-long-short-fund": {
+   "Benchmark": "Nifty 50 Hybrid composite debt 50:50 Index",
+   "Objective": "The investment objective of the Investment Strategy is to generate regular income by predominantly investing in Derivatives strategies like covered calls, arbitrage opportunities in the cash and derivatives segments of the equity markets and debt and money market instruments and to generate long-term capital appreciation through unhedged exposure to equity and equity related instruments. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 1",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-4.xml"
+  },
+  "msif-equity-long-short-fund": {
+   "Benchmark": "Nifty 500 TRI",
+   "ExitLoad": "Exit Load of 0.5% payable if units are redeemed/switched out up to 3 months from the date of allotment. Nil if units are redeemed/switched out after 3 months from the date of allotment. Redemption /Switch-Out of Units would be done on First in First Out Basis (FIFO).",
+   "Objective": "The investment objective of the Investment Strategy is to generate long term capital appreciation by investing predominantly in listed equity and equity related instruments while selectively employing tactical short positions through derivatives to provide risk-adjusted returns across market cycles. However, there is no assurance that the investment objective of the Investment Strategy will be achieved.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-36.xml"
+  },
+  "msif-hybrid-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "platinum-hybrid-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "prism-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index (TRI)",
+   "ExitLoad": "Nil",
+   "FundManagers": "Arun Ramachandran | Tanvi Kacheria | Siddharth Deb | Virendra Kumar | Manish Kalani",
+   "Objective": "The Investment Strategy aims to achieve long term capital appreciation along with income generation by investing across a diversified mix of equity and equity related instruments, debt and money market instruments, derivative based strategies. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 1",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-27.xml"
+  },
+  "qsif-active-asset-allocator-long-short-fund": {
+   "Benchmark": "40% NSE 500 TRI + 30% CRISIL Short Term Bond Fund Index + 30% iCOMDEX Composite Index",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 3",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-15.xml"
+  },
+  "qsif-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 4",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-6.xml"
+  },
+  "qsif-equity-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 3",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-1.xml"
+  },
+  "qsif-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 HYBRID COMPOSITE DEBT 50:50 INDEX",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "Objective": "This investment strategy aims to achieve a blend of capital appreciation and income generation by maintaining a balanced exposure to equity and debt instruments, with a minimum of 25% in each, while utilizing up to 25% in short derivative positions to enhance returns and manage risk. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 3",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-2.xml"
+  },
+  "qsif-sector-rotation-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 3",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-21.xml"
+  },
+  "redhex-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+   "ExitLoad": "i. If the Units are redeemed / switched-out on or before 1 year from the date of allotment: 2.00% ii. If the Units are redeemed / switched-out after 1 year from the date of allotment: Nil",
+   "FundManagers": "Shriram Ramanathan | Praveen Ayathan | Venugopal Manghat | Mayank Chaturvedi",
+   "Objective": "The investment objective of the Investment Strategy is to generate regular returns and capital appreciation by investing in fixed income securities and equity and equity related securities including limited short exposure in equity and debt through derivatives. There is no assurance that the investment objective of the Investment Strategy will be achieved.",
+   "RiskBand": "Level 2",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-25.xml"
+  },
+  "sapphire-equity-long-short-fund": {
+   "Benchmark": "Nifty 500 TRI",
+   "ExitLoad": "1% if units are redeemed within one year of allotment, NIL thereafter.",
+   "FundManagers": "Arihant Jain",
+   "Objective": "The investment strategy seeks to generate alpha over the long term by investing across a spectrum of large, mid and small cap companies using long/short equity strategies. There is no assurance that the investment objective of the investment strategy will be achieved.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-16.xml"
+  },
+  "select-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "Nifty MidSmall Cap 400 TRI",
+   "ExitLoad": "If the units are redeemed/switched out on or before 1 year from the date of allotment – 1% of the applicable NAV. If the units are redeemed/switched out after 1 year from the date of allotment – Nil",
+   "FundManagers": "Madanagopal Ramu | Sandeep Agarwal | Shalav Saket",
+   "Objective": "To generate capital appreciation in the long term by predominantly investing in equity and equity related securities of Ex – top 100 companies. The Investment Strategy may also invest in various derivative instruments, including short exposure through unhedged derivative positions in equity and equity related instruments of Ex – top 100 stocks upto 25%. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-40.xml"
+  },
+  "summit-active-asset-allocator-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "summit-equity-long-short-fund": {
+   "tried": "2026-12-24"
+  },
+  "titanium-active-asset-allocator-long-short-fund": {
+   "Benchmark": "35% BSE 200 TRI + 50% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
+   "ExitLoad": "1. Redemption/Switch-out on or before expiry of 1 month from the date of allotment: 1% 2. Redemption/Switch-out after expiry of 1 month from the date of allotment-Nil",
+   "FundManagers": "Sailesh Jain | Akhil Mittal | Tapan Patel | Hasmukh Devji Vishariya",
+   "Objective": "To generate medium to long term capital appreciation by investing across equity, debt, equity and debt derivatives, InVITs and commodity derivatives, including limited short exposure on permitted instruments through derivatives.",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-35.xml"
+  },
+  "titanium-equity-long-short-fund": {
+   "Benchmark": "Nifty 500 Total Return Index (TRI)",
+   "ExitLoad": "1. Redemption/Switch-out on or before expiry of 1 month from the date of allotment: 1% 2. Redemption/Switch-out after expiry of 1 month from the date of allotment-Nil",
+   "FundManagers": "Suraj Nanda | Amit Somani | Hasmukh Devji Vishariya",
+   "Objective": "To generate medium to long term capital appreciation by investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments. However, there is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-17.xml"
+  },
+  "titanium-hybrid-long-short-fund": {
+   "Benchmark": "CRISIL Hybrid 50+50 - Moderate Index",
+   "ExitLoad": "1. Redemption/Switch-out on or before expiry of 1 month from the date of allotment: 1% 2. Redemption/Switch-out after expiry of 1 month from the date of allotment-Nil",
+   "FundManagers": "Suraj Nanda | Akhil Mittal | Hasmukh Devji Vishariya",
+   "Objective": "To generate medium to long term capital appreciation by investing in equity and equity related instruments as well as debt and money market instruments, including limited short exposure in equity and debt through derivatives. However, there is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-7.xml"
+  },
+  "wsif-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "NIL",
+   "FundManagers": "Chinmay Sathe",
+   "Objective": "To generate long-term capital appreciation by investing primarily in equity and equity-related instruments of stocks outside the top 100 by market capitalization, while utilizing limited short exposure through derivative. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-18.xml"
+  },
+  "wsif-equity-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "NIL",
+   "FundManagers": "Chinmay Sathe",
+   "Objective": "To generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments while utilizing limited short exposure through derivatives. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "RiskBand": "Level 5",
+   "fetched": "2026-12-23",
+   "src": "https://portal.amfiindia.com/spages/SSD_S-19.xml"
+  }
+ },
+ "filings": {
+  "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/accelerate-hybrid-long-short-fund_106382.html": {
+   "filed_on": "2026-12-21",
+   "name": "Accelerate Hybrid Long-Short Fund",
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/accelerate-hybrid-long-short-fund_106382.html"
+  },
+  "https://www.sebi.gov.in/filings/mutual-funds/nov-2026/h-sif-equity-ex-top-100-long-short-fund_105645.html": {
+   "filed_on": "2026-11-06",
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/nov-2026/h-sif-equity-ex-top-100-long-short-fund_105645.html"
+  },
+  "https://www.sebi.gov.in/filings/mutual-funds/nov-2026/numa-sif-equity-long-short-fund_105533.html": {
+   "filed_on": "2026-11-02",
+   "name": "Numa SIF Equity Long-Short Fund",
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/nov-2026/numa-sif-equity-long-short-fund_105533.html"
+  },
+  "https://www.sebi.gov.in/filings/mutual-funds/oct-2026/classif-hybrid-long-short-fund_105449.html": {
+   "filed_on": "2026-10-27",
+   "name": "Classif Hybrid Long-Short Fund",
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/oct-2026/classif-hybrid-long-short-fund_105449.html"
+  }
+ },
+ "first_seen": {
+  "altiva-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "Nifty MidSmallcap 400 TRI",
+   "ExitLoad": "If the units are redeemed / switched out on or before 90 days from the date of allotment - 0.50% of applicable NAV. If the units are redeemed / switched out after 90 days from the date of allotment – Nil. AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated.",
+   "FundManagers": "Nikhil Gada | Trideep Bhattacharya | Ashish Sood | Amit Vora (Overseas portion)",
+   "RiskBand": "Level 5",
+   "on": "2026-12-23"
+  },
+  "altiva-equity-long-short-fund": {
+   "Benchmark": "Nifty 100 TRI",
+   "ExitLoad": "If the units are redeemed / switched out on or before 90 days from the date of allotment - 0.50% of applicable NAV. If the units are redeemed / switched out after 90 days from the date of allotment – Nil. AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated.",
+   "FundManagers": "Bharat Lahoti | Bhavesh Jain | Amit Vora",
+   "RiskBand": "Level 3",
+   "on": "2026-12-24"
+  },
+  "altiva-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+   "ExitLoad": "If the units are redeemed / switched out on or before 30 days from the date of allotment - 0.50% of applicable NAV. If the units are redeemed / switched out after 30 days from the date of allotment – Nil.",
+   "FundManagers": "Bhavesh Jain | Bharat Lahoti | Dhawal Dalal | Kedar Karnik | Amit Vora",
+   "RiskBand": "Level 1",
+   "on": "2026-12-23"
+  },
+  "arthaya-equity-long-short-fund": {
+   "Benchmark": "NIFTY 200 Total Return Index (TRI)",
+   "ExitLoad": "1% if redeemed or switched out on or before completion of 1 year from the date of allotment of units. Nil if redeemed or switched out after completion of 1 year from the date of allotment of units.",
+   "FundManagers": "Rajesh Aynor | Hiten Bhadra(for Arbitrage portion) | Abhishek Shetty",
+   "RiskBand": "Level 5",
+   "on": "2026-12-23"
+  },
+  "arudha-equity-long-short-fund": {
+   "Benchmark": "NIFTY 500 TRI",
+   "ExitLoad": "Entry Load: Nil; Exit Load: If redeemed/switched out on or within 30 days from the date of allotment: 0.50% of the applicable NAV; If redeemed/switched out after 30 days from date of allotment - Nil.",
+   "RiskBand": "Level 5",
+   "on": "2026-12-23"
+  },
+  "arudha-hybrid-long-short-fund": {
+   "Benchmark": "CRISIL Hybrid 85+15 Conservative Index",
+   "ExitLoad": "Entry Load: Nil; Exit Load: Nil",
+   "FundManagers": "Brijesh Shah | Nilesh Saha",
+   "RiskBand": "Level 1",
+   "on": "2026-12-23"
+  },
+  "dyna-active-asset-allocator-long-short-fund": {
+   "Benchmark": "25% BSE SENSEX TRI + 60% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
+   "ExitLoad": "0.5% if redeemed within 3 months from date of allotment of units . No exit load is payable for redemption after 3 months from the date of allotment of units",
+   "FundManagers": "Harsh Agarwal | Milan Mody | Rahul Khetawat | Pranav Mise",
+   "RiskBand": "Level 3",
+   "on": "2026-12-24"
+  },
+  "dyna-equity-long-short-fund": {
+   "Benchmark": "BSE 500 TRI",
+   "ExitLoad": "0.5% if redeemed within 3 months from date of allotment of units . No exit load is payable for redemption after 3 months from the date of allotment of units",
+   "FundManagers": "Harsh Aggarwal | Pranav Mise",
+   "RiskBand": "Level 5",
+   "on": "2026-12-24"
+  },
+  "eminence-hybrid-long-short-fund": {
+   "Benchmark": "Nifty 50 Hybrid Composite Debt 50:50 Index",
+   "ExitLoad": "If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV. If the units are redeemed/switched out after 30 days from the date of allotment – Nil",
+   "FundManagers": "Dwaipayan Ray | Ravneet Singh | Ashish Jain | Ramesh S",
+   "RiskBand": "Level 2",
+   "on": "2026-12-24"
+  },
+  "infinity-equity-long-short-fund": {
+   "Benchmark": "NIFTY 100 Total Return Index",
+   "ExitLoad": "For redemption / switch out on or before completion of 30 days from the date of allotment of units: 0.5% For redemption / switch out after completion of 30 days from the date of allotment of units: Nil",
+   "FundManagers": "Kalpesh Jain | Rohit Tandon | Abhishek Bisen",
+   "RiskBand": "Level 3",
+   "on": "2026-12-23"
+  },
+  "infinity-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 Hybrid Composite debt 50:50 Index",
+   "ExitLoad": "Nil",
+   "FundManagers": "Hiten Shah | Kalpesh Jain | Abhishek Bisen",
+   "RiskBand": "Level 1",
+   "on": "2026-12-23"
+  },
+  "isif-active-asset-allocator-long-short-fund": {
+   "Benchmark": "50% Nifty 500 TRI + 40% Nifty Composite Debt Index + 7% Domestic Price of Gold + 3% Domestic Price of Silver.",
+   "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed after 1 month.",
+   "on": "2026-12-24"
+  },
+  "isif-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "Nifty 500 TRI",
+   "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed after 1 month.",
+   "on": "2026-12-23"
+  },
+  "isif-equity-long-short-fund": {
+   "Benchmark": "Nifty 500 TRI",
+   "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed or switched out more than 1 month",
+   "on": "2026-12-23"
+  },
+  "isif-hybrid-long-short-fund": {
+   "Benchmark": "CRISIL Hybrid 50+50 Moderate Index",
+   "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed or switched out more than 1 month",
+   "on": "2026-12-23"
+  },
+  "magnum-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "BSE 500 TRI",
+   "RiskBand": "Level 5",
+   "on": "2026-12-23"
+  },
+  "magnum-hybrid-long-short-fund": {
+   "Benchmark": "Nifty 50 Hybrid composite debt 50:50 Index",
+   "RiskBand": "Level 1",
+   "on": "2026-12-23"
+  },
+  "msif-equity-long-short-fund": {
+   "Benchmark": "Nifty 500 TRI",
+   "ExitLoad": "Exit Load of 0.5% payable if units are redeemed/switched out up to 3 months from the date of allotment. Nil if units are redeemed/switched out after 3 months from the date of allotment. Redemption /Switch-Out of Units would be done on First in First Out Basis (FIFO).",
+   "RiskBand": "Level 5",
+   "on": "2026-12-23"
+  },
+  "prism-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index (TRI)",
+   "ExitLoad": "Nil",
+   "FundManagers": "Arun Ramachandran | Tanvi Kacheria | Siddharth Deb | Virendra Kumar | Manish Kalani",
+   "RiskBand": "Level 1",
+   "on": "2026-12-23"
+  },
+  "qsif-active-asset-allocator-long-short-fund": {
+   "Benchmark": "40% NSE 500 TRI + 30% CRISIL Short Term Bond Fund Index + 30% iCOMDEX Composite Index",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 3",
+   "on": "2026-12-23"
+  },
+  "qsif-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 4",
+   "on": "2026-12-23"
+  },
+  "qsif-equity-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 3",
+   "on": "2026-12-23"
+  },
+  "qsif-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 HYBRID COMPOSITE DEBT 50:50 INDEX",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 3",
+   "on": "2026-12-23"
+  },
+  "qsif-sector-rotation-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "Exit Load: 3% if redeemed/switched out on or before completion of 30 days from the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment",
+   "RiskBand": "Level 3",
+   "on": "2026-12-23"
+  },
+  "redhex-hybrid-long-short-fund": {
+   "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+   "ExitLoad": "i. If the Units are redeemed / switched-out on or before 1 year from the date of allotment: 2.00% ii. If the Units are redeemed / switched-out after 1 year from the date of allotment: Nil",
+   "FundManagers": "Shriram Ramanathan | Praveen Ayathan | Venugopal Manghat | Mayank Chaturvedi",
+   "RiskBand": "Level 2",
+   "on": "2026-12-23"
+  },
+  "sapphire-equity-long-short-fund": {
+   "Benchmark": "Nifty 500 TRI",
+   "ExitLoad": "1% if units are redeemed within one year of allotment, NIL thereafter.",
+   "FundManagers": "Arihant Jain",
+   "RiskBand": "Level 5",
+   "on": "2026-12-23"
+  },
+  "select-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "Nifty MidSmall Cap 400 TRI",
+   "ExitLoad": "If the units are redeemed/switched out on or before 1 year from the date of allotment – 1% of the applicable NAV. If the units are redeemed/switched out after 1 year from the date of allotment – Nil",
+   "FundManagers": "Madanagopal Ramu | Sandeep Agarwal | Shalav Saket",
+   "on": "2026-12-23"
+  },
+  "titanium-active-asset-allocator-long-short-fund": {
+   "Benchmark": "35% BSE 200 TRI + 50% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
+   "ExitLoad": "1. Redemption/Switch-out on or before expiry of 1 month from the date of allotment: 1% 2. Redemption/Switch-out after expiry of 1 month from the date of allotment-Nil",
+   "FundManagers": "Sailesh Jain | Akhil Mittal | Tapan Patel | Hasmukh Devji Vishariya",
+   "on": "2026-12-23"
+  },
+  "titanium-equity-long-short-fund": {
+   "Benchmark": "Nifty 500 Total Return Index (TRI)",
+   "ExitLoad": "1. Redemption/Switch-out on or before expiry of 1 month from the date of allotment: 1% 2. Redemption/Switch-out after expiry of 1 month from the date of allotment-Nil",
+   "FundManagers": "Suraj Nanda | Amit Somani | Hasmukh Devji Vishariya",
+   "on": "2026-12-23"
+  },
+  "titanium-hybrid-long-short-fund": {
+   "Benchmark": "CRISIL Hybrid 50+50 - Moderate Index",
+   "ExitLoad": "1. Redemption/Switch-out on or before expiry of 1 month from the date of allotment: 1% 2. Redemption/Switch-out after expiry of 1 month from the date of allotment-Nil",
+   "FundManagers": "Suraj Nanda | Akhil Mittal | Hasmukh Devji Vishariya",
+   "on": "2026-12-23"
+  },
+  "wsif-equity-ex-top-100-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "NIL",
+   "FundManagers": "Chinmay Sathe",
+   "RiskBand": "Level 5",
+   "on": "2026-12-23"
+  },
+  "wsif-equity-long-short-fund": {
+   "Benchmark": "NIFTY 500 Total Return Index (TRI)",
+   "ExitLoad": "NIL",
+   "FundManagers": "Chinmay Sathe",
+   "RiskBand": "Level 5",
+   "on": "2026-12-23"
+  }
+ },
+ "schemes": {
+  "S-1": {
+   "category": "Equity Long-Short Fund",
+   "close": "2025-10-01",
+   "doc": "https://portal.amfiindia.com/spages/S-1.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load: Not Applicable Exit Load: 1% if redeemed/switched out on or before completion of 15 daysfrom the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 15 days from the date of allotment",
+   "min": "1000000",
+   "name": "qsif Equity Long-Short Fund",
+   "objective": "To generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments while employing limited short exposure through derivatives to enhance returns and manage riskefficiently. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2025-09-17",
+   "sif": "",
+   "slug": "qsif-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-10": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-01-22",
+   "doc": "https://portal.amfiindia.com/spages/S-10.pdf",
+   "fetched": "2026-12-23",
+   "load": "Exit Load: NIL",
+   "min": "Rs. 10,00,000 and in multiples of Re. 1 thereafter",
+   "name": "Arudha Hybrid Long-Short Fund",
+   "objective": "The investment objective of the strategy is to generate optimal returns by investing predominantly in equity and debt securities, including limited short exposure in equity and debt through derivatives. Disclaimer: However, there can be no assurance that the investment objective of the investment strategy will be realized.",
+   "open": "2026-01-09",
+   "sif": "",
+   "slug": "arudha-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-11": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-02-20",
+   "doc": "https://portal.amfiindia.com/spages/S-11.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "10,00,000",
+   "name": "DynaSIF Equity Long-Short Fund",
+   "objective": "To generate long term capital appreciation using structural, cyclical, and tactical investing opportunities in equities with optionality of hedging and shorting. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-02-06",
+   "sif": "",
+   "slug": "dyna-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-12": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-03-18",
+   "doc": "https://portal.amfiindia.com/spages/S-12.pdf",
+   "fetched": "2026-12-23",
+   "load": "Exit Load: •If redeemed/switched out on or within 30 days from the date of allotment: 0.50% of the applicable NAV. •If redeemed/switched out after 30 days from date of allotment - Nil.",
+   "min": "Rs. 10,00,000 and in multiples of Re. 1 thereafter",
+   "name": "Arudha Equity Long-Short Fund",
+   "objective": "The Investment strategy seeks to generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments, including limited short exposure through derivatives There is no assurance that the investment objective of the Investment strategy will be realized.",
+   "open": "2026-03-05",
+   "sif": "",
+   "slug": "arudha-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-13": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-03-18",
+   "doc": "https://portal.amfiindia.com/spages/S-13.pdf",
+   "fetched": "2026-12-23",
+   "load": "For redemption/switch-out of units on or before 90 days from the date of allotment: 0.50% of applicable NAV. For redemption/switch-out of units after 90 days from the date of allotment: Nil.",
+   "min": "Rs. 10 lakh and in multiples of Re. 1 thereafter",
+   "name": "Apex Hybrid Long-Short Fund",
+   "objective": "An interval investment strategy investing in arbitrage, long equity, debt, equity and debt derivatives, long short and REITs/InVITs including limited short exposure on permitted instruments through derivatives.",
+   "open": "2026-03-06",
+   "sif": "",
+   "slug": "apex-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-14": {
+   "category": "Active Asset Allocator Long-Short Fund",
+   "close": "2026-03-20",
+   "doc": "https://portal.amfiindia.com/spages/S-14.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "10,00,000",
+   "name": "DynaSIF Active Asset Allocator Long-Short Fund",
+   "objective": "To generate capital appreciation and income generation with dynamic allocation to different asset classes like equities, InVITs, commodities and fixed income layered with derivatives long-short trading strategies. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-03-06",
+   "sif": "",
+   "slug": "dyna-active-asset-allocator-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-15": {
+   "category": "Active Asset Allocator Long-Short Fund",
+   "close": "2026-04-16",
+   "doc": "https://portal.amfiindia.com/spages/S-15.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "10,00,000",
+   "name": "qsif Active Asset Allocator Long-Short Fund",
+   "objective": "To achieve long-term capital appreciation and income generation by dynamically allocating investments across multiple asset classes—equity, debt, equity and debt derivatives, REITs/InVITs, and commodity derivatives—while utilizing up to 25% short exposure on permitted instruments through derivatives to optimize returns and manage risk efficiently. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-04-02",
+   "sif": "",
+   "slug": "qsif-active-asset-allocator-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-16": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-04-24",
+   "doc": "https://portal.amfiindia.com/spages/S-16.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "10,00,000",
+   "name": "Sapphire Equity Long-Short SIF",
+   "objective": "The investment strategy seeks to generate alpha over the long term by investing across a spectrum of large, mid and small cap companies using long/short equity strategies There is no assurance that the investment objective of the investment strategy will be achieved.",
+   "open": "2026-04-10",
+   "sif": "",
+   "slug": "sapphire-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-17": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-05-11",
+   "doc": "https://portal.amfiindia.com/spages/S-17.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "INR 10,00,000/- in Titanium SIF at PAN Level",
+   "name": "Titanium Equity Long-Short Fund",
+   "objective": "To generate medium to long term capital appreciation by investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments. However, there is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-04-27",
+   "sif": "",
+   "slug": "titanium-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-18": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2026-04-29",
+   "doc": "https://portal.amfiindia.com/spages/S-18.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load : NIL Exit Load: NIL",
+   "min": "1000000",
+   "name": "WSIF Equity Ex-Top 100 Long-Short Fund",
+   "objective": "To generate long-term capital appreciation by investing primarily in equity and equity-related instruments of stocks outside the top 100 by market capitalization, while utilizing limited short exposure through derivative. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-04-15",
+   "sif": "",
+   "slug": "wsif-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-19": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-04-29",
+   "doc": "https://portal.amfiindia.com/spages/S-19.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load: NIL Exit Load: NIL",
+   "min": "1000000",
+   "name": "WSIF Equity Long-Short Fund",
+   "objective": "To generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments while utilizing limited short exposure through derivatives. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-04-15",
+   "sif": "",
+   "slug": "wsif-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-2": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2025-10-09",
+   "doc": "https://portal.amfiindia.com/spages/S-2.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load: Not Applicable Exit Load: 1% if redeemed/switched out on or before completion of 15 daysfrom the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 15 days from the date of allotment.",
+   "min": "10,00,000",
+   "name": "qsif Hybrid Long-Short Fund",
+   "objective": "To achieve a blend of capital appreciation and income generation by maintaining a balanced exposure to equity and debt instruments, with a minimum of 25% in each, while utilizing up to 25% in short derivative positions to enhance returns and manage risk efficiently.",
+   "open": "2025-09-25",
+   "sif": "",
+   "slug": "qsif-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-20": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-05-18",
+   "doc": "https://portal.amfiindia.com/spages/S-20.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "10,00,000",
+   "name": "Arthaya Equity Long-Short Fund",
+   "objective": "The investment objective of the Investment Strategy is to generate long term capital appreciation over the investment cycle by deploying capital in equity and equity related instruments including limited short exposure through derivatives across the market capitalisation.",
+   "open": "2026-05-04",
+   "sif": "",
+   "slug": "arthaya-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-21": {
+   "category": "Sector Rotation Long-Short Fund",
+   "close": "2026-05-11",
+   "doc": "https://portal.amfiindia.com/spages/S-21.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "10,00,000",
+   "name": "qsif Sector Rotation Long-Short Fund",
+   "objective": "To achieve long-term capital appreciation by concentrating investments in equity and equity-related instruments of up to four high-potential sectors, while employing limited short exposure through derivatives to capitalize on sector-specific downturns and enhance risk-adjusted returns.",
+   "open": "2026-04-27",
+   "sif": "",
+   "slug": "qsif-sector-rotation-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-22": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2026-06-01",
+   "doc": "https://portal.amfiindia.com/spages/S-22.pdf",
+   "fetched": "2026-12-23",
+   "load": "- If the units are redeemed/ switched out on or before 90 days from the date of allotment – 0.50% of the applicable NAV. - If the units are redeemed/switched out after 90 days from the date of allotment – Nil",
+   "min": "Minimum (including switch-in) of Rs. 10,00,000/-",
+   "name": "Altiva Equity Ex-Top 100 Long-Short Fund",
+   "objective": "To generate capital appreciation in the long term by predominantly investing in equity and equity related securities of Ex – top 100 companies. The Investment Strategy may also invest in various derivative instruments, including short exposure through unhedged derivative positions in equity and equity related instruments of Ex – top 100 stocks upto 25%. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-05-18",
+   "sif": "",
+   "slug": "altiva-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-23": {
+   "category": "Active Asset Allocator Long-Short Fund",
+   "close": "2026-06-02",
+   "doc": "https://portal.amfiindia.com/spages/S-23.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load Nil Exit Load: • 1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 12 months from allotment. • NIL - If the amount sought to be redeemed or switched after12 months. The Trustees shall have a right to prescribe or modify the exit load structure with prospective effect subject to the maximum prescribed under the Regulations.",
+   "min": "10,00,000",
+   "name": "iSIF Active Asset Allocator Long-Short Fund",
+   "objective": "The Investment Strategy intends to dynamically invest in equity and equity related securities with an aim to achieve long term capital appreciation and also invest in Debt instruments to generate regular income. The Investment Strategy can also invest in units of InVITs. The Investment Strategy can also adopt equity, debt and commodity derivative strategies. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-05-19",
+   "sif": "",
+   "slug": "isif-active-asset-allocator-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-24": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-06-02",
+   "doc": "https://portal.amfiindia.com/spages/S-24.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load Nil Exit Load: • 1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 12 months from allotment. • NIL - If the amount sought to be redeemed or switched out after 12 months. The Trustees shall have a right to prescribe or modify the exit load structure with prospective effect subject to",
+   "min": "10,00,000",
+   "name": "iSIF Equity Long-Short Fund",
+   "objective": "To generate capital appreciation in long term by predominantly investing in listed equity and equity related instruments. The Investment Strategy may also invest in various derivative instruments, including limited short exposure through unhedged derivative positions in equity up to 25%. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-05-19",
+   "sif": "",
+   "slug": "isif-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-25": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-06-16",
+   "doc": "https://portal.amfiindia.com/spages/S-25.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "1000000",
+   "name": "RedHex Hybrid Long-Short Fund",
+   "objective": "The investment objective of the Investment Strategy is to generate regular returns and capital appreciation by investing in fixed income securities and equity and equity related securities including limited short exposure in equity and debt through derivatives. There is no assurance that the investment objective of the Investment Strategy will be achieved.",
+   "open": "2026-06-02",
+   "sif": "",
+   "slug": "redhex-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-26": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-06-03",
+   "doc": "https://portal.amfiindia.com/spages/S-26.pdf",
+   "fetched": "2026-12-23",
+   "load": "-If redeemed within 30 daysfrom the date of allotment: 1% -If redeemed after 30 days fromthe date of allotment: NIL",
+   "min": "Rs.10 lakhs & AI- 1 lakh multiple of Rs 1000",
+   "name": "Platinum Hybrid Long-Short Fund",
+   "objective": "The Investment Strategy shall seek to generate regular income through investment in derivative strategies, arbitrage opportunities and debt and money market instruments and to generate long-term capital appreciation by investing in unhedged equity and equity related instruments. There is no assurance that the investment objective of the Investment Strategy will be achieved.",
+   "open": "2026-05-20",
+   "sif": "",
+   "slug": "platinum-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-27": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-07-13",
+   "doc": "https://portal.amfiindia.com/spages/S-27.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "Rs.10 lakhs and any amount thereafter.",
+   "name": "Prism Hybrid Long-Short Fund",
+   "objective": "The Investment Strategy aims to achieve long term capital appreciation along with income generation by investing across a diversified mix of equity and equity related instruments, debt and money market instruments, derivative based strategies. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-06-29",
+   "sif": "",
+   "slug": "prism-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-28": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2026-06-19",
+   "doc": "https://portal.amfiindia.com/spages/S-28.pdf",
+   "fetched": "2026-12-23",
+   "load": "0.5% if redeemed within 3 months from the date of allotment of units No exit load is payable if redeemed after 3 months from the date of allotment of units.",
+   "min": "10,00,000",
+   "name": "DynaSIF Equity Ex-Top 100 Long-Short Fund",
+   "objective": "To generate long term capital appreciation using structural, cyclical, and tactical investing opportunities primarily in mid and small cap equities with optionality of hedging and shorting. There is no assurance that the investment objective of the investment strategy will be realized.",
+   "open": "2026-06-05",
+   "sif": "",
+   "slug": "dyna-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-29": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-06-29",
+   "doc": "https://portal.amfiindia.com/spages/S-29.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "INR10,00,000/- and accredited investor-INR100000",
+   "name": "Infinity Hybrid Long-Short Fund",
+   "objective": "The investment objective of the strategy is to achieve a blend of capital appreciation and income generation by investing in equity and equity related instruments as well as debt and money market instruments, including limited short exposure in equity and debt through derivatives. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-06-15",
+   "sif": "",
+   "slug": "infinity-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-3": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2025-10-15",
+   "doc": "https://portal.amfiindia.com/spages/S-3.pdf",
+   "fetched": "2026-12-23",
+   "load": "-If the units are redeemed/ switched out on or before 180 days from the date of allotment – 0.50% of the applicable NAV. -If the units are redeemed/switched out after 180 days from the date of allotment – Nil",
+   "min": "Minimum of Rs. 10,00,000/- and in multiples of Re.",
+   "name": "Altiva Hybrid Long-Short Fund",
+   "objective": "The primary objective of the investment strategy is to generate capital appreciation through equity and equity related instruments and income through arbitrage, derivatives strategies, special situations and fixed income investments. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2025-10-01",
+   "sif": "",
+   "slug": "altiva-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-30": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-07-16",
+   "doc": "https://portal.amfiindia.com/spages/S-30.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "10,00,000 and in multiples of Re. 1 thereafter.",
+   "name": "Summit Equity Long-Short Fund",
+   "objective": "To generate long-term capital appreciation by investing primarily in equity and equity-related instruments, combining directional equity investments with tactical short positions to provide risk-adjusted returns over traditional long-only strategies. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-07-02",
+   "sif": "",
+   "slug": "summit-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-31": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-08-24",
+   "doc": "https://portal.amfiindia.com/spages/S-31.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "1000000",
+   "name": "Apex Equity Long-Short Fund",
+   "objective": "The Investment strategy seeks to generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments, including limited short exposure through derivatives.",
+   "open": "2026-08-10",
+   "sif": "",
+   "slug": "apex-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-32": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2026-08-24",
+   "doc": "https://portal.amfiindia.com/spages/S-32.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "1000000",
+   "name": "Apex Equity Ex-Top 100 Long-Short Fund",
+   "objective": "To generate capital appreciation in long term by investing in equity and equity related securities of Ex – top 100 companies. The Investment Strategy may also invest in various derivative instruments, including short exposure through unhedged derivative positions in equity and equity related instruments",
+   "open": "2026-08-10",
+   "sif": "",
+   "slug": "apex-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-33": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2026-08-20",
+   "doc": "https://portal.amfiindia.com/spages/S-33.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "Rs. 10 lakhs and in multiples of Rs. 1/-.",
+   "name": "Magnum Equity Ex-Top 100 Long-Short Fund",
+   "objective": "The investment objective of the strategy is to generate long-term capital appreciation by investing primarily in equity and equity-related instruments of stocks outside the top 100 by market capitalization, while utilizing limited short exposure through derivatives to enhance returns and/or manage risk. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-08-07",
+   "sif": "",
+   "slug": "magnum-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-34": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-09-24",
+   "doc": "https://portal.amfiindia.com/spages/S-34.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "Rs. 10 lacs",
+   "name": "Altiva Equity Long-Short Fund",
+   "objective": "To generate long-term capital appreciation by predominantly investing in listed equity and equity-related instruments. The Investment Strategy may also invest in various derivative instruments, including limited short exposure through unhedged derivative positions in equity up to 25%. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-09-10",
+   "sif": "",
+   "slug": "altiva-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-35": {
+   "category": "Active Asset Allocator Long-Short Fund",
+   "close": "2026-10-07",
+   "doc": "https://portal.amfiindia.com/spages/S-35.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "INR 10,00,000/- in Titanium SIF at PAN Level",
+   "name": "Titanium Active Asset Allocator Long-Short Fund",
+   "objective": "To generate medium to long term capital appreciation by investing across equity, debt, equity and debt derivatives, InVITs and commodity derivatives, including limited short exposure on permitted instruments through derivatives. However, there is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-09-23",
+   "sif": "",
+   "slug": "titanium-active-asset-allocator-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-36": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-10-14",
+   "doc": "https://portal.amfiindia.com/spages/S-36.pdf",
+   "fetched": "2026-12-23",
+   "load": "Exit Load :- 0.5% is payable if units are redeemed / switched out up to 3 months from date of allotment. Nil if units are redeemed / switched out after 3 months from the date of allotment.",
+   "min": "Rs. 10,00,000 and in multiples of Re.1 thereafter.",
+   "name": "MSIF Equity Long-Short Fund",
+   "objective": "The investment objective of the Investment Strategy is to generate long term capital appreciation by investing predominantly in listed equity and equity related instruments while selectively employing tactical short positions through derivatives to provide risk-adjusted returns across market cycles. However, there is no assurance that the investment objective of the Investment Strategy will be achieved.",
+   "open": "2026-09-30",
+   "sif": "",
+   "slug": "msif-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-37": {
+   "category": "Active Asset Allocator Long-Short Fund",
+   "close": "2026-10-26",
+   "doc": "https://portal.amfiindia.com/spages/S-37.pdf",
+   "fetched": "2026-12-23",
+   "load": "For each purchase of units through Lumpsum / switch-in / Systematic Investment Plan (SIP), Systematic Transfer Plan (STP), exit load will be as follows: if units are redeemed/switched out on or before 30 days from the date of allotment: 0.50% • if units are redeemed/switched-out after 30 days, but on or before 60 days from the date of allotment: 0.25% • if units are redeemed/switched-out after 60 days: Nil • Switch between the Plans under the Investment Strategy: Nil",
+   "min": "10,00,000 and in multiples of Re. 1 thereafter.",
+   "name": "Summit Active Asset Allocator Long-Short Fund",
+   "objective": "To generate income by actively seeking arbitrage opportunities and investing across multiple asset classes, such as equity & equity related instruments, fixed income instruments and commodity derivatives, while taking limited short exposure on permitted instruments through derivatives to optimize returns and manage risk. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-10-12",
+   "sif": "",
+   "slug": "summit-active-asset-allocator-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-39": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-10-28",
+   "doc": "https://portal.amfiindia.com/spages/S-39.pdf",
+   "fetched": "2026-12-23",
+   "load": "-If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV. -If the units are redeemed/switched out after 30 days from the date of allotment – Nil",
+   "min": "Minimum of Rs. 10,00,000/- and in multiples of Re.",
+   "name": "Eminence Hybrid Long-Short Fund",
+   "objective": "The primary objective of the investment strategy is to generate capital appreciation through equity and equity related instruments and income through arbitrage, derivatives strategies, special situations and fixed income investments. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-10-14",
+   "sif": "",
+   "slug": "eminence-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-4": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2025-10-15",
+   "doc": "https://portal.amfiindia.com/spages/S-4.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "NFO-10 Lakhs and in multiples of Re1 thereafter.",
+   "name": "Magnum Hybrid Long-Short Fund",
+   "objective": "The investment objective of the Investment Strategy is to generate regular income by predominantly investing in Derivatives strategies like covered calls, arbitrage opportunities in the cash and derivatives segments of the equity markets and debt and money market instruments and to generate long-term capital appreciation through unhedged exposure to equity and equity related instruments. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2025-10-01",
+   "sif": "",
+   "slug": "magnum-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-40": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2026-11-04",
+   "doc": "https://portal.amfiindia.com/spages/S-40.pdf",
+   "fetched": "2026-12-23",
+   "load": "Exit Load: - If the units are redeemed/ switched out on or before 1 year from the date of allotment – 1% of the applicable NAV. - If the units are redeemed/switched out after 1 year from the date of allotment – Nil",
+   "min": "1000000",
+   "name": "Select Equity Ex-Top 100 Long-Short Fund",
+   "objective": "An open-ended equity investment strategy investing in equity and equity related instruments, with the flexibility to include limited short exposure in equity through derivative instruments of Ex - top 100 stocks",
+   "open": "2026-10-21",
+   "sif": "",
+   "slug": "select-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-41": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-11-27",
+   "doc": "https://portal.amfiindia.com/spages/S-41.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load: Nil , Exit Load: • 0.50% of applicable Net Asset Value - If the amount sought to be redeemed or switched out on or before 90 days from the date of allotment • NIL - If the amount sought to be redeemed or switched out after 90 days from the date of allotment",
+   "min": "10,00,000",
+   "name": "H-SIF Hybrid Long-Short Fund",
+   "objective": "To generate income and capital appreciation by investing across fixed income instruments, equity and equity related instruments including limited short exposure in equity and debt through derivatives.",
+   "open": "2026-11-13",
+   "sif": "",
+   "slug": "h-sif-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-42": {
+   "category": "Active Asset Allocator Long-Short Fund",
+   "close": "2026-12-18",
+   "doc": "https://portal.amfiindia.com/spages/S-42.pdf",
+   "fetched": "2026-12-24",
+   "load": "If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV. -If the units are redeemed/switched out after 30 days from the date of allotment – Nil AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated",
+   "min": "Rs. 10,00,000",
+   "name": "Altiva Active Asset Allocator Long-Short Fund",
+   "objective": "The investment objective of the strategy is to generate long-term capital appreciation along with income generation by dynamically investing across equity, debt, equity and debt derivatives, InvITs, and commodity derivatives, while also taking limited short exposure to permitted instruments through derivatives There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-12-04",
+   "sif": "",
+   "slug": "altiva-active-asset-allocator-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-43": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-12-01",
+   "doc": "https://portal.amfiindia.com/spages/S-43.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "Rs. 10,00,000/- and in multiples of Re. 1/-",
+   "name": "Infinity Equity Long-Short Fund",
+   "objective": "To generate Long term capital appreciation. An open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments.",
+   "open": "2026-11-17",
+   "sif": "",
+   "slug": "infinity-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-44": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-12-11",
+   "doc": "https://portal.amfiindia.com/spages/S-44.pdf",
+   "fetched": "2026-12-23",
+   "load": "Exit Load: 0.5% is payable if units are redeemed / switched out up to 3 months from date of allotment. Nil if units are redeemed / switched out after 3 months from the date of allotment. Redemption / Switch-out of units would be done on First in First out basis (FIFO)",
+   "min": "Rs.1000000 and in multiples of Re. 1/- thereafter.",
+   "name": "MSIF Hybrid Long-Short Fund",
+   "objective": "The investment objective of the Investment Strategy is to generate long term capital appreciation and income through investments in equity and equity related instruments, debt and money market instruments including limited short exposure in equity and debt through derivatives. However, there is no assurance that the investment objective of the Investment Strategy will be achieved.",
+   "open": "2026-11-27",
+   "sif": "",
+   "slug": "msif-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-45": {
+   "category": "Sector Rotation Long-Short Fund",
+   "close": "2026-12-21",
+   "doc": "https://portal.amfiindia.com/spages/S-45.pdf",
+   "fetched": "2026-12-24",
+   "load": "Entry Load nil, Exit Load:• 1% of applicable Net Asset Value - If units purchased or switched in from another scheme of the fund are redeemed or switched out within 1 month from the date of investment.• Nil-If units purchased or switched in from another scheme of the fund are redeemed or switched out after 1 month from the date of investment.The Trustees shall have a right to prescribe or modify the exit load structure with prospective effect subject to the max prescribed under the Regulations.",
+   "min": "10,00,000",
+   "name": "iSIF Sector Rotation Long-Short Fund",
+   "objective": "To generate capital appreciation in long term by predominantly investing in equity and equity related securities including limited short exposure through unhedged derivative positions, of maximum four sectors. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-12-07",
+   "sif": "",
+   "slug": "isif-sector-rotation-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-46": {
+   "category": "Equity Long-Short Fund",
+   "close": "2026-12-18",
+   "doc": "https://portal.amfiindia.com/spages/S-46.pdf",
+   "fetched": "2026-12-24",
+   "load": "Exit Load: Any redemption within the first 3 months from the date of allotment shall be subject to the following exit load: • if redeemed or switched out on or before completion of 3 months from the date of allotment of units- 0.50% • if redeemed or switched out after completion of 3 months from the date of allotment of units- Nil",
+   "min": "10,00,000.00",
+   "name": "Numa SIF Equity Long-Short Fund",
+   "objective": "To generate long-term capital appreciation by investing in a diversified portfolio of equity and equity-related instruments, including limited short exposure through derivatives. There is no assurance that the investment objective of the Investment Strategy will be achieved",
+   "open": "2026-12-04",
+   "sif": "",
+   "slug": "numa-sif-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-47": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2026-12-18",
+   "doc": "https://portal.amfiindia.com/spages/S-47.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load: Nil Exit Load: • 0.50% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 6 months from allotment. • NIL - If the amount sought to be redeemed or switched out after 6 months.",
+   "min": "10,00,000",
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "objective": "To generate long-term capital appreciation by adopting long short strategy and investing predominantly in equity and equity related instruments of Ex- top 100 stocks by market capitalization There is no assurance that the investment objective of the Investment Strategy will be achieved.",
+   "open": "2026-12-04",
+   "sif": "",
+   "slug": "h-sif-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-48": {
+   "category": "Active Asset Allocator Long-Short Fund",
+   "close": "2026-12-22",
+   "doc": "https://portal.amfiindia.com/spages/S-48.pdf",
+   "fetched": "2026-12-24",
+   "load": "",
+   "min": "Rs.10,00,000, Accredited Investor Rs 1,00,000",
+   "name": "Infinity Active Asset Allocator Long-Short Fund",
+   "objective": "The investment objective of the strategy is to achieve a blend of long-term capital appreciation and income generation by dynamically investing across equity, debt, equity and debt derivatives, InVITs and commodity derivatives, including limited short exposure on permitted instruments through derivatives. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-12-14",
+   "sif": "",
+   "slug": "infinity-active-asset-allocator-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-49": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2027-01-20",
+   "doc": "https://portal.amfiindia.com/spages/S-49.pdf",
+   "fetched": "2026-12-24",
+   "load": "Entry Load: NIL Exit Load: NIL",
+   "min": "1000000",
+   "name": "WSIF Hybrid Long-Short Fund",
+   "objective": "The primary objective of the investment strategy is to generate capital appreciation through equity and equity related instruments and income through arbitrage, derivatives strategies and fixed income investments. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2027-01-06",
+   "sif": "",
+   "slug": "wsif-hybrid-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-5": {
+   "category": "Equity Long-Short Fund",
+   "close": "2025-11-24",
+   "doc": "https://portal.amfiindia.com/spages/S-5.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load: Not Applicable Exit Load –10% of the units allotted may be redeemed without any exit load, on or before completion of 6 months from date of allotment of units. Any redemption in excess of such limit in the first 6 months from date of allotment shall be subject to the following exit load: • 0.50% if redeemed or switched out on or before completion of 6 months from allotment date • Nil, if redeemed or switched out after completion of 6 months from the date of allotment of units",
+   "min": "10,00,000",
+   "name": "Diviniti Equity Long-Short Fund",
+   "objective": "To generate long-term capital appreciation from a diversified portfolio that dynamically invests in equity and equity-related securities, including limited short exposure in equity through derivative instruments of companies across various market capitalisation.",
+   "open": "2025-11-10",
+   "sif": "",
+   "slug": "diviniti-equity-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-50": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2027-01-18",
+   "doc": "https://portal.amfiindia.com/spages/S-50.pdf",
+   "fetched": "2026-12-24",
+   "load": "Exit Load: Nil AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated",
+   "min": "Minimum of Rs.10,00,000/- and in multiples of Rs.1",
+   "name": "Classif Hybrid Long-Short Fund",
+   "objective": "The investment strategy seeks to generate capital appreciation and income over the long term by investing in equity and debt instruments, including exposure to equity and debt through derivatives. There is no assurance that the investment objective of the Investment strategy will be achieved. Asset Allocation",
+   "open": "2027-01-04",
+   "sif": "",
+   "slug": "classif-hybrid-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-6": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2025-11-07",
+   "doc": "https://portal.amfiindia.com/spages/S-6.pdf",
+   "fetched": "2026-12-23",
+   "load": "Entry Load: Not Applicable Exit Load: 1% if redeemed/switched out on or before completion of 15 daysfrom the date of allotment of units No Exit Load is payable if Units are redeemed / switched-out after 15 days from the date of allotment",
+   "min": "10,00,000",
+   "name": "qsif Equity Ex-Top 100 Long-Short Fund",
+   "objective": "To generate long-term capital appreciation by investing primarily in equity and equity-related instruments of stocks outside the top 100 by market capitalization, while utilizing limited short exposure through derivatives to enhance returns and manage risk. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2025-10-24",
+   "sif": "",
+   "slug": "qsif-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-7": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2025-12-08",
+   "doc": "https://portal.amfiindia.com/spages/S-7.pdf",
+   "fetched": "2026-12-23",
+   "load": "",
+   "min": "10,00,000",
+   "name": "Titanium Hybrid Long-Short Fund",
+   "objective": "To generate medium to long term capital appreciation by investing in equity and equity related instruments as well as debt and money market instruments, including limited short exposure in equity and debt through derivatives. However, there is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2025-11-24",
+   "sif": "",
+   "slug": "titanium-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  },
+  "S-8": {
+   "category": "Equity Ex-Top 100 Long-Short Fund",
+   "close": "2026-01-30",
+   "doc": "https://portal.amfiindia.com/spages/S-8.pdf",
+   "fetched": "2026-12-23",
+   "load": "no entry load will be charged by the Investment Strategy to the investors. Exit Load: •1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 12 months from allotment. •NIL - If the amount sought to be redeemed or switched out after 12 months The Trustees shall have a right to prescribe or modify the exit load structure with prospective effect subject to the maximum prescribed under the Regulations.",
+   "min": "10,00,000",
+   "name": "iSIF Equity Ex-Top 100 Long-Short Fund",
+   "objective": "To generate capital appreciation in long term by predominantly investing in equity and equity related securities of Ex – top 100 companies. The Investment Strategy may also invest in various derivative instruments, including short exposure through unhedged derivative positions in equity and equity related instruments of Ex – top 100 stocks upto 25%. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-01-16",
+   "sif": "",
+   "slug": "isif-equity-ex-top-100-long-short-fund",
+   "type": "Open Ended"
+  },
+  "S-9": {
+   "category": "Hybrid Long-Short Fund",
+   "close": "2026-01-30",
+   "doc": "https://portal.amfiindia.com/spages/S-9.pdf",
+   "fetched": "2026-12-23",
+   "load": "Exit Load: ? 1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 12 months from allotment. ? NIL - If the amount sought to be redeemed after 12 months. The Trustees shall have a right to prescribe or modify the exit load structure with prospective effect subject to the maximum prescribed under the Regulations.",
+   "min": "10,00,000",
+   "name": "iSIF Hybrid Long-Short Fund",
+   "objective": "The Investment Strategy intends to predominantly invest in equity and equity related securities with an aim to achieve capital appreciation over long term, and also invest in Debt instruments to generate regular income. The Investment Strategy can also adopt equity and debt derivative strategies. The Investment Strategy can also invest in units of InVITs. There is no assurance that the investment objective of the Investment strategy will be achieved.",
+   "open": "2026-01-16",
+   "sif": "",
+   "slug": "isif-hybrid-long-short-fund",
+   "type": "Interval Fund"
+  }
+ },
+ "ter": {
+  "altiva-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.45,
+   "name": "Altiva Equity Ex-Top 100 Long-Short Fund",
+   "reg": 2.84,
+   "type": "Open Ended"
+  },
+  "altiva-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 2.08,
+   "name": "Altiva Equity Long-Short Fund",
+   "reg": 3.69,
+   "type": "Open Ended"
+  },
+  "altiva-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.14,
+   "name": "Altiva Hybrid Long-Short Fund",
+   "reg": 1.94,
+   "type": "Interval Fund"
+  },
+  "apex-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 2.82,
+   "name": "Apex Equity Ex-Top 100 Long-Short Fund",
+   "reg": 4.59,
+   "type": "Open Ended"
+  },
+  "apex-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 2.54,
+   "name": "Apex Equity Long-Short Fund",
+   "reg": 4.31,
+   "type": "Open Ended"
+  },
+  "apex-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.63,
+   "name": "Apex Hybrid Long-Short Fund",
+   "reg": 2.8,
+   "type": "Interval Fund"
+  },
+  "arthaya-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 4.48,
+   "name": "Arthaya Equity Long-Short Fund",
+   "reg": 5.27,
+   "type": "Open Ended"
+  },
+  "arudha-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.61,
+   "name": "Arudha Equity Long-Short Fund",
+   "reg": 3.12,
+   "type": "Open Ended"
+  },
+  "arudha-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 0.79,
+   "name": "Arudha Hybrid Long-Short Fund",
+   "reg": 1.23,
+   "type": "Interval Fund"
+  },
+  "diviniti-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 3.28,
+   "name": "Diviniti Equity Long-Short Fund",
+   "reg": 4.74,
+   "type": "Open Ended"
+  },
+  "dyna-active-asset-allocator-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.2,
+   "name": "DynaSIF Active Asset Allocator Long-Short Fund",
+   "reg": 2.56,
+   "type": "Interval Fund"
+  },
+  "dyna-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.47,
+   "name": "DynaSIF Equity Ex-Top 100 Long-Short Fund",
+   "reg": 3.24,
+   "type": "Open Ended"
+  },
+  "dyna-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 2.15,
+   "name": "DynaSIF Equity Long-Short Fund",
+   "reg": 3.65,
+   "type": "Open Ended"
+  },
+  "eminence-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.93,
+   "name": "Eminence Hybrid Long-Short Fund",
+   "reg": 3.11,
+   "type": "Interval Fund"
+  },
+  "h-sif-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 0.86,
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "reg": 2.11,
+   "type": "Open Ended"
+  },
+  "h-sif-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 0.59,
+   "name": "H-SIF Hybrid Long-Short Fund",
+   "reg": 1.53,
+   "type": "Interval Fund"
+  },
+  "infinity-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-19",
+   "dir": 0.79,
+   "name": "Infinity Equity Long-Short Fund",
+   "reg": 2.48,
+   "type": "Open Ended"
+  },
+  "infinity-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-19",
+   "dir": 1.4418,
+   "name": "Infinity Hybrid Long-Short Fund",
+   "reg": 2.5291,
+   "type": "Interval Fund"
+  },
+  "isif-active-asset-allocator-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.38,
+   "name": "iSIF Active Asset Allocator Long-Short Fund",
+   "reg": 2.56,
+   "type": "Interval Fund"
+  },
+  "isif-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.36,
+   "name": "iSIF Equity Ex-Top 100 Long-Short Fund",
+   "reg": 2.52,
+   "type": "Open Ended"
+  },
+  "isif-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.95,
+   "name": "iSIF Equity Long-Short Fund",
+   "reg": 3.22,
+   "type": "Open Ended"
+  },
+  "isif-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.11,
+   "name": "iSIF Hybrid Long-Short Fund",
+   "reg": 2.34,
+   "type": "Interval Fund"
+  },
+  "magnum-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.78,
+   "name": "Magnum Equity Ex-Top 100 Long-Short Fund",
+   "reg": 2.83,
+   "type": "Open Ended"
+  },
+  "magnum-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 0.91,
+   "name": "Magnum Hybrid Long-Short Fund",
+   "reg": 1.58,
+   "type": "Interval Fund"
+  },
+  "msif-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.99,
+   "name": "MSIF Equity Long-Short Fund",
+   "reg": 4.03,
+   "type": "Open Ended"
+  },
+  "msif-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 0.35,
+   "name": "MSIF Hybrid Long-Short Fund",
+   "reg": 2.47,
+   "type": "Interval Fund"
+  },
+  "platinum-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.47,
+   "name": "Platinum Hybrid Long-Short Fund",
+   "reg": 2.76,
+   "type": "Interval Fund"
+  },
+  "prism-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.58,
+   "name": "Prism Hybrid Long-Short Fund",
+   "reg": 2.73,
+   "type": "Interval Fund"
+  },
+  "qsif-active-asset-allocator-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.64,
+   "name": "qsif Active Asset Allocator Long-Short Fund",
+   "reg": 2.9,
+   "type": "Interval Fund"
+  },
+  "qsif-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 2.23,
+   "name": "qsif Equity Ex-Top 100 Long-Short Fund",
+   "reg": 3.63,
+   "type": "Open Ended"
+  },
+  "qsif-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 2.56,
+   "name": "qsif Equity Long-Short Fund",
+   "reg": 3.81,
+   "type": "Open Ended"
+  },
+  "qsif-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.61,
+   "name": "qsif Hybrid Long-Short Fund",
+   "reg": 2.98,
+   "type": "Interval Fund"
+  },
+  "qsif-sector-rotation-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Sector Rotation Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 2.79,
+   "name": "qsif Sector Rotation Long-Short Fund",
+   "reg": 4.43,
+   "type": "Open Ended"
+  },
+  "redhex-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 0.96,
+   "name": "RedHex Hybrid Long-Short Fund",
+   "reg": 1.6,
+   "type": "Interval Fund"
+  },
+  "sapphire-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.28,
+   "name": "Sapphire Equity Long-Short SIF",
+   "reg": 2.96,
+   "type": "Open Ended"
+  },
+  "select-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 3.5,
+   "name": "Select Equity Ex-Top 100 Long-Short Fund",
+   "reg": 5.48,
+   "type": "Open Ended"
+  },
+  "summit-active-asset-allocator-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 2.3,
+   "name": "Summit Active Asset Allocator Long-Short Fund",
+   "reg": 3.12,
+   "type": "Interval Fund"
+  },
+  "summit-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.44,
+   "name": "Summit Equity Long-Short Fund",
+   "reg": 3.1,
+   "type": "Open Ended"
+  },
+  "titanium-active-asset-allocator-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 2.01,
+   "name": "Titanium Active Asset Allocator Long-Short Fund",
+   "reg": 3.25,
+   "type": "Interval Fund"
+  },
+  "titanium-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 1.12,
+   "name": "Titanium Equity Long-Short Fund",
+   "reg": 2.96,
+   "type": "Open Ended"
+  },
+  "titanium-hybrid-long-short-fund": {
+   "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
+   "date": "2026-12-22",
+   "dir": 0.96,
+   "name": "Titanium Hybrid Long-Short Fund",
+   "reg": 2.69,
+   "type": "Interval Fund"
+  },
+  "wsif-equity-ex-top-100-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.78,
+   "name": "WSIF Equity Ex-Top 100 Long-Short Fund",
+   "reg": 3.8,
+   "type": "Open Ended"
+  },
+  "wsif-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-23",
+   "dir": 1.77,
+   "name": "WSIF Equity Long-Short Fund",
+   "reg": 3.79,
+   "type": "Open Ended"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "_readme": "One place for the site's name, address and contact link. After buying a domain, change site_url (keep the slash at the end) and run the build: the page, one-pagers, Excel, fund pages, sitemap, canonical and share links all follow. show_index_data: set to false to remove index levels, index returns and 'Est. equity exposure' everywhere (needed before earning money unless an index-data licence is bought).",
+ "site_name": "SIF Daily Tracker",
+ "site_url": "https://abhikr0651.github.io/sif-tracker/",
+ "tagline": "Specialised Investment Funds · India",
+ "description": "Daily NAVs, returns, portfolios, costs and allocation ranges of India's Specialised Investment Funds (SIFs), read from AMFI, SEBI and fund house documents.",
+ "contact_url": "https://github.com/abhikr0651/sif-tracker/issues",
+ "contact_label": "the project's GitHub Issues page",
+ "host_name": "GitHub Pages",
+ "host_privacy_url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+ "pages_updated": "2026-12-23",
+ "show_index_data": true
+}

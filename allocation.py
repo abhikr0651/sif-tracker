@@ -1,15 +1,22 @@
 """Strategic asset allocation per fund.
 
-Curated entries live in data/strategy_allocation.json. Funds without an entry fall back to the
-asset-allocation ranges in SIF360's portfolio field, and failing that to SEBI's category limits.
+Curated entries live in data/strategy_allocation.json. A fund without an entry falls back to SEBI's category limits.
+The range each fund house sets for its own fund is in data/amc_ranges.json and is always shown first.
 """
 import json
 import os
 import re
+from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CURATED = os.path.join(HERE, "data", "strategy_allocation.json")
 RANGES = os.path.join(HERE, "data", "amc_ranges.json")
+
+# sites that belong to a fund house, AMFI or SEBI; any other site in a source list is shown as a third-party tracker
+OFFICIAL = ("amfiindia.com", "sebi.gov.in", "edelweissmf.com", "adityabirlacapital.com", "unionmf.com", "bandhanmutual.com", "arudhasif.com", "itiamc.com", "360.one",
+            "alphagrepmf.ai", "hdfcfund.com", "kotakmf.com", "icicipruamc.com", "sbimf.com", "mahindramanulife.com", "miraeassetmf.co.in", "jioblackrockamc.com", "qsif.com",
+            "quantmutual.com", "hsbc.co.in", "franklintempletonindia.com", "sundarammutual.com", "invescomutualfund.com", "tatamutualfund.com", "wealthcompanyamc.in", "utimf.com",
+            "axismf.com", "nuvamamutualfund.com", "eminencesif.ai", "miraeassetetf.co.in")
 
 SEBI_LIMITS = {
     "Equity Long-Short Fund": [["Equity & related", 80, 100], ["Unhedged shorts", 0, 25],
@@ -23,68 +30,6 @@ SEBI_LIMITS = {
     "Active Asset Allocator Long-Short Fund": [["Equity & related", 0, 100], ["Debt & money market", 0, 100],
                                                ["Commodity derivatives", 0, 30], ["Unhedged shorts", 0, 25]],
 }
-
-NUM = r"(\d{1,3}(?:\.\d+)?)"
-RANGE = re.compile(NUM + r"\s*%?\s*[-–—]\s*" + NUM + r"\s*%")
-
-SHORTEN = [
-    (r"\(.*?\)", ""), (r"\*|#", ""), (r"\s+including reits", ""), (r"\s+", " "),
-    (r"^(investments? in|investment in)\s+", ""), (r"^(of its assets )?to\s+", ""), (r"^and\s+", ""),
-    (r"equity (and|&) equity[- ]related (instruments|securities)( instruments)?", "Equity & related"),
-    (r"equity (and|&) related( instruments)?", "Equity & related"),
-    (r"\s*(and|including) units of debt[- ]oriented mutual funds?.*$", ""),
-    (r"debt (and|&) money market( instruments)?", "Debt & money market"),
-    (r"^equity & related (securities )?of (companies )?ex(cluding)?[- ]*top 100.*$", "Ex-Top 100 equity"),
-    (r"^equity & related of top 100 companies.*$", "Top 100 equity"),
-    (r"^equity & related of maximum 4 sectors$", "Equity in up to 4 sectors"),
-    (r"^other equity & related$", "Other equity"),
-    (r"^debt, money market instruments.*$", "Debt, money market, InvITs & ETFs"),
-    (r"invits", "InvITs"),
-    (r"units (issued by|of) (infrastructure investment trusts|invits)", "InvITs"),
-    (r"short exposure through unhedged derivative positions? in", "Unhedged shorts in"),
-    (r"unhedged short derivatives exposure in", "Unhedged shorts in"),
-    (r"^unhedged shorts in .*$", "Unhedged shorts"),
-    (r"short via derivatives", "Unhedged shorts"),
-    (r"of companies excluding the top 100 companies by market capitalization", "of ex-top 100 companies"),
-    (r"of companies - top 100 companies by market capitalization", "of top 100 companies"),
-    (r"\s+", " "),
-]
-
-
-def _label(s):
-    s = s.strip(" ,.;:|-–").strip()
-    for _ in range(2):
-        for pat, rep in SHORTEN:
-            s = re.sub(pat, rep, s, flags=re.I).strip(" ,.;:")
-    s = s[:1].upper() + s[1:]
-    return s if len(s) <= 70 else s[:67].rsplit(" ", 1)[0] + "…"
-
-
-def parse_portfolio(text, category=""):
-    """Parse 'Label, 25%-75% | Label, 0%-20%' style text into [[label, lo, hi], ...]."""
-    out = []
-    for seg in re.split(r"\|", text or ""):
-        ms = list(RANGE.finditer(seg))
-        if not ms:
-            continue
-        lead = seg[:ms[0].start()].strip(" ,")
-        range_first = not lead or lead.lower() == "and" or re.search(r"allocates?\s*,?$", lead, re.I)
-        for i, m in enumerate(ms):
-            if range_first:
-                end = ms[i + 1].start() if i + 1 < len(ms) else len(seg)
-                lab = seg[m.end():end].split(",")[0]
-            else:
-                start = ms[i - 1].end() if i else 0
-                lab = seg[start:m.start()]
-            lab = _label(lab)
-            lo, hi = float(m.group(1)), float(m.group(2))
-            # SIF360 occasionally mis-keys a debt range in equity schemes (e.g. debt 80-100%); skip those
-            equity_cat = category and "Hybrid" not in category and "Allocator" not in category
-            if equity_cat and lab.lower().startswith("debt") and lo > 35:
-                continue
-            if lab and 0 <= lo <= hi <= 100:
-                out.append([lab, int(lo) if lo.is_integer() else lo, int(hi) if hi.is_integer() else hi])
-    return out
 
 
 def load_curated():
@@ -133,24 +78,49 @@ def market_text(amc):
     return "; ".join(f"{c}: " + ", ".join(f"{r[0]} {r[i + 1]}" for r in m["rows"]) for i, c in enumerate(m["cols"])) if m else ""
 
 
-def allocation_for(slug, category, portfolio_text, curated):
+def is_official(url):
+    host = (urlparse(url).hostname or "").lower()
+    return any(host == d or host.endswith("." + d) for d in OFFICIAL) or "/x-web-s3.360.one/" in url   # 360 ONE's own file store
+
+
+def allocation_for(slug, category, curated):
     if slug in curated:
         a = dict(curated[slug])
         a.setdefault("tools", [])
         a.setdefault("src", [])
+        # a first portfolio known only from other trackers is never shown as the fund house's own
+        a["third"] = a.get("basis") == "first" and "third-party" in (a.get("read") or "").lower()
         a["curated"] = True
         return a
-    sleeves = parse_portfolio(portfolio_text, category)
-    if len(sleeves) >= 2:
-        return {"basis": "scheme", "approach": "", "sleeves": sleeves, "tools": [],
-                "src": ["Scheme information document"], "curated": False}
-    return {"basis": "category", "approach": "", "sleeves": SEBI_LIMITS.get(category, []), "tools": [],
+    return {"basis": "category", "approach": "", "sleeves": SEBI_LIMITS.get(category, []), "tools": [], "third": False,
             "src": ["SEBI circular on SIF category limits"], "curated": False}
 
 
+def sources(a, holdings, sheets):
+    """{"own": [[label, link]], "third": [link, ...], "text": [...]}: the fund house's documents first, then any third-party trackers, never mixed."""
+    own, third, text = [], [], []
+    if holdings and holdings.get("src"):
+        own.append([f"Month-end portfolio, {holdings['asof']}", holdings.get("url") or (sheets[0][1] if sheets else "")])
+    for s in a.get("src", []):
+        if not re.match(r"https?://", s):
+            text.append(s)
+        elif is_official(s):
+            if s not in [u for _, u in own]:
+                name = re.sub(r"[-_]+", " ", os.path.splitext(os.path.basename(urlparse(s).path.rstrip("/")))[0].replace("%20", " ")).strip()
+                own.append(["Offer document on AMFI" if "amfiindia.com" in s else name[:1].upper() + name[1:60] if len(name) > 3 and not name.isdigit() else urlparse(s).hostname, s])
+        else:
+            third.append(s)
+    if (a.get("basis") == "plan" and a.get("amc")) or (holdings and (a.get("read") or "").startswith("First portfolio")):   # nothing shown for these funds comes from other sites
+        third = []
+    return {"own": own, "third": third, "text": text}
+
+
 # where a fund's ranges come from (see _readme in data/strategy_allocation.json)
-BASIS_LABEL = {"kept": "Held so far", "first": "First portfolio", "plan": "New: plan only", "strategy": "AMC strategy split",
-               "scheme": "Scheme limits", "category": "SEBI category limits"}
+BASIS_LABEL = {"kept": "Held so far", "first": "First portfolio", "plan": "New: plan only", "strategy": "AMC strategy split", "category": "SEBI category limits"}
+
+
+def basis_label(a):
+    return "Third-party figures" if a.get("third") else BASIS_LABEL.get(a.get("basis"), "")
 
 
 def category_from_name(name):

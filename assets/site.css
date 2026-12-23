@@ -1,0 +1,32 @@
+@font-face{font-family:Jost;src:url(fonts/jost.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--pri:#17494D;--pri20:#A9C4C3;--pri08:#E6EFEE;--pri04:#F4F8F7;--acc:#A8551F;--accl:#F0C29B;--acc20:#F8E9DC;--acc2:#8A4316;--ink:#23282B;--ink2:#4F575A;--ink3:#646B6E;--rule:#E6E2DA;--rule2:#CFC9BE;--up:#1B7444;--dn:#B5352A;--f:Jost,"Segoe UI",-apple-system,Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 var(--f);font-feature-settings:"tnum" 1}
+a{color:var(--pri);text-underline-offset:3px;text-decoration-color:var(--pri20)}a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 16px;z-index:9}.skip:focus{left:8px;top:8px}
+.mast{background:var(--pri);color:#fff;border-bottom:4px solid var(--accl)}
+.mast .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding-top:16px;padding-bottom:14px}
+.mast a{color:#fff;text-decoration:none}.mast .nm{font-weight:600;font-size:22px;letter-spacing:-.01em}
+.mast nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}.mast nav a{padding:4px 0;color:#D5E3E2}.mast nav a:hover,.mast nav a[aria-current]{color:#fff;text-decoration:underline;text-decoration-color:var(--accl);text-decoration-thickness:2px}
+main.wrap{padding-top:26px;padding-bottom:40px}
+.crumb{font-size:14px;color:var(--ink2);margin:0 0 14px}
+h1{font-weight:600;font-size:34px;line-height:1.15;letter-spacing:-.01em;margin:0 0 8px;color:var(--pri)}
+h2{font-weight:600;font-size:21px;line-height:1.25;margin:34px 0 10px;color:var(--pri)}h3{font-weight:600;font-size:16px;margin:20px 0 6px}
+p,li{max-width:74ch}.lead{font-size:18px;color:var(--ink2);margin:0 0 18px}.muted{color:var(--ink2)}.small{font-size:14px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}caption{text-align:left;color:var(--ink2);font-size:14px;padding:0 0 6px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid var(--rule)}thead th{border-bottom:2px solid var(--pri);color:var(--ink2);font-weight:600;font-size:14px}tbody th{font-weight:600}
+.r{text-align:right;white-space:nowrap}th:last-child,td:last-child{padding-right:0}.up{color:var(--up)}.dn{color:var(--dn)}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border-top:3px solid var(--pri);border-bottom:1px solid var(--rule);margin:22px 0 8px}
+.kf>div{padding:14px 14px 14px 0}.kf .l{font-size:14px;color:var(--ink2)}.kf .v{font-size:23px;font-weight:600;color:var(--pri);line-height:1.25}.kf .s{font-size:14px;color:var(--ink3)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.btn{display:inline-block;background:var(--acc);color:#fff;font-weight:600;font-size:15px;padding:9px 16px;border-radius:3px;text-decoration:none}.btn:hover{background:var(--acc2)}.btn.b2{background:#fff;color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}.btn.b2:hover{background:var(--pri08)}
+.note{background:var(--acc20);border-radius:3px;padding:11px 15px;margin:14px 0;max-width:80ch}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px}@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+.links a{display:inline-block;margin:0 18px 6px 0;line-height:26px}
+dl.gl dt{font-weight:600;color:var(--pri);margin-top:14px}dl.gl dd{margin:2px 0 0;max-width:74ch}
+footer{background:var(--pri);color:#D5E3E2;border-top:4px solid var(--accl);padding:24px 0 calc(34px + env(safe-area-inset-bottom));font-size:14.5px;line-height:1.55}
+footer p{margin:0 0 12px;max-width:100ch}footer a{color:#fff}footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}footer nav a{line-height:28px}
+@media(max-width:600px){.wrap{padding:0 16px}h1{font-size:27px}main.wrap{padding-top:18px;padding-bottom:30px}.mast .wrap{padding-top:12px;padding-bottom:10px}.mast .nm{font-size:20px}}
+@media print{.mast nav,.btns,footer nav{display:none}}

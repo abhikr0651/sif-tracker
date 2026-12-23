@@ -14,6 +14,11 @@ ALIAS = {  # squashed variant -> squashed standard form; only names that are the
     "tvsmotors": "tvsmotor", "zetwerkmanufacturingbusinesses": "zetwerkmanufacturingbusiness",
     "billionbrainsgarageventuresgroww": "billionbrainsgarageventures", "adaniportsspecialeconomiczonelt": "adaniportsspecialeconomiczone",
 }
+PLAIN = [  # abbreviations some AMCs print in bond and commodity lines
+    (r"\bUnsncd Nabard\b", "NABARD unsecured NCD"), (r"\bUnsec NCD\b", "unsecured NCD"), (r"\bNCPRS\b", "preference shares"), (r"\(MD (?=\d)", "(matures "),
+    (r"\bEtcd\b", "futures"), (r"\bHDFC BANK\b", "HDFC Bank"), (r" -(?=\d\d/)", " - "), (r"^0(?=\d\.\d+%)", ""),
+    (r"\b(\d\d) (JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) (20\d\d)\b", lambda m: f"{int(m[1])} {m[2].title()} {m[3]}"),
+]
 OPTION = re.compile(r"\s*(?:\((call|put)?(?: ?option)?\)|- option)\s*$", re.I)
 DROP = re.compile(r"\b(ltd|limited|lt|pvt|private|the|and|co|company|corp|corporation|inc|of|india|indian(?= hotels))\b")
 
@@ -45,6 +50,8 @@ def tidy(n):
         n = n[:1].upper() + n[1:]
     n = re.sub(r"\bLimited\b|\bLTD\b\.?|\bLtd\b\.?|\bLT$", "Ltd.", n)
     n = re.sub(r"\binvit\b", "InvIT", n, flags=re.I)
+    for pat, out in PLAIN:
+        n = re.sub(pat, out, n)
     return re.sub(r"\s+", " ", n).strip()
 
 

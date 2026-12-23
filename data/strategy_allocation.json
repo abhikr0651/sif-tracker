@@ -1028,7 +1028,7 @@
   ]
  },
  "titanium-active-asset-allocator-long-short-fund": {
-  "basis": "first",
+  "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Debt, covered calls and InvITs",
   "approach": "A little over 40% in debt and cash. The rest earns from calls, price gaps and toll income. Close to market neutral so far. About 1% was open in November.",

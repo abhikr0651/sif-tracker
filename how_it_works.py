@@ -97,7 +97,7 @@ def fund_page(f, n):
     a, w = f["allocation"], f["allocation"]["amc"]
     now, new = a.get("now") or {}, not a.get("now")
     chips = [("Runs like", a["runs_like"][0].lower() + a["runs_like"][1:] if not a["runs_like"].split()[0][:2].isupper() or a["runs_like"].startswith("A ") else a["runs_like"], 1), ("", f["amc"], 0), ("Exit", a["exit"], 0),
-             ("Exit load", a["exit_load"], 0), ("Tax", tax(f), 0)]
+             ("Exit load", a["exit_load"] + (" (confirm with the AMC)" if "confirm with" in f["exit_load"] + (f.get("load_note") or "") else ""), 0), ("Tax", tax(f), 0)]
     top = "".join(f'<span class="{"k" if k else ""}">{e(l) + ": " if l else ""}{e(v)}</span>' for l, v, k in chips)
     left = bars(w["limits"]) + (f'<p class="sh">Shorts that are not a hedge: up to {num(w["short"])}% of the fund.</p>' if w.get("short") else "")
     extra = ""
