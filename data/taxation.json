@@ -151,39 +151,51 @@
   "basis": "Stated by AMC (Altiva Hybrid fund page: slab rate up to 12 months, then 12.5%)"
  },
  "infinity-hybrid-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (Infinity Hybrid offer document: 35% to 65% domestic equity, listed units, slab rate up to 12 months, then 12.5%)"
  },
  "arudha-hybrid-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (Arudha Hybrid fund page: slab rate up to 12 months, then 12.5%)"
  },
  "prism-hybrid-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (Prism Hybrid presentation: slab rate up to 12 months, then 12.5%; units listed on the stock exchange)"
  },
  "qsif-hybrid-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity24",
+  "basis": "Stated by AMC (qsif Hybrid offer document: 24 months). The units are listed on NSE, so 12 months may apply; confirm with the AMC"
  },
  "eminence-hybrid-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (Eminence Hybrid fund page: slab rate up to 12 months, then 12.5%, while the units remain listed)"
  },
  "h-sif-hybrid-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (H-SIF Hybrid fund page: other than equity oriented; slab rate up to 12 months, then 12.5%)"
  },
  "dyna-active-asset-allocator-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity12",
+  "basis": "Offer document: 12 months if units are listed. NSE listed the units in March 2026. The AMC's website quotes 24 months for hybrid funds in general, so confirm with the AMC"
  },
  "qsif-active-asset-allocator-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity24",
+  "basis": "Stated by AMC (qsif Active Asset Allocator offer document: 24 months). The units are listed on NSE, so 12 months may apply; confirm with the AMC"
  },
  "titanium-active-asset-allocator-long-short-fund": {
-  "regime": "depends",
-  "basis": "No tax status published by the AMC; based on its equity range"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (Titanium Active Asset Allocator offer document: other than equity oriented; slab rate up to 12 months, then 12.5%)"
+ },
+ "infinity-equity-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (Infinity Equity offer document: equity-oriented rates; at least 80% in equity)"
+ },
+ "h-sif-equity-ex-top-100-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (H-SIF Equity Ex-Top 100 offer document: equity-oriented rates)"
+ },
+ "msif-hybrid-long-short-fund": {
+  "regime": "equity",
+  "basis": "Stated by AMC (MSIF Hybrid offer document: classified as an equity-oriented fund)"
  }
 }

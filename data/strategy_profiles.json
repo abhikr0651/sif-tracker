@@ -553,5 +553,43 @@
   "src": [
    "Titanium Active Asset Allocator ISID"
   ]
+ },
+ "infinity-equity-long-short-fund": {
+  "style": "Large-cap leaning, with hedges",
+  "engine": "At least 80% in shares, picked bottom-up on business, management and valuation, plus special situations.",
+  "exposure": "Can hedge anything from a small part to the whole portfolio when markets look risky. Up to 20% in debt.",
+  "shorts": "Up to 25% unhedged shorts through futures and options. Also uses covered calls, puts and cash.",
+  "selection": "Looks for growth at a reasonable price. Benchmarked to the Nifty 100.",
+  "edge": "Aims to beat the Nifty 100 with lower volatility, using covered calls for extra income.",
+  "watch": "New fund (December 2026), so there is no track record. Covered calls and hedges can hold back gains in a strong rally.",
+  "src": [
+   "Infinity Equity ISID (Kotak)",
+   "Infinity SIF fund page"
+  ]
+ },
+ "h-sif-equity-ex-top-100-long-short-fund": {
+  "style": "Mid and small caps, with a derivative overlay",
+  "engine": "At least 65% in companies outside the top 100, moving freely between mid and small caps.",
+  "exposure": "Mostly invested in shares. Index and stock derivatives can be used to hedge the portfolio.",
+  "shorts": "Up to 25% unhedged shorts through exchange-traded derivatives, plus covered calls for income.",
+  "selection": "Bottom-up mix of value and quality: growth prospects, financial strength and acceptable valuation. Benchmarked to the Nifty 500.",
+  "edge": "Holds mid and small caps together without a fixed split, and can hedge or short as well.",
+  "watch": "New fund with no track record. Risk band 5, the highest: mid and small caps can fall sharply.",
+  "src": [
+   "H-SIF Equity Ex-Top 100 ISID (HDFC)",
+   "H-SIF fund page"
+  ]
+ },
+ "msif-hybrid-long-short-fund": {
+  "style": "Arbitrage and shares, with a debt base",
+  "engine": "Arbitrage, covered calls and directional shares, with debt for income and stability.",
+  "exposure": "Shifts between market-neutral and directional positions with the manager's market view.",
+  "shorts": "Up to 25% unhedged shorts in equity and debt derivatives.",
+  "selection": "Bottom-up stock picking combined with top-down themes, across company sizes. Benchmarked to the CRISIL Hybrid 50+50 Moderate Index.",
+  "edge": "The AMC classifies it as equity-oriented for tax, unlike most hybrid SIFs. Up to 20% can go overseas.",
+  "watch": "New fund with no track record. Redemptions are only on Mondays and Wednesdays.",
+  "src": [
+   "MSIF Hybrid ISID (Mahindra Manulife)"
+  ]
  }
 }
