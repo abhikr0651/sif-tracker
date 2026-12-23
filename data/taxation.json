@@ -127,8 +127,8 @@
   "basis": "Stated by AMC (Platinum presentation)"
  },
  "apex-hybrid-long-short-fund": {
-  "regime": "equity",
-  "basis": "Indicated by AMC (Apex Hybrid leaflet: LTCG 12.5% after one year)"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (Apex Hybrid fund page and presentation: slab rate up to 12 months, then 12.5%; units listed on the stock exchange)"
  },
  "isif-active-asset-allocator-long-short-fund": {
   "regime": "equity",
@@ -147,8 +147,8 @@
   "basis": "Stated in Titanium ISID (STCG at slab, LTCG 12.5% after 12 months)"
  },
  "altiva-hybrid-long-short-fund": {
-  "regime": "nonequity24",
-  "basis": "Stated by AMC (Altiva leaflet: STCG slab, LTCG 12.5%, 24 months)"
+  "regime": "nonequity12",
+  "basis": "Stated by AMC (Altiva Hybrid fund page: slab rate up to 12 months, then 12.5%)"
  },
  "infinity-hybrid-long-short-fund": {
   "regime": "depends",
