@@ -181,9 +181,13 @@ def build(offline=False):
         if b is not None:
             p["beta"] = {"v": round(b * 100), "days": n, "asof": last}
         return p
+    facts = load_json(os.path.join(HERE, "data", "fund_facts.json"), {})
     funds = []
     for fd in raw["funds"]:
-        info = fd["info"]
+        info = dict(fd["info"])
+        for k, v in facts.get(fd["slug"], {}).items():   # offer-document facts fill blanks only
+            if not info.get(k):
+                info[k] = v
         name = f"{info.get('SIFName', '').strip()} {info.get('Category', '').strip()}".strip()
         ter = fd.get("ter") or ter_by_name.get(norm(name))
         snap = fd.get("snapshot", {})

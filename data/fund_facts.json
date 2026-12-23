@@ -1,0 +1,21 @@
+{
+ "_note": "Facts from AMC offer documents for new funds. Used only where the daily feed has a blank.",
+ "h-sif-equity-ex-top-100-long-short-fund": {
+  "MinInvestment": "₹10,00,000 and in multiples of ₹1 thereafter; ₹10,000 for accredited investors",
+  "ExitLoad": "0.5% if redeemed within 6 months of allotment; nil after that",
+  "Subscription": "Daily",
+  "Redemption": "Daily",
+  "RiskBand": "Level 5",
+  "Benchmark": "NIFTY 500 TRI",
+  "FundManagers": "Chirag Setalvad | Ihab Dalwai | Gopal Agrawal (overseas)"
+ },
+ "msif-hybrid-long-short-fund": {
+  "MinInvestment": "₹10,00,000 and in multiples of ₹1 thereafter; ₹1,00,000 for accredited investors",
+  "ExitLoad": "0.5% if redeemed within 3 months of allotment; nil after that",
+  "Subscription": "Daily",
+  "Redemption": "Monday and Wednesday",
+  "RiskBand": "Level 2",
+  "Benchmark": "CRISIL Hybrid 50+50 – Moderate Index",
+  "FundManagers": "Aalap Shah | Abhishek Jaiswal | Amit Garg | Kush Sonigara"
+ }
+}
