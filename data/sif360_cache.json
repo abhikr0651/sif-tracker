@@ -16223,12 +16223,12 @@
      "label": "BSE 500",
      "metrics": {
       "latestDate": "2026-12-23",
-      "latestNav": "37281.30",
-      "r1d": -0.55,
-      "r1m": 0.13,
-      "r1w": -0.83,
-      "r3m": 5.64,
-      "r6m": 3.18,
+      "latestNav": "37356.86",
+      "r1d": -0.35,
+      "r1m": 0.33,
+      "r1w": -0.62,
+      "r3m": 5.85,
+      "r6m": 3.39,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16238,12 +16238,12 @@
      "label": "NIFTY 50",
      "metrics": {
       "latestDate": "2026-12-23",
-      "latestNav": "25408.05",
-      "r1d": -0.6,
-      "r1m": 0.23,
-      "r1w": -1.01,
-      "r3m": 10.17,
-      "r6m": 5.62,
+      "latestNav": "25526.00",
+      "r1d": -0.14,
+      "r1m": 0.7,
+      "r1w": -0.55,
+      "r3m": 10.68,
+      "r6m": 6.11,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16252,13 +16252,13 @@
      "id": "niftymidsml",
      "label": "NIFTY MidSmallcap 400",
      "metrics": {
-      "latestDate": "2026-12-22",
-      "latestNav": "20755.90",
-      "r1d": -0.77,
-      "r1m": -0.88,
-      "r1w": -1.58,
-      "r3m": -2.58,
-      "r6m": -0.75,
+      "latestDate": "2026-12-23",
+      "latestNav": "20867.25",
+      "r1d": 0.54,
+      "r1m": 0.49,
+      "r1w": -0.39,
+      "r3m": -0.27,
+      "r6m": -0.22,
       "si": null
      },
      "subtitle": "Mid & Small Cap Index"
