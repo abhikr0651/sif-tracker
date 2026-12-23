@@ -6963,7 +6963,7 @@
   "eminence-hybrid-long-short-fund": {
    "aum_cr": null,
    "aum_date": null,
-   "fetched": "2026-12-23",
+   "fetched": "2026-12-24",
    "holdings": null,
    "info": {
     "AMC": "AlphaGrep Mutual Fund",
@@ -6993,21 +6993,21 @@
    },
    "slug": "eminence-hybrid-long-short-fund",
    "snapshot": {
-    "1M return": "+0.32%",
-    "Absolute return": "+0.32%",
+    "1M return": "+0.60%",
+    "Absolute return": "+0.60%",
     "Allotment date": "9 Nov 2026",
     "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
     "Category": "Hybrid Long-Short Fund",
     "Correlation with Nifty 50": "N/A",
-    "Current drawdown": "-0.06%",
-    "Data as of": "22 Dec 2026",
+    "Current drawdown": "0.00%",
+    "Data as of": "23 Dec 2026",
     "Exit Load": "If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV. If the units are redeemed/switched out after 30 days from the date of allotment – Nil.",
     "Fund house": "AlphaGrep Mutual Fund",
     "Fund managers": "Dwaipayan Ray, Ravneet Singh, Ashish Jain, Ramesh S",
     "How figures are calculated": "See the methodology page for the formulas behind returns, volatility, drawdown and Sharpe ratio.",
-    "Last data update": "NAV as of 22 Dec 2026 . NAV and returns refresh daily.",
-    "Latest NAV": "₹10.0375",
-    "Latest NAV date": "22 Dec 2026, not a live price",
+    "Last data update": "NAV as of 23 Dec 2026 . NAV and returns refresh daily.",
+    "Latest NAV": "₹10.0524",
+    "Latest NAV date": "23 Dec 2026, not a live price",
     "Launched": "9 Nov 2026",
     "Longest drawdown": "32 days",
     "Market cap restriction": "None",
@@ -7018,16 +7018,16 @@
     "Minimum equity allocation": "25% of net assets",
     "Minimum investment": "₹10 lakh per investor (across all SIF strategies of the AMC)",
     "Minimum redemption frequency": "Daily (or lesser as per AMC)",
-    "NAV data": "AMFI daily NAV, 9 Nov 2026 to 22 Dec 2026 (30 NAVs)",
-    "NAV history": "43 days",
+    "NAV data": "AMFI daily NAV, 9 Nov 2026 to 23 Dec 2026 (31 NAVs)",
+    "NAV history": "44 days",
     "Permitted asset classes": "Equity, debt, REITs, InvITs, commodity derivatives",
     "Plan tracked": "Regular · Growth",
     "Recovery time": "13 days",
     "Redemption": "Every Monday and Every Wednesday of the week. Next business day in case Monday and Wednesday is a non-business day.",
     "Regular TER": "3.11",
     "Risk statistics": "Volatility annualised on 252 trading days. Sharpe uses a 5% risk-free rate (assumption)",
-    "Sharpe ratio": "-0.77",
-    "Since-launch return": "+0.37%",
+    "Sharpe ratio": "1.56",
+    "Since-launch return": "+0.52%",
     "Sources": "NAV from AMFI's daily NAV file (Regular Plan, Growth option); TER from AMFI's TER disclosures; AUM, holdings and sector data from the AMC's monthly factsheet; scheme terms from the ISID and KIM.",
     "Spotted an error?": "Write to support@sif360.com ; our corrections policy is on the methodology page.",
     "Spread": "1.18",
@@ -7036,11 +7036,11 @@
     "TER effective date": "December 21, 2026",
     "TER year": "FY 2026-2027",
     "Type": "An interval investment strategy investing in equity and debt securities, including limited short exposure in equity and debt through derivatives.",
-    "Volatility": "1.64%",
+    "Volatility": "1.62%",
     "When Nifty fell": "N/A",
     "Windows": "Returns, volatility and Sharpe cover the selected 1M period. Drawdowns use the full history",
     "Worst month": "−0.17%",
-    "₹10 lakh at launch is now": "₹10.04 lakh"
+    "₹10 lakh at launch is now": "₹10.05 lakh"
    },
    "ter": {
     "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
@@ -10473,7 +10473,7 @@
   "msif-equity-long-short-fund": {
    "aum_cr": null,
    "aum_date": null,
-   "fetched": "2026-12-23",
+   "fetched": "2026-12-24",
    "holdings": null,
    "info": {
     "AMC": "Mahindra Manulife Mutual Fund",
@@ -10503,21 +10503,21 @@
    },
    "slug": "msif-equity-long-short-fund",
    "snapshot": {
-    "1M return": "-0.86%",
-    "Absolute return": "-0.86%",
+    "1M return": "+0.48%",
+    "Absolute return": "+0.48%",
     "Allotment date": "30 Sept 2026",
     "Benchmark": "Nifty 500 TRI",
     "Category": "Equity Long-Short Fund",
     "Correlation with Nifty 50": "N/A",
-    "Current drawdown": "-1.81%",
-    "Data as of": "22 Dec 2026",
+    "Current drawdown": "-1.33%",
+    "Data as of": "23 Dec 2026",
     "Exit Load": "0.5% is payable if units are redeemed / switched out up to 3 months from date of allotment. Nil if units are redeemed / switched out after 3 months from the date of allotment. Redemption / Switch-out of units would be done on First in First out basis (FIFO).",
     "Fund house": "Mahindra Manulife Mutual Fund",
     "Fund managers": "Aalap Shah, Abhishek Jaiswal",
     "How figures are calculated": "See the methodology page for the formulas behind returns, volatility, drawdown and Sharpe ratio.",
-    "Last data update": "NAV as of 22 Dec 2026 . NAV and returns refresh daily.",
-    "Latest NAV": "₹10.3648",
-    "Latest NAV date": "22 Dec 2026, not a live price",
+    "Last data update": "NAV as of 23 Dec 2026 . NAV and returns refresh daily.",
+    "Latest NAV": "₹10.4153",
+    "Latest NAV date": "23 Dec 2026, not a live price",
     "Launched": "30 Sept 2026",
     "Longest drawdown": "10 days",
     "Market cap restriction": "None — any market capitalisation",
@@ -10527,16 +10527,16 @@
     "Minimum equity allocation": "80% of net assets",
     "Minimum investment": "₹10 lakh per investor (across all SIF strategies of the AMC)",
     "Minimum redemption frequency": "Daily (or lesser as per AMC)",
-    "NAV data": "AMFI daily NAV, 26 Oct 2026 to 22 Dec 2026 (40 NAVs)",
-    "NAV history": "57 days",
+    "NAV data": "AMFI daily NAV, 26 Oct 2026 to 23 Dec 2026 (41 NAVs)",
+    "NAV history": "58 days",
     "Plan tracked": "Regular · Growth",
     "Recovery time": "7 days",
     "Redemption": "Daily (Business Days). The AMC/ Trustees reserve the right to change the Redemption frequency in future, subject to SEBI Regulations and any other law, as applicable.",
     "Regular TER": "4.02",
     "Risk statistics": "Volatility annualised on 252 trading days. Sharpe uses a 5% risk-free rate (assumption)",
     "Sector restriction": "None",
-    "Sharpe ratio": "-1.52",
-    "Since-launch return": "+3.65%",
+    "Sharpe ratio": "0.11",
+    "Since-launch return": "+4.15%",
     "Sources": "NAV from AMFI's daily NAV file (Regular Plan, Growth option); TER from AMFI's TER disclosures; AUM, holdings and sector data from the AMC's monthly factsheet; scheme terms from the ISID and KIM.",
     "Spotted an error?": "Write to support@sif360.com ; our corrections policy is on the methodology page.",
     "Spread": "2.12",
@@ -10545,11 +10545,11 @@
     "TER effective date": "December 21, 2026",
     "TER year": "FY 2026-2027",
     "Type": "An open ended equity investment strategy investing in listed equity and equity related instruments including limited short exposure in equity through derivative instruments.",
-    "Volatility": "9.48%",
+    "Volatility": "9.17%",
     "When Nifty fell": "N/A",
     "Windows": "Returns, volatility and Sharpe cover the selected 1M period. Drawdowns use the full history",
     "Worst month": "0.19%",
-    "₹10 lakh at launch is now": "₹10.36 lakh"
+    "₹10 lakh at launch is now": "₹10.42 lakh"
    },
    "ter": {
     "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
@@ -16222,13 +16222,13 @@
      "id": "bse500",
      "label": "BSE 500",
      "metrics": {
-      "latestDate": "2026-12-23",
-      "latestNav": "37356.86",
-      "r1d": -0.35,
-      "r1m": 0.33,
-      "r1w": -0.62,
-      "r3m": 5.85,
-      "r6m": 3.39,
+      "latestDate": "2026-12-21",
+      "latestNav": "37488.56",
+      "r1d": -0.76,
+      "r1m": -0.66,
+      "r1w": -1.16,
+      "r3m": 5.09,
+      "r6m": 3.7,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16237,13 +16237,13 @@
      "id": "nifty50",
      "label": "NIFTY 50",
      "metrics": {
-      "latestDate": "2026-12-23",
-      "latestNav": "25526.00",
-      "r1d": -0.14,
-      "r1m": 0.7,
-      "r1w": -0.55,
-      "r3m": 10.68,
-      "r6m": 6.11,
+      "latestDate": "2026-12-21",
+      "latestNav": "25562.55",
+      "r1d": -0.65,
+      "r1m": -0.92,
+      "r1w": -1.42,
+      "r3m": 9.57,
+      "r6m": 6.41,
       "si": null
      },
      "subtitle": "Broad Market Index"
@@ -16264,7 +16264,7 @@
      "subtitle": "Mid & Small Cap Index"
     }
    ],
-   "fetched": "2026-12-23"
+   "fetched": "2026-12-24"
   },
   "filings": {
    "data": [
@@ -16325,11 +16325,11 @@
      "name": "Classif Hybrid Long-Short Fund"
     }
    ],
-   "fetched": "2026-12-23"
+   "fetched": "2026-12-24"
   },
   "live_nfos": {
    "data": [],
-   "fetched": "2026-12-23"
+   "fetched": "2026-12-24"
   },
   "ter": {
    "data": [
@@ -17300,15 +17300,15 @@
      "terYear": "2026-2027"
     }
    ],
-   "fetched": "2026-12-23"
+   "fetched": "2026-12-24"
   },
   "upcoming_nfos": {
    "data": [],
-   "fetched": "2026-12-23"
+   "fetched": "2026-12-24"
   }
  },
  "missing": {
-  "h-sif-equity-ex-top-100-long-short-fund": "2026-12-23",
-  "msif-hybrid-long-short-fund": "2026-12-23"
+  "h-sif-equity-ex-top-100-long-short-fund": "2026-12-24",
+  "msif-hybrid-long-short-fund": "2026-12-24"
  }
 }
