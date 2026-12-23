@@ -1,6 +1,6 @@
 # SIF Daily Tracker
 
-A daily tracker of every live Specialised Investment Fund (SIF) in India, built for circulation to RMs.
+A personal project: a daily tracker of every live Specialised Investment Fund (SIF) in India.
 Fund list, NAVs and returns come straight from **AMFI** (official). sif360.com fills in what AMFI doesn't publish.
 
 **Live dashboard:** https://abhikr0651.github.io/sif-tracker/
@@ -107,4 +107,4 @@ Not needed for the hosted setup, but useful for testing changes:
 - Figures are for the Regular plan, Growth option. Returns under 1 year are absolute; since-launch is measured from the issue price (₹10, or ₹1,000).
 - If sif360.com changes its page layout, the build stops with an error rather than publishing incomplete data. Warnings from partly failed fetches appear at the bottom of the workbook's Notes sheet.
 - The dashboard link is public: anyone with the URL can open it.
-- For internal use only. Not investment advice.
+- A personal project, for information and learning only. Not investment advice.

@@ -20,7 +20,7 @@ DROP = re.compile(r"\b(ltd|limited|lt|pvt|private|the|and|co|company|corp|corpor
 
 def key(name):
     n = name.lower().replace("&", " and ").replace("l t ", "lt ")
-    n = re.sub(r"\((formerly|erstwhile|earlier|previously)[^)]*\)", " ", n)
+    n = re.sub(r"\((formerly|erstwhile|earlier|prev(iously)?)\b[^)]*\)", " ", n)
     n = re.sub(r"[^a-z0-9 ]", " ", n.replace("'", "").replace(".", ""))
     k = re.sub(r"\s+", "", DROP.sub(" ", n)) or re.sub(r"\s+", "", n)
     return ALIAS.get(k, k)
@@ -28,6 +28,7 @@ def key(name):
 
 def tidy(n):
     """Title case for names printed in capitals; 'Ltd.' for every form of Limited."""
+    n = re.sub(r"(?i)\s*\((formerly|erstwhile|earlier|prev(iously)?)\b[^)]*\)", "", n).strip()  # a company's old name
     letters = [c for c in n if c.isalpha()]
     if letters and sum(c.isupper() for c in letters) > 0.85 * len(letters) and len(n) > 5:
         small = {"OF", "AND", "THE", "FOR"}
