@@ -5,6 +5,8 @@ on:
     - cron: "0 3 * * *"    # 03:00 UTC = 08:30 IST (main daily run)
     - cron: "30 6 * * *"   # 06:30 UTC = 12:00 IST (backup, in case GitHub skips the morning slot)
   workflow_dispatch:
+  push:                    # rebuild when files are uploaded or edited (the job's own daily commit does not trigger this)
+    branches: [main]
 permissions:
   contents: write
   pages: write
