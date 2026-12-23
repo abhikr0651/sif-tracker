@@ -8,7 +8,7 @@ def _clean(f):
     keep = ["slug", "name", "brand", "amc", "category", "structure", "inception", "r1d", "r1w",
             "r1m", "r3m", "r6m", "r1y", "si_abs", "si_cagr", "vol", "max_dd", "cur_dd", "aum_cr", "aum_date", "aum_src",
             "ter_reg", "ter_dir", "min_inv", "exit_load", "subscription", "redemption", "risk_band", "benchmark",
-            "managers", "objective", "portfolio", "return_profile", "factsheet", "amfi_code", "is_new",
+            "managers", "objective", "portfolio", "return_profile", "amc_docs", "amfi_code", "is_new",
             "allocation", "monthly", "strategy", "tax", "onepager", "holdings"]
     d = {k: f.get(k) for k in keep}
     if d.get("allocation"):

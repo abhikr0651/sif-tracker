@@ -289,11 +289,15 @@ def write_workbook(path, ctx):
             ("Min Investment", "min_inv", None), ("Exit Load", "exit_load", None), ("Risk Band", "risk_band", None),
             ("Benchmark", "benchmark", None), ("Fund Managers", "managers", None),
             ("Objective", "objective", None), ("Indicative Portfolio Limits", "portfolio", None),
-            ("Return Profile", "return_profile", None)]
+            ("Return Profile", "return_profile", None), ("AMC Factsheet / Document", "factsheet", None)]
     wrap = ("objective", "portfolio", "managers", "redemption", "exit_load", "min_inv", "benchmark")
     first_d, last_d = _table(fd, 4, cols, funds, [40, 28, 28, 12, 14, 26, 24, 22, 9, 30, 34, 60, 60, 14, 40], wrap_cols=wrap)
     for i in range(len(funds)):
         fd.cell(row=first_d + i, column=1).alignment = Alignment(vertical="top")
+        c, docs = fd.cell(row=first_d + i, column=len(cols)), (funds[i].get("amc_docs") or {}).get("links") or []
+        if docs:
+            c.value, c.hyperlink = docs[0]
+            c.font = Font(name=c.font.name, size=c.font.size, color="2E3192", underline="single")
     fd.freeze_panes = "B5"
 
     # -------------------------------------------------------------------- TER

@@ -617,7 +617,10 @@ function drawD(f){
  <div class="dsec"><b>Fund facts</b><dl class="facts">${fact("Objective",esc(f.objective))}${fact("Benchmark",esc(f.benchmark))}${fact("Fund managers",esc(f.managers))}
  ${fact("Minimum investment",esc(f.min_inv))}${fact("Exit load",esc(f.exit_load))}${fact("Subscription",esc(f.subscription))}${fact("Redemption",esc(f.redemption))}
  ${fact("Risk band",esc(f.risk_band))}</dl></div>
- <div class="dlinks"><a href="https://www.amfiindia.com/sif/latest-nav/nav-history" target="_blank" rel="noopener">NAV history on AMFI${f.amfi_code?" ("+esc(f.amfi_code)+")":""}</a>${f.factsheet?`<a href="${esc(f.factsheet)}" target="_blank" rel="noopener">AMC factsheet</a>`:""}</div>
+ <div class="dlinks"><a href="https://www.amfiindia.com/sif/latest-nav/nav-history" target="_blank" rel="noopener">NAV history on AMFI${f.amfi_code?" ("+esc(f.amfi_code)+")":""}</a></div>
+ ${(f.amc_docs&&f.amc_docs.links.length)?`<div class="dsec" id="amcdocs"><b>${f.amc_docs.links.some(l=>/^factsheet/i.test(l[0]))?"AMC factsheet":"AMC documents"}</b>
+ <div class="muted small" style="margin-top:6px">Original documents on ${esc(f.amc)}'s own website.${f.amc_docs.note?" "+esc(f.amc_docs.note):""}</div>
+ <div class="dlinks" style="margin-top:8px">${f.amc_docs.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join("")}</div></div>`:""}
  </div>`;
  monthBars(f)}
 function portSec(f){const h=f.holdings;if(!h)return`<div class="dsec"><b>Portfolio</b><div class="muted small" style="margin-top:6px">${f.inception>FR.month_end?"This fund launched after the last month-end, so it has no portfolio yet.":"No month-end portfolio found for this fund yet."}</div></div>`;

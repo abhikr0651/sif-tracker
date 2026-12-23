@@ -695,7 +695,8 @@ def wsif(blob):
 # ------------------------------------------------------------------ workbooks (Tata Titanium, 360 ONE Dyna, Invesco Summit)
 BOOK_SLUGS = [(r"titanium active asset", "titanium-active-asset-allocator"), (r"titanium equity", "titanium-equity"), (r"titanium hybrid", "titanium-hybrid"),
               (r"dynasif equity ex", "dyna-equity-ex-top-100"), (r"dynasif active asset", "dyna-active-asset-allocator"), (r"dynasif equity", "dyna-equity"),
-              (r"summit active asset", "summit-active-asset-allocator"), (r"summit equity", "summit-equity")]
+              (r"summit active asset", "summit-active-asset-allocator"), (r"summit equity", "summit-equity"),
+              (r"platinum hybrid", "platinum-hybrid"), (r"select equity ex", "select-equity-ex-top-100")]
 
 
 def workbook(blob):
@@ -711,9 +712,12 @@ def workbook(blob):
             continue
         low = [str(c or "").strip().lower() for c in grid[hi]]
         cn = next(i for i, c in enumerate(low) if c.startswith("name of the instrument"))
-        cw = next(i for i, c in enumerate(low) if "% to n" in c)
-        cs = next((i for i, c in enumerate(low) if c.startswith("industry")), None)
+        cw = next(i for i, c in enumerate(low) if re.search(r"% (to|of) n", c))
+        cs = next((i for i, c in enumerate(low) if "industry" in c), None)
         scale = 100 if "rounded" in low[cw] else 1
+        tot = next((r[cw] for r in grid[hi + 1:] if cw < len(r) and re.match(r"(net assets|grand total)$", clean(r[cn] or "").lower())), None)
+        if isinstance(tot, (int, float)) and 0.98 < tot < 1.02:  # weights written as fractions of 1
+            scale = 100
         rows, kind, net, sectors, comm_fut = [], "equity", None, {}, False
         optioned = set()  # every stock with an option line, even one that rounds to 0.00%
         for r in grid[hi + 1:]:
@@ -730,14 +734,14 @@ def workbook(blob):
                 break
             if re.match(r"(sub ?total|total|portfolio total)\b|.*\btotal$", lo):
                 continue
-            if re.match(r"net (current|receiv)", lo) and isn:
+            if re.match(r"(cash and other )?net (current|receiv)|cash and other net", lo) and isn:
                 rows.append([s, "Cash", "", w * scale, "cash"])
                 continue
             o = re.match(r"(.+?)\s+(?:January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d Options?$", s)
             if o:
                 optioned.add(o.group(1))
             if not isn:
-                for rx, k in ((r"commodit|gold|silver", "commodity"), (r"equity &", "equity"), (r"\(a\) index|index ?/ ?stock future|\(a\)index", "future"),
+                for rx, k in ((r"commodit|gold|silver", "commodity"), (r"equity &", "equity"), (r"\(a\) index|index ?/ ?stock future|\(a\)index|^\(?f\) derivative", "future"),
                               (r"index ?/ ?stock option", "option"), (r"invit|reit", "reit"), (r"mutual fund", "cash"), (r"treps|repo|margin", "cash"),
                               (r"debt instr|government sec|debenture|money market|commercial paper|treasury|certificate|securitised|bonds", "fixed")):
                     if re.search(rx, lo):
@@ -747,7 +751,7 @@ def workbook(blob):
                 continue
             w = w * scale
             col = clean(r[cs]) if cs is not None and cs < len(r) and r[cs] else ""
-            col = "" if col in ("NA", "Long", "Short", "Call", "Put") else col
+            col = "" if col in ("NA", "Long", "Short", "Call", "Put", "Index Future", "Stock Future") else col
             isin = next((str(c) for c in r if isinstance(c, str) and re.match(r"IN[EF0-9][A-Z0-9]{9}$", c.strip())), "")
             fund = isin.startswith("INF") or re.search(r"\bfund\b", lo) and kind != "reit"
             if re.match(r"(i\) )?(repo|treps|triparty repo|reverse repo|margin)", lo) or (fund and not R_REIT.search(s)):
@@ -781,6 +785,19 @@ def workbook(blob):
             rows.append(x)
             if x[4] == "equity" and col:
                 sectors[col] = sectors.get(col, 0) + w
+        if not any(x[4] == "future" for x in rows):  # futures and options listed only in the disclosure tables under the total
+            wc = un = None
+            for r in grid[hi + 1:]:
+                cells = [clean(c or "") for c in r]
+                if "Underlying" in cells:
+                    wc = next((i for i, c in enumerate(cells) if c.lower().startswith("% to net")), None)
+                    un = cells.index("Underlying")
+                    continue
+                side = next((c.lower() for c in cells if c.lower() in ("long", "short", "call", "put")), None)
+                if side in ("call", "put") and wc is None and un is not None and cells[un]:
+                    optioned.add(cells[un])
+                elif side in ("long", "short") and wc is not None and isinstance(r[wc], (int, float)):
+                    rows.append(row(cells[un], "Derivative", "", r[wc] * scale, "future"))
         merged = []
         seen = {}
         for r in rows:  # many option strikes on one stock become one line
@@ -792,7 +809,7 @@ def workbook(blob):
                 seen[key] = r
                 merged.append(r)
         merged = [r[:3] + [round(r[3], 2)] + r[4:] for r in merged if abs(r[3]) >= 0.005]
-        out[slug + "-long-short-fund"] = {"asof": month_end(head), "rows": merged, "aum": round(net / 100, 2) if net else None, "expect_grand": 100, "optioned": sorted(optioned),
+        out[slug + "-long-short-fund"] = {"asof": month_end(head) or month_end("\n".join(" ".join(str(c) for c in r if c is not None) for r in grid)), "rows": merged, "aum": round(net / 100, 2) if net else None, "expect_grand": 100, "optioned": sorted(optioned),
                                           "sectors": sorted(([a, round(b, 2)] for a, b in sectors.items()), key=lambda v: -v[1])}
     return out
 

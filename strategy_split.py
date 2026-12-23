@@ -45,7 +45,7 @@ MIX_RULES = [  # applied in order to factsheet asset-mix labels
 RATINGS = re.compile(r"^(aaa|aa\+?|aa-|a\+?|a1\+?|sov|sovereign|unrated|below aa)$", re.I)
 
 R_OPT = re.compile(r"\b(call|put|option|options|futures?|fut)\b", re.I)
-R_INDEX = re.compile(r"futures total|\bnifty\b|\bsensex\b|bank ?nifty|index", re.I)
+R_INDEX = re.compile(r"futures total|nifty\b|\bsensex\b|bank ?nifty|index", re.I)
 R_REIT = re.compile(r"\breit|\binvit|investment trust|real estate (investment|trust)|infrastructure (investment|trust)|"
                     r"highways? (infra )?trust|highways infra|realty trust|infra trust|office parks", re.I)
 R_CASH = re.compile(r"treps|tri-?party|\brepo\b|net current|cash|margin|liquid fund|money market fund|overnight|"
@@ -280,7 +280,7 @@ def from_record(rec):
             if short_index:
                 bits.append(f"index futures sold cover {short_index:.1f}%")
             if opt:
-                bits.append(f"another {opt:.1f}% is in shares with options on the same stock (covered calls or synthetic arbitrage), so it is not counted as unhedged")
+                bits.append(f"another {opt:.1f}% is in shares with options on the same stock (collars, covered calls or synthetic arbitrage), so it is not counted as unhedged")
             if bought or index > 0:
                 bits.append(f"futures bought ({bought + max(index, 0):.1f}%) are added to long equity")
             if naked:

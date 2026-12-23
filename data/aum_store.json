@@ -173,5 +173,15 @@
   "v": 528.8,
   "asof": "2026-11-30",
   "src": "AMC monthly portfolio, November 2026"
+ },
+ "platinum-hybrid-long-short-fund": {
+  "v": 420.78,
+  "asof": "2026-11-30",
+  "src": "AMC monthly portfolio, November 2026"
+ },
+ "select-equity-ex-top-100-long-short-fund": {
+  "v": 320.37,
+  "asof": "2026-11-30",
+  "src": "AMC monthly portfolio, November 2026"
  }
 }

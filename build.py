@@ -430,6 +430,18 @@ def build(offline=False):
     if warn:
         log("WARNING", warn)
 
+    # the AMC's own factsheet links (data/factsheets.json); for AMCs whose factsheet is read automatically, the newest month wins
+    sheets, stored = load_json(os.path.join(DATA, "factsheets.json"), {}), load_json(os.path.join(DATA, "portfolios.json"), {}).get("funds", {})
+    for f in funds:
+        s = sheets.get(f["slug"]) or {}
+        links, rec = [list(x) for x in s.get("links", [])], stored.get(f["slug"], {})
+        if links and f["slug"].split("-")[0] in ("isif", "qsif", "diviniti") and rec.get("url", "").endswith(".pdf"):
+            links[0] = [f"Factsheet, {date.fromisoformat(rec['asof']):%B %Y}", rec["url"]]
+        f["amc_docs"] = {"links": links, "note": s.get("note", "")}
+        f["factsheet"] = links[0][1] if links else ""
+        if not links:
+            log("WARNING", f"no AMC factsheet link for {f['slug']}")
+
     # taxation (data/taxation.json) and the one-page PDF per fund
     tax = load_json(os.path.join(DATA, "taxation.json"), {})
     for f in funds:

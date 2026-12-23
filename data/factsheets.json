@@ -1,0 +1,499 @@
+{
+ "_about": "Official AMC links shown at the bottom of each fund profile. links: [label, address], best first. note: shown when there is no current factsheet. iSIF, qsif and Diviniti move to the new month by themselves (build.py).",
+ "isif-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf"
+   ]
+  ]
+ },
+ "isif-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf"
+   ]
+  ]
+ },
+ "isif-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf"
+   ]
+  ]
+ },
+ "isif-active-asset-allocator-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf"
+   ]
+  ]
+ },
+ "qsif-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.qsif.com/Admin/Factsheet/qsif_Factsheet-December_2026.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.qsif.com/downloads/factsheet"
+   ]
+  ]
+ },
+ "qsif-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.qsif.com/Admin/Factsheet/qsif_Factsheet-December_2026.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.qsif.com/downloads/factsheet"
+   ]
+  ]
+ },
+ "qsif-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.qsif.com/Admin/Factsheet/qsif_Factsheet-December_2026.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.qsif.com/downloads/factsheet"
+   ]
+  ]
+ },
+ "qsif-active-asset-allocator-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.qsif.com/Admin/Factsheet/qsif_Factsheet-December_2026.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.qsif.com/downloads/factsheet"
+   ]
+  ]
+ },
+ "qsif-sector-rotation-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.qsif.com/Admin/Factsheet/qsif_Factsheet-December_2026.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.qsif.com/downloads/factsheet"
+   ]
+  ]
+ },
+ "diviniti-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://sif.itiamc.com/Files/ITI%20DIVINITI%20SIF%20Factsheet%20-%20Nov%202026.pdf"
+   ],
+   [
+    "AMC downloads page",
+    "https://sif.itiamc.com/#download"
+   ]
+  ]
+ },
+ "redhex-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.assetmanagement.hsbc.co.in/assets/documents/redhex-sif/en/bab0000f-9573-49a6-a440-8a2d59db8051/redhex-sif-factsheet-as-on-november-2026.pdf"
+   ]
+  ]
+ },
+ "apex-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://apexsif.adityabirlacapital.com/uploads/APEX_SIF_Factsheet_Nov26_2_988fe1216e.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://apexsif.adityabirlacapital.com/download-resource?tab=factsheets"
+   ]
+  ]
+ },
+ "apex-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://apexsif.adityabirlacapital.com/uploads/APEX_SIF_Factsheet_Nov26_2_988fe1216e.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://apexsif.adityabirlacapital.com/download-resource?tab=factsheets"
+   ]
+  ]
+ },
+ "apex-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://apexsif.adityabirlacapital.com/uploads/APEX_SIF_Factsheet_Nov26_2_988fe1216e.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://apexsif.adityabirlacapital.com/download-resource?tab=factsheets"
+   ]
+  ]
+ },
+ "arthaya-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.unionmf.com/docs/arthayasiflibraries/downloads/factsheets-portfolios/factsheets/sif-factsheet---november-2026.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.unionmf.com/arthayasif/about-us/downloads#factsheets"
+   ]
+  ]
+ },
+ "magnum-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.sbimf.com/docs/default-source/sif-scheme-facsheets/magnum-sif-factsheet-as-on-november-2026-final.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.sbimf.com/magnumsif-factsheets"
+   ]
+  ]
+ },
+ "magnum-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.sbimf.com/docs/default-source/sif-scheme-facsheets/magnum-sif-factsheet-as-on-november-2026-final.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.sbimf.com/magnumsif-factsheets"
+   ]
+  ]
+ },
+ "dyna-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://x-docket.360.one/Dyna_SIF_Factsheet_as_on_November_30_2026_REGULAR_9e1b932c7d.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.360.one/dyna-sif/download"
+   ]
+  ]
+ },
+ "dyna-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://x-docket.360.one/Dyna_SIF_Factsheet_as_on_November_30_2026_REGULAR_9e1b932c7d.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.360.one/dyna-sif/download"
+   ]
+  ]
+ },
+ "dyna-active-asset-allocator-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://x-docket.360.one/Dyna_SIF_Factsheet_as_on_November_30_2026_REGULAR_9e1b932c7d.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.360.one/dyna-sif/download"
+   ]
+  ]
+ },
+ "summit-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://summitsif.invescomutualfund.com/docs/siflibraries/literature---forms/sif-factsheet/sif-factsheet-nov-2026.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://summitsif.invescomutualfund.com/literature-forms/factsheet"
+   ]
+  ]
+ },
+ "summit-active-asset-allocator-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://summitsif.invescomutualfund.com/docs/siflibraries/literature---forms/sif-factsheet/sif-factsheet-nov-2026.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://summitsif.invescomutualfund.com/literature-forms/factsheet"
+   ]
+  ]
+ },
+ "altiva-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026",
+    "https://www.edelweissmf.com/Files/SIF/Downloads/Factsheet/Factsheets/Altiva_Hybrid_LongShort_Fund_Portfolio_Update_November_2026_07122026085234.pdf"
+   ],
+   [
+    "All factsheets",
+    "https://www.edelweissmf.com/altivasif/downloads/factsheet"
+   ]
+  ]
+ },
+ "altiva-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheets on the AMC's site",
+    "https://www.edelweissmf.com/altivasif/downloads/factsheet"
+   ]
+  ],
+  "note": "Choose the month on the AMC's page to open the factsheet."
+ },
+ "altiva-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "Factsheets on the AMC's site",
+    "https://www.edelweissmf.com/altivasif/downloads/factsheet"
+   ]
+  ],
+  "note": "Choose the month on the AMC's page to open the factsheet."
+ },
+ "platinum-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, November 2026 issue",
+    "https://platinumsif.miraeassetmf.co.in/wp-content/uploads/2026/11/Platinum-SIF-Factsheet-November-2026.pdf"
+   ],
+   [
+    "Monthly portfolio, November 2026 (Excel)",
+    "https://platinumsif.miraeassetmf.co.in/wp-content/uploads/2026/12/SIF_MAMF_Monthly_Portfolio_Report_30.11.2026.xlsx"
+   ],
+   [
+    "All factsheets",
+    "https://platinumsif.miraeassetmf.co.in/forms-downloads/product-literature/factsheet"
+   ]
+  ],
+  "note": "The AMC's November issue carries 31 October data."
+ },
+ "prism-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet, October 2026",
+    "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/siffactshe-mwj3e1tk-d4608d.pdf"
+   ],
+   [
+    "AMC fund page",
+    "https://www.jioblackrockamc.com/prismsif/funds/prism-hybrid-long-short-fund-direct-plan-growth"
+   ]
+  ],
+  "note": "October is the latest factsheet on the AMC's fund page."
+ },
+ "infinity-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheets on the AMC's site",
+    "https://infinitysif.kotakmf.com/forms-and-downloads"
+   ]
+  ],
+  "note": "On the AMC's page, choose Factsheet, then the year and month."
+ },
+ "infinity-equity-long-short-fund": {
+  "links": [
+   [
+    "AMC forms and downloads",
+    "https://infinitysif.kotakmf.com/forms-and-downloads"
+   ]
+  ],
+  "note": "New fund: its first factsheet is due after its first month-end."
+ },
+ "arudha-equity-long-short-fund": {
+  "links": [
+   [
+    "Factsheet on the AMC's fund page",
+    "https://arudhasif.com/our-strategies/arudha-equity-long-short-fund/direct"
+   ]
+  ],
+  "note": "Under Downloads on the AMC's page, choose Latest Factsheet."
+ },
+ "arudha-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Factsheet on the AMC's fund page",
+    "https://arudhasif.com/our-strategies/arudha-hybrid-long-short-fund/direct"
+   ]
+  ],
+  "note": "Under Downloads on the AMC's page, choose Latest Factsheet."
+ },
+ "wsif-equity-long-short-fund": {
+  "links": [
+   [
+    "Monthly portfolio, November 2026 (Excel)",
+    "https://www.wealthcompanyamc.in/uploads/Monthly_portfolio_Long_Short_Equity_Fund_24a51c625a.xlsx"
+   ],
+   [
+    "All monthly portfolios",
+    "https://www.wealthcompanyamc.in/wsif/downloads/portfolio-holdings/monthly/"
+   ]
+  ],
+  "note": "The AMC does not publish a separate SIF factsheet; this is its full monthly portfolio."
+ },
+ "wsif-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "Monthly portfolio, November 2026 (Excel)",
+    "https://www.wealthcompanyamc.in/uploads/Monthly_portfolio_EX_Top_100_Long_Short_Equity_Fund_088cfd8a7d.xlsx"
+   ],
+   [
+    "All monthly portfolios",
+    "https://www.wealthcompanyamc.in/wsif/downloads/portfolio-holdings/monthly/"
+   ]
+  ],
+  "note": "The AMC does not publish a separate SIF factsheet; this is its full monthly portfolio."
+ },
+ "titanium-equity-long-short-fund": {
+  "links": [
+   [
+    "Monthly portfolio, November 2026 (Excel)",
+    "https://www.tatamutualfund.com/system/files/2026-12/Portfolio%20-%20Titanium%20SIF%20-%2030th%20November%20%282%29.xlsx"
+   ],
+   [
+    "Factsheet, March 2026",
+    "https://www.tatamutualfund.com/system/files/2026-04/TitaniumSIF%20Factsheet%20March%202026.pdf"
+   ],
+   [
+    "AMC fund page",
+    "https://www.tatamutualfund.com/titanium-sif/titanium-equity-long-short-fund"
+   ]
+  ],
+  "note": "March 2026 is the latest factsheet found on the AMC's site, so the November portfolio is listed first."
+ },
+ "titanium-hybrid-long-short-fund": {
+  "links": [
+   [
+    "Monthly portfolio, November 2026 (Excel)",
+    "https://www.tatamutualfund.com/system/files/2026-12/Portfolio%20-%20Titanium%20SIF%20-%2030th%20November%20%282%29.xlsx"
+   ],
+   [
+    "Factsheet, March 2026",
+    "https://www.tatamutualfund.com/system/files/2026-04/TitaniumSIF%20Factsheet%20March%202026.pdf"
+   ],
+   [
+    "AMC fund page",
+    "https://www.tatamutualfund.com/titanium-sif/titanium-hybrid-long-short-fund"
+   ]
+  ],
+  "note": "March 2026 is the latest factsheet found on the AMC's site, so the November portfolio is listed first."
+ },
+ "titanium-active-asset-allocator-long-short-fund": {
+  "links": [
+   [
+    "Monthly portfolio, November 2026 (Excel)",
+    "https://www.tatamutualfund.com/system/files/2026-12/Portfolio%20-%20Titanium%20SIF%20-%2030th%20November%20%282%29.xlsx"
+   ],
+   [
+    "Factsheet, March 2026",
+    "https://www.tatamutualfund.com/system/files/2026-04/TitaniumSIF%20Factsheet%20March%202026.pdf"
+   ],
+   [
+    "AMC fund page",
+    "https://www.tatamutualfund.com/titanium-sif/titanium-active-asset-allocator-long-short-fund"
+   ]
+  ],
+  "note": "March 2026 is the latest factsheet found on the AMC's site, so the November portfolio is listed first."
+ },
+ "sapphire-equity-long-short-fund": {
+  "links": [
+   [
+    "AMC fund documents",
+    "https://www.franklintempletonindia.com/sapphiresif/downloads/fund-documents"
+   ]
+  ],
+  "note": "No factsheet file was found on the AMC's SIF site; this opens its documents page."
+ },
+ "select-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "Monthly portfolio, November 2026 (Excel)",
+    "https://www.sundarammutual.com/Modules/SIF/Portfolio_Archives/2026/Nov/Equity/SIFSET.xlsx"
+   ],
+   [
+    "AMC downloads page",
+    "https://www.sundarammutual.com/selectsif/downloads"
+   ]
+  ],
+  "note": "The AMC has not posted a factsheet yet; this is its full monthly portfolio."
+ },
+ "msif-equity-long-short-fund": {
+  "links": [
+   [
+    "AMC presentation",
+    "https://www.mahindramanulife.com/documents/msif/MSIF-Equity-Long-Short-Fund-Presentation.pdf"
+   ],
+   [
+    "AMC fund page",
+    "https://www.mahindramanulife.com/msif/fund-listing/equity/Msif-Equity-Long-Short-Fund-Growth-Direct"
+   ]
+  ],
+  "note": "No factsheet found on the AMC's site yet."
+ },
+ "msif-hybrid-long-short-fund": {
+  "links": [
+   [
+    "AMC fund page",
+    "https://www.mahindramanulife.com/msif/fund-listing/hybrid/Msif-Hybrid-Long-Short-Fund-Growth-Direct"
+   ],
+   [
+    "Offer document (ISID)",
+    "https://www.mahindramanulife.com/documents/msif/MSIF-Hybrid-Long-Short-Fund-ISID.pdf"
+   ]
+  ],
+  "note": "No factsheet found on the AMC's site yet."
+ },
+ "h-sif-equity-ex-top-100-long-short-fund": {
+  "links": [
+   [
+    "AMC fund page",
+    "https://hsif.hdfcfund.com/funds/h-sif-equity-ex-top-100-long-short-fund/direct"
+   ]
+  ],
+  "note": "New fund: the AMC has not posted a factsheet yet."
+ },
+ "h-sif-hybrid-long-short-fund": {
+  "links": [
+   [
+    "AMC fund page",
+    "https://hsif.hdfcfund.com/funds/h-sif-hybrid-long-short-fund/direct"
+   ]
+  ],
+  "note": "New fund: the AMC has not posted a factsheet yet."
+ },
+ "eminence-hybrid-long-short-fund": {
+  "links": [
+   [
+    "AMC fund page",
+    "https://www.eminencesif.ai/fund.html?slug=hybrid-long-short-fund"
+   ],
+   [
+    "AMC disclosures",
+    "https://www.eminencesif.ai/disclosures.html"
+   ]
+  ],
+  "note": "No factsheet found on the AMC's site yet."
+ }
+}
