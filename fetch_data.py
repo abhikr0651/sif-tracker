@@ -7,7 +7,8 @@ AMFI (official, see fetch_amfi.py), fetched in full every day:
 sif360.com (secondary), with every result saved to data/sif360_cache.json so a sif360 outage
 or layout change never stops the build; the last good copy is used instead:
   /sifs/<slug>                -> fund facts (objective, managers, exit load, min. investment,
-                                 allocation limits) and month-end AUM; refreshed weekly per fund
+                                 allocation limits) and month-end AUM and portfolio; refreshed weekly per
+                                 fund, daily while a fund lacks the last month-end
   /sifTracker/liveNfo         -> NFOs open now                       (daily)
   /sifTracker/upcomingNfo     -> announced upcoming NFOs             (daily)
   /sifTracker/sifFilings      -> strategies filed with SEBI          (daily)
@@ -24,6 +25,9 @@ from datetime import date, datetime
 from html.parser import HTMLParser
 
 import fetch_amfi
+import fetch_aum
+import fetch_exposure
+import fetch_portfolios
 
 BASE = "https://www.sif360.com"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -187,6 +191,9 @@ def parse_holdings(html):
     return out
 
 
+REF = re.compile(r"^\$[0-9a-f]{1,4}$")
+
+
 def fund_detail(slug):
     html = fetch(f"/sifs/{slug}")
     rows = rsc_rows(html)
@@ -209,6 +216,11 @@ def fund_detail(slug):
             break
     if not info:
         raise RuntimeError(f"Could not parse fund page {slug}")
+
+    # long texts are stored once and referred to as "$38"; put the text back, or leave the field empty
+    for k, v in info.items():
+        if isinstance(v, str) and REF.match(v):
+            info[k] = rows.get(v[1:], "").strip()
 
     # "At a glance" snapshot: <dt>Label</dt><dd>Value</dd>
     snap = {}
@@ -320,7 +332,7 @@ def benchmarks():
         return []
 
 
-FACTS_MAX_AGE_DAYS = 7
+FACTS_MAX_AGE_DAYS = 7      # once a fund shows the latest month-end; until then it is looked up daily
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "sif360_cache.json")
 # AMC names for SIF brands that sif360 does not list yet (sif360 supplies the rest)
 AMC_FALLBACK = {"H-SIF": "HDFC Mutual Fund", "Numa SIF": "Nuvama Mutual Fund"}
@@ -334,6 +346,11 @@ def _load_cache():
         c = {}
     c.setdefault("facts", {})
     c.setdefault("feeds", {})
+    for v in c["facts"].values():  # copies saved before references were resolved: blank them and fetch again
+        for k, x in (v.get("info") or {}).items():
+            if isinstance(x, str) and REF.match(x):
+                v["info"][k] = ""
+                v["fetched"] = ""
     return c
 
 
@@ -354,17 +371,6 @@ def _age_days(iso):
 def _brand_of(amfi_name):
     m = re.match(r"^(.*?)\s+(Equity|Hybrid|Sector|Active)\b", amfi_name)
     return (m.group(1) if m else amfi_name.split()[0]).strip()
-
-
-def _month_end(label):
-    """'31 Oct 2026' or 'July - September 2026' -> sortable (year, month)."""
-    m = re.search(r"([A-Za-z]{3,9})\s+(\d{4})\s*$", label or "")
-    if not m:
-        return (0, 0)
-    try:
-        return (int(m.group(2)), datetime.strptime(m.group(1)[:3], "%b").month)
-    except ValueError:
-        return (0, 0)
 
 
 def _sif360_full(log):
@@ -402,9 +408,20 @@ def fetch_everything(log=print):
     else:
         # 2. sif360 fund facts, refreshed weekly per fund, cached
         log("sif360: refreshing fund facts (weekly) ...")
+        month_end = fetch_exposure._month_ends(date.today(), 1)[0].isoformat()
+        ports, aums = fetch_portfolios.load()["funds"], fetch_exposure._load(fetch_aum.FUND_STORE, {})
+
+        def behind(a, c):
+            """True while a fund old enough to have one still lacks the last month-end's portfolio or AUM."""
+            s = a["slug"]
+            if not a["navs"] or a["navs"][0]["date"] > month_end:
+                return False
+            port = max(ports.get(s, {}).get("asof", ""), fetch_aum.iso((c.get("holdings") or {}).get("asof")))
+            aum = max(aums.get(s, {}).get("asof", ""), fetch_aum.iso(c.get("aum_date")))
+            return min(port, aum) < month_end[:8]
         for a in amfi:
             c = cache["facts"].get(a["slug"])
-            if c and _age_days(c.get("fetched")) < FACTS_MAX_AGE_DAYS:
+            if c and _age_days(c.get("fetched")) < (1 if behind(a, c) else FACTS_MAX_AGE_DAYS):
                 continue
             if not c and _age_days(cache.get("missing", {}).get(a["slug"])) < 1:
                 continue
@@ -432,9 +449,9 @@ def fetch_everything(log=print):
             info["SIFName"] = brand
             info["Category"] = a["category"] or info.get("Category", "")   # AMFI is authoritative
             info.setdefault("AMC", amc_by_brand.get(brand) or AMC_FALLBACK.get(brand) or a["brand_line"])
-            # AUM: whichever of sif360 month-end and AMFI quarterly average is more recent
+            # AUM: a month-end figure always beats AMFI's quarterly average, which only fills a blank
             aum, aum_date = c.get("aum_cr"), c.get("aum_date") or ""
-            if a.get("amfi_aum_cr") and (aum is None or _month_end(a["amfi_aum_period"]) > _month_end(aum_date)):
+            if a.get("amfi_aum_cr") and aum is None:
                 aum, aum_date = a["amfi_aum_cr"], f"avg {a['amfi_aum_period']} (AMFI)"
             funds.append({"slug": a["slug"], "info": info, "navs": a["navs"], "ter": c.get("ter"),
                           "snapshot": c.get("snapshot") or {}, "aum_cr": aum, "aum_date": aum_date,

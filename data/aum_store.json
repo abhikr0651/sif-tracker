@@ -1,0 +1,177 @@
+{
+ "isif-equity-long-short-fund": {
+  "v": 1084.23,
+  "asof": "2026-11-30",
+  "src": "iSIF factsheet, November 2026"
+ },
+ "isif-equity-ex-top-100-long-short-fund": {
+  "v": 2878.62,
+  "asof": "2026-11-30",
+  "src": "iSIF factsheet, November 2026"
+ },
+ "isif-hybrid-long-short-fund": {
+  "v": 2010.09,
+  "asof": "2026-11-30",
+  "src": "iSIF factsheet, November 2026"
+ },
+ "isif-active-asset-allocator-long-short-fund": {
+  "v": 1356.1,
+  "asof": "2026-11-30",
+  "src": "iSIF factsheet, November 2026"
+ },
+ "qsif-equity-ex-top-100-long-short-fund": {
+  "v": 1425.0,
+  "asof": "2026-11-30",
+  "src": "qsif factsheet, November 2026"
+ },
+ "qsif-active-asset-allocator-long-short-fund": {
+  "v": 1296.0,
+  "asof": "2026-11-30",
+  "src": "qsif factsheet, November 2026"
+ },
+ "qsif-equity-long-short-fund": {
+  "v": 1224.0,
+  "asof": "2026-11-30",
+  "src": "qsif factsheet, November 2026"
+ },
+ "qsif-hybrid-long-short-fund": {
+  "v": 1021.0,
+  "asof": "2026-11-30",
+  "src": "qsif factsheet, November 2026"
+ },
+ "qsif-sector-rotation-long-short-fund": {
+  "v": 125.0,
+  "asof": "2026-11-30",
+  "src": "qsif factsheet, November 2026"
+ },
+ "diviniti-equity-long-short-fund": {
+  "v": 239.12,
+  "asof": "2026-11-30",
+  "src": "Diviniti SIF factsheet, November 2026"
+ },
+ "dyna-equity-long-short-fund": {
+  "v": 433.17,
+  "asof": "2026-11-30",
+  "src": "DynaSIF monthly portfolio, November 2026"
+ },
+ "dyna-active-asset-allocator-long-short-fund": {
+  "v": 453.83,
+  "asof": "2026-11-30",
+  "src": "DynaSIF monthly portfolio, November 2026"
+ },
+ "dyna-equity-ex-top-100-long-short-fund": {
+  "v": 460.11,
+  "asof": "2026-11-30",
+  "src": "DynaSIF monthly portfolio, November 2026"
+ },
+ "altiva-equity-ex-top-100-long-short-fund": {
+  "v": 1804.0,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "altiva-equity-long-short-fund": {
+  "v": 720.0,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "altiva-hybrid-long-short-fund": {
+  "v": 13164.0,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "apex-hybrid-long-short-fund": {
+  "v": 844.89,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "apex-equity-long-short-fund": {
+  "v": 199.6,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "apex-equity-ex-top-100-long-short-fund": {
+  "v": 304.14,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "arthaya-equity-long-short-fund": {
+  "v": 149.92,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "arudha-hybrid-long-short-fund": {
+  "v": 198.08,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "arudha-equity-long-short-fund": {
+  "v": 156.58,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "infinity-hybrid-long-short-fund": {
+  "v": 4651.15,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "magnum-hybrid-long-short-fund": {
+  "v": 4039.05,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "magnum-equity-ex-top-100-long-short-fund": {
+  "v": 1874.02,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "prism-hybrid-long-short-fund": {
+  "v": 743.6,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "redhex-hybrid-long-short-fund": {
+  "v": 2079.85,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "sapphire-equity-long-short-fund": {
+  "v": 235.68,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "wsif-equity-long-short-fund": {
+  "v": 50.25,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "wsif-equity-ex-top-100-long-short-fund": {
+  "v": 89.8,
+  "asof": "2026-11-30",
+  "src": "AMC factsheet, November 2026"
+ },
+ "titanium-active-asset-allocator-long-short-fund": {
+  "v": 505.61,
+  "asof": "2026-11-30",
+  "src": "AMC monthly portfolio, November 2026"
+ },
+ "titanium-equity-long-short-fund": {
+  "v": 387.68,
+  "asof": "2026-11-30",
+  "src": "AMC monthly portfolio, November 2026"
+ },
+ "titanium-hybrid-long-short-fund": {
+  "v": 568.76,
+  "asof": "2026-11-30",
+  "src": "AMC monthly portfolio, November 2026"
+ },
+ "summit-active-asset-allocator-long-short-fund": {
+  "v": 343.16,
+  "asof": "2026-11-30",
+  "src": "AMC monthly portfolio, November 2026"
+ },
+ "summit-equity-long-short-fund": {
+  "v": 528.8,
+  "asof": "2026-11-30",
+  "src": "AMC monthly portfolio, November 2026"
+ }
+}

@@ -1,4 +1,6 @@
 """Writes the formatted SIF Tracker workbook."""
+from datetime import datetime
+
 from openpyxl import Workbook
 from openpyxl.comments import Comment
 from openpyxl.formatting.rule import ColorScaleRule, CellIsRule
@@ -35,6 +37,10 @@ FILL_LIGHT = PatternFill("solid", fgColor=LIGHT)
 FILL_NEW = PatternFill("solid", fgColor=GOLD20)
 FILL_GRP = PatternFill("solid", fgColor=GOLD20)
 F_GRP = Font(name=FONT, size=10, bold=True, color=NAVY)
+
+
+def _d(iso):
+    return datetime.strptime(iso, "%Y-%m-%d").strftime("%d %b %Y")
 
 
 def _title(ws, title, subtitle):
@@ -143,13 +149,16 @@ def write_workbook(path, ctx):
     for col, w in zip("ABCDEFGHI", [38, 12, 14, 11, 11, 11, 11, 13, 44]):
         sm.column_dimensions[col].width = w
 
+    am, fr = ctx.get("amfi"), ctx.get("fresh") or {}
+    fresh = f", {fr['aum']} of {fr['due']} at {_d(fr['month_end'])}" if fr else ""
     kpis = [
         ("Live SIF strategies", f"=COUNTA({perf_rng('name')})", "0"),
         ("AMCs with a live SIF", f"=SUMPRODUCT(1/COUNTIF({perf_rng('amc')},{perf_rng('amc')}))", "0"),
-        ("Total AUM (₹ Cr, latest reported)", f"=SUM({perf_rng('aum_cr')})", "#,##0"),
-        ("NFOs open now", f"=COUNTA('Live NFOs'!$A$5:$A$200)", "0"),
-        ("Upcoming NFOs announced", f"=COUNTA('Upcoming NFOs'!$A$5:$A$200)", "0"),
-        ("New funds added (last 14 days)", f'=COUNTIF({perf_rng("status")},"NEW")', "0"),
+        *([(f"Industry AUM (₹ Cr, AMFI, {_d(am['asof'])}, {am['n']} strategies)", am["total"], "#,##0")] if am else []),
+        (f"Sum of the funds' own AUM (₹ Cr){fresh}", f"=SUM({perf_rng('aum_cr')})", "#,##0"),
+        ("NFOs open now", len(ctx["live_nfos"]), "0"),
+        ("Upcoming NFOs announced", len(ctx["upcoming_nfos"]), "0"),
+        ("New funds (launched in last 30 days)", f'=COUNTIF({perf_rng("status")},"NEW")', "0"),
     ]
     sm["A4"] = "Key numbers"
     sm["A4"].font = F_SEC
@@ -163,9 +172,9 @@ def write_workbook(path, ctx):
         b.alignment = Alignment(horizontal="right")
 
     # Category summary (formulas over Performance sheet)
-    r0 = 13
+    r0 = 7 + len(kpis)
     sm.cell(row=r0 - 1, column=1, value="Category snapshot (averages of funds with data for the period)").font = F_SEC
-    hdr = ["Category", "# Funds", "AUM (₹ Cr)", "Avg 1W", "Avg 1M", "Avg 3M", "Avg 6M", "Avg Since Launch"]
+    hdr = ["Category", "# Funds", f"AUM (₹ Cr){', AMFI ' + _d(am['asof']) if am else ''}", "Avg 1W", "Avg 1M", "Avg 3M", "Avg 6M", "Avg Since Launch"]
     for j, h in enumerate(hdr, 1):
         c = sm.cell(row=r0, column=j, value=h)
         c.font, c.fill, c.border = F_HDR, FILL_HDR, BORDER
@@ -177,7 +186,7 @@ def write_workbook(path, ctx):
         crit = f"$A{r}"
         vals = [cat["name"],
                 f"=COUNTIF({perf_rng('category')},{crit})",
-                f"=SUMIF({perf_rng('category')},{crit},{perf_rng('aum_cr')})"]
+                am["categories"][cat["name"]]["aum"] if am and cat["name"] in am["categories"] else f"=SUMIF({perf_rng('category')},{crit},{perf_rng('aum_cr')})"]
         for k in ("r1w", "r1m", "r3m", "r6m", "si_abs"):
             vals.append(f'=IFERROR(AVERAGEIFS({perf_rng(k)},{perf_rng("category")},{crit}),"-")')
         fmts = [None, "0", "#,##0", PCT, PCT, PCT, PCT, PCT]
@@ -260,6 +269,11 @@ def write_workbook(path, ctx):
         up.cell(row=3, column=1, value="No upcoming NFOs announced at present. See 'SEBI Filings' for the pipeline.").font = F_SUB
 
     # ---------------------------------------------------------------- Filings
+    cl = wb.create_sheet("Closed NFOs")
+    _title(cl, "NFO closed, not yet launched", "Seen open by this tracker; no NAV on AMFI so far. A blank closing date means the date was not recorded.")
+    _table(cl, 4, [("Fund", "name", None), ("Category", "category", None), ("AMC", "amc", None), ("NFO closed", "close_date", None),
+                   ("Last seen open", "last_seen", None)], ctx.get("closed_nfos", []), [46, 34, 32, 20, 16])
+
     fl = wb.create_sheet("SEBI Filings")
     _title(fl, "SIF strategies filed with SEBI (pipeline)",
            "Filing precedes the NFO. History accumulates from the first run of this tracker.")
@@ -372,33 +386,36 @@ def write_workbook(path, ctx):
     for f in sorted(funds, key=lambda x: (corder.index(x["category"]) if x["category"] in corder else 99, x["brand"])):
         h = f.get("holdings")
         if not h:
-            hrows.append({"name": f["name"], "category": f["category"], "asof": "", "hold": "Portfolio not yet published"})
+            hrows.append({"name": f["name"], "category": f["category"], "asof": "", "hold": "No month-end portfolio found yet"})
             continue
         bucket = {}
-        GL = {"long": "Long equity (unhedged)", "hedged": "Hedged equity / arbitrage", "equity": "Equity (hedge split not disclosed)",
-              "short": "Unhedged short", "fixed": "Fixed income", "cash": "Cash & equivalents", "reit": "REITs & InvITs", "deriv": "Options & futures"}
+        GL = {"long": "Long equity (unhedged)", "hedged": "Hedged equity / arbitrage", "opt": "Equity with options against it", "equity": "Equity (AMC does not say which are hedged)",
+              "other": "Gold and silver", "short": "Unhedged short", "fixed": "Fixed income", "cash": "Cash & equivalents", "reit": "REITs & InvITs", "deriv": "Options & futures"}
         for k, rs in ((h.get("split") or {}).get("groups") or {}).items():
             for r in rs:
-                bucket.setdefault(r[0], GL.get(k, k))
+                bucket.setdefault((r[0], r[1]), []).append(k)
+        def label(r):
+            ks = set(bucket.get((r[0], r[1]), []))
+            return "Part hedged, part unhedged" if "hedged" in ks and ks & {"long", "opt"} else GL.get(next(iter(ks), ""), "")
         for r in h["rows"]:
             hrows.append({"name": f["name"], "category": f["category"], "asof": h["asof"], "hold": r[0], "cls": r[1],
-                          "sec": r[2], "w": r[3] / 100, "pos": "Short" if r[3] < 0 else "Long", "bucket": bucket.get(r[0], "")})
+                          "sec": r[2], "w": r[3] / 100, "pos": "" if r[1] == "Cash" else "Short" if r[3] < 0 else "Long", "bucket": label(r), "list": h.get("partial") or "Full list"})
         if not h["rows"]:
             for n, v in (h.get("mix") or h.get("sectors") or []):
                 hrows.append({"name": f["name"], "category": f["category"], "asof": h["asof"], "hold": f"{n} (asset mix; holdings not disclosed)", "w": v / 100})
     hcols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Portfolio as on", "asof", None),
              ("Holding", "hold", None), ("Asset class", "cls", None), ("Sector / rating", "sec", None),
-             ("Weight", "w", "0.00%"), ("Long / short", "pos", None), ("Strategy bucket", "bucket", None)]
-    _table(hs, 4, hcols, hrows, [40, 26, 14, 44, 12, 34, 10, 11, 30])
+             ("Weight", "w", "0.00%"), ("Long / short", "pos", None), ("Strategy bucket", "bucket", None), ("What the AMC lists", "list", None)]
+    _table(hs, 4, hcols, hrows, [40, 26, 14, 44, 12, 34, 10, 11, 34, 26])
     hs.freeze_panes = "B5"
 
     # ------------------------------------------------------------- Strategy split
     sp = wb.create_sheet("Strategy Split", 4)
     _title(sp, "Strategy-wise portfolio split",
            "% of net assets from the latest monthly portfolio. Basis: 'AMC strategy split' = as reported by the AMC; "
-           "'Gross and net equity' = gross equity less disclosed net equity; 'Worked out from holdings' = short futures matched to the stocks they hedge; "
+           "'Gross and net equity' or 'AMC gross and net equity' = gross equity less disclosed net equity; 'Worked out from holdings' = short futures matched to the stocks they hedge; "
            "'Asset classes only' = the AMC does not disclose how much equity is hedged.")
-    keys = [("long", "Long equity (unhedged)"), ("hedged", "Hedged equity / arbitrage"), ("equity", "Equity, hedge split not disclosed"),
+    keys = [("long", "Long equity (unhedged)"), ("hedged", "Hedged equity / arbitrage"), ("opt", "Equity with options against it"), ("equity", "Equity, hedge split not disclosed"),
             ("fixed", "Fixed income"), ("cash", "Cash & equivalents"), ("reit", "REITs & InvITs"), ("other", "Other strategies"),
             ("short", "Unhedged shorts"), ("unsplit", "Not broken down by AMC")]
     srows = []
@@ -406,7 +423,7 @@ def write_workbook(path, ctx):
         h = f.get("holdings") or {}
         s = h.get("split")
         row = {"name": f["name"], "category": f["category"], "asof": h.get("asof", ""),
-               "basis": s["basis"] if s else ("Only top 10 holdings disclosed" if h else "Portfolio not yet published")}
+               "basis": s["basis"] if s else (f"AMC lists only its {h.get('partial') or 'main holdings'}" if h else "No month-end portfolio found yet")}
         for k, _ in keys:
             b = next((x for x in (s or {}).get("buckets", []) if x[0] == k), None)
             row[k] = b[2] / 100 if b else None

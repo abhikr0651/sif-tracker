@@ -1,0 +1,39 @@
+{
+ "asof": "2026-11-30",
+ "total": 48653.98,
+ "n": 39,
+ "folios": 193301,
+ "inflow": 4194.75,
+ "average": 46265.6,
+ "categories": {
+  "Equity Long-Short Fund": {
+   "n": 13,
+   "aum": 5636.35,
+   "inflow": 488.58
+  },
+  "Equity Ex-Top 100 Long-Short Fund": {
+   "n": 8,
+   "aum": 9175.91,
+   "inflow": 661.5
+  },
+  "Sector Rotation Long-Short Fund": {
+   "n": 1,
+   "aum": 125.85,
+   "inflow": 50.85
+  },
+  "Active Asset Allocator Long-Short Fund": {
+   "n": 5,
+   "aum": 3873.94,
+   "inflow": 579.4
+  },
+  "Hybrid Long-Short Fund": {
+   "n": 12,
+   "aum": 29841.93,
+   "inflow": 2414.43
+  }
+ },
+ "src": "https://portal.amfiindia.com/spages/sif_amnov2026repo.pdf",
+ "history": {
+  "2026-11-30": 48653.98
+ }
+}
