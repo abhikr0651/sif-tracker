@@ -1,0 +1,406 @@
+{
+ "_readme": "The videos shown on the tracker. Each one is videos/<id>.mp4 with its picture in videos/posters/<id>.jpg. kind = start, tool or fund; for a fund video the id is the fund's slug. To take one off the site, add \"hide\": true to its entry. To replace one, upload a new file with the same name. The next daily run picks it up.",
+ "videos": [
+  {
+   "id": "home",
+   "kind": "start",
+   "title": "What is a SIF?",
+   "line": "What it can do that a mutual fund cannot, and the one number to check first.",
+   "secs": 87
+  },
+  {
+   "id": "film-choose",
+   "kind": "start",
+   "title": "How to choose a SIF",
+   "line": "Four questions to ask before you pick a fund.",
+   "secs": 69
+  },
+  {
+   "id": "film-tax",
+   "kind": "start",
+   "title": "How is a SIF taxed?",
+   "line": "Equity tax or slab, and why the date matters.",
+   "secs": 77
+  },
+  {
+   "id": "film-wrap-2026-11",
+   "kind": "start",
+   "title": "SIF wrap: November 2026",
+   "line": "What moved in the industry, and inside the funds.",
+   "secs": 64
+  },
+  {
+   "id": "tool-arbitrage",
+   "kind": "tool",
+   "title": "Arbitrage",
+   "line": "Buy today, sell next month, keep the gap.",
+   "used_by": "Arudha, RedHex, Platinum",
+   "secs": 34
+  },
+  {
+   "id": "tool-covered-call",
+   "kind": "tool",
+   "title": "Covered call",
+   "line": "Take income today. Give up the big rally.",
+   "used_by": "Altiva, iSIF Allocator, Apex",
+   "secs": 42
+  },
+  {
+   "id": "tool-collar",
+   "kind": "tool",
+   "title": "Collar",
+   "line": "A floor below. A ceiling above.",
+   "used_by": "Magnum, Platinum, Prism",
+   "secs": 33
+  },
+  {
+   "id": "tool-synthetic-arbitrage",
+   "kind": "tool",
+   "title": "Synthetic arbitrage",
+   "line": "Floor and ceiling at one price. Gain locked.",
+   "used_by": "Summit Allocator",
+   "secs": 32
+  },
+  {
+   "id": "tool-merger-arbitrage",
+   "kind": "tool",
+   "title": "Merger arbitrage",
+   "line": "Earn the gap before two companies join.",
+   "used_by": "Prism",
+   "secs": 36
+  },
+  {
+   "id": "tool-commodity-arbitrage",
+   "kind": "tool",
+   "title": "Commodity arbitrage",
+   "line": "Real silver in the vault, already sold.",
+   "used_by": "Summit and iSIF Allocators",
+   "secs": 33
+  },
+  {
+   "id": "tool-open-equity",
+   "kind": "tool",
+   "title": "Open equity and shorts",
+   "line": "How much moves with the market.",
+   "used_by": "Every SIF",
+   "secs": 40
+  },
+  {
+   "id": "tool-pair-trade",
+   "kind": "tool",
+   "title": "Pair trade",
+   "line": "One good bank against the whole index.",
+   "used_by": "Diviniti, Titanium",
+   "secs": 30
+  },
+  {
+   "id": "tool-strangle",
+   "kind": "tool",
+   "title": "Straddle and strangle",
+   "line": "Earn when a share goes nowhere.",
+   "used_by": "Altiva",
+   "secs": 32
+  },
+  {
+   "id": "altiva-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Altiva Hybrid",
+   "line": "Income from four places",
+   "secs": 34
+  },
+  {
+   "id": "apex-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Apex Hybrid",
+   "line": "Covered calls plus debt",
+   "secs": 32
+  },
+  {
+   "id": "arudha-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Arudha Hybrid",
+   "line": "Pure arbitrage plus debt",
+   "secs": 27
+  },
+  {
+   "id": "eminence-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Eminence Hybrid",
+   "line": "Market neutral, run by a machine",
+   "secs": 31
+  },
+  {
+   "id": "h-sif-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "H-SIF Hybrid",
+   "line": "Arbitrage plus",
+   "secs": 32
+  },
+  {
+   "id": "infinity-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Infinity Hybrid",
+   "line": "Arbitrage plus plus",
+   "secs": 31
+  },
+  {
+   "id": "isif-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "iSIF Hybrid",
+   "line": "Two-thirds shares, moved by a rule",
+   "secs": 30
+  },
+  {
+   "id": "magnum-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Magnum Hybrid",
+   "line": "A collar fund",
+   "secs": 31
+  },
+  {
+   "id": "msif-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "MSIF Hybrid",
+   "line": "Arbitrage and open shares, with a debt base",
+   "secs": 30
+  },
+  {
+   "id": "platinum-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Platinum Hybrid",
+   "line": "Collars plus arbitrage",
+   "secs": 34
+  },
+  {
+   "id": "prism-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Prism Hybrid",
+   "line": "Collars plus merger gaps",
+   "secs": 30
+  },
+  {
+   "id": "qsif-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "qsif Hybrid",
+   "line": "A fast equity fund with some debt",
+   "secs": 32
+  },
+  {
+   "id": "redhex-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "RedHex Hybrid",
+   "line": "A higher yield debt fund",
+   "secs": 36
+  },
+  {
+   "id": "titanium-hybrid-long-short-fund",
+   "kind": "fund",
+   "title": "Titanium Hybrid",
+   "line": "Half shares, small shorts",
+   "secs": 35
+  },
+  {
+   "id": "dyna-active-asset-allocator-long-short-fund",
+   "kind": "fund",
+   "title": "Dyna Asset Allocator",
+   "line": "A rent income fund",
+   "secs": 33
+  },
+  {
+   "id": "isif-active-asset-allocator-long-short-fund",
+   "kind": "fund",
+   "title": "iSIF Asset Allocator",
+   "line": "Covered calls plus debt",
+   "secs": 35
+  },
+  {
+   "id": "qsif-active-asset-allocator-long-short-fund",
+   "kind": "fund",
+   "title": "qsif Asset Allocator",
+   "line": "A model that goes anywhere",
+   "secs": 34
+  },
+  {
+   "id": "summit-active-asset-allocator-long-short-fund",
+   "kind": "fund",
+   "title": "Summit Asset Allocator",
+   "line": "An arbitrage fund, done three ways",
+   "secs": 31
+  },
+  {
+   "id": "titanium-active-asset-allocator-long-short-fund",
+   "kind": "fund",
+   "title": "Titanium Asset Allocator",
+   "line": "Debt, covered calls and InvITs",
+   "secs": 32
+  },
+  {
+   "id": "qsif-sector-rotation-long-short-fund",
+   "kind": "fund",
+   "title": "qsif Sector Rotation",
+   "line": "Four sectors at a time",
+   "secs": 30
+  },
+  {
+   "id": "altiva-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "Altiva Ex-Top 100",
+   "line": "A small cap fund",
+   "secs": 29
+  },
+  {
+   "id": "apex-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "Apex Ex-Top 100",
+   "line": "Turns fast",
+   "secs": 31
+  },
+  {
+   "id": "dyna-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "Dyna Ex-Top 100",
+   "line": "A mid and small cap fund, tiny hedge",
+   "secs": 28
+  },
+  {
+   "id": "h-sif-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "H-SIF Ex-Top 100",
+   "line": "Mid and small caps, with extra tools",
+   "secs": 38
+  },
+  {
+   "id": "isif-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "iSIF Ex-Top 100",
+   "line": "The careful small cap fund",
+   "secs": 34
+  },
+  {
+   "id": "magnum-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "Magnum Ex-Top 100",
+   "line": "A small cap fund with extra",
+   "secs": 31
+  },
+  {
+   "id": "qsif-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "qsif Ex-Top 100",
+   "line": "A model that changes pace",
+   "secs": 31
+  },
+  {
+   "id": "select-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "Select Ex-Top 100",
+   "line": "A small, sharp basket",
+   "secs": 30
+  },
+  {
+   "id": "wsif-equity-ex-top-100-long-short-fund",
+   "kind": "fund",
+   "title": "WSIF Ex-Top 100",
+   "line": "A steady core with quick trades",
+   "secs": 30
+  },
+  {
+   "id": "altiva-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Altiva Equity",
+   "line": "A large cap fund that earns rent",
+   "secs": 31
+  },
+  {
+   "id": "apex-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Apex Equity",
+   "line": "Three signals set the risk",
+   "secs": 28
+  },
+  {
+   "id": "arthaya-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Arthaya Equity",
+   "line": "Same shares, hedge on and off",
+   "secs": 30
+  },
+  {
+   "id": "arudha-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Arudha Equity",
+   "line": "Shorts real companies",
+   "secs": 28
+  },
+  {
+   "id": "diviniti-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Diviniti Equity",
+   "line": "Shelter, or full speed",
+   "secs": 29
+  },
+  {
+   "id": "dyna-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Dyna Equity",
+   "line": "Plays both sides, in small size",
+   "secs": 28
+  },
+  {
+   "id": "infinity-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Infinity Equity",
+   "line": "Large companies with four levers",
+   "secs": 26
+  },
+  {
+   "id": "isif-equity-long-short-fund",
+   "kind": "fund",
+   "title": "iSIF Equity",
+   "line": "All sizes, light hedge",
+   "secs": 35
+  },
+  {
+   "id": "msif-equity-long-short-fund",
+   "kind": "fund",
+   "title": "MSIF Equity",
+   "line": "Hunts weak companies",
+   "secs": 30
+  },
+  {
+   "id": "qsif-equity-long-short-fund",
+   "kind": "fund",
+   "title": "qsif Equity",
+   "line": "A model at the wheel",
+   "secs": 32
+  },
+  {
+   "id": "sapphire-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Sapphire Equity",
+   "line": "A factor fund, fully invested",
+   "secs": 28
+  },
+  {
+   "id": "summit-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Summit Equity",
+   "line": "A plain equity fund, so far",
+   "secs": 28
+  },
+  {
+   "id": "titanium-equity-long-short-fund",
+   "kind": "fund",
+   "title": "Titanium Equity",
+   "line": "Steady shares, steady shorts",
+   "secs": 32
+  },
+  {
+   "id": "wsif-equity-long-short-fund",
+   "kind": "fund",
+   "title": "WSIF Equity",
+   "line": "A steady core with quick trades",
+   "secs": 30
+  }
+ ]
+}

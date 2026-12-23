@@ -84,6 +84,23 @@ def structure_of(info, ter):
     return "Interval" if "interval" in t else ("Open-ended" if "open" in t else "")
 
 
+def publish_videos():
+    """Copy videos/ into output/ and return the list for the page (data/videos.json). Entries with "hide": true, or without a file, are left out."""
+    src, dst = os.path.join(HERE, "videos"), os.path.join(OUT, "videos")
+    shutil.rmtree(dst, ignore_errors=True)
+    os.makedirs(os.path.join(dst, "posters"), exist_ok=True)
+    out = []
+    for v in load_json(os.path.join(DATA, "videos.json"), {}).get("videos", []):
+        film, poster = f"{v.get('id')}.mp4", os.path.join("posters", f"{v.get('id')}.jpg")
+        if v.get("hide") or not os.path.exists(os.path.join(src, film)):
+            continue
+        shutil.copyfile(os.path.join(src, film), os.path.join(dst, film))
+        if os.path.exists(os.path.join(src, poster)):
+            shutil.copyfile(os.path.join(src, poster), os.path.join(dst, poster))
+        out.append(v)
+    return out
+
+
 def build(offline=False):
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(OUT, exist_ok=True)
@@ -295,8 +312,9 @@ def build(offline=False):
         "filings": filings, "benchmarks": bms, "ter_rows": ter_rows, "months": months, "events": events,
         "asof": asof, "asof_label": datetime.strptime(asof, "%Y-%m-%d").strftime("%d %b %Y"),
         "generated": datetime.now().strftime("%d %b %Y %H:%M"), "errors": raw.get("errors", []),
-        "why": profiles.get("_categories", {}),
+        "why": profiles.get("_categories", {}), "videos": publish_videos(),
     }
+    log(f"Videos: {len(ctx['videos'])} on the site")
 
     # strategy-wise split of each portfolio (long / hedged / fixed income / ...)
     net_hist = load_json(os.path.join(DATA, "net_exposure.json"), {}).get("history", {})

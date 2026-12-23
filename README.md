@@ -14,7 +14,8 @@ Fund list, NAVs and returns come straight from **AMFI** (official). sif360.com f
 | AUM | sif360 month-end figure, or AMFI's quarterly average if that is more recent | weekly / quarterly |
 | Fund facts (objective, managers, exit load, min. investment, allocation limits) | sif360.com fund pages | weekly per fund |
 | TER, open/upcoming NFOs, SEBI filings, benchmark indices | sif360.com | daily |
-| Strategic allocation splits | `data/strategy_allocation.json` (AMC material) | edit by hand |
+| Strategic allocation ranges | `data/strategy_allocation.json` (month-end portfolios, checked against AMC material) | edit by hand, once a month |
+| Videos | `videos/`, listed in `data/videos.json` | add or replace by hand |
 
 Everything taken from sif360 is saved in `data/sif360_cache.json`. If sif360 is down or changes its layout, the build still
 runs: NAVs and returns stay current from AMFI, and the sif360 parts use the last saved copy (the Disclaimer sheet lists
@@ -36,6 +37,7 @@ No computer needs to be on. The run uses GitHub's servers.
 | File | What it is |
 |---|---|
 | `index.html` (the dashboard link) | Self-contained dashboard. Works offline and as an email attachment, with a **Download Excel** button built in |
+| `videos/` | The videos and their pictures. The dashboard plays them from here |
 | `SIF_Tracker_latest.xlsx` | Formatted workbook, always the newest |
 | `SIF_Tracker_YYYY-MM-DD.xlsx` | The same workbook under that day's date, for circulation |
 
@@ -46,14 +48,32 @@ Every sheet and every dashboard page is grouped by SIF category.
 
 ## Strategic allocation
 
-`data/strategy_allocation.json` holds each fund's strategy split (for example Prism: collars 30–35%, merger arbitrage 10–20%,
-InvITs/REITs 0–20%), with sources. Each fund is labelled by basis:
+`data/strategy_allocation.json` holds what each fund really runs (for example Altiva Hybrid: debt 39–43%, arbitrage and
+covered calls 38–43%, option trades 6–13%), with sources. Each fund is labelled by where its ranges come from (`basis`):
 
-- **AMC strategy split**: sleeves published by the AMC (or supplied by the internal team)
-- **Scheme limits**: asset-class ranges from the scheme document. Funds not in the file get these automatically from SIF360's portfolio field
-- **SEBI category limits**: used only when neither of the above is available
+- **Range it has kept** (`kept`): lowest and highest level in its past month-end portfolios, checked against the AMC's own plan where there is one. `read` says which months
+- **First portfolio** (`first`): a new fund with one portfolio so far
+- **NFO plan** (`plan`): a new fund with no portfolio yet, so these are the limits in its NFO papers
+- **AMC strategy split** (`strategy`): a split published by the AMC
+- **Scheme limits** and **SEBI category limits**: used automatically for a fund that is not in the file yet
 
-To add or correct a fund, edit its entry in that file on GitHub (pencil icon, then **Commit changes**). The next daily run picks it up.
+`now` is the latest portfolio (the gold mark on the page). `open_by_month` is net equity by month. Names ending in "on top"
+are futures bought and shorts, which sit on top of the 100%.
+
+To add or correct a fund, edit its entry in that file on GitHub (pencil icon, then **Commit changes**). The next daily run
+picks it up. Do this once a month, when the AMCs publish their portfolios.
+
+## Videos
+
+Short videos: one opening film, three guides, nine on strategies, and one for each fund. They show on the Overview page,
+on the **Videos** tab and in each fund's panel. Any video has its own link, for example
+https://abhikr0651.github.io/sif-tracker/#v=altiva-hybrid-long-short-fund (the **Copy link** button in the player gives it).
+
+- **Take one off the site:** in `data/videos.json`, add `"hide": true,` to its entry
+- **Replace one:** upload a new file with the same name into `videos/` (and its picture into `videos/posters/`)
+- **Add one for a new fund:** upload `videos/<fund slug>.mp4` and `videos/posters/<fund slug>.jpg`, then add an entry to `data/videos.json`
+
+Keep each file under 25 MB. GitHub Pages allows about 100 GB of downloads a month, which is roughly 25,000 video plays.
 
 ## How new funds get picked up automatically
 

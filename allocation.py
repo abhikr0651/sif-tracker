@@ -110,7 +110,9 @@ def allocation_for(slug, category, portfolio_text, curated):
             "src": ["SEBI circular on SIF category limits"], "curated": False}
 
 
-BASIS_LABEL = {"strategy": "AMC strategy split", "scheme": "Scheme limits", "category": "SEBI category limits"}
+# where a fund's ranges come from (see _readme in data/strategy_allocation.json)
+BASIS_LABEL = {"kept": "Range it has kept", "first": "First portfolio", "plan": "NFO plan", "strategy": "AMC strategy split",
+               "scheme": "Scheme limits", "category": "SEBI category limits"}
 
 
 def category_from_name(name):

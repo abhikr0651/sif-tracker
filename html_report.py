@@ -25,6 +25,7 @@ def write_html(path, ctx, xlsx_path):
         "benchmarks": ctx["benchmarks"], "live": ctx["live_nfos"], "upcoming": ctx["upcoming_nfos"],
         "filings": ctx["filings"], "events": ctx["events"], "months": ctx["months"],
         "categories": [c["name"] for c in ctx["categories"]], "why": ctx.get("why", {}),
+        "videos": ctx.get("videos", []),
     }
     data = json.dumps(payload, ensure_ascii=False, default=str).replace("</", "<\\/")
     html = TEMPLATE.replace("__DATA__", data).replace("__XLSX__", xb64) \

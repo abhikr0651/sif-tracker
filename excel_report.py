@@ -293,8 +293,9 @@ def write_workbook(path, ctx):
     # ------------------------------------------------------------- Allocation
     al = wb.create_sheet("Allocation", 2)
     _title(al, "Strategic asset allocation",
-           "% of net assets. Ranges may overlap and need not add to 100. Basis: AMC strategy split = published by the AMC; "
-           "Scheme limits = scheme document; SEBI category limits = regulatory band only. Check the latest ISID before client use.")
+           "% of the fund. Basis: Range it has kept = lowest and highest level in past month-end portfolios (see Read from), not a promise; "
+           "First portfolio = a new fund with one portfolio so far; NFO plan = a new fund, limits in its NFO papers. Now = latest portfolio. "
+           "Open to the market = net equity. Check the latest ISID before client use.")
     rows = []
     for f in funds:
         a = f.get("allocation") or {}
@@ -302,20 +303,24 @@ def write_workbook(path, ctx):
             rows.append({"name": f["name"] if i == 0 else "", "category": f["category"] if i == 0 else "",
                          "basis": BASIS_LABEL.get(a.get("basis"), "") if i == 0 else "",
                          "sleeve": lab, "lo": lo / 100, "hi": hi / 100,
+                         "now": (a.get("now") or {}).get(lab, 0) / 100 if lab in (a.get("now") or {}) else None,
+                         "net": a["net_equity"] / 100 if i == 0 and a.get("net_equity") is not None else None,
+                         "read": a.get("read", "") if i == 0 else "",
                          "approach": a.get("approach", "") if i == 0 else "",
                          "tools": ", ".join(a.get("tools", [])) if i == 0 else "",
                          "src": "\n".join(x for x in a.get("src", []) if "sif360" not in x.lower()) if i == 0 else "", "_first": i == 0})
     cols = [("Fund (SIF)", "name", None), ("Category", "category", None), ("Basis", "basis", None),
-            ("Sleeve / asset class", "sleeve", None), ("Min", "lo", "0%"), ("Max", "hi", "0%"),
+            ("Sleeve / asset class", "sleeve", None), ("Min", "lo", "0.0%;-0.0%;0%"), ("Max", "hi", "0.0%"), ("Now", "now", "0.0%;-0.0%;0%"),
+            ("Open to the market", "net", "0.0%;-0.0%;0%"), ("Read from", "read", None),
             ("Approach", "approach", None), ("Strategies used", "tools", None), ("Source", "src", None)]
-    first_a, _ = _table(al, 4, cols, rows, [42, 30, 18, 46, 7, 7, 60, 40, 50],
-                        wrap_cols=("approach", "tools", "src", "sleeve"))
+    first_a, _ = _table(al, 4, cols, rows, [42, 30, 18, 46, 8, 8, 8, 11, 24, 60, 40, 50],
+                        wrap_cols=("approach", "tools", "src", "sleeve", "read"))
     for i, r in enumerate(rows):
         rr = first_a + i
         for j in range(1, len(cols) + 1):
             c = al.cell(row=rr, column=j)
             c.fill = PatternFill(fill_type=None)
-            c.alignment = Alignment(wrap_text=j in (4, 7, 8, 9), vertical="top", horizontal="right" if j in (5, 6) else None)
+            c.alignment = Alignment(wrap_text=j in (4, 9, 10, 11, 12), vertical="top", horizontal="right" if j in (5, 6, 7, 8) else None)
             if r["_first"]:
                 c.border = Border(left=thin, right=thin, bottom=thin, top=Side(style="medium", color=NAVY))
         if r["_first"]:

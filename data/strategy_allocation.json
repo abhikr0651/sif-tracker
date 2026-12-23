@@ -1,141 +1,2293 @@
 {
- "_readme": "Curated strategic allocation per fund. basis=strategy: AMC-published strategy/sleeve split. basis=scheme: asset-class limits from the scheme document (ISID), with the strategies the AMC says it uses. Ranges are % of net assets; ranges can overlap and need not sum to 100. Funds missing here fall back to the SIF360 portfolio field or SEBI category limits. Review when an AMC updates its ISID.",
-
- "altiva-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "Income-first: arbitrage, covered calls and debt accrual at the core, with a smaller satellite of derivative strategies and special situations.",
-  "sleeves": [["Fixed income (core)", 40, 60], ["Arbitrage & covered calls (core)", 20, 40], ["Derivative strategies: long-short, straddles, strangles", 10, 20], ["Special situations: IPOs, buybacks, mergers", 0, 10]],
-  "tools": ["Cash-futures arbitrage", "Covered calls", "Options strategies", "Special situations", "Fixed income"],
-  "src": ["https://www.indmoney.com/blog/mutual-funds/altiva-hybrid-long-short-fund"]},
-
- "prism-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "Option-protected equity (collars) plus event-driven merger arbitrage, cash-futures arbitrage and debt, with stock selection driven by BlackRock's systematic signals.",
-  "sleeves": [["Collar strategy (protected equity)", 30, 35], ["Merger arbitrage", 10, 20], ["InvITs / REITs", 0, 20], ["Debt & money market", 25, 65], ["Unhedged shorts", 0, 25]],
-  "tools": ["Collars", "Merger arbitrage", "Cash-futures arbitrage", "Covered calls", "Special situations: IPO anchor, open offers, buybacks"],
-  "src": ["Internal research input (collar and merger-arbitrage split)", "https://www.indmoney.com/blog/mutual-funds/jioblackrock-prism-hybrid-long-short-fund-details"]},
-
- "magnum-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "Covered-equity core (covered calls, collars, cash-futures arbitrage) for income, debt for accrual, and a small unhedged equity sleeve for growth.",
-  "sleeves": [["Gross equity", 65, 75], ["Covered equity: covered calls, collars, arbitrage", 55, 75], ["Debt & money market", 25, 35], ["Unhedged derivatives", 0, 25], ["REITs / InvITs", 0, 10]],
-  "tools": ["Covered calls", "Collars", "Cash-futures arbitrage", "Fixed income"],
-  "src": ["https://www.sbimf.com/magnumsif/longshorthybridfund", "https://www.business-standard.com/finance/personal-finance/sbi-mf-rolls-out-magnum-hybrid-long-short-fund-nfo-opens-october-1-125092500126_1.html"]},
-
- "isif-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "Valuation-driven: net equity rises when markets are cheap and is replaced by derivative and arbitrage positions when they are expensive (price-to-book bands).",
-  "sleeves": [["Gross equity", 65, 75], ["Debt", 25, 35], ["Net equity, market undervalued", 65, 75], ["Net equity, range-bound", 25, 65], ["Net equity, overvalued", 0, 25], ["Unhedged shorts", 0, 25]],
-  "tools": ["Equity arbitrage", "Covered calls", "Index puts / short index futures", "Special situations: IPO, QIP, buyback"],
-  "src": ["https://www.icicipruamc.com/blob/sif/isif-hybrid-long-short-fund/iSIF%20Hybrid%20Long%20Short%20Final%20Presentation.pdf"]},
-
- "apex-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "Arbitrage-plus: a large derivatives/arbitrage sleeve (cash-futures, covered calls) on top of short-duration, AA-and-above debt.",
-  "sleeves": [["Derivatives & arbitrage: cash-futures, covered calls", 35, 65], ["Debt (AA and above, duration up to 3 yrs)", 25, 65], ["InvITs", 0, 20], ["Unhedged shorts", 0, 25]],
-  "tools": ["Cash-futures arbitrage", "Covered calls", "Fixed income"],
-  "src": ["https://apexsif.adityabirlacapital.com/-/media/BSL/Files/Resources/Forms/APEX-Presentation/Apex-Hybrid-Long-Short-Fund"]},
-
- "arudha-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "Market-neutral accrual: fully hedged equity arbitrage combined with short-to-medium-term debt.",
-  "sleeves": [["Hedged, market-neutral equity (arbitrage)", 35, 65], ["Debt & money market", 25, 65], ["Unhedged shorts (equity & debt)", 0, 25], ["REITs / InvITs", 0, 20]],
-  "tools": ["Equity arbitrage", "Debt arbitrage", "Fixed income"],
-  "src": ["https://www.businesstoday.in/mutual-funds/story/bandhan-amc-enters-sif-space-files-papers-with-sebi-for-arudha-hybrid-long-short-fund-507527-2025-12-20"]},
-
- "qsif-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "Arbitrage and debt accrual combined with quant-driven long-short equity, covered calls, pair trades and IPO special situations.",
-  "sleeves": [["Equity incl. arbitrage", 35, 65], ["Debt & money market", 25, 65], ["REITs / InvITs", 0, 20], ["Unhedged shorts", 0, 25]],
-  "tools": ["Cash-futures arbitrage", "Covered calls", "Pair trades", "Special situations: IPOs"],
-  "src": ["https://www.rrfinance.com/ourProducts/sif/SIF-Scheme-Details.aspx?scheme=SIF00002"]},
-
- "platinum-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "Controlled equity through collars and special situations, fully hedged arbitrage, and high-quality accrual debt; aims for lower drawdowns over 1–2 years.",
-  "sleeves": [["Controlled equity: collars & special situations", 5, 70], ["Fully hedged arbitrage", 5, 70], ["Debt & money market", 25, 35], ["InvITs", 0, 20], ["Unhedged shorts", 0, 25]],
-  "tools": ["Collars", "Cash-futures arbitrage", "Special situations", "Fixed income"],
-  "src": ["https://www.miraeassetmf.co.in/docs/default-source/press-release/press-release---platinum-sif-nfo-launch-announcement.pdf"]},
-
- "redhex-hybrid-long-short-fund": {"basis": "strategy",
-  "approach": "50:50 stability and alpha: equity arbitrage, REITs/InvITs and AAA/G-sec debt run by a multi-asset team.",
-  "sleeves": [["Equity arbitrage", 25, 35], ["AAA / G-sec / SDL bonds (3–5 yr)", 10, 15], ["REITs", 0, 10], ["Equity (scheme limit)", 25, 75], ["Debt & money market (scheme limit)", 25, 75], ["InvITs", 0, 20]],
-  "tools": ["Cash-futures arbitrage", "REITs / InvITs", "Fixed income"],
-  "src": ["https://www.assetmanagement.hsbc.co.in/-/media/Files/attachments/india/redhex-sif/nfo-note-redhex-hybrid-long-short-fund"]},
-
- "infinity-hybrid-long-short-fund": {"basis": "scheme",
-  "approach": "\"Arbitrage++\": arbitrage at the core, with dynamically managed net equity, special situations and derivative positions.",
-  "sleeves": [["Equity incl. arbitrage & special situations", 35, 75], ["Debt & money market", 25, 65], ["InvITs", 0, 20], ["Unhedged shorts", 0, 25]],
-  "tools": ["Cash-futures arbitrage", "Special situations", "Options strategies"],
-  "src": ["https://www.advisorkhoj.com/kotakmf/infinity-hybrid-long-short-fund:-managing-risk-and-return-across-markets"]},
-
- "eminence-hybrid-long-short-fund": {"basis": "scheme",
-  "approach": "Quant \"arbitrage-plus\": systematic long-short equity, options, special situations and arbitrage over fixed income, with low net market exposure.",
-  "sleeves": [["Equity incl. arbitrage", 25, 75], ["Debt & money market", 25, 75], ["Unhedged shorts", 0, 25], ["InvITs", 0, 20]],
-  "tools": ["Quant long-short equity", "Options strategies", "Special situations", "Cash-futures arbitrage"],
-  "src": ["https://upstox.com/news/personal-finance/mutual-funds/inside-eminence-sif-12-questions-on-hybrid-long-short-fund-with-alpha-grep-mf-ceo-bhautik-ambani/article-202398/"]},
-
- "titanium-hybrid-long-short-fund": {"basis": "scheme",
-  "approach": "Balanced equity and debt with at least 25% in each, plus limited unhedged shorts for hedging and alpha.",
-  "sleeves": [["Equity", 25, 75], ["Debt & money market", 25, 75], ["InvITs", 0, 20], ["Unhedged shorts", 0, 25]],
-  "tools": ["Arbitrage", "Hedging", "Fixed income"],
-  "src": ["https://www.tatamutualfund.com/system/files/2026-09/Titanium%20Hybrid%20Long-Short%20Fund-ISID.pdf"]},
-
- "isif-active-asset-allocator-long-short-fund": {"basis": "strategy",
-  "approach": "Model-driven allocation across equity, debt and commodities (gold, silver) aimed at low volatility, with spread trades and covered calls on top.",
-  "sleeves": [["Equity (incl. arbitrage)", 35, 80], ["Debt + commodity derivatives", 10, 55], ["Debt alone", 10, 35], ["InvITs", 0, 20], ["Unhedged shorts", 0, 25]],
-  "tools": ["Asset-allocation model", "Equity arbitrage", "Gold & silver (ETCDs)", "Covered calls", "Spread trades"],
-  "src": ["https://www.icicipruamc.com/blob/sif/downloads/iSIF-Active-Asset-Allocator-Long-Short-Fund-Investor.pdf"]},
-
- "dyna-active-asset-allocator-long-short-fund": {"basis": "scheme",
-  "approach": "Dynamic mix of equity, short-term debt and commodity derivatives, benchmarked to a composite of the three.",
-  "sleeves": [["Equity & related", 20, 50], ["Debt & money market", 20, 65], ["Commodity derivatives", 0, 25], ["Unhedged shorts (equity & debt)", 0, 25], ["InvITs", 0, 20]],
-  "tools": ["Equity long-short", "Commodity derivatives", "Arbitrage", "Fixed income"],
-  "src": ["https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770610884777.pdf"]},
-
- "summit-active-asset-allocator-long-short-fund": {"basis": "scheme",
-  "approach": "Equity-led allocator: listed equity for growth, tactical shorts, with debt and commodity derivatives as diversifiers (benchmark 40% equity / 40% debt / 20% commodities).",
-  "sleeves": [["Equity & related", 65, 90], ["Debt & money market", 10, 35], ["Commodity derivatives", 0, 25], ["Unhedged shorts", 0, 25], ["InvITs", 0, 20]],
-  "tools": ["Equity", "Tactical shorts", "Commodity derivatives"],
-  "src": ["https://www.5paisa.com/blog/invesco-summitsif-launches-active-asset-allocator-long-short-fund-nfo-open-until-26-october"]},
-
- "qsif-active-asset-allocator-long-short-fund": {"basis": "scheme",
-  "approach": "Fully flexible quant allocation, anywhere from 0 to 100% in equity or debt, with commodity derivatives and InvITs.",
-  "sleeves": [["Equity & related", 0, 100], ["Debt & money market", 0, 100], ["Commodity derivatives (ETCDs)", 0, 30], ["InvITs", 0, 20], ["Unhedged shorts", 0, 25]],
-  "tools": ["Quant asset allocation", "Commodity derivatives", "Unhedged shorts"],
-  "src": ["Scheme information document"]},
-
- "titanium-active-asset-allocator-long-short-fund": {"basis": "scheme",
-  "approach": "Net equity can range from 0 to 100%; cash-futures arbitrage is a key strategy, with fixed-income and commodity derivatives.",
-  "sleeves": [["Equity incl. derivatives", 35, 100], ["Debt incl. fixed-income derivatives", 0, 65], ["Commodity derivatives", 0, 30], ["Unhedged shorts", 0, 25], ["InvITs", 0, 20]],
-  "tools": ["Cash-futures arbitrage", "Commodity derivatives", "Fixed-income derivatives"],
-  "src": ["https://www.businesstoday.in/mutual-funds/story/tata-asset-management-launches-long-short-sif-what-is-new-for-investors-557319-2026-09-23"]},
-
- "titanium-equity-long-short-fund": {"basis": "scheme",
-  "approach": "Bottom-up long book plus REITs, with derivatives for pair trades, unhedged shorts and arbitrage; net equity can range from -25% to 100%.",
-  "sleeves": [["Equity long (bottom-up picks, REITs)", 80, 100], ["Unhedged shorts", 0, 25], ["Debt incl. fixed-income derivatives", 0, 20], ["InvITs", 0, 20]],
-  "tools": ["Pair trades", "Unhedged shorts", "Arbitrage", "REITs"],
-  "src": ["https://www.tatamutualfund.com/system/files/2026-04/Titanium%20Equity%20Long-Short%20Fund_PPT_0.pdf"]},
-
- "isif-equity-long-short-fund": {"basis": "scheme",
-  "approach": "Model-based market-cap allocation with up to 35% overseas, hedged with index puts or futures and covered calls.",
-  "sleeves": [["Equity incl. up to 35% overseas", 80, 100], ["Unhedged shorts", 0, 25], ["Debt & debt funds", 0, 25], ["InvITs", 0, 20]],
-  "tools": ["Index puts / short futures", "Covered calls", "Equity arbitrage", "Overseas equity"],
-  "src": ["https://www.icicipruamc.com/blob/sif/downloads/iSIF-Equity-Long-Short-Fund-Investor-Final-for-Circulation.pdf"]},
-
- "isif-equity-ex-top-100-long-short-fund": {"basis": "scheme",
-  "approach": "Small and mid-cap long book whose size scales with valuations, with call-writing, arbitrage and debt filling the rest.",
-  "sleeves": [["Ex-Top 100 equity", 65, 100], ["Top 100 equity, arbitrage, call writing, debt", 0, 35], ["Unhedged shorts", 0, 25]],
-  "tools": ["Covered calls", "Equity arbitrage", "Index hedges", "Special situations"],
-  "src": ["https://www.icicipruamc.com/blob/sif/isif-equity-ex-top-100-long-short-fund/iSIF%20Equity%20Ex%20Top%20100%20Long-Short%20Presentation%20Final.pdf"]},
-
- "qsif-equity-long-short-fund": {"basis": "scheme",
-  "approach": "Quant-driven long equity with tactical unhedged shorts.",
-  "sleeves": [["Equity & related", 80, 100], ["Unhedged shorts", 0, 25], ["Debt & money market", 0, 20], ["InvITs", 0, 20]],
-  "tools": ["Quant stock selection", "Unhedged shorts"],
-  "src": ["SEBI category limits for Equity Long-Short Fund"]},
-
- "qsif-equity-ex-top-100-long-short-fund": {"basis": "scheme",
-  "approach": "Quant-driven mid and small-cap long book with tactical unhedged shorts.",
-  "sleeves": [["Ex-Top 100 equity", 65, 100], ["Other equity, debt", 0, 35], ["Unhedged shorts", 0, 25]],
-  "tools": ["Quant stock selection", "Unhedged shorts"],
-  "src": ["SEBI category limits for Equity Ex-Top 100 Long-Short Fund"]},
-
- "diviniti-equity-long-short-fund": {"basis": "scheme",
-  "approach": "Interval long-short equity: equity and debt with limited short exposure in both.",
-  "sleeves": [["Equity & related", 80, 100], ["Unhedged shorts", 0, 25], ["Debt & money market", 0, 20], ["InvITs", 0, 20]],
-  "tools": ["Long equity", "Unhedged shorts"],
-  "src": ["SEBI category limits for Equity Long-Short Fund"]}
+ "_readme": "The strategy each SIF really runs. Updated 23 Dec 2026. sleeves = [name, lowest, highest] as % of the fund. Names ending in \"on top\" are futures bought and shorts, which sit on top of the 100%. basis: \"kept\" = the range the fund has kept in its month-end portfolios over the months in \"read\", checked against the fund house's own plan where it publishes one; \"first\" = a new fund with one portfolio so far; \"plan\" = a new fund with no portfolio yet, so these are the limits in its NFO papers; \"strategy\" = a split published by the fund house. \"now\" is the latest portfolio, dated in \"asof\". \"open_by_month\" = open (net) equity by month. Update the figures every month, when the new portfolios are out.",
+ "altiva-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Income from four places",
+  "approach": "Lends, hedges and sells options. Takes no view on the market. Every strategy has a stop loss at 5%.",
+  "sleeves": [
+   [
+    "Debt",
+    39,
+    43
+   ],
+   [
+    "Arbitrage + covered calls",
+    38,
+    43
+   ],
+   [
+    "Option trades",
+    6,
+    13
+   ],
+   [
+    "REITs + InvITs",
+    4,
+    5
+   ],
+   [
+    "Special situations",
+    2,
+    4
+   ],
+   [
+    "Cash",
+    0,
+    4
+   ]
+  ],
+  "now": {
+   "Debt": 43,
+   "Arbitrage + covered calls": 39,
+   "Option trades": 6,
+   "REITs + InvITs": 4,
+   "Special situations": 4,
+   "Cash": 4
+  },
+  "net_equity": 3.5,
+  "read": "Jul to Nov 2026",
+  "difference": "The return comes from many small incomes, not from one big bet.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "0.5% in 30 days",
+  "tax": "Slab, then 12.5% after 12 months",
+  "tools": [
+   "Cash-futures arbitrage",
+   "Covered calls",
+   "Options strategies",
+   "Special situations",
+   "Fixed income"
+  ],
+  "src": [
+   "https://www.edelweissmf.com/Files/altivaSIF/Altiva_Hybrid_Long_Short_Fund_Presentation.pdf",
+   "https://www.edelweissmf.com/Files/altivaSIF/Altiva_Hybrid_LongShort_Fund_Factsheet.pdf",
+   "https://www.sifedge.com/blog/edelweiss-altiva-3-sifs",
+   "https://www.edelweissmf.com/Files/SIF/Downloads/Factsheet/Factsheets/Altiva_Hybrid_LongShort_Fund_Portfolio_Update_November_2026_07122026085234.pdf",
+   "https://investingtfd.com/sif-tracker/altiva-hybrid-long-short-fund"
+  ]
+ },
+ "apex-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Covered calls plus debt",
+  "approach": "Hedged shares and debt first. Open shares only when the market looks cheap. Aims for no loss in any six-month stretch.",
+  "sleeves": [
+   [
+    "Debt + margin",
+    45,
+    57
+   ],
+   [
+    "Covered calls + arbitrage",
+    35,
+    40
+   ],
+   [
+    "Open shares",
+    0,
+    7
+   ],
+   [
+    "REITs + InvITs",
+    1,
+    3
+   ]
+  ],
+  "now": {
+   "Debt + margin": 52,
+   "Covered calls + arbitrage": 40,
+   "Open shares": 7,
+   "REITs + InvITs": 1
+  },
+  "net_equity": 7.4,
+  "read": "Fund manager's plan, and Sep to Nov 2026",
+  "difference": "A valuation model holds the key. When the market looks cheap, it can raise open equity to 40%.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "0.5% in 90 days",
+  "tax": "Slab, then 12.5% after 12 months",
+  "tools": [
+   "Cash-futures arbitrage",
+   "Covered calls",
+   "Fixed income"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/apex-hybrid-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/apex-hybrid-long-short-fund",
+   "https://groww.in/mutual-funds/apex-hybrid-long-short-fund-direct-growth",
+   "https://wealthforumtv.com/video/fund-talk/new-hybrid-long-short-fund-will-have-zero-net-equity-allocation-today-2908"
+  ]
+ },
+ "arudha-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Pure arbitrage plus debt",
+  "approach": "Buys shares, sells the same shares in futures, keeps the rest in bonds. Nothing is left open to the market.",
+  "sleeves": [
+   [
+    "Shares, fully hedged",
+    35,
+    39
+   ],
+   [
+    "Bonds + G-Secs",
+    31,
+    31
+   ],
+   [
+    "Bank CDs",
+    18,
+    18
+   ],
+   [
+    "T-bills",
+    8,
+    8
+   ],
+   [
+    "Cash",
+    8,
+    8
+   ]
+  ],
+  "now": {
+   "Shares, fully hedged": 35,
+   "Bonds + G-Secs": 31,
+   "Bank CDs": 18,
+   "T-bills": 8,
+   "Cash": 8
+  },
+  "net_equity": 0,
+  "read": "Apr to Nov 2026",
+  "difference": "Every share it buys, it also sells in futures. So it does not matter where the price goes. It keeps the gap.",
+  "exit": "Monday, Thursday",
+  "exit_load": "Nil",
+  "tax": "Slab, then 12.5% after 12 months",
+  "tools": [
+   "Equity arbitrage",
+   "Debt arbitrage",
+   "Fixed income"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/arudha-hybrid-long-short-fund.html",
+   "https://www.sifindia.com/sifs/arudha-hybrid-long-short-fund",
+   "https://arudhasif.com/nfo/arudha-hybrid-long-short-fund/"
+  ]
+ },
+ "eminence-hybrid-long-short-fund": {
+  "basis": "first",
+  "asof": "30 Nov 2026",
+  "runs_like": "Market neutral, run by a machine",
+  "approach": "Ranks 150 to 170 stocks. Buys the better half, shorts the other half. Buys and shorts are kept equal. Special situations never above 10%.",
+  "sleeves": [
+   [
+    "T-bills",
+    41,
+    41
+   ],
+   [
+    "Covered calls with puts",
+    37,
+    37
+   ],
+   [
+    "Cash + margin",
+    17,
+    17
+   ],
+   [
+    "REITs",
+    6,
+    6
+   ],
+   [
+    "Futures bought, on top",
+    15,
+    15
+   ],
+   [
+    "Futures sold, on top",
+    15,
+    15
+   ]
+  ],
+  "now": {
+   "T-bills": 41,
+   "Covered calls with puts": 37,
+   "Cash + margin": 17,
+   "REITs": 6,
+   "Futures bought, on top": 15,
+   "Futures sold, on top": 15
+  },
+  "net_equity": 0.4,
+  "read": "First portfolio, 30 Nov 2026",
+  "difference": "The machine buys about 80 stocks, and sells about 80 others. If the first group beats the second, the fund earns.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "0.5% in 30 days",
+  "tax": "Not published. Ask the fund house",
+  "tools": [
+   "Quant long-short equity",
+   "Options strategies",
+   "Special situations",
+   "Cash-futures arbitrage"
+  ],
+  "src": [
+   "https://www.valueresearchonline.com/videos/watch/229921/alphagrep-sif-eminence-hybrid-long-short-fund-nfo/",
+   "https://www.merasif.com/sif-hybrid-positioning.html",
+   "https://groww.in/mutual-funds/eminence-hybrid-long-short-fund-direct-growth"
+  ]
+ },
+ "h-sif-hybrid-long-short-fund": {
+  "basis": "plan",
+  "asof": "NFO plan, Nov 2026",
+  "runs_like": "Arbitrage plus",
+  "approach": "One part earns steady income. The other part looks for extra. The NFO document gives only wide limits, so there is no exact split yet.",
+  "sleeves": [
+   [
+    "Debt and money market",
+    30,
+    65
+   ],
+   [
+    "Arbitrage + covered calls",
+    25,
+    45
+   ],
+   [
+    "Special situations",
+    0,
+    15
+   ],
+   [
+    "InvITs",
+    0,
+    20
+   ],
+   [
+    "Other option and futures trades",
+    0,
+    25
+   ]
+  ],
+  "now": null,
+  "net_equity": null,
+  "read": "New. No portfolio published yet",
+  "difference": "It keeps the steady part and the extra part separate. So you can see which is which.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "0.5% in 90 days",
+  "tax": "Slab, then 12.5% after 12 months",
+  "tools": [
+   "Debt",
+   "Arbitrage",
+   "InvITs",
+   "Covered calls",
+   "IPOs, buybacks, mergers"
+  ],
+  "src": [
+   "https://alpha-maven.com/story/hedge-fund/as-long-short-sifs-post-uneven-returns-hdfc-mf-bets-on-patience-over-early-performance-moneycontrolcom",
+   "https://hsif-files.hdfcfund.com/s3fs-public/2026-11/H-SIF_Hybrid_Long-Short_Fund_FAQs.pdf"
+  ]
+ },
+ "infinity-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Arbitrage plus plus",
+  "approach": "Arbitrage and covered calls, with IPOs, block deals and pair trades on top. Only the deal part, about 6%, is open to the market.",
+  "sleeves": [
+   [
+    "Debt",
+    44,
+    45
+   ],
+   [
+    "Covered calls",
+    19,
+    22
+   ],
+   [
+    "Arbitrage",
+    11,
+    15
+   ],
+   [
+    "Cash + funds",
+    8,
+    20
+   ],
+   [
+    "REITs + InvITs",
+    5,
+    6
+   ],
+   [
+    "IPOs + block deals",
+    6,
+    6
+   ],
+   [
+    "Relative value",
+    5,
+    5
+   ]
+  ],
+  "now": {
+   "Debt": 45,
+   "Covered calls": 19,
+   "Arbitrage": 11,
+   "Cash + funds": 8,
+   "REITs + InvITs": 6,
+   "IPOs + block deals": 6,
+   "Relative value": 5
+  },
+  "net_equity": 5.7,
+  "read": "Jul to Nov 2026",
+  "difference": "They call it arbitrage plus plus. About 11% more goes into IPOs, block deals and relative value trades.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "Nil",
+  "tax": "Not published. Ask the fund house",
+  "tools": [
+   "Cash-futures arbitrage",
+   "Special situations",
+   "Options strategies"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/infinity-hybrid-long-short-fund.html",
+   "https://sifprime.com/sifs/infinity-hybrid-long-short",
+   "https://www.sifindia.com/sifs/infinity-hybrid-long-short-fund",
+   "https://investingtfd.com/sif-tracker/infinity-hybrid-long-short-fund"
+  ]
+ },
+ "isif-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Two-thirds shares, moved by a rule",
+  "approach": "Owns more shares when the Nifty is cheap, fewer when it is costly. Nifty price-to-book under 3: 65 to 75% open. Above 3.7: under 25%.",
+  "sleeves": [
+   [
+    "Open shares",
+    62,
+    71
+   ],
+   [
+    "Debt",
+    32,
+    35
+   ],
+   [
+    "Hedged shares",
+    0,
+    3
+   ]
+  ],
+  "now": {
+   "Open shares": 62,
+   "Debt": 35,
+   "Hedged shares": 3
+  },
+  "net_equity": 61.5,
+  "open_by_month": {
+   "Aug": 69.2,
+   "Sep": 71.2,
+   "Oct": 66.9,
+   "Nov": 61.5
+  },
+  "read": "Aug to Nov 2026",
+  "difference": "A rule moves its open equity. When the Nifty is cheap, it can go up to 75%. When it is costly, it comes under 25%.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "1% in 1 month",
+  "tax": "Equity tax",
+  "tools": [
+   "Equity arbitrage",
+   "Covered calls",
+   "Index puts / short index futures",
+   "Special situations: IPO, QIP, buyback"
+  ],
+  "src": [
+   "https://www.icicipruamc.com/blob/sif/isif-hybrid-long-short-fund/iSIF%20Hybrid%20Long%20Short%20Final%20Presentation.pdf",
+   "https://tequity.co.in/sif/isif-hybrid-long-short-fund.html",
+   "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf",
+   "https://investingtfd.com/sif-tracker/isif-hybrid-long-short-fund"
+  ]
+ },
+ "magnum-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A collar fund",
+  "approach": "Owns shares, sells the gains above, buys protection below. Total shares have stayed at 66 to 70% since March.",
+  "sleeves": [
+   [
+    "Shares in collars",
+    56,
+    62
+   ],
+   [
+    "Debt",
+    25,
+    27
+   ],
+   [
+    "Open shares",
+    5,
+    6
+   ],
+   [
+    "Arbitrage",
+    1,
+    5
+   ],
+   [
+    "REITs + InvITs",
+    4,
+    5
+   ],
+   [
+    "Margin",
+    1,
+    4
+   ]
+  ],
+  "now": {
+   "Shares in collars": 56,
+   "Debt": 27,
+   "Open shares": 6,
+   "Arbitrage": 5,
+   "REITs + InvITs": 4.5,
+   "Margin": 1
+  },
+  "net_equity": 6.2,
+  "read": "Mar to Nov 2026",
+  "difference": "It sells the gains above and buys protection below. That is a collar.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "0.5% in 15 days, 0.25% in 1 month",
+  "tax": "Equity tax",
+  "tools": [
+   "Covered calls",
+   "Collars",
+   "Cash-futures arbitrage",
+   "Fixed income"
+  ],
+  "src": [
+   "https://finminutes.com/sif/magnum-hybrid-long-short-fund/",
+   "https://tequity.co.in/sif/sbi-magnum-hybrid-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/magnum-hybrid-long-short-fund"
+  ]
+ },
+ "msif-hybrid-long-short-fund": {
+  "basis": "plan",
+  "asof": "NFO plan, Nov 2026",
+  "runs_like": "Arbitrage and open shares, with a debt base",
+  "approach": "Shifts between hedged and open shares as its market view changes. Total shares stay in a ten point band, 65 to 75%.",
+  "sleeves": [
+   [
+    "Shares, hedged + open",
+    65,
+    75
+   ],
+   [
+    "Debt",
+    25,
+    35
+   ],
+   [
+    "InvITs",
+    0,
+    10
+   ]
+  ],
+  "now": null,
+  "net_equity": null,
+  "read": "New. Fund house plan. No portfolio published yet",
+  "difference": "One thing sets it apart. Up to 20% can go overseas.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "0.5% in 3 months",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://www.indiablooms.com/finance/mahindra-manulife-mutual-fund-launches-hybrid-long-short-strategy-under-sif-platform/details",
+   "https://www.mahindramanulife.com/documents/msif/MSIF-Hybrid-Long-Short-Fund-ISID.pdf"
+  ]
+ },
+ "platinum-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Collars plus arbitrage",
+  "approach": "Shares with a floor and a ceiling, arbitrage, and a debt base. When one goes up, the other comes down. Debt stays near a third.",
+  "sleeves": [
+   [
+    "Shares, mostly in collars",
+    34,
+    42
+   ],
+   [
+    "Arbitrage",
+    24,
+    31
+   ],
+   [
+    "Debt + cash",
+    31,
+    35
+   ]
+  ],
+  "now": {
+   "Shares, mostly in collars": 42,
+   "Arbitrage": 27,
+   "Debt + cash": 31
+  },
+  "net_equity": 5.5,
+  "read": "Sep to Nov 2026",
+  "difference": "It shifts between collars and arbitrage. In October, collars were 34%. By November, they were 42%.",
+  "exit": "Monday, Thursday",
+  "exit_load": "1% in 90 days",
+  "tax": "Equity tax",
+  "tools": [
+   "Collars",
+   "Cash-futures arbitrage",
+   "Special situations",
+   "Fixed income"
+  ],
+  "src": [
+   "https://www.valueresearchonline.com/stories/228532/mirae-platinum-hybrid-long-short-sif-nfo-what-it-does-and-who-it-s-for/",
+   "https://www.sif360.com/sifs/platinum-hybrid-long-short-fund",
+   "https://investingtfd.com/sif-tracker/platinum-hybrid-long-short-fund",
+   "https://groww.in/mutual-funds/platinum-hybrid-long-short-fund-direct-growth"
+  ]
+ },
+ "prism-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Collars plus merger gaps",
+  "approach": "Collars for steady return. Merger gaps for the extra. In October, when the market moved ₹100, it moved about ₹7.",
+  "sleeves": [
+   [
+    "Bonds + T-bills",
+    44,
+    44
+   ],
+   [
+    "Collars",
+    25,
+    27
+   ],
+   [
+    "Merger arbitrage",
+    9,
+    13
+   ],
+   [
+    "REITs + InvITs",
+    10,
+    11
+   ],
+   [
+    "Cash + arbitrage",
+    7,
+    11
+   ]
+  ],
+  "now": {
+   "Bonds + T-bills": 44,
+   "Collars": 27,
+   "Merger arbitrage": 12.5,
+   "REITs + InvITs": 10.5,
+   "Cash + arbitrage": 7
+  },
+  "net_equity": 1,
+  "read": "Oct and Nov 2026",
+  "difference": "It holds ACC and Orient Cement, and sells Ambuja. When they merge, it keeps the gap.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "Nil",
+  "tax": "Slab, then 12.5% after 12 months",
+  "tools": [
+   "Collars",
+   "Merger arbitrage",
+   "Cash-futures arbitrage",
+   "Covered calls",
+   "Special situations: IPO anchor, open offers, buybacks"
+  ],
+  "src": [
+   "PRISM Hybrid Long-Short Fund presentation, October 2026 (slides 15, 18 and 19)",
+   "https://tequity.co.in/sif/prism-hybrid-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/prism-hybrid-long-short-fund"
+  ]
+ },
+ "qsif-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A fast equity fund with some debt",
+  "approach": "A model decides how much to buy and how much to short. It changes often. No fixed level. Open equity averaged 32% in September. It was 57% on 30 November.",
+  "sleeves": [
+   [
+    "Shares + futures",
+    62,
+    64
+   ],
+   [
+    "Debt + cash",
+    25,
+    29
+   ],
+   [
+    "InvITs",
+    6,
+    7
+   ],
+   [
+    "Covered calls",
+    3,
+    3
+   ],
+   [
+    "Sold short, on top",
+    1,
+    13
+   ]
+  ],
+  "now": {
+   "Shares + futures": 62,
+   "Debt + cash": 29,
+   "InvITs": 6,
+   "Covered calls": 3,
+   "Sold short, on top": 4
+  },
+  "net_equity": 57.2,
+  "open_by_month": {
+   "Jul": 33,
+   "Sep": 32,
+   "Oct": 56,
+   "Nov": 57.2
+  },
+  "read": "Oct and Nov 2026. Shorts: Jul to Nov",
+  "difference": "A model drives it, and it moves quickly. In September, 32% was open to the market. By November, it was about 60%.",
+  "exit": "Tuesday, Wednesday",
+  "exit_load": "1% in 15 days",
+  "tax": "Slab, then 12.5% after 24 months",
+  "tools": [
+   "Cash-futures arbitrage",
+   "Covered calls",
+   "Pair trades",
+   "Special situations: IPOs"
+  ],
+  "src": [
+   "https://www.qsif.com/Admin/Factsheet/qsif_Factsheet_August_2026.pdf",
+   "https://www.qsif.com/Admin/Factsheet/qsif_-_Factsheet_-_October_2026.pdf",
+   "https://tradebrains.in/money/qsif-hybrid-long-short-strategy-has-delivered-2944-return-in-1-year-whats-driving-the-rally-12842675",
+   "https://investingtfd.com/sif-tracker/qsif-hybrid-long-short-fund",
+   "https://qsif.com/Admin/Pdf/qsif_Deck.pdf"
+  ],
+  "open_note": "Figures before November are month averages."
+ },
+ "redhex-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A higher yield debt fund",
+  "approach": "Bonds, retail loans, rent and arbitrage. No open shares. Every share is sold in futures. Nothing is open.",
+  "sleeves": [
+   [
+    "Corporate bonds",
+    28,
+    33
+   ],
+   [
+    "Arbitrage",
+    24,
+    29
+   ],
+   [
+    "REITs + InvITs",
+    20,
+    26
+   ],
+   [
+    "Retail loan pools",
+    8,
+    10
+   ],
+   [
+    "Money market + G-Secs",
+    8,
+    12
+   ]
+  ],
+  "now": {
+   "Corporate bonds": 31,
+   "Arbitrage": 28,
+   "REITs + InvITs": 20,
+   "Retail loan pools": 8,
+   "Money market + G-Secs": 12
+  },
+  "net_equity": 0,
+  "read": "Jul to Nov 2026",
+  "difference": "It goes where the yield is higher. In August, its safest bonds paid 7.6%. The others paid 10.8%.",
+  "exit": "Monday, 10 working days' notice",
+  "exit_load": "2% in 1 year",
+  "tax": "Slab, then 12.5% after 12 months",
+  "tools": [
+   "Cash-futures arbitrage",
+   "REITs / InvITs",
+   "Fixed income"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/redhex-hybrid-long-short-fund.html",
+   "https://www.sif360.com/sifs/redhex-hybrid-long-short-fund",
+   "https://investingtfd.com/sif-tracker/redhex-hybrid-long-short-fund"
+  ]
+ },
+ "titanium-hybrid-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Half shares, small shorts",
+  "approach": "Keeps a little over half in open shares, the rest in debt, with small shorts on top. Shares have stayed at 52 to 57% since March.",
+  "sleeves": [
+   [
+    "Shares",
+    52,
+    57
+   ],
+   [
+    "Debt + cash",
+    42,
+    45
+   ],
+   [
+    "REITs",
+    2,
+    3
+   ],
+   [
+    "Futures bought, on top",
+    5,
+    12
+   ],
+   [
+    "Sold short, on top",
+    4,
+    7
+   ]
+  ],
+  "now": {
+   "Shares": 57,
+   "Debt + cash": 42,
+   "REITs": 2,
+   "Futures bought, on top": 5,
+   "Sold short, on top": 6
+  },
+  "net_equity": 55,
+  "read": "Mar to Nov 2026",
+  "difference": "What stands out is how steady it is. In July, 52% was in shares. In November, 57%. It never goes far from the middle.",
+  "exit": "Wednesday",
+  "exit_load": "1% in 1 month",
+  "tax": "Slab, then 12.5% after 12 months",
+  "tools": [
+   "Arbitrage",
+   "Hedging",
+   "Fixed income"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/titanium-hybrid-long-short-fund.html",
+   "https://sifprime.com/sifs/titanium-hybrid-long-short",
+   "https://investingtfd.com/sif-tracker/titanium-hybrid-long-short-fund"
+  ]
+ },
+ "dyna-active-asset-allocator-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A rent income fund",
+  "approach": "Offices, malls and highways first. Then debt, shares and a little gold. More than a third always sits in assets that pay rent.",
+  "sleeves": [
+   [
+    "REITs + InvITs",
+    34,
+    36
+   ],
+   [
+    "Debt",
+    28,
+    29
+   ],
+   [
+    "Shares",
+    16,
+    26
+   ],
+   [
+    "Cash",
+    11,
+    11
+   ],
+   [
+    "Commodity futures bought, on top",
+    5,
+    10
+   ],
+   [
+    "Stock futures sold, on top",
+    3,
+    4
+   ]
+  ],
+  "now": {
+   "REITs + InvITs": 34,
+   "Debt": 29,
+   "Shares": 26,
+   "Cash": 11,
+   "Commodity futures bought, on top": 5,
+   "Stock futures sold, on top": 3
+  },
+  "net_equity": 22.7,
+  "read": "Sep and Nov 2026",
+  "difference": "A lot of its income is rent, from offices, malls and highways. No other SIF holds this much of them.",
+  "exit": "Monday, 7 working days' notice",
+  "exit_load": "0.5% in 3 months",
+  "tax": "Not published. Ask the fund house",
+  "tools": [
+   "Equity long-short",
+   "Commodity derivatives",
+   "Arbitrage",
+   "Fixed income"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/dynasif-active-asset-allocator-long-short-fund.html",
+   "https://s3.ap-south-1.amazonaws.com/x-web-s3.360.one/Dyna_SIF_Asset_Allocator_PPT_1765c7849b.pdf",
+   "https://groww.in/mutual-funds/dynasif-active-asset-allocator-long-short-fund-direct-growth",
+   "https://investingtfd.com/sif-tracker/dynasif-active-asset-allocator-long-short-fund"
+  ]
+ },
+ "isif-active-asset-allocator-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Covered calls plus debt",
+  "approach": "Sells calls on most of its shares. Keeps half in debt, a little in metals. Open equity has been kept at 12 to 25%.",
+  "sleeves": [
+   [
+    "Debt",
+    46,
+    51
+   ],
+   [
+    "Shares, calls sold against",
+    32,
+    39
+   ],
+   [
+    "Other shares",
+    7,
+    13
+   ],
+   [
+    "Margin",
+    4,
+    4
+   ],
+   [
+    "Gold + commodities",
+    2,
+    4
+   ],
+   [
+    "InvITs",
+    1,
+    3
+   ]
+  ],
+  "now": {
+   "Debt": 46,
+   "Shares, calls sold against": 33,
+   "Other shares": 10,
+   "Margin": 4,
+   "Gold + commodities": 4,
+   "InvITs": 3
+  },
+  "net_equity": 11.7,
+  "open_by_month": {
+   "Aug": 16,
+   "Sep": 24,
+   "Oct": 25,
+   "Nov": 11.7
+  },
+  "read": "Aug to Nov 2026",
+  "difference": "A model moves the money between shares, debt and metals. It even holds real gold, and sells gold futures against it.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "1% in 1 month",
+  "tax": "Equity tax",
+  "tools": [
+   "Asset-allocation model",
+   "Equity arbitrage",
+   "Gold & silver (ETCDs)",
+   "Covered calls",
+   "Spread trades"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/isif-active-asset-allocator-long-short-fund.html",
+   "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf",
+   "https://investingtfd.com/sif-tracker/isif-active-asset-allocator-long-short-fund",
+   "https://www.sifindia.com/sifs/isif-active-asset-allocator-long-short-fund"
+  ]
+ },
+ "qsif-active-asset-allocator-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A model that goes anywhere",
+  "approach": "The model moves money between shares, debt, silver and gold. No fixed level. Open equity averaged 27% in September. It was 49% on 30 November.",
+  "sleeves": [
+   [
+    "Shares + futures",
+    52,
+    64
+   ],
+   [
+    "Debt + cash",
+    34,
+    34
+   ],
+   [
+    "Silver + gold",
+    3,
+    11
+   ],
+   [
+    "Covered calls",
+    3,
+    3
+   ],
+   [
+    "Sold short, on top",
+    3,
+    15
+   ]
+  ],
+  "now": {
+   "Shares + futures": 52,
+   "Debt + cash": 34,
+   "Silver + gold": 11,
+   "Covered calls": 3,
+   "Sold short, on top": 3
+  },
+  "net_equity": 49.1,
+  "open_by_month": {
+   "Jul": 36,
+   "Sep": 27,
+   "Nov": 49.1
+  },
+  "read": "Oct and Nov 2026. Shorts: Jul to Nov",
+  "difference": "The model has full freedom, and it uses it. In September, 27% was open to the market. By November, 49%.",
+  "exit": "Tuesday, Wednesday",
+  "exit_load": "1% in 15 days",
+  "tax": "Slab, then 12.5% after 24 months",
+  "tools": [
+   "Quant asset allocation",
+   "Commodity derivatives",
+   "Unhedged shorts"
+  ],
+  "src": [
+   "https://www.qsif.com/Admin/Factsheet/qsif_Factsheet_August_2026.pdf",
+   "https://www.qsif.com/Admin/Factsheet/qsif_-_Factsheet_-_October_2026.pdf",
+   "https://www.sif360.com/sifs/qsif-active-asset-allocator-long-short-fund",
+   "https://investingtfd.com/sif-tracker/qsif-active-asset-allocator-long-short-fund",
+   "https://qsif.com/Admin/Pdf/qsif_Deck.pdf"
+  ],
+  "open_note": "Figures before November are month averages."
+ },
+ "summit-active-asset-allocator-long-short-fund": {
+  "basis": "first",
+  "asof": "30 Nov 2026",
+  "runs_like": "An arbitrage fund, done three ways",
+  "approach": "Buys, and fixes the selling price the same day. In shares and in metals. Commodity arbitrage never above 15%.",
+  "sleeves": [
+   [
+    "Synthetic arbitrage",
+    54,
+    54
+   ],
+   [
+    "Plain arbitrage",
+    14,
+    14
+   ],
+   [
+    "Silver + gold arbitrage",
+    11,
+    11
+   ],
+   [
+    "Debt + cash",
+    21,
+    21
+   ]
+  ],
+  "now": {
+   "Synthetic arbitrage": 54,
+   "Plain arbitrage": 14,
+   "Silver + gold arbitrage": 11,
+   "Debt + cash": 21
+  },
+  "net_equity": 0.4,
+  "read": "First portfolio, 30 Nov 2026",
+  "difference": "It only takes gaps that it can lock. Shares or silver, the selling price is fixed on day one.",
+  "exit": "Monday, Wednesday",
+  "exit_load": "0.5% in 30 days, 0.25% in 60 days",
+  "tax": "Equity tax",
+  "tools": [
+   "Equity",
+   "Tactical shorts",
+   "Commodity derivatives"
+  ],
+  "src": [
+   "https://groww.in/mutual-funds/summit-active-asset-allocator-long-short-fund-direct-growth",
+   "https://investingtfd.com/sif-tracker/summit-active-asset-allocator-long-short-fund",
+   "https://summitsif.invescomutualfund.com/docs/siflibraries/literature---forms/presentation/presentation---summit-active-asset-allocator-long-short-fund.pdf"
+  ]
+ },
+ "titanium-active-asset-allocator-long-short-fund": {
+  "basis": "first",
+  "asof": "31 Oct 2026",
+  "runs_like": "Debt, covered calls and InvITs",
+  "approach": "Half in debt. The rest earns from calls, price gaps and toll income. Runs close to market neutral. About 1% is open.",
+  "sleeves": [
+   [
+    "Debt + cash",
+    52.5,
+    52.5
+   ],
+   [
+    "Covered calls",
+    25,
+    25
+   ],
+   [
+    "Arbitrage",
+    11.5,
+    11.5
+   ],
+   [
+    "InvITs",
+    10,
+    10
+   ],
+   [
+    "Others",
+    1,
+    1
+   ]
+  ],
+  "now": {
+   "Debt + cash": 52.5,
+   "Covered calls": 25,
+   "Arbitrage": 11.5,
+   "InvITs": 10,
+   "Others": 1
+  },
+  "net_equity": 1.3,
+  "read": "First portfolio, 31 Oct 2026",
+  "difference": "It locks gaps, like Summit. It also sells calls, for extra income.",
+  "exit": "Monday",
+  "exit_load": "1% in 1 month",
+  "tax": "Slab, then 12.5% after 12 months",
+  "tools": [
+   "Cash-futures arbitrage",
+   "Commodity derivatives",
+   "Fixed-income derivatives"
+  ],
+  "src": [
+   "https://www.sif360.com/sifs/titanium-active-asset-allocator-long-short-fund",
+   "https://www.sifindia.com/sifs/titanium-active-asset-allocator-long-short-fund"
+  ]
+ },
+ "qsif-sector-rotation-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Four sectors at a time",
+  "approach": "The model picks up to four sectors. Buys some, can short others. In one sector, every stock is on the same side. Buy or short, never both.",
+  "sleeves": [
+   [
+    "Telecom",
+    35,
+    35
+   ],
+   [
+    "Healthcare",
+    21,
+    21
+   ],
+   [
+    "Metals",
+    16,
+    16
+   ],
+   [
+    "Oil + gas",
+    9,
+    9
+   ],
+   [
+    "Not in shares",
+    18,
+    30
+   ],
+   [
+    "Sold short, on top",
+    0,
+    4
+   ]
+  ],
+  "now": {
+   "Telecom": 35,
+   "Healthcare": 21,
+   "Metals": 16,
+   "Oil + gas": 9,
+   "Not in shares": 18,
+   "Sold short, on top": 0
+  },
+  "net_equity": 82.1,
+  "open_by_month": {
+   "Jul": 41,
+   "Sep": 51,
+   "Nov": 82.1
+  },
+  "read": "Jul to Nov 2026",
+  "difference": "It can also short a whole sector. But within one sector, every stock must be on the same side.",
+  "exit": "Daily",
+  "exit_load": "1% in 15 days",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/qsif-sector-rotation-long-short-fund.html",
+   "https://www.qsif.com/Admin/Factsheet/qsif_-_Factsheet_-_October_2026.pdf",
+   "https://investingtfd.com/sif-tracker/qsif-sector-rotation-long-short-fund"
+  ],
+  "open_note": "Figures before November are month averages."
+ },
+ "altiva-equity-ex-top-100-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A small cap fund",
+  "approach": "Buys about 45 small and mid companies. No hedge so far. Shares have stayed at 98 to 99% since July. No short so far.",
+  "sleeves": [
+   [
+    "Small caps",
+    65,
+    71
+   ],
+   [
+    "Mid caps",
+    22,
+    28
+   ],
+   [
+    "Large caps",
+    6,
+    7
+   ],
+   [
+    "Cash",
+    1,
+    2
+   ]
+  ],
+  "now": {
+   "Small caps": 71,
+   "Mid caps": 22,
+   "Large caps": 6,
+   "Cash": 1
+  },
+  "net_equity": 98.7,
+  "open_by_month": {
+   "Jul": 97.6,
+   "Sep": 98.6,
+   "Nov": 98.7
+  },
+  "read": "Aug and Nov 2026",
+  "difference": "The rules allow it to hedge. But since launch, there has been no hedge, and no short.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 90 days",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/altiva-equity-ex-top-100-long-short-fund.html",
+   "https://www.sifedge.com/blog/edelweiss-altiva-3-sifs",
+   "https://investingtfd.com/sif-tracker/altiva-equity-ex-top-100-long-short-fund"
+  ]
+ },
+ "apex-equity-ex-top-100-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Turns fast",
+  "approach": "Half steady leaders, 40% quick ideas, 10% special situations. Shorts come and go. Shorts went from 37% in September to 2% in November.",
+  "sleeves": [
+   [
+    "Shares",
+    67,
+    67
+   ],
+   [
+    "T-bills + cash",
+    29,
+    29
+   ],
+   [
+    "Margin",
+    4,
+    4
+   ],
+   [
+    "Futures bought, on top",
+    17,
+    17
+   ],
+   [
+    "Sold short, on top",
+    2,
+    37
+   ]
+  ],
+  "now": {
+   "Shares": 67,
+   "T-bills + cash": 29,
+   "Margin": 4,
+   "Futures bought, on top": 17,
+   "Sold short, on top": 2
+  },
+  "net_equity": 81.6,
+  "open_by_month": {
+   "Sep": 4.9,
+   "Nov": 81.6
+  },
+  "read": "Nov 2026 portfolio. Shorts: Sep to Nov",
+  "difference": "It does not wait. In October, it had 33 shorts. By November, just two.",
+  "exit": "Daily",
+  "exit_load": "1% in 1 year",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/apex-equity-ex-top-100-long-short-fund.html",
+   "https://tradebrains.in/money/aditya-birla-sun-life-apex-ex-top-100-equity-long-short-fund-strategy-and-key-details-12840666",
+   "https://investingtfd.com/sif-tracker/apex-equity-ex-top-100-long-short-fund"
+  ]
+ },
+ "dyna-equity-ex-top-100-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A mid and small cap fund, tiny hedge",
+  "approach": "Long themes, business cycles and quick trades, in about 50 companies. The short has stayed at just 2%.",
+  "sleeves": [
+   [
+    "Mid + small companies",
+    94,
+    96
+   ],
+   [
+    "Cash",
+    4,
+    6
+   ],
+   [
+    "Sold short, on top",
+    2,
+    2
+   ]
+  ],
+  "now": {
+   "Mid + small companies": 96,
+   "Cash": 4,
+   "Sold short, on top": 2
+  },
+  "net_equity": 94.5,
+  "open_by_month": {
+   "Sep": 92.1,
+   "Nov": 94.5
+  },
+  "read": "Sep and Nov 2026",
+  "difference": "Its ideas come in three kinds. Long term themes, business cycles, and quick trades.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 3 months",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/dynasif-equity-ex-top-100-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/dynasif-equity-ex-top-100-long-short-fund",
+   "https://groww.in/mutual-funds/dynasif-equity-ex-top-100-long-short-fund-direct-growth"
+  ]
+ },
+ "h-sif-equity-ex-top-100-long-short-fund": {
+  "basis": "plan",
+  "asof": "NFO plan, Dec 2026",
+  "runs_like": "Mid and small caps, with extra tools",
+  "approach": "Buys mid and small companies, and moves freely between the two. Can sell calls, hedge with futures, and short weak companies. At least 65% in mid and small companies. Shorts can go up to 25%. The rest is not known yet.",
+  "sleeves": [
+   [
+    "Mid + small companies",
+    65,
+    100
+   ],
+   [
+    "Other shares",
+    0,
+    35
+   ],
+   [
+    "Debt + cash",
+    0,
+    35
+   ],
+   [
+    "InvITs",
+    0,
+    20
+   ]
+  ],
+  "now": null,
+  "net_equity": null,
+  "read": "New. Fund house plan. No portfolio published yet",
+  "difference": "It can move freely between mid caps and small caps. And it has three more tools. Covered calls for income, futures to hedge, and shorts in weak companies.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 6 months",
+  "tax": "Equity tax",
+  "tools": [
+   "Covered calls",
+   "Stock futures",
+   "Unhedged shorts"
+  ],
+  "src": [
+   "https://portal.amfiindia.com/spages/S-47.pdf",
+   "https://hsif.hdfcfund.com/nfo/h-sif-equity-ex-top-100-long-short-fund",
+   "https://mediamartindia.in/hdfc-mutual-fund-expands-h-sif-platform-with-h-sif-equity-ex-top-100-long-short-fund/"
+  ]
+ },
+ "isif-equity-ex-top-100-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "The careful small cap fund",
+  "approach": "Cuts small caps when they look costly, adds when they look cheap. The least open in its group today.",
+  "sleeves": [
+   [
+    "Open shares",
+    63,
+    80
+   ],
+   [
+    "Debt + cash",
+    19,
+    26
+   ],
+   [
+    "Protected shares",
+    0,
+    10
+   ]
+  ],
+  "now": {
+   "Open shares": 64,
+   "Debt + cash": 25,
+   "Protected shares": 10
+  },
+  "net_equity": 64.1,
+  "open_by_month": {
+   "Aug": 63.2,
+   "Sep": 80.2,
+   "Oct": 72.2,
+   "Nov": 64.1
+  },
+  "read": "Aug to Nov 2026",
+  "difference": "When small caps look costly, it cuts. In September, 80% was open. By November, it was 64%.",
+  "exit": "Daily",
+  "exit_load": "1% in 1 month",
+  "tax": "Equity tax",
+  "tools": [
+   "Covered calls",
+   "Equity arbitrage",
+   "Index hedges",
+   "Special situations"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/isif-equity-ex-top-100-long-short-fund.html",
+   "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf",
+   "https://investingtfd.com/sif-tracker/isif-equity-ex-top-100-long-short-fund"
+  ]
+ },
+ "magnum-equity-ex-top-100-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A small cap fund with extra",
+  "approach": "25 to 30 strong ideas, with futures bought on top. Futures are used to buy more, not to protect.",
+  "sleeves": [
+   [
+    "Small caps",
+    65,
+    65
+   ],
+   [
+    "Mid caps",
+    10,
+    10
+   ],
+   [
+    "Large caps",
+    9,
+    9
+   ],
+   [
+    "T-bills + cash",
+    16,
+    16
+   ],
+   [
+    "Futures bought, on top",
+    11,
+    19
+   ]
+  ],
+  "now": {
+   "Small caps": 65,
+   "Mid caps": 10,
+   "Large caps": 9,
+   "T-bills + cash": 16,
+   "Futures bought, on top": 11
+  },
+  "net_equity": 94.6,
+  "open_by_month": {
+   "Sep": 89.9,
+   "Nov": 94.6
+  },
+  "read": "Nov 2026 portfolio. Futures: Sep to Nov",
+  "difference": "It uses futures to buy more, not to protect. That is 11 to 19% on top, all on the buy side.",
+  "exit": "Daily",
+  "exit_load": "1% in 3 months",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://www.sbimf.com/magnumsif/equity-ex-top100-longshortfund",
+   "https://tequity.co.in/sif/sbi-magnum-equity-ex-top-100-long-short-fund.html",
+   "https://www.sifindia.com/sifs/magnum-equity-ex-top-100-long-short-fund"
+  ]
+ },
+ "qsif-equity-ex-top-100-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A model that changes pace",
+  "approach": "The model picks mid and small companies, and decides how much to short. No fixed level. Open equity averaged 58% in September. It was 84% on 30 November.",
+  "sleeves": [
+   [
+    "Shares",
+    67,
+    78
+   ],
+   [
+    "Debt + cash",
+    22,
+    33
+   ],
+   [
+    "Futures bought, on top",
+    0,
+    17
+   ],
+   [
+    "Sold short, on top",
+    6,
+    16
+   ]
+  ],
+  "now": {
+   "Shares": 73,
+   "Debt + cash": 27,
+   "Futures bought, on top": 17,
+   "Sold short, on top": 6
+  },
+  "net_equity": 84.2,
+  "open_by_month": {
+   "Jul": 60,
+   "Sep": 58,
+   "Nov": 84.2
+  },
+  "read": "Mar to Nov 2026",
+  "difference": "The model decides when to be brave. In September, 58% was open, with 16% short. In November, it averaged 96%.",
+  "exit": "Daily",
+  "exit_load": "1% in 15 days",
+  "tax": "Equity tax",
+  "tools": [
+   "Quant stock selection",
+   "Unhedged shorts"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/qsif-equity-ex-top-100-long-short-fund.html",
+   "https://www.qsif.com/Admin/Factsheet/qsif_-_Factsheet_-_October_2026.pdf",
+   "https://investingtfd.com/sif-tracker/qsif-equity-ex-top-100-long-short-fund",
+   "https://qsif.com/Admin/Pdf/qsif_Deck.pdf"
+  ],
+  "open_note": "Figures before November are month averages."
+ },
+ "select-equity-ex-top-100-long-short-fund": {
+  "basis": "first",
+  "asof": "30 Nov 2026",
+  "runs_like": "A small, sharp basket",
+  "approach": "Picks just 25 to 40 small and mid companies. Can sell the midcap index to protect them. Small and mid companies at 85% or more, once it is fully invested.",
+  "sleeves": [
+   [
+    "Shares",
+    58,
+    58
+   ],
+   [
+    "Cash, being invested",
+    42,
+    42
+   ],
+   [
+    "Index futures bought, on top",
+    37,
+    37
+   ]
+  ],
+  "now": {
+   "Shares": 58,
+   "Cash, being invested": 42,
+   "Index futures bought, on top": 37
+  },
+  "net_equity": 95.2,
+  "read": "First portfolio, 30 Nov 2026",
+  "difference": "It will hold just 25 to 40 companies. And it can sell the midcap index to protect them.",
+  "exit": "Daily",
+  "exit_load": "1% in 1 year",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://www.sundarammutual.com/pdf2/SIF/2026/Select_Equity_Ex_Top_100_Long_Short_Fund_NFO_Presentation.pdf",
+   "https://www.valueresearchonline.com/stories/229978/sundaram-sif-select-equity-ex-top-100-long-short-fund-nfo/",
+   "https://groww.in/mutual-funds/select-equity-ex-top-100-long-short-fund-direct-growth"
+  ]
+ },
+ "wsif-equity-ex-top-100-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A steady core with quick trades",
+  "approach": "A 60% core that stays. Quick buys and quick shorts around it. Quick buys and quick shorts are capped at 20% each.",
+  "sleeves": [
+   [
+    "Shares",
+    80,
+    93
+   ],
+   [
+    "Cash",
+    7,
+    20
+   ],
+   [
+    "Futures bought, on top",
+    1,
+    2
+   ],
+   [
+    "Sold short, on top",
+    0,
+    3
+   ]
+  ],
+  "now": {
+   "Shares": 80,
+   "Cash": 20,
+   "Futures bought, on top": 1,
+   "Sold short, on top": 3
+  },
+  "net_equity": 77.3,
+  "open_by_month": {
+   "Jul": 81.9,
+   "Sep": 95.1,
+   "Nov": 77.3
+  },
+  "read": "Jul to Nov 2026",
+  "difference": "It works in three pockets. A 60% core that stays. Up to 20% in quick buys. And up to 20% in quick shorts.",
+  "exit": "Daily",
+  "exit_load": "Nil",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://www.wealthforumtv.com/video/fund-talk/data-rationality-over-views-is-this-sifs-key-differentiator-2918",
+   "https://tequity.co.in/sif/wsxt-wsif-equity-ex-top-100-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/wsif-equity-ex-top-100-long-short-fund"
+  ]
+ },
+ "altiva-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A large cap fund that earns rent",
+  "approach": "Buys mostly large companies, and sells calls on some of them. Open equity was 87% in October and 90% in November.",
+  "sleeves": [
+   [
+    "Open shares",
+    78,
+    78
+   ],
+   [
+    "Debt + cash",
+    13,
+    13
+   ],
+   [
+    "Covered calls + option trades",
+    9,
+    11
+   ],
+   [
+    "Futures bought, on top",
+    13,
+    13
+   ]
+  ],
+  "now": {
+   "Open shares": 78,
+   "Debt + cash": 13,
+   "Covered calls + option trades": 9,
+   "Futures bought, on top": 13
+  },
+  "net_equity": 90.5,
+  "open_by_month": {
+   "Oct": 87,
+   "Nov": 90.5
+  },
+  "read": "Oct and Nov 2026",
+  "difference": "A large cap fund that also earns rent, by selling calls on some of its shares.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 90 days",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://www.edelweissmf.com/Files/altivaSIF/Altiva-Equity-Long-Short-Fund-Presentation.pdf",
+   "https://www.sif360.com/sifs/altiva-equity-long-short-fund",
+   "https://investingtfd.com/sif-tracker/altiva-equity-long-short-fund"
+  ]
+ },
+ "apex-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Three signals set the risk",
+  "approach": "Price, trend and option traders decide how much to hedge. Shorts were 18% in September, and zero in November.",
+  "sleeves": [
+   [
+    "Shares",
+    78,
+    78
+   ],
+   [
+    "T-bills + cash",
+    22,
+    22
+   ],
+   [
+    "Futures + options bought, on top",
+    6,
+    6
+   ],
+   [
+    "Sold short, on top",
+    0,
+    18
+   ]
+  ],
+  "now": {
+   "Shares": 78,
+   "T-bills + cash": 22,
+   "Futures + options bought, on top": 6,
+   "Sold short, on top": 0
+  },
+  "net_equity": 83.6,
+  "open_by_month": {
+   "Sep": 44.7,
+   "Nov": 83.6
+  },
+  "read": "Nov 2026 portfolio. Shorts: Sep to Nov",
+  "difference": "Three signals decide the risk. Is the market costly? Is the trend strong? What are option traders doing?",
+  "exit": "Daily",
+  "exit_load": "1% in 1 year",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/apex-equity-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/apex-equity-long-short-fund"
+  ]
+ },
+ "arthaya-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Same shares, hedge on and off",
+  "approach": "Holds about 30 large companies. Uses futures to switch the hedge on or off. Shares hardly change. Only the hedge does. It was 70% in September, and 4% in November.",
+  "sleeves": [
+   [
+    "Shares",
+    71,
+    77
+   ],
+   [
+    "T-bills + cash",
+    23,
+    29
+   ],
+   [
+    "Futures bought, on top",
+    2,
+    21
+   ],
+   [
+    "Hedge, on top",
+    4,
+    70
+   ]
+  ],
+  "now": {
+   "Shares": 71,
+   "T-bills + cash": 29,
+   "Futures bought, on top": 21,
+   "Hedge, on top": 4
+  },
+  "net_equity": 88.2,
+  "open_by_month": {
+   "May": 0,
+   "Jul": 76,
+   "Sep": 5.7,
+   "Oct": 38.1,
+   "Nov": 88.2
+  },
+  "read": "Jul to Nov 2026",
+  "difference": "The shares hardly change. The hedge does. In October, half of its equity was hedged. By November, almost none.",
+  "exit": "Daily",
+  "exit_load": "1% in 1 year",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/arthaya-equity-long-short-fund.html",
+   "https://groww.in/mutual-funds/arthaya-equity-long-short-fund-direct-growth",
+   "https://www.sifindia.com/sifs/arthaya-equity-long-short-fund",
+   "https://www.sif360.com/sifs/arthaya-equity-long-short-fund"
+  ]
+ },
+ "arudha-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Shorts real companies",
+  "approach": "Buys about 48 companies. Shorts 8 to 12 that look costly or weak. Many small shorts, never one big one.",
+  "sleeves": [
+   [
+    "Shares",
+    75,
+    83
+   ],
+   [
+    "T-bills + cash",
+    17,
+    24
+   ],
+   [
+    "REIT",
+    1.5,
+    2
+   ],
+   [
+    "Futures bought, on top",
+    0,
+    1
+   ],
+   [
+    "Sold short, on top",
+    3,
+    10
+   ]
+  ],
+  "now": {
+   "Shares": 80,
+   "T-bills + cash": 19,
+   "REIT": 1.5,
+   "Futures bought, on top": 1,
+   "Sold short, on top": 5
+  },
+  "net_equity": 76.8,
+  "open_by_month": {
+   "May": 67.9,
+   "Jun": 71.8,
+   "Jul": 72.5,
+   "Aug": 78.3,
+   "Nov": 76.8
+  },
+  "read": "May to Nov 2026",
+  "difference": "In November, it was short on 11 single companies, where prices look stretched, or profits look weak.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 30 days",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/arudha-equity-long-short-fund.html",
+   "https://groww.in/mutual-funds/arudha-equity-long-short-fund-direct-growth",
+   "https://www.sifindia.com/sifs/arudha-equity-long-short-fund"
+  ]
+ },
+ "diviniti-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Shelter, or full speed",
+  "approach": "Hedges hard when worried, runs fully open when confident. Open equity was 43% in May, 71% in September, 99% in November.",
+  "sleeves": [
+   [
+    "Shares, mostly large",
+    73,
+    91
+   ],
+   [
+    "T-bills + cash",
+    9,
+    27
+   ],
+   [
+    "Futures bought, on top",
+    8,
+    12
+   ],
+   [
+    "Futures sold, on top",
+    0,
+    31
+   ]
+  ],
+  "now": {
+   "Shares, mostly large": 91,
+   "T-bills + cash": 9,
+   "Futures bought, on top": 8,
+   "Futures sold, on top": 0
+  },
+  "net_equity": 99.3,
+  "open_by_month": {
+   "May": 43,
+   "Sep": 71.1,
+   "Nov": 99.3
+  },
+  "read": "May to Nov 2026",
+  "difference": "It can hide, and it can run. In May, only 43% was open to the market. By November, it was 99%.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 6 months, first 10% of units free",
+  "tax": "Equity tax",
+  "tools": [
+   "Long equity",
+   "Unhedged shorts"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/diviniti-equity-long-short-fund",
+   "https://www.sif360.com/sifs/diviniti-equity-long-short-fund",
+   "https://investingtfd.com/sif-tracker/diviniti-equity-long-short-fund",
+   "https://sif.itiamc.com/Home/DownloaddFile/8"
+  ]
+ },
+ "dyna-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Plays both sides, in small size",
+  "approach": "About 60 companies, with a few futures bought and a few sold. It always keeps a small short book, 4 to 9%.",
+  "sleeves": [
+   [
+    "Shares",
+    72,
+    86
+   ],
+   [
+    "Cash + others",
+    14,
+    28
+   ],
+   [
+    "Futures bought, on top",
+    4,
+    7
+   ],
+   [
+    "Sold short, on top",
+    4,
+    9
+   ]
+  ],
+  "now": {
+   "Shares": 86,
+   "Cash + others": 14,
+   "Futures bought, on top": 4,
+   "Sold short, on top": 4
+  },
+  "net_equity": 85.5,
+  "open_by_month": {
+   "Sep": 75.1,
+   "Nov": 85.5
+  },
+  "read": "May to Nov 2026",
+  "difference": "It always keeps some shorts, 4 to 9%. In November, it had about 4% extra bought, and 4% sold short.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 3 months",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/dynasif-equity-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/dynasif-equity-long-short-fund",
+   "https://groww.in/mutual-funds/dynasif-equity-long-short-fund-direct-growth"
+  ]
+ },
+ "infinity-equity-long-short-fund": {
+  "basis": "plan",
+  "asof": "NFO plan, Nov 2026",
+  "runs_like": "Large companies with four levers",
+  "approach": "Mostly large companies. Can hedge with calls, puts, futures or cash. At least 80% in shares. The rest is not known yet.",
+  "sleeves": [
+   [
+    "Shares, mostly large",
+    80,
+    100
+   ],
+   [
+    "Debt + cash",
+    0,
+    20
+   ]
+  ],
+  "now": null,
+  "net_equity": null,
+  "read": "New. Fund house plan. No portfolio published yet",
+  "difference": "In a storm, it can hedge the entire book. It has four levers. Covered calls, puts, short futures, and cash.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 30 days",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://www.indmoney.com/blog/mutual-funds/kotak-infinity-equity-long-short-fund-nfo",
+   "https://vatseelabs-s3.kotakmf.com/SIFForms/Infinity-Equity-Long-Short-Fund/KOTAK_INFINITY_EQUITY_LONG_SHORT_FUND_KIM_V3.pdf"
+  ]
+ },
+ "isif-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "All sizes, light hedge",
+  "approach": "Large, mid and small companies, with index puts as cover. Total shares 82 to 87%. Open equity 80 to 89%.",
+  "sleeves": [
+   [
+    "Large companies",
+    36,
+    36
+   ],
+   [
+    "Small caps",
+    34,
+    34
+   ],
+   [
+    "Mid caps",
+    16,
+    16
+   ],
+   [
+    "Debt + cash",
+    13,
+    18
+   ]
+  ],
+  "now": {
+   "Large companies": 36,
+   "Small caps": 34,
+   "Mid caps": 16,
+   "Debt + cash": 15
+  },
+  "net_equity": 88.5,
+  "open_by_month": {
+   "Aug": 85.4,
+   "Sep": 80.1,
+   "Oct": 80.9,
+   "Nov": 88.5
+  },
+  "read": "Jul to Nov 2026",
+  "difference": "A third of the fund is in small caps. It hedges with index puts, and sells some calls for income.",
+  "exit": "Daily",
+  "exit_load": "1% in 12 months",
+  "tax": "Equity tax",
+  "tools": [
+   "Index puts / short futures",
+   "Covered calls",
+   "Equity arbitrage",
+   "Overseas equity"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/isif-equity-long-short-fund.html",
+   "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf",
+   "https://investingtfd.com/sif-tracker/isif-equity-long-short-fund"
+  ]
+ },
+ "msif-equity-long-short-fund": {
+  "basis": "first",
+  "asof": "30 Nov 2026",
+  "runs_like": "Hunts weak companies",
+  "approach": "Buys good companies. Shorts weak or costly ones, a little each. 11 small shorts, together just 3%.",
+  "sleeves": [
+   [
+    "Shares",
+    78,
+    78
+   ],
+   [
+    "Cash + liquid fund",
+    22,
+    22
+   ],
+   [
+    "Futures bought, on top",
+    1,
+    1
+   ],
+   [
+    "Sold short, on top",
+    3,
+    3
+   ]
+  ],
+  "now": {
+   "Shares": 78,
+   "Cash + liquid fund": 22,
+   "Futures bought, on top": 1,
+   "Sold short, on top": 3
+  },
+  "net_equity": 76.1,
+  "read": "First portfolio, 30 Nov 2026",
+  "difference": "It shorts companies, not the index. A weak business at a high price, that is the target.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 3 months",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://www.sif360.com/blogs/mahindra-manulife-msif-equity-long-short-fund-strategy",
+   "https://groww.in/mutual-funds/msif-equity-long-short-fund-direct-growth"
+  ]
+ },
+ "qsif-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A model at the wheel",
+  "approach": "The model picks shares, adds futures, and changes the shorts often. No fixed level. Open equity averaged 62% in September. It was 87% on 30 November.",
+  "sleeves": [
+   [
+    "Shares",
+    68,
+    75
+   ],
+   [
+    "Debt + cash",
+    25,
+    32
+   ],
+   [
+    "Futures bought, on top",
+    5,
+    25
+   ],
+   [
+    "Sold short, on top",
+    6,
+    20
+   ]
+  ],
+  "now": {
+   "Shares": 68,
+   "Debt + cash": 32,
+   "Futures bought, on top": 25,
+   "Sold short, on top": 6
+  },
+  "net_equity": 86.8,
+  "open_by_month": {
+   "Jul": 60,
+   "Sep": 62,
+   "Nov": 86.8
+  },
+  "read": "Mar to Nov 2026",
+  "difference": "The model keeps changing the risk. In September, 62% was open, with 15% short. In November, it was about 85%.",
+  "exit": "Daily",
+  "exit_load": "1% in 15 days",
+  "tax": "Equity tax",
+  "tools": [
+   "Quant stock selection",
+   "Unhedged shorts"
+  ],
+  "src": [
+   "https://tequity.co.in/sif/qsif-equity-long-short-fund.html",
+   "https://www.qsif.com/Admin/Factsheet/qsif_-_Factsheet_-_October_2026.pdf",
+   "https://investingtfd.com/sif-tracker/qsif-equity-long-short-fund",
+   "https://qsif.com/Admin/Pdf/qsif_Deck.pdf"
+  ],
+  "open_note": "Figures before November are month averages."
+ },
+ "sapphire-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A factor fund, fully invested",
+  "approach": "A model scores shares on quality, value and momentum, and buys the best. When the model turns careful, it shorts 10 to 15 weak shares. None in November.",
+  "sleeves": [
+   [
+    "Shares",
+    94,
+    100
+   ],
+   [
+    "Cash",
+    0,
+    6
+   ]
+  ],
+  "now": {
+   "Shares": 99,
+   "Cash": 1
+  },
+  "net_equity": 99.2,
+  "read": "May to Nov 2026",
+  "difference": "A model picks the stocks, on more than 40 signs of quality, value and momentum. When it turns careful, it can short 10 to 15 weak ones.",
+  "exit": "Daily",
+  "exit_load": "1% in 1 year",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://pmsbazaar.com/Blogs/sapphire-sif-long-short-factor-model-driven-by-quant-strategy",
+   "https://tequity.co.in/sif/sapphire-equity-long-short-sif.html",
+   "https://investingtfd.com/sif-tracker/sapphire-equity-long-short-fund"
+  ]
+ },
+ "summit-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A plain equity fund, so far",
+  "approach": "Buys about 55 companies. Shorts only when a red flag shows up. No short in any portfolio we could read.",
+  "sleeves": [
+   [
+    "Shares",
+    94,
+    96
+   ],
+   [
+    "Cash",
+    4,
+    6
+   ]
+  ],
+  "now": {
+   "Shares": 96,
+   "Cash": 4
+  },
+  "net_equity": 96.1,
+  "open_by_month": {
+   "Sep": 93.5,
+   "Nov": 96.1
+  },
+  "read": "Sep and Nov 2026",
+  "difference": "It keeps a list of red flags. Falling profits, weak balance sheets, and crazy prices. Its shorts will come from there.",
+  "exit": "Daily",
+  "exit_load": "0.5% in 3 months",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://tequity.co.in/sif/summit-equity-long-short-fund.html",
+   "https://summitsif.invescomutualfund.com/docs/siflibraries/literature---forms/presentation/presentation---summit-equity-long-short-fund.pdf?sfvrsn=67ae9ec2_2",
+   "https://investingtfd.com/sif-tracker/summit-equity-long-short-fund"
+  ]
+ },
+ "titanium-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "Steady shares, steady shorts",
+  "approach": "Follows a published plan for good, flat and bad markets. Its plan for shorts: 5% in a good market, 22% in a flat one, 45% in a bad one.",
+  "sleeves": [
+   [
+    "Shares",
+    83,
+    85
+   ],
+   [
+    "T-bills + cash",
+    15,
+    17
+   ],
+   [
+    "Futures bought, on top",
+    6,
+    7
+   ],
+   [
+    "Sold short, on top",
+    6,
+    7
+   ]
+  ],
+  "now": {
+   "Shares": 83,
+   "T-bills + cash": 17,
+   "Futures bought, on top": 6,
+   "Sold short, on top": 6
+  },
+  "net_equity": 83.6,
+  "open_by_month": {
+   "Jul": 81.6,
+   "Sep": 85.2,
+   "Nov": 83.6
+  },
+  "read": "Jul to Nov 2026",
+  "difference": "It has even published a plan for every season. In a good market, 5% short. In a flat one, 22%. And in a bad one, 45%, hedges included.",
+  "exit": "Daily",
+  "exit_load": "1% in 1 month",
+  "tax": "Equity tax",
+  "tools": [
+   "Pair trades",
+   "Unhedged shorts",
+   "Arbitrage",
+   "REITs"
+  ],
+  "src": [
+   "https://www.tatamutualfund.com/system/files/2026-04/Titanium%20Equity%20Long-Short%20Fund_PPT_0.pdf",
+   "https://tequity.co.in/sif/titanium-equity-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/titanium-equity-long-short-fund"
+  ]
+ },
+ "wsif-equity-long-short-fund": {
+  "basis": "kept",
+  "asof": "30 Nov 2026",
+  "runs_like": "A steady core with quick trades",
+  "approach": "A 60% core of large companies that stays. Quick buys and quick shorts around it. Quick buys and quick shorts are capped at 20% each.",
+  "sleeves": [
+   [
+    "Shares",
+    79,
+    87
+   ],
+   [
+    "Cash",
+    13,
+    21
+   ],
+   [
+    "Futures bought, on top",
+    1,
+    3
+   ],
+   [
+    "Sold short, on top",
+    0,
+    2
+   ]
+  ],
+  "now": {
+   "Shares": 79,
+   "Cash": 21,
+   "Futures bought, on top": 1,
+   "Sold short, on top": 2
+  },
+  "net_equity": 78.4,
+  "open_by_month": {
+   "Jul": 85.6,
+   "Sep": 90,
+   "Nov": 78.4
+  },
+  "read": "Jul to Nov 2026",
+  "difference": "It works on data and odds, not big views. A 60% core stays. Around it, there are quick buys and quick shorts.",
+  "exit": "Daily",
+  "exit_load": "Nil",
+  "tax": "Equity tax",
+  "tools": [],
+  "src": [
+   "https://www.wealthforumtv.com/video/fund-talk/data-rationality-over-views-is-this-sifs-key-differentiator-2918",
+   "https://tequity.co.in/sif/wsls-wsif-equity-long-short-fund.html",
+   "https://investingtfd.com/sif-tracker/wsif-equity-long-short-fund"
+  ]
+ }
 }
