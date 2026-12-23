@@ -168,6 +168,10 @@
   "msif-hybrid-long-short-fund": {
    "first_seen": "2026-12-22",
    "name": "MSIF Hybrid Long-Short Fund"
+  },
+  "h-sif-equity-ex-top-100-long-short-fund": {
+   "first_seen": "2026-12-23",
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund"
   }
  },
  "nfos": {
@@ -308,6 +312,11 @@
    "date": "2026-12-22",
    "type": "New SIF launched",
    "detail": "MSIF Hybrid Long-Short Fund (Mahindra Manulife Mutual Fund) added to tracker"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "New SIF launched",
+   "detail": "H-SIF Equity Ex-Top 100 Long-Short Fund (HDFC Mutual Fund) added to tracker"
   }
  ]
 }
