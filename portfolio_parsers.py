@@ -121,7 +121,13 @@ def isif(blob):
     asof = month_end("\n".join(pages))
     for slug, ts in _isif_blocks(pages, ISIF_FUNDS).items():
         rows, section, sectors, eq = [], None, [], None
-        pend = ""
+        pend, debt, lump = "", None, None   # lump: a kind of debt printed as one total; its items may or may not follow
+
+        def settle():
+            nonlocal lump
+            if lump and lump[1] > 0 and len(rows) == lump[2]:
+                rows.append(row(f"{lump[0]} (total, not itemised)", "Debt", "", lump[1], "fixed"))
+            lump = None
         for ln in "\n".join(ts).split("\n"):
             # table rows start with a space or a bullet; summary boxes on the page do not
             m = re.match(r"^(•\s*|\s+)(.*?)(\s+)(-?\d+\.\d+)%(?:\s+(-?\d+\.\d+)%)?\s*$", ln)
@@ -144,6 +150,7 @@ def isif(blob):
                 sectors.append([sector, cash])
                 continue
             if name == "Total Net Assets":
+                settle()
                 section = "end"
                 continue
             if section in (None, "end"):
@@ -155,9 +162,15 @@ def isif(blob):
                     "unitsofrealestateinvestmenttrustsreits": "reit", "cpsandcds": "fixed", "commercialpapers": "fixed",
                     "certificateofdeposits": "fixed", "certificatesofdeposit": "fixed", "mutualfundunits": "cash", "unitsofmutualfunds": "cash"}.get(k)
             if head:
+                settle()
+                if k == "debtholdings":
+                    debt = cash
+                elif k in ("treasurybills", "cpsandcds", "commercialpapers", "certificateofdeposits", "certificatesofdeposit", "passthroughcertificates"):
+                    lump = (name, cash, len(rows))
                 section, sector = head, ""
                 continue
             if re.match(r"(Short Term Debt and net|Cash, Call|Net Current Assets|TREPS)", name):
+                settle()
                 rows.append(row(name, "Cash", "", cash, "cash"))
                 continue
             if k in ("certificateofdepositcds", "commercialpapercps", "certificatesofdepositcds"):
@@ -182,6 +195,11 @@ def isif(blob):
         t = "\n".join(ts)
         rec = {"asof": asof, "rows": rows, "sectors": sorted(sectors, key=lambda x: -x[1]), "aum": crore(r"Closing AUM as on [^:]*:", t),
                "expect_equity": eq}
+        # the derivatives column adds calls, puts and futures on a share into one figure; the chart's legend says which of them were sold
+        if re.search(r"Stock Options \(Call", t):
+            rec["sold"] = "calls and futures" if re.search(r"Stock Futures \(Short", t) else "calls"
+        if debt is not None:   # the document's debt total includes its cash line
+            rec["expect_fixed"] = debt - sum(r[3] for r in rows if r[4] == "cash" and not r[0].startswith("Net Current"))
         if rows:
             out[slug] = rec
     return out
@@ -846,6 +864,10 @@ def check(rec):
         o = s("option")
         if min(abs(n - 100), abs(n + o - 100), abs(n + o + s("future") - 100)) > 1.0:
             bad.append(f"portfolio adds to {n:.2f} (with options {n + o:.2f}), not 100")
+    if not (rec.get("partial") or rec.get("buckets") or rec.get("eq_status")):   # a full list that stops short means a line was not read
+        n = s("equity", "fixed", "cash", "reit", "commodity")
+        if max(n, n + s("future", "option")) < 97:
+            bad.append(f"the full list adds to only {n:.2f}")
     top = sorted((r[3] for r in rows if r[4] in ("equity", "fixed", "reit", "commodity") and "not itemised" not in r[0]), reverse=True)[:10]
     if sum(top) > 100:
         bad.append(f"top 10 add to {sum(top):.1f}%")

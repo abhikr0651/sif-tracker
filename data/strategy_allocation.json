@@ -374,7 +374,7 @@
     35
    ],
    [
-    "Hedged shares",
+    "Shares offset by options, net",
     0,
     3
    ]
@@ -382,7 +382,7 @@
   "now": {
    "Open shares": 62,
    "Debt": 35,
-   "Hedged shares": 3
+   "Shares offset by options, net": 3
   },
   "net_equity": 61.5,
   "open_by_month": {
@@ -1031,7 +1031,7 @@
   "basis": "kept",
   "asof": "30 Nov 2026",
   "runs_like": "Debt, covered calls and InvITs",
-  "approach": "A little over 40% in debt and cash. The rest earns from calls, price gaps and toll income. Close to market neutral so far. About 1% was open in November.",
+  "approach": "A little over 40% in debt and cash. The rest earns from calls, price gaps and toll income. Close to market neutral so far. Every share it held in November had calls or futures sold against it.",
   "sleeves": [
    [
     "Debt + cash",
@@ -1041,7 +1041,7 @@
    [
     "Covered calls",
     25,
-    26.3
+    27.2
    ],
    [
     "Arbitrage, shares + metals",
@@ -1052,21 +1052,15 @@
     "InvITs",
     8.5,
     10
-   ],
-   [
-    "Open shares",
-    0.9,
-    0.9
    ]
   ],
   "now": {
    "Debt + cash": 42.3,
-   "Covered calls": 26.3,
+   "Covered calls": 27.2,
    "Arbitrage, shares + metals": 22.1,
-   "InvITs": 8.5,
-   "Open shares": 0.9
+   "InvITs": 8.5
   },
-  "net_equity": 0.9,
+  "net_equity": 0,
   "read": "Oct and Nov 2026",
   "difference": "It locks gaps, like Summit. It also sells calls, for extra income.",
   "exit": "Monday",
@@ -1360,7 +1354,7 @@
     26
    ],
    [
-    "Protected shares",
+    "Shares offset by options, net",
     0,
     10.4
    ]
@@ -1368,7 +1362,7 @@
   "now": {
    "Open shares": 64.1,
    "Debt + cash": 25.5,
-   "Protected shares": 10.4
+   "Shares offset by options, net": 10.4
   },
   "net_equity": 64.1,
   "open_by_month": {
@@ -1909,7 +1903,8 @@
    "https://tequity.co.in/sif/dynasif-equity-long-short-fund.html",
    "https://investingtfd.com/sif-tracker/dynasif-equity-long-short-fund",
    "https://groww.in/mutual-funds/dynasif-equity-long-short-fund-direct-growth"
-  ]
+  ],
+  "open_note": "Includes 2.7% in shares that have options against them. Without those it is about 83%."
  },
  "infinity-equity-long-short-fund": {
   "basis": "plan",
@@ -1944,8 +1939,8 @@
  "isif-equity-long-short-fund": {
   "basis": "kept",
   "asof": "30 Nov 2026",
-  "runs_like": "All sizes, light hedge",
-  "approach": "Large, mid and small companies, with index puts as cover. From July to November, total shares were 82 to 87% and open equity 80 to 89%.",
+  "runs_like": "All sizes, some calls sold",
+  "approach": "Large, mid and small companies, with calls sold on some of them for income. From July to November, total shares were 82 to 87% and open equity 80 to 89%.",
   "sleeves": [
    [
     "Large companies",
@@ -1982,7 +1977,7 @@
    "Nov": 88.5
   },
   "read": "Jul to Nov 2026",
-  "difference": "A third of the fund is in small caps. It hedges with index puts, and sells some calls for income.",
+  "difference": "A third of the fund is in small caps. It may hedge with index puts, but its month-end factsheets show them only in September, at about 0.1% of the fund.",
   "exit": "Daily",
   "exit_load": "1% in 1 month",
   "tax": "Equity tax",

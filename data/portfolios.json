@@ -919,6 +919,7 @@
      0.1
     ]
    ],
+   "sold": "calls",
    "src": "iSIF factsheet, November 2026",
    "url": "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf"
   },
@@ -1768,6 +1769,7 @@
      0.0
     ]
    ],
+   "sold": "calls",
    "src": "iSIF factsheet, November 2026",
    "url": "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf"
   },
@@ -2251,6 +2253,13 @@
      "fixed"
     ],
     [
+     "Treasury Bills (total, not itemised)",
+     "Debt",
+     "",
+     2.67,
+     "fixed"
+    ],
+    [
      "06.94% GOI 2036",
      "Debt",
      "SOV",
@@ -2513,6 +2522,7 @@
      0.12
     ]
    ],
+   "sold": "calls",
    "src": "iSIF factsheet, November 2026",
    "url": "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf"
   },
@@ -3129,6 +3139,13 @@
      "commodity"
     ],
     [
+     "Treasury Bills (total, not itemised)",
+     "Debt",
+     "",
+     11.85,
+     "fixed"
+    ],
+    [
      "07.55% Maharashtra SDL 2034",
      "Debt",
      "SOV",
@@ -3393,8 +3410,10 @@
      0.0
     ]
    ],
+   "sold": "calls and futures",
    "src": "iSIF factsheet, November 2026",
-   "url": "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf"
+   "url": "https://www.icicipruamc.com/blob/downloads/Files/sif%20factsheets/iSIF%20Factsheet%20November%202026.pdf",
+   "sold_note": "; its chart puts calls sold at 34.2% of the fund and futures sold at 5.0%"
   },
   "qsif-equity-ex-top-100-long-short-fund": {
    "asof": "2026-11-30",

@@ -12,6 +12,8 @@ ALIAS = {  # squashed variant -> squashed standard form; only names that are the
     "maxfinancialservice": "maxfinancialservices", "multicommodityexch": "multicommodityexchange", "schaeffleri": "schaeffler",
     "schneiderelectricinfra": "schneiderelectricinfrastructure", "shreecements": "shreecement", "steelauthorind": "steelauthority",
     "tvsmotors": "tvsmotor", "zetwerkmanufacturingbusinesses": "zetwerkmanufacturingbusiness",
+    "oilnatugas": "oilnaturalgas", "fsnecommerceventuresnykaa": "fsnecommerceventures", "affle3i": "affle",
+    "iciciprudentiallifeinsurance": "icicilifeinsurance",   # renamed in September 2026
     "billionbrainsgarageventuresgroww": "billionbrainsgarageventures", "adaniportsspecialeconomiczonelt": "adaniportsspecialeconomiczone",
 }
 PLAIN = [  # abbreviations some AMCs print in bond and commodity lines

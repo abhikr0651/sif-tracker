@@ -205,7 +205,7 @@
   "exposure": "The PACE framework (Price, Actions, Cycles, Emotions) and valuation, earnings-revision, trend and liquidity signals set exposure. At 30 Nov 2026 net equity was about 64%, the lowest disclosed in the category.",
   "shorts": "Index hedges and call writing, plus unhedged shorts of up to 25%.",
   "selection": "Market-share gainers with earnings visibility, strong balance sheets and moats, at reasonable valuations. Managed by S. Naren's team.",
-  "edge": "It had the lowest open equity in its group on 30 Nov 2026, with a large hedged and debt part.",
+  "edge": "It had the lowest open equity in its group on 30 Nov 2026, with a large debt part and calls sold on some of its shares.",
   "watch": "When less is open, it takes less part in a rally in smaller companies.",
   "src": [
    "iSIF factsheet, November 2026",
@@ -492,7 +492,7 @@
  "isif-active-asset-allocator-long-short-fund": {
   "style": "Model-driven multi-asset",
   "engine": "A model allocates across equity, debt and commodities (gold and silver), aiming for low volatility.",
-  "exposure": "At 30 Nov 2026 net equity was about 12%: about 43% gross equity, with roughly 31% hedged away.",
+  "exposure": "At 30 Nov 2026 net equity was about 12%: about 43% in shares, less about 31% through calls and futures sold. Most of that is calls, which earn income but do not protect against a fall.",
   "shorts": "Spread trades, covered calls and hedges.",
   "selection": "ICICI's asset-allocation model.",
   "edge": "Low net equity plus a commodity sleeve.",

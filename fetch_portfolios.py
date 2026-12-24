@@ -20,7 +20,7 @@ from fetch_exposure import HERE, ISIF_URL, _get, _load, _month_ends, _save
 STORE = os.path.join(HERE, "data", "portfolios.json")
 ITI_URL = "https://sif.itiamc.com/Files/ITI%20DIVINITI%20SIF%20Factsheet%20-%20{mon}%20{year}.pdf"
 DYNA_PAGE = "https://www.360.one/dyna-sif/download"
-KEEP = ("asof", "rows", "sectors", "mcap", "buckets", "basis", "note", "partial", "net", "eq_status", "optioned")
+KEEP = ("asof", "rows", "sectors", "mcap", "buckets", "basis", "note", "partial", "net", "eq_status", "optioned", "sold", "sold_note")
 
 
 def _dyna(me):

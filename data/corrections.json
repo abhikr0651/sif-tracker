@@ -1,6 +1,9 @@
 {
  "_readme": "Corrections shown on the Contact and corrections page, newest first. Add one line for each correction that a reader could have relied on.",
  "log": [
+  {"date": "2026-12-24", "page": "The four iSIF funds", "what": "Shares shown as hedged with futures are mostly shares with calls sold on them. Calls earn income but do not protect against a fall, so these shares are now shown as shares with options against them. Net equity has not changed. iSIF Equity's page also no longer says it uses index puts as cover."},
+  {"date": "2026-12-24", "page": "Titanium Active Asset Allocator", "what": "Net equity on 30 November is 0%, not 0.9%. Every share the fund held had calls or futures sold against it. One of them had been missed because the fund house shortened the company's name."},
+  {"date": "2026-12-24", "page": "iSIF Active Asset Allocator and iSIF Hybrid", "what": "Treasury Bills (11.85% and 2.67% of the fund) were missing from the November holdings. Fixed income is 35.5% and 23.9%, not 23.6% and 21.2%."},
   {"date": "2026-12-24", "page": "Overview", "what": "Index returns now come from NSE's own daily closing file and cover the same dates as the fund returns. Earlier figures used other start and end dates."},
   {"date": "2026-12-24", "page": "NFOs & pipeline", "what": "The NFO list had wrongly shown nothing open or announced since mid-December. It is now read from AMFI."},
   {"date": "2026-12-23", "page": "All fund views", "what": "Exit loads, exit days, tax treatment, risk bands and fund managers were checked against the fund houses' own documents and corrected where they differed."}

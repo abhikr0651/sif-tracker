@@ -109,18 +109,25 @@ def from_record(rec):
         metal, metal_fut = add(groups["other"]), sum(r[3] for r in rows if r[4] == "future" and r[2] == "Commodity")
         metal_hedged = metal > 0 > metal_fut  # gold or silver held against futures sold: show what is held, as for shares
         opt = min(add(opt_rows), max(gross - matched - short_index, 0))
+        sold_how, covered = rec.get("sold"), 0.0   # calls sold give up part of a rise and do not protect, so those shares are not "hedged"
+        if sold_how:
+            covered, matched, opt_rows, hedged_rows = matched, 0.0, hedged_rows + opt_rows, []
+            opt += covered
         b = {"long": gross - matched - short_index - opt + bought + max(index, 0), "opt": opt, "hedged": matched + short_index, "short": -sum(naked.values()),
              "fixed": add(groups["fixed"]), "cash": add(groups["cash"]), "reit": add(groups["reit"]),
              "other": metal + sum(r[3] for r in rows if r[4] == "option") + (0 if metal_hedged else metal_fut)}
         basis = "Worked out from holdings"
         if matched or index or bought or naked or opt:
             bits = [f"futures sold on shares the fund holds cover {matched:.1f}%"] if matched else []
+            if covered:
+                bits.append(f"{sold_how} sold on them cover {covered:.1f}%" + (f" (the fund house gives one figure per share for both{rec.get('sold_note', '')})" if sold_how != "calls" else "")
+                            + "; calls earn income but do not protect against a fall, so these are shown as shares with options against them")
             if short_index:
                 bits.append(f"index futures sold cover {short_index:.1f}%")
-            if opt:
-                bits.append(f"another {opt:.1f}% is in shares with options on the same stock (collars, covered calls or synthetic arbitrage), so it is not counted as unhedged")
+            if opt - covered > 0.05:
+                bits.append(f"another {opt - covered:.1f}% is in shares with options on the same stock (collars, covered calls or synthetic arbitrage), so it is not counted as unhedged")
             if bought or index > 0:
-                bits.append(f"futures bought ({bought + max(index, 0):.1f}%) are added to long equity")
+                bits.append(f"{'futures bought and other positions that add exposure' if sold_how else 'futures bought'} ({bought + max(index, 0):.1f}%) are added to long equity")
             if naked:
                 bits.append(f"futures sold beyond that ({sum(naked.values()):.1f}%) are unhedged shorts")
             note = f"From the AMC's full list: shares held {gross:.1f}%; " + "; ".join(bits or ["no futures sold on them"]) + "."
