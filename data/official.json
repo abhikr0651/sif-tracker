@@ -1,9 +1,9 @@
 {
  "checked": {
-  "facts": "2026-12-27",
-  "filings": "2026-12-27",
-  "nfo": "2026-12-27",
-  "ter": "2026-12-27"
+  "facts": "2026-12-28",
+  "filings": "2026-12-28",
+  "nfo": "2026-12-28",
+  "ter": "2026-12-28"
  },
  "facts": {
   "altiva-equity-ex-top-100-long-short-fund": {
@@ -34,13 +34,13 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-3.xml"
   },
   "apex-equity-ex-top-100-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "apex-equity-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "apex-hybrid-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "arthaya-equity-long-short-fund": {
    "Benchmark": "NIFTY 200 Total Return Index (TRI)",
@@ -69,7 +69,7 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-10.xml"
   },
   "diviniti-equity-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "dyna-active-asset-allocator-long-short-fund": {
    "Benchmark": "25% BSE SENSEX TRI + 60% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
@@ -81,7 +81,7 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-14.xml"
   },
   "dyna-equity-ex-top-100-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "dyna-equity-long-short-fund": {
    "Benchmark": "BSE 500 TRI",
@@ -102,10 +102,10 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-39.xml"
   },
   "h-sif-equity-ex-top-100-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "h-sif-hybrid-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "infinity-equity-long-short-fund": {
    "Benchmark": "NIFTY 100 Total Return Index",
@@ -172,10 +172,10 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-36.xml"
   },
   "msif-hybrid-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "platinum-hybrid-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "prism-hybrid-long-short-fund": {
    "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index (TRI)",
@@ -249,10 +249,10 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-40.xml"
   },
   "summit-active-asset-allocator-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "summit-equity-long-short-fund": {
-   "tried": "2026-12-27"
+   "tried": "2026-12-28"
   },
   "titanium-active-asset-allocator-long-short-fund": {
    "Benchmark": "35% BSE 200 TRI + 50% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
@@ -1017,7 +1017,7 @@
    "category": "Active Asset Allocator Long-Short Fund",
    "close": "2026-12-18",
    "doc": "https://portal.amfiindia.com/spages/S-42.pdf",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "load": "If the units are redeemed/ switched out on or before 30 days from the date of allotment – 0.50% of the applicable NAV. -If the units are redeemed/switched out after 30 days from the date of allotment – Nil AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated",
    "min": "Rs. 10,00,000",
    "name": "Altiva Active Asset Allocator Long-Short Fund",
@@ -1059,7 +1059,7 @@
    "category": "Sector Rotation Long-Short Fund",
    "close": "2026-12-21",
    "doc": "https://portal.amfiindia.com/spages/S-45.pdf",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "load": "Entry Load nil, Exit Load:• 1% of applicable Net Asset Value - If units purchased or switched in from another scheme of the fund are redeemed or switched out within 1 month from the date of investment.• Nil-If units purchased or switched in from another scheme of the fund are redeemed or switched out after 1 month from the date of investment.The Trustees shall have a right to prescribe or modify the exit load structure with prospective effect subject to the max prescribed under the Regulations.",
    "min": "10,00,000",
    "name": "iSIF Sector Rotation Long-Short Fund",
@@ -1073,7 +1073,7 @@
    "category": "Equity Long-Short Fund",
    "close": "2026-12-18",
    "doc": "https://portal.amfiindia.com/spages/S-46.pdf",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "load": "Exit Load: Any redemption within the first 3 months from the date of allotment shall be subject to the following exit load: • if redeemed or switched out on or before completion of 3 months from the date of allotment of units- 0.50% • if redeemed or switched out after completion of 3 months from the date of allotment of units- Nil",
    "min": "10,00,000.00",
    "name": "Numa SIF Equity Long-Short Fund",
@@ -1101,7 +1101,7 @@
    "category": "Active Asset Allocator Long-Short Fund",
    "close": "2026-12-22",
    "doc": "https://portal.amfiindia.com/spages/S-48.pdf",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "load": "",
    "min": "Rs.10,00,000, Accredited Investor Rs 1,00,000",
    "name": "Infinity Active Asset Allocator Long-Short Fund",
@@ -1115,7 +1115,7 @@
    "category": "Hybrid Long-Short Fund",
    "close": "2027-01-20",
    "doc": "https://portal.amfiindia.com/spages/S-49.pdf",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "load": "Entry Load: NIL Exit Load: NIL",
    "min": "1000000",
    "name": "WSIF Hybrid Long-Short Fund",
@@ -1143,7 +1143,7 @@
    "category": "Hybrid Long-Short Fund",
    "close": "2027-01-18",
    "doc": "https://portal.amfiindia.com/spages/S-50.pdf",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "load": "Exit Load: Nil AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated",
    "min": "Minimum of Rs.10,00,000/- and in multiples of Rs.1",
    "name": "Classif Hybrid Long-Short Fund",
@@ -1157,7 +1157,7 @@
    "category": "Equity Long-Short Fund",
    "close": "2027-01-22",
    "doc": "https://portal.amfiindia.com/spages/S-51.pdf",
-   "fetched": "2026-12-27",
+   "fetched": "2026-12-28",
    "load": "",
    "min": "1st time-Rs. 10,00,000/-, Additional-Rs. 1,000/-",
    "name": "Accelerate Equity Long-Short Fund",
