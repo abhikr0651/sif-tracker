@@ -1,13 +1,13 @@
 {
  "checked": {
-  "facts": "2026-12-30",
-  "filings": "2026-12-30",
-  "nfo": "2026-12-30",
-  "ter": "2026-12-30"
+  "facts": "2026-12-31",
+  "filings": "2026-12-31",
+  "nfo": "2026-12-31",
+  "ter": "2026-12-31"
  },
  "facts": {
   "altiva-active-asset-allocator-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "altiva-equity-ex-top-100-long-short-fund": {
    "Benchmark": "Nifty MidSmallcap 400 TRI",
@@ -24,7 +24,7 @@
    "FundManagers": "Bharat Lahoti | Bhavesh Jain | Amit Vora",
    "Objective": "To generate long-term capital appreciation by predominantly investing in listed equity and equity-related instruments. The Investment Strategy may also invest in various derivative instruments, including limited short exposure through unhedged derivative positions in equity up to 25%. There is no assurance that the investment objective of the Investment strategy will be achieved.",
    "RiskBand": "Level 3",
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-31",
    "src": "https://portal.amfiindia.com/spages/SSD_S-34.xml"
   },
   "altiva-hybrid-long-short-fund": {
@@ -37,13 +37,13 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-3.xml"
   },
   "apex-equity-ex-top-100-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "apex-equity-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "apex-hybrid-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "arthaya-equity-long-short-fund": {
    "Benchmark": "NIFTY 200 Total Return Index (TRI)",
@@ -72,7 +72,7 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-10.xml"
   },
   "diviniti-equity-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "dyna-active-asset-allocator-long-short-fund": {
    "Benchmark": "25% BSE SENSEX TRI + 60% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
@@ -80,11 +80,11 @@
    "FundManagers": "Harsh Agarwal | Milan Mody | Rahul Khetawat | Pranav Mise",
    "Objective": "To generate capital appreciation and income generation with dynamic allocation to different asset classes like equities, InVITs, commodities and fixed income layered with derivatives long-short trading strategies. There is no assurance that the investment objective of the Investment strategy will be achieved.",
    "RiskBand": "Level 3",
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-31",
    "src": "https://portal.amfiindia.com/spages/SSD_S-14.xml"
   },
   "dyna-equity-ex-top-100-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "dyna-equity-long-short-fund": {
    "Benchmark": "BSE 500 TRI",
@@ -92,7 +92,7 @@
    "FundManagers": "Harsh Aggarwal | Pranav Mise",
    "Objective": "To generate long term capital appreciation using structural, cyclical, and tactical investing opportunities in equities with optionality of hedging and shorting. There is no assurance that the investment objective of the Investment strategy will be achieved.",
    "RiskBand": "Level 5",
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-31",
    "src": "https://portal.amfiindia.com/spages/SSD_S-11.xml"
   },
   "eminence-hybrid-long-short-fund": {
@@ -101,14 +101,14 @@
    "FundManagers": "Dwaipayan Ray | Ravneet Singh | Ashish Jain | Ramesh S",
    "Objective": "The primary objective of the investment strategy is to generate capital appreciation through equity and equity related instruments and income through arbitrage, derivatives strategies, special situations and fixed income investments.There is no assurance that the investment objective of the Investment strategy will be achieved.",
    "RiskBand": "Level 2",
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-31",
    "src": "https://portal.amfiindia.com/spages/SSD_S-39.xml"
   },
   "h-sif-equity-ex-top-100-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "h-sif-hybrid-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "infinity-equity-long-short-fund": {
    "Benchmark": "NIFTY 100 Total Return Index",
@@ -131,7 +131,7 @@
   "isif-active-asset-allocator-long-short-fund": {
    "Benchmark": "50% Nifty 500 TRI + 40% Nifty Composite Debt Index + 7% Domestic Price of Gold + 3% Domestic Price of Silver.",
    "ExitLoad": "•1% of applicable Net Asset Value - If the amount sought to be redeemed or switched out within 1 month from allotment. •NIL - If the amount sought to be redeemed after 1 month.",
-   "fetched": "2026-12-24",
+   "fetched": "2026-12-31",
    "src": "https://portal.amfiindia.com/spages/SSD_S-23.xml"
   },
   "isif-equity-ex-top-100-long-short-fund": {
@@ -181,10 +181,13 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-36.xml"
   },
   "msif-hybrid-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
+  },
+  "numa-sif-equity-long-short-fund": {
+   "tried": "2026-12-31"
   },
   "platinum-hybrid-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "prism-hybrid-long-short-fund": {
    "Benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index (TRI)",
@@ -258,10 +261,10 @@
    "src": "https://portal.amfiindia.com/spages/SSD_S-40.xml"
   },
   "summit-active-asset-allocator-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "summit-equity-long-short-fund": {
-   "tried": "2026-12-30"
+   "tried": "2026-12-31"
   },
   "titanium-active-asset-allocator-long-short-fund": {
    "Benchmark": "35% BSE 200 TRI + 50% CRISIL Short Term Bond Fund Index + 15% iCOMDEX Composite Index",
@@ -311,6 +314,11 @@
    "filed_on": "2026-12-21",
    "name": "Accelerate Hybrid Long-Short Fund",
    "url": "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/accelerate-hybrid-long-short-fund_106382.html"
+  },
+  "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/arudha-equity-ex-top-100-long-short-fund_106535.html": {
+   "filed_on": "2026-12-30",
+   "name": "Arudha Equity Ex Top 100 Long-Short Fund",
+   "url": "https://www.sebi.gov.in/filings/mutual-funds/dec-2026/arudha-equity-ex-top-100-long-short-fund_106535.html"
   },
   "https://www.sebi.gov.in/filings/mutual-funds/nov-2026/h-sif-equity-ex-top-100-long-short-fund_105645.html": {
    "filed_on": "2026-11-06",
@@ -1115,7 +1123,7 @@
    "category": "Active Asset Allocator Long-Short Fund",
    "close": "2026-12-22",
    "doc": "https://portal.amfiindia.com/spages/S-48.pdf",
-   "fetched": "2026-12-30",
+   "fetched": "2026-12-31",
    "load": "",
    "min": "Rs.10,00,000, Accredited Investor Rs 1,00,000",
    "name": "Infinity Active Asset Allocator Long-Short Fund",
@@ -1129,7 +1137,7 @@
    "category": "Hybrid Long-Short Fund",
    "close": "2027-01-20",
    "doc": "https://portal.amfiindia.com/spages/S-49.pdf",
-   "fetched": "2026-12-30",
+   "fetched": "2026-12-31",
    "load": "Entry Load: NIL Exit Load: NIL",
    "min": "1000000",
    "name": "WSIF Hybrid Long-Short Fund",
@@ -1157,7 +1165,7 @@
    "category": "Hybrid Long-Short Fund",
    "close": "2027-01-18",
    "doc": "https://portal.amfiindia.com/spages/S-50.pdf",
-   "fetched": "2026-12-30",
+   "fetched": "2026-12-31",
    "load": "Exit Load: Nil AMC reserves the right to revise the load structure from time to time. Such changes will become effective prospectively from the date such changes are incorporated",
    "min": "Minimum of Rs.10,00,000/- and in multiples of Rs.1",
    "name": "Classif Hybrid Long-Short Fund",
@@ -1171,7 +1179,7 @@
    "category": "Equity Long-Short Fund",
    "close": "2027-01-22",
    "doc": "https://portal.amfiindia.com/spages/S-51.pdf",
-   "fetched": "2026-12-30",
+   "fetched": "2026-12-31",
    "load": "",
    "min": "1st time-Rs. 10,00,000/-, Additional-Rs. 1,000/-",
    "name": "Accelerate Equity Long-Short Fund",
@@ -1241,15 +1249,15 @@
  "ter": {
   "altiva-active-asset-allocator-long-short-fund": {
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 0.79,
    "name": "Altiva Active Asset Allocator Long-Short Fund",
-   "reg": 2.45,
+   "reg": 2.46,
    "type": "Interval Fund"
   },
   "altiva-equity-ex-top-100-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.45,
    "name": "Altiva Equity Ex-Top 100 Long-Short Fund",
    "reg": 2.84,
@@ -1257,7 +1265,7 @@
   },
   "altiva-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 2.08,
    "name": "Altiva Equity Long-Short Fund",
    "reg": 3.69,
@@ -1265,7 +1273,7 @@
   },
   "altiva-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.14,
    "name": "Altiva Hybrid Long-Short Fund",
    "reg": 1.94,
@@ -1273,7 +1281,7 @@
   },
   "apex-equity-ex-top-100-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "dir": 2.82,
    "name": "Apex Equity Ex-Top 100 Long-Short Fund",
    "reg": 4.59,
@@ -1281,7 +1289,7 @@
   },
   "apex-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "dir": 2.54,
    "name": "Apex Equity Long-Short Fund",
    "reg": 4.31,
@@ -1289,7 +1297,7 @@
   },
   "apex-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "dir": 1.63,
    "name": "Apex Hybrid Long-Short Fund",
    "reg": 2.8,
@@ -1297,7 +1305,7 @@
   },
   "arthaya-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 4.48,
    "name": "Arthaya Equity Long-Short Fund",
    "reg": 5.27,
@@ -1305,7 +1313,7 @@
   },
   "arudha-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "dir": 1.61,
    "name": "Arudha Equity Long-Short Fund",
    "reg": 3.12,
@@ -1313,7 +1321,7 @@
   },
   "arudha-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "dir": 0.79,
    "name": "Arudha Hybrid Long-Short Fund",
    "reg": 1.23,
@@ -1321,7 +1329,7 @@
   },
   "diviniti-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 3.28,
    "name": "Diviniti Equity Long-Short Fund",
    "reg": 4.74,
@@ -1329,7 +1337,7 @@
   },
   "dyna-active-asset-allocator-long-short-fund": {
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.2,
    "name": "DynaSIF Active Asset Allocator Long-Short Fund",
    "reg": 2.56,
@@ -1337,7 +1345,7 @@
   },
   "dyna-equity-ex-top-100-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.47,
    "name": "DynaSIF Equity Ex-Top 100 Long-Short Fund",
    "reg": 3.24,
@@ -1345,7 +1353,7 @@
   },
   "dyna-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 2.15,
    "name": "DynaSIF Equity Long-Short Fund",
    "reg": 3.65,
@@ -1353,7 +1361,7 @@
   },
   "eminence-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.93,
    "name": "Eminence Hybrid Long-Short Fund",
    "reg": 3.11,
@@ -1393,7 +1401,7 @@
   },
   "isif-active-asset-allocator-long-short-fund": {
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "dir": 1.38,
    "name": "iSIF Active Asset Allocator Long-Short Fund",
    "reg": 2.56,
@@ -1401,7 +1409,7 @@
   },
   "isif-equity-ex-top-100-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "dir": 1.36,
    "name": "iSIF Equity Ex-Top 100 Long-Short Fund",
    "reg": 2.52,
@@ -1409,7 +1417,7 @@
   },
   "isif-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "dir": 1.95,
    "name": "iSIF Equity Long-Short Fund",
    "reg": 3.22,
@@ -1417,7 +1425,7 @@
   },
   "isif-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "dir": 1.1,
    "name": "iSIF Hybrid Long-Short Fund",
    "reg": 2.33,
@@ -1425,7 +1433,7 @@
   },
   "isif-sector-rotation-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Sector Rotation Long-Short Fund",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "dir": 0.98,
    "name": "iSIF Sector Rotation Long-Short Fund",
    "reg": 2.47,
@@ -1433,7 +1441,7 @@
   },
   "magnum-equity-ex-top-100-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "dir": 1.77,
    "name": "Magnum Equity Ex-Top 100 Long-Short Fund",
    "reg": 2.82,
@@ -1441,7 +1449,7 @@
   },
   "magnum-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "dir": 0.91,
    "name": "Magnum Hybrid Long-Short Fund",
    "reg": 1.58,
@@ -1449,7 +1457,7 @@
   },
   "msif-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.99,
    "name": "MSIF Equity Long-Short Fund",
    "reg": 4.03,
@@ -1457,15 +1465,23 @@
   },
   "msif-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 0.35,
    "name": "MSIF Hybrid Long-Short Fund",
    "reg": 2.47,
    "type": "Interval Fund"
   },
+  "numa-sif-equity-long-short-fund": {
+   "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
+   "date": "2026-12-30",
+   "dir": 0.58,
+   "name": "Numa SIF Equity Long-Short Fund",
+   "reg": 2.46,
+   "type": "Open Ended"
+  },
   "platinum-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.47,
    "name": "Platinum Hybrid Long-Short Fund",
    "reg": 2.76,
@@ -1473,7 +1489,7 @@
   },
   "prism-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.58,
    "name": "Prism Hybrid Long-Short Fund",
    "reg": 2.73,
@@ -1481,23 +1497,23 @@
   },
   "qsif-active-asset-allocator-long-short-fund": {
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.63,
    "name": "qsif Active Asset Allocator Long-Short Fund",
-   "reg": 2.75,
+   "reg": 2.76,
    "type": "Interval Fund"
   },
   "qsif-equity-ex-top-100-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
-   "date": "2026-12-29",
-   "dir": 2.23,
+   "date": "2026-12-30",
+   "dir": 2.24,
    "name": "qsif Equity Ex-Top 100 Long-Short Fund",
    "reg": 3.52,
    "type": "Open Ended"
   },
   "qsif-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 2.56,
    "name": "qsif Equity Long-Short Fund",
    "reg": 3.68,
@@ -1505,15 +1521,15 @@
   },
   "qsif-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-29",
-   "dir": 1.6,
+   "date": "2026-12-30",
+   "dir": 1.61,
    "name": "qsif Hybrid Long-Short Fund",
    "reg": 2.84,
    "type": "Interval Fund"
   },
   "qsif-sector-rotation-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Sector Rotation Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 2.79,
    "name": "qsif Sector Rotation Long-Short Fund",
    "reg": 4.3,
@@ -1521,7 +1537,7 @@
   },
   "redhex-hybrid-long-short-fund": {
    "category": "Hybrid Investment Strategies - Hybrid Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 0.96,
    "name": "RedHex Hybrid Long-Short Fund",
    "reg": 1.6,
@@ -1529,7 +1545,7 @@
   },
   "sapphire-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.26,
    "name": "Sapphire Equity Long-Short SIF",
    "reg": 2.96,
@@ -1537,7 +1553,7 @@
   },
   "select-equity-ex-top-100-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 3.5,
    "name": "Select Equity Ex-Top 100 Long-Short Fund",
    "reg": 5.48,
@@ -1545,7 +1561,7 @@
   },
   "summit-active-asset-allocator-long-short-fund": {
    "category": "Hybrid Investment Strategies - Active Asset Allocator Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "dir": 2.3,
    "name": "Summit Active Asset Allocator Long-Short Fund",
    "reg": 3.12,
@@ -1553,7 +1569,7 @@
   },
   "summit-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "dir": 1.43,
    "name": "Summit Equity Long-Short Fund",
    "reg": 3.08,
@@ -1585,7 +1601,7 @@
   },
   "wsif-equity-ex-top-100-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Ex-Top 100 Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.78,
    "name": "WSIF Equity Ex-Top 100 Long-Short Fund",
    "reg": 3.8,
@@ -1593,7 +1609,7 @@
   },
   "wsif-equity-long-short-fund": {
    "category": "Equity Oriented Investment Strategies - Equity Long-Short Fund",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "dir": 1.77,
    "name": "WSIF Equity Long-Short Fund",
    "reg": 3.79,
